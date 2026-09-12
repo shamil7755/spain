@@ -15,6 +15,18 @@ export function normalizeWord(value: string): string {
     .trim()
 }
 
+/**
+ * Ключ для поиска файла картинки или звука. В отличие от normalizeWord дополнительно
+ * приводит пробелы и подчёркивания к дефису, поэтому «por qué.png», «por-que.png» и
+ * «por_que.png» считаются одним файлом, а ударения в имени («cuándo.png») не мешают.
+ *
+ * Для ключей прогресса не подходит: normalizeWord менять нельзя, иначе уже сохранённый
+ * прогресс потеряет привязку к словам.
+ */
+export function assetKey(value: string): string {
+  return normalizeWord(value).replace(/[\s_-]+/g, '-')
+}
+
 /** Имя папки урока в ассетах: 1 → `lesson-01`. */
 export function lessonFolderKey(lessonNumber: number): string {
   return `lesson-${String(lessonNumber).padStart(2, '0')}`

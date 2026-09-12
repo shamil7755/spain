@@ -1,4 +1,4 @@
-import { lessonFolderKey, normalizeWord } from '../shared/wordKey'
+import { assetKey, lessonFolderKey } from '../shared/wordKey'
 
 const modules = import.meta.glob('../assets/audio/**/*.{mp3,wav,ogg,m4a,aac,webm}', {
   eager: true,
@@ -7,7 +7,7 @@ const modules = import.meta.glob('../assets/audio/**/*.{mp3,wav,ogg,m4a,aac,webm
 
 function fileStem(path: string): string {
   const name = path.split('/').pop() ?? ''
-  return name.replace(/\.(mp3|wav|ogg|m4a|aac|webm)$/i, '').toLowerCase()
+  return assetKey(name.replace(/\.(mp3|wav|ogg|m4a|aac|webm)$/i, ''))
 }
 
 const BY_LESSON_AND_STEM: Record<string, string> = {}
@@ -28,7 +28,7 @@ for (const path of Object.keys(modules)) {
 
 /** @param asset см. {@link import('./cardImages').getCardImageSrc} — то же явное имя файла из `words.json`. */
 export function getCardAudioSrc(lessonNumber: number, es: string, asset?: string): string | undefined {
-  const key = normalizeWord(asset ?? es)
+  const key = assetKey(asset ?? es)
   if (!key) return undefined
   return BY_LESSON_AND_STEM[`${lessonFolderKey(lessonNumber)}/${key}`] ?? BY_STEM[key]
 }

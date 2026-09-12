@@ -1,4 +1,4 @@
-import { lessonFolderKey, normalizeWord } from '../shared/wordKey'
+import { assetKey, lessonFolderKey } from '../shared/wordKey'
 
 /**
  * Картинки уроков лежат в `src/assets/cards/lesson-XX/<слово>.(png|jpg|jpeg|webp)`.
@@ -11,7 +11,7 @@ const modules = import.meta.glob('../assets/cards/**/*.{png,jpg,jpeg,webp}', {
 
 function fileStemFromPath(path: string): string {
   const name = path.split('/').pop() ?? ''
-  return name.replace(/\.(png|jpg|jpeg|webp)$/i, '').toLowerCase()
+  return assetKey(name.replace(/\.(png|jpg|jpeg|webp)$/i, ''))
 }
 
 const BY_LESSON_AND_STEM: Record<string, string> = {}
@@ -38,7 +38,7 @@ for (const path of Object.keys(modules)) {
  *   (слэш, пробелы), например «¡Encantado/a!» или «¿Cómo te llamas?».
  */
 export function getCardImageSrc(lessonNumber: number, es: string, asset?: string): string | undefined {
-  const key = normalizeWord(asset ?? es)
+  const key = assetKey(asset ?? es)
   if (!key) return undefined
   const perLesson = BY_LESSON_AND_STEM[`${lessonFolderKey(lessonNumber)}/${key}`]
   return perLesson ?? BY_STEM[key]

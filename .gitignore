@@ -26,3 +26,6 @@ dist-ssr
 # Секреты сервера
 .env
 server/.env
+
+# Веб-сборка собирается на сервере командой npm run build:web
+dist-web
