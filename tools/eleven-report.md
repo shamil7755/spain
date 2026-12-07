@@ -10,7 +10,7 @@
 |---|---|---|---|
 | 4 | volar | Bolar. | volar |
 | 4 | ver | ber, | Ver |
-| 5 | allí | ayí, | ¡Adi! |
+| 5 | allí | Ayí. | Ahí |
 | 8 | hace | Hace. | Asi |
 | 11 | te | te. | Te |
 | 12 | verde | Berde. | Verde. |
@@ -103,7 +103,7 @@
 |---|---|---|---|---|
 | aquí | aquí | Aquí. | 1.0 | 2 из 2 |
 | ahí | ahí | ¡Ahí! | 1.0 | 1 из 2 |
-| allí | ayí, | ¡Adi! | 0.67 | на слух |
+| allí | Ayí. | Ahí | 0.67 | на слух |
 | abogado | abogado | Abogado | 1.0 | 1 из 2 |
 | profesor | profesor | ¡Profesor! | 1.0 | 2 из 2 |
 | traductor | traductor | Traductor | 1.0 | 2 из 2 |
