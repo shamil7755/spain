@@ -211,7 +211,10 @@
   border: 1px solid var(--color-border);
   background: var(--color-surface);
   border-radius: 12px;
-  padding: 0.75rem 0.85rem;
+  /* Отступы — у текста (.section3-word-content): картинка стоит вплотную к краям,
+     а скругляют её углы самой карточки. */
+  padding: 0;
+  overflow: hidden;
   cursor: pointer;
   transition: border-color 0.12s ease, background 0.12s ease;
 }
@@ -232,15 +235,15 @@
 
 .section3-word-row {
   display: flex;
-  align-items: flex-start;
-  gap: 0.65rem;
+  align-items: stretch;
 }
 
 .section3-select-checkbox {
   flex-shrink: 0;
+  align-self: center;
   width: 1.4rem;
   height: 1.4rem;
-  margin-top: 0.1rem;
+  margin-left: 0.85rem;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -257,23 +260,30 @@
   background: var(--color-accent);
 }
 
-.section3-word-thumb {
-  width: 3.15rem;
-  height: 3.15rem;
-  border-radius: 10px;
-  object-fit: cover;
-  border: 1px solid var(--color-border);
+/* Картинка во всю высоту карточки. Рамка тянется по высоте строки (её задаёт текст),
+   картинка заполняет рамку. Ширина равна высоте карточки с текстом в одну строку —
+   квадратная картинка видна целиком. Если текст переносится и карточка выше, картинка
+   по-прежнему занимает всю высоту, а по бокам немного обрезается. */
+.section3-word-thumb-box {
+  position: relative;
+  flex: 0 0 auto;
+  width: 6.2rem;
   background: var(--color-surface-raised);
-  flex-shrink: 0;
 }
 
-.section3-word-thumb.is-hidden {
-  display: none;
+.section3-word-thumb {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .section3-word-content {
   min-width: 0;
   flex: 1;
+  padding: 0.75rem 0.85rem;
 }
 
 .section3-word-top {

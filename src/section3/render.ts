@@ -302,22 +302,28 @@ export function createSection3Categories(options: Section3Options): HTMLElement 
       const wordRow = document.createElement('div')
       wordRow.className = 'section3-word-row'
 
+      // Картинка — во всю высоту карточки, вплотную к левому краю (см. section3.css).
+      const thumbSrc = getCardImageSrc(item.lessonNumber, item.es, item.asset)
+      if (thumbSrc) {
+        const thumbBox = document.createElement('div')
+        thumbBox.className = 'section3-word-thumb-box'
+        const thumb = document.createElement('img')
+        thumb.className = 'section3-word-thumb'
+        thumb.alt = ''
+        // В «Всех словах» сотни картинок — грузим только те, что видны на экране.
+        thumb.loading = 'lazy'
+        thumb.decoding = 'async'
+        thumb.src = thumbSrc
+        thumbBox.append(thumb)
+        wordRow.append(thumbBox)
+      }
+
       if (isSelectionMode) {
         const checkbox = document.createElement('span')
         checkbox.className = 'section3-select-checkbox'
         checkbox.setAttribute('aria-hidden', 'true')
         checkbox.textContent = isSelected ? '✓' : ''
         wordRow.appendChild(checkbox)
-      }
-
-      const thumb = document.createElement('img')
-      thumb.className = 'section3-word-thumb'
-      thumb.alt = ''
-      const thumbSrc = getCardImageSrc(item.lessonNumber, item.es, item.asset)
-      if (thumbSrc) {
-        thumb.src = thumbSrc
-      } else {
-        thumb.classList.add('is-hidden')
       }
 
       const content = document.createElement('div')
@@ -378,7 +384,7 @@ export function createSection3Categories(options: Section3Options): HTMLElement 
       meta.textContent = `Урок ${item.lessonNumber}`
 
       content.append(top, ru, meta)
-      wordRow.append(thumb, content)
+      wordRow.append(content)
       card.append(wordRow)
       list.appendChild(card)
     })
