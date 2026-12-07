@@ -15,6 +15,10 @@
 Вариант засчитывается слову, если тексты совпадают без учёта регистра и знаков препинания:
 «Ayudar.» и «ayudar,» — тоже варианты для «ayudar». Так переозвучивают слово, которое вышло плохо.
 
+Ручной выбор: у варианта в JSON можно поставить поле "for": "слово". Тогда для этого слова берутся
+только такие варианты. Так ставят дубль, выбранный на слух, или записанный другим текстом с тем же
+звучанием: «Ben.» для «ven» (в испанском v = b), «ayí,» для «allí».
+
 Голос, модель и настройки: tools/eleven-voice.md.
 """
 import argparse
@@ -166,12 +170,12 @@ def cmd_install(args) -> int:
         items += json.loads(Path(path).read_text("utf-8"))
     takes = {}
     for it in items:
-        takes.setdefault(take_key(it["text"]), []).append(it)
+        takes.setdefault(take_key(it.get("for") or it["text"]), []).append(it)
 
     media_done = set(json.loads(MEDIA_DONE.read_text("utf-8"))) if MEDIA_DONE.exists() else set()
     lessons = lessons_arg(args.lesson)
     words = {lesson: lesson_words(lesson) for lesson in lessons}
-    per_lesson, doubtful, missing = {}, [], []
+    per_lesson, doubtful, manual, missing = {}, [], [], []
 
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
@@ -186,10 +190,14 @@ def cmd_install(args) -> int:
                 if not pool:
                     missing.append(f"{lesson}: {text}")
                     continue
+                chosen = [it for it in pool if it.get("for")]
+                pool = chosen or pool  # выбранное на слух важнее Whisper
                 scored = []
                 for i, it in enumerate(pool):
                     heard, logprob = heard_by_id[take_id(it)]
-                    scored.append((similarity(text, heard), logprob, i, it, heard))
+                    # «Ben.» для «ven»: Whisper может записать и то, и другое.
+                    sim = max(similarity(text, heard), similarity(it["text"], heard))
+                    scored.append((sim, logprob, i, it, heard))
                 # Сначала верно ли услышано, при равенстве — насколько уверенно (чище произнесено).
                 sim, logprob, i, it, heard = max(scored, key=lambda s: (round(s[0], 2), s[1]))
                 raw = tmp / f"{take_id(it)}.pick.mp3"
@@ -202,11 +210,14 @@ def cmd_install(args) -> int:
                 finish(raw, target)
                 media_done.add(target.relative_to(ROOT).as_posix())
 
-                row = (lesson, name, it["text"], heard, round(sim, 2), f"{i + 1} из {len(pool)}")
+                how = "на слух" if chosen else f"{i + 1} из {len(pool)}"
+                row = (lesson, name, it["text"], heard, round(sim, 2), how)
                 rows.append(row)
-                if sim < GOOD:
+                if chosen:
+                    manual.append(row)
+                elif sim < GOOD:
                     doubtful.append(row)
-                mark = "OK" if sim >= GOOD else "??"
+                mark = "РУЧ" if chosen else "OK" if sim >= GOOD else "??"
                 print(f"{mark} урок {lesson}: {it['text']!r} -> {heard!r} (вариант {i + 1} из {len(pool)}, "
                       f"сходство {sim:.2f})", flush=True)
 
@@ -215,13 +226,19 @@ def cmd_install(args) -> int:
     total = sum(len(r) for r in per_lesson.values())
     span = f"{lessons[0]}–{lessons[-1]}" if len(lessons) > 1 else str(lessons[0])
     lines = [f"# Озвучка уроков {span} (ElevenLabs)", "",
-             f"Голос: **{voice}**. Слов: **{total}**, под вопросом: **{len(doubtful)}**.", ""]
+             f"Голос: **{voice}**. Слов: **{total}**, под вопросом: **{len(doubtful)}**, "
+             f"выбрано на слух: **{len(manual)}**.", ""]
     if missing:
         lines += ["## Нет вариантов", "", *[f"- {m}" for m in missing], ""]
     if doubtful:
         lines += ["## Послушать вручную", "", "| Урок | Файл | Текст | Whisper услышал | Сходство |",
                   "|---|---|---|---|---|"]
         lines += [f"| {l} | {n} | {t} | {h} | {s} |" for l, n, t, h, s, _ in doubtful]
+        lines.append("")
+    if manual:
+        lines += ["## Выбрано на слух", "", "Дубль поставлен вручную (поле \"for\" в JSON), Whisper не решает.", "",
+                  "| Урок | Файл | Что произносилось | Whisper услышал |", "|---|---|---|---|"]
+        lines += [f"| {l} | {n} | {t} | {h} |" for l, n, t, h, _, _ in manual]
         lines.append("")
     for lesson, rows in per_lesson.items():
         lines += [f"## Урок {lesson}", "", "| Файл | Текст | Whisper услышал | Сходство | Вариант |",
@@ -231,7 +248,7 @@ def cmd_install(args) -> int:
     REPORT.write_text("\n".join(lines), "utf-8")
     if missing:
         print("! нет вариантов для:", "; ".join(missing))
-    print(f"Готово: {total} слов, под вопросом {len(doubtful)}. Отчёт: {REPORT}")
+    print(f"Готово: {total} слов, под вопросом {len(doubtful)}, на слух {len(manual)}. Отчёт: {REPORT}")
     return 0
 
 

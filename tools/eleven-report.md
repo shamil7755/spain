@@ -1,17 +1,24 @@
 # Озвучка уроков 2–16 (ElevenLabs)
 
-Голос: **Clara - Measured, Clear and Tranquil**. Слов: **478**, под вопросом: **6**.
+Голос: **Clara - Measured, Clear and Tranquil**. Слов: **478**, под вопросом: **0**, выбрано на слух: **11**.
 
-## Послушать вручную
+## Выбрано на слух
 
-| Урок | Файл | Текст | Whisper услышал | Сходство |
-|---|---|---|---|---|
-| 5 | allí | allí | Adi | 0.57 |
-| 8 | hace | Hace. | Asi | 0.29 |
-| 11 | te | te, | de | 0.5 |
-| 15 | haz | Haz. | S | 0.0 |
-| 15 | ten | Ten. | 10 | 0.29 |
-| 15 | ve | Ve. | V | 0.67 |
+Дубль поставлен вручную (поле "for" в JSON), Whisper не решает.
+
+| Урок | Файл | Что произносилось | Whisper услышал |
+|---|---|---|---|
+| 4 | volar | Bolar. | volar |
+| 4 | ver | ber, | Ver |
+| 5 | allí | ayí, | ¡Adi! |
+| 8 | hace | Hace. | Asi |
+| 11 | te | te. | Te |
+| 12 | verde | Berde. | Verde. |
+| 12 | vago | Bago. | Bago |
+| 15 | haz | Haz. | S |
+| 15 | ten | Ten. | 10 |
+| 15 | ven | Ben. | Ben |
+| 15 | ve | Be. | B |
 
 ## Урок 2
 
@@ -65,7 +72,7 @@
 | poder | poder | PODER | 1.0 | 1 из 2 |
 | recordar | recordar | Recordar | 1.0 | 1 из 2 |
 | costar | costar | costar | 1.0 | 1 из 2 |
-| volar | volar | volar | 1.0 | 2 из 2 |
+| volar | Bolar. | volar | 1.0 | на слух |
 | jugar | jugar | Jugar | 1.0 | 2 из 2 |
 | querer | querer | QUERER | 1.0 | 1 из 2 |
 | pensar | pensar | pensar | 1.0 | 1 из 2 |
@@ -88,7 +95,7 @@
 | traer | traer | Traer | 1.0 | 2 из 2 |
 | dar | dar | Dar | 1.0 | 1 из 2 |
 | salir | salir | Salir | 1.0 | 1 из 2 |
-| ver | ver | Ver | 1.0 | 2 из 2 |
+| ver | ber, | Ver | 1.0 | на слух |
 
 ## Урок 5
 
@@ -96,7 +103,7 @@
 |---|---|---|---|---|
 | aquí | aquí | Aquí. | 1.0 | 2 из 2 |
 | ahí | ahí | ¡Ahí! | 1.0 | 1 из 2 |
-| allí | allí | Adi | 0.57 | 1 из 6 |
+| allí | ayí, | ¡Adi! | 0.67 | на слух |
 | abogado | abogado | Abogado | 1.0 | 1 из 2 |
 | profesor | profesor | ¡Profesor! | 1.0 | 2 из 2 |
 | traductor | traductor | Traductor | 1.0 | 2 из 2 |
@@ -238,7 +245,7 @@
 | jazz | jazz | Jazz | 1.0 | 1 из 2 |
 | ayer | Ayer. | Ayer | 1.0 | 3 из 6 |
 | anteayer | anteayer | Ante ayer | 0.94 | 1 из 2 |
-| hace | Hace. | Asi | 0.29 | 3 из 6 |
+| hace | Hace. | Asi | 0.29 | на слух |
 | la hora | la hora | La hora | 1.0 | 2 из 2 |
 | la semana | la semana | La Semana | 1.0 | 2 из 2 |
 | la primavera | la primavera | La primavera | 1.0 | 2 из 2 |
@@ -326,7 +333,7 @@
 | las matemáticas | las matemáticas | las matemáticas | 1.0 | 1 из 2 |
 | las muelas | las muelas | las muelas | 1.0 | 1 из 2 |
 | me | me | Me | 1.0 | 1 из 2 |
-| te | te, | de | 0.5 | 5 из 6 |
+| te | te. | Te | 1.0 | на слух |
 | le | le | Le | 1.0 | 2 из 2 |
 | nos | nos, | Nos | 1.0 | 4 из 6 |
 | os | os | Os. | 1.0 | 2 из 2 |
@@ -339,7 +346,7 @@
 | blanco | blanco | blanco | 1.0 | 1 из 2 |
 | negro | negro | negro | 1.0 | 2 из 2 |
 | rojo | rojo | rojo | 1.0 | 1 из 2 |
-| verde | verde | Verde | 1.0 | 2 из 2 |
+| verde | Berde. | Verde. | 1.0 | на слух |
 | azul | azul | Azul | 1.0 | 2 из 2 |
 | gris | gris | Gris | 1.0 | 1 из 2 |
 | marrón | marrón | Marrón | 1.0 | 1 из 2 |
@@ -376,7 +383,7 @@
 | fuerte | fuerte | fuerte | 1.0 | 1 из 2 |
 | hablador | hablador | Hablador | 1.0 | 1 из 2 |
 | trabajador | trabajador | Trabajador | 1.0 | 2 из 2 |
-| vago | vago | Vago | 1.0 | 2 из 2 |
+| vago | Bago. | Bago | 1.0 | на слух |
 | inteligente | inteligente | Inteligente | 1.0 | 1 из 2 |
 
 ## Урок 13
@@ -491,19 +498,19 @@
 | abra | abra | Abra. | 1.0 | 1 из 2 |
 | di | Di. | Di | 1.0 | 4 из 6 |
 | diga | diga | Diga | 1.0 | 2 из 2 |
-| haz | Haz. | S | 0.0 | 4 из 6 |
+| haz | Haz. | S | 0.0 | на слух |
 | haga | haga | ¡Aga! | 0.86 | 1 из 2 |
 | pon | pon | ¡Pon! | 1.0 | 2 из 2 |
 | ponga | ponga | ¡Bonga! | 0.8 | 1 из 2 |
 | sal | sal | Sal | 1.0 | 1 из 2 |
 | salga | salga | Salga | 1.0 | 2 из 2 |
-| ten | Ten. | 10 | 0.29 | 4 из 6 |
+| ten | Ten. | 10 | 0.29 | на слух |
 | tenga | tenga | ¡Tenga! | 1.0 | 2 из 2 |
-| ven | ven | VEN | 1.0 | 1 из 2 |
+| ven | Ben. | Ben | 1.0 | на слух |
 | venga | venga | ¡Venga! | 1.0 | 1 из 2 |
 | sé | sé, | Se | 1.0 | 6 из 6 |
 | sea | sea | ¡Sea! | 1.0 | 2 из 2 |
-| ve | Ve. | V | 0.67 | 4 из 6 |
+| ve | Be. | B | 0.67 | на слух |
 | vaya | vaya | ¡Vaya! | 1.0 | 1 из 2 |
 | trae | trae | Trae. | 1.0 | 2 из 2 |
 | traiga | traiga | Traiga | 1.0 | 2 из 2 |
