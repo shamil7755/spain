@@ -139,26 +139,36 @@
   padding-right: env(safe-area-inset-right, 0px);
 }
 
+/* Экран «Домой» на iPhone. iOS 26 сама размывает верх страницы, когда страница прокручена
+   (системный эффект под часами и Dynamic Island) — выключить его из CSS нельзя. Поэтому
+   страница целиком не прокручивается вовсе: листается только внутренний блок, и начинается
+   он строго под часами — контент обрезается ровной линией, без размытия. */
 @media (display-mode: standalone) {
-  .app-main {
-    padding-top: calc(env(safe-area-inset-top, 0px) + 12px);
+  html,
+  body {
+    height: 100%;
+    overflow: hidden;
   }
-}
 
-/* Экран «Домой»: сплошная полоса под часами и Dynamic Island — контент под неё
-   уходит без размытия, а не просвечивает. Снизу — почти вплотную к полосе жестов. */
-@media (display-mode: standalone) {
-  body::before {
-    content: '';
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: env(safe-area-inset-top, 0px);
-    background: var(--color-bg);
-    z-index: 1000;
-    pointer-events: none;
+  #app {
+    height: 100dvh;
+    min-height: 0;
+    overflow: hidden auto;
   }
+
+  .app-main {
+    margin-top: env(safe-area-inset-top, 0px);
+    padding-top: 12px;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+    scrollbar-width: none;
+  }
+  .app-main::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Снизу — почти вплотную к полосе жестов. */
   :root {
     --inset-bottom: max(calc(env(safe-area-inset-bottom, 0px) - 26px), 4px);
   }
