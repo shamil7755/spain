@@ -1,0 +1,65 @@
+{
+  "lesson": 16,
+  "words": {
+    "no trabajes": {
+      "s": "но трабАхэс",
+      "k": "«раб пахал», запрет и тукан",
+      "h": "Клерк в кандалах бросил плуг и сел отдыхать, над плугом висит перечёркнутый красный круг, а тукан показывает на клерка двумя перьями-пальцами: не работай! Тот же «раб, который пахал» из trabajar. В запрете на «ты» конец слова меняется на -es.",
+      "p": "An office clerk in a white shirt and tie, with iron shackles and a ball and chain on his ankle, has let go of an old wooden plough and sits down to rest in the field. One big red prohibition sign, a red circle with a diagonal line, hangs in the air over the plough. A big toucan with a huge orange beak perches on a fence post and points at him with exactly two feather fingers of its wing."
+    },
+    "no trabaje": {
+      "s": "но трабАхэ",
+      "k": "«раб пахал», запрет и устав",
+      "h": "Клерк в кандалах бросил плуг и сел отдыхать, над плугом висит перечёркнутый красный круг, а солдат отдаёт клерку честь и держит книгу устава. Тот же герой из trabajar. Запрет на «вы» это вежливый приказ trabaje, перед которым стоит no: не работайте.",
+      "p": "An office clerk in a white shirt and tie, with iron shackles and a ball and chain on his ankle, has let go of an old wooden plough and sits down to rest in the field. One big red prohibition sign, a red circle with a diagonal line, hangs in the air over the plough. A young soldier beside him salutes respectfully and holds a thick green military rulebook with a gold star on the cover."
+    },
+    "no comas": {
+      "s": "но кОмас",
+      "k": "комар, запрет и тукан",
+      "h": "Комар с салфеткой на шее грустно отодвигает тарелку с куриной ножкой, над тарелкой висит перечёркнутый красный круг, а тукан показывает на комара двумя перьями-пальцами: не кушай! Тот же комар из comer. В запрете на «ты» у глаголов на -er конец меняется на -as.",
+      "p": "A huge cartoon mosquito with a long thin nose and a napkin around its neck sits at a dining table and sadly pushes away a plate with a giant roasted chicken leg. One big red prohibition sign, a red circle with a diagonal line, hangs in the air over the plate. A big toucan with a huge orange beak perches on the back of a chair and points at the mosquito with exactly two feather fingers of its wing."
+    },
+    "no coma": {
+      "s": "но кОма",
+      "k": "комар, запрет и устав",
+      "h": "Комар с салфеткой на шее отодвигает тарелку с куриной ножкой, над тарелкой висит перечёркнутый красный круг, а солдат отдаёт комару честь и держит книгу устава. Тот же комар из comer. Запрет на «вы» это вежливый приказ coma, перед которым стоит no: не кушайте.",
+      "p": "A huge cartoon mosquito with a long thin nose and a napkin around its neck sits at a dining table and sadly pushes away a plate with a giant roasted chicken leg. One big red prohibition sign, a red circle with a diagonal line, hangs in the air over the plate. A young soldier beside the table salutes respectfully and holds a thick green military rulebook with a gold star on the cover."
+    },
+    "no abras": {
+      "s": "но Абрас",
+      "k": "абрикос, запрет и тукан",
+      "h": "Абрикос-швейцар прижался спиной к закрытым дверям и раскинул руки, на дверях висит перечёркнутый красный круг, а тукан показывает на абрикос двумя перьями-пальцами: не открывай! Тот же абрикос из abrir. В запрете на «ты» у глаголов на -ir конец меняется на -as.",
+      "p": "A living orange apricot with a green leaf on top, a cartoon face, thin arms and legs, in a doorman's cap, stands with its back pressed against huge closed double wooden doors, arms spread wide. One big red prohibition sign, a red circle with a diagonal line, hangs on the doors. A big toucan with a huge orange beak perches on a railing and points at the apricot with exactly two feather fingers of its wing."
+    },
+    "no abra": {
+      "s": "но Абра",
+      "k": "абрикос, запрет и устав",
+      "h": "Абрикос-швейцар прижался спиной к закрытым дверям и раскинул руки, на дверях висит перечёркнутый красный круг, а солдат отдаёт абрикосу честь и держит книгу устава. Тот же абрикос из abrir. Запрет на «вы» это вежливый приказ abra, перед которым стоит no: не открывайте.",
+      "p": "A living orange apricot with a green leaf on top, a cartoon face, thin arms and legs, in a doorman's cap, stands with its back pressed against huge closed double wooden doors, arms spread wide. One big red prohibition sign, a red circle with a diagonal line, hangs on the doors. A young soldier beside it salutes respectfully and holds a thick green military rulebook with a gold star on the cover."
+    },
+    "no digas": {
+      "s": "но дИгас",
+      "k": "диктор, запрет и тукан",
+      "h": "Диктор в наушниках зажал себе рот обеими руками, над микрофоном висит перечёркнутый красный круг, а тукан показывает на диктора двумя перьями-пальцами: не говори! Digas начинается как «диктор», это форма глагола decir, «сказать». Запрет на «ты» кончается на -as.",
+      "p": "A male radio announcer in a suit and headphones sits at a studio desk and covers his mouth tightly with both hands, his eyes wide. One big red prohibition sign, a red circle with a diagonal line, hangs in the air over his big microphone. A big toucan with a huge orange beak perches on the desk lamp and points at him with exactly two feather fingers of its wing."
+    },
+    "no diga": {
+      "s": "но дИга",
+      "k": "диктор, запрет и устав",
+      "h": "Диктор в наушниках зажал себе рот обеими руками, над микрофоном висит перечёркнутый красный круг, а солдат отдаёт диктору честь и держит книгу устава. Diga начинается как «диктор», это форма глагола decir. Запрет на «вы»: не говорите.",
+      "p": "A male radio announcer in a suit and headphones sits at a studio desk and covers his mouth tightly with both hands, his eyes wide. One big red prohibition sign, a red circle with a diagonal line, hangs in the air over his big microphone. A young soldier beside the desk salutes respectfully and holds a thick green military rulebook with a gold star on the cover."
+    },
+    "no hagas": {
+      "s": "но Агас",
+      "k": "оса, запрет и тукан",
+      "h": "Оса в каске подняла все четыре руки, инструменты лежат без дела у недоделанной табуретки, над ними висит перечёркнутый красный круг, а тукан показывает на осу двумя перьями-пальцами: не делай! Буква h не читается: «агас». Та же оса из hacer. Запрет на «ты».",
+      "p": "A striped yellow-and-black wasp in a construction hard hat stands at a workbench with exactly four empty hands raised in the air; its hammer, saw, screwdriver and paintbrush lie untouched beside an unfinished wooden stool. One big red prohibition sign, a red circle with a diagonal line, hangs over the tools. A big toucan with a huge orange beak perches on the workbench and points at the wasp with exactly two feather fingers of its wing."
+    },
+    "no haga": {
+      "s": "но Ага",
+      "k": "оса, запрет и устав",
+      "h": "Оса в каске подняла все четыре руки, инструменты лежат без дела у недоделанной табуретки, над ними висит перечёркнутый красный круг, а солдат отдаёт осе честь и держит книгу устава. Буква h не читается: «ага». Та же оса из hacer. Запрет на «вы»: не делайте.",
+      "p": "A striped yellow-and-black wasp in a construction hard hat stands at a workbench with exactly four empty hands raised in the air; its hammer, saw, screwdriver and paintbrush lie untouched beside an unfinished wooden stool. One big red prohibition sign, a red circle with a diagonal line, hangs over the tools. A young soldier beside it salutes respectfully and holds a thick green military rulebook with a gold star on the cover."
+    }
+  }
+}

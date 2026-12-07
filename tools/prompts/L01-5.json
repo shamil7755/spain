@@ -1,0 +1,77 @@
+{
+  "lesson": 1,
+  "words": {
+    "yo": {
+      "s": "йо",
+      "k": "рэперское «Йо!»",
+      "h": "Рэпер в кепке и с золотой цепью тычет двумя большими пальцами себе в грудь. Yo читается «йо», это то самое рэперское «Йо!». Жест «на себя» означает: я.",
+      "p": "A cool rapper in a baseball cap turned sideways, an oversized hoodie and a thick gold chain stands on a stage and points at his own chest with both thumbs, mouth open in a confident shout, looking straight at the viewer. A microphone lies at his feet. Colorful graffiti wall behind him, a spotlight on him alone."
+    },
+    "tú": {
+      "s": "ту",
+      "k": "тукан",
+      "h": "Тукан с огромным ярким клювом уставился на зрителя и показывает прямо на него двумя пальцами-перьями: ты! Tú читается «ту», как начало слова «тукан». Два указывающих пальца означают «ты», то есть второе лицо.",
+      "p": "A big toucan with a huge bright orange and yellow beak leans forward toward the viewer and points straight at the viewer with exactly two feather fingers of its outstretched wing, staring intensely into the camera. Strong foreshortening, the pointing wing is large in the foreground. Green jungle behind, the toucan looks bossy."
+    },
+    "él": {
+      "s": "эль",
+      "k": "эльф",
+      "h": "Две сплетницы на переднем плане шепчутся и показывают пальцем на эльфа с острыми ушами, который стоит в стороне и ничего не замечает. Él читается «эль», как начало слова «эльф». На эльфа показывают со стороны: он.",
+      "p": "In the foreground two gossiping women, seen from behind, whisper to each other, and one of them points a finger at a single male elf standing apart in the middle distance. The elf has long pointed ears, a green hat and a bow on his back, he looks at a butterfly and notices nothing. Sunny forest glade, clear focus on the elf."
+    },
+    "ella": {
+      "s": "Эйа",
+      "k": "фея",
+      "h": "Двое гномов на переднем плане шепчутся и показывают пальцем на фею с прозрачными крыльями, которая парит в стороне. Двойная ll читается как «й», поэтому ella звучит «эйа», почти как «фея». На фею показывают со стороны: она.",
+      "p": "In the foreground two bearded garden gnomes, seen from behind, whisper to each other, and one of them points a finger at a single fairy woman hovering apart in the middle distance. She has transparent glowing wings, a sparkling dress and a magic wand, and she looks at a flower, noticing nothing. Sunny blooming garden, clear focus on the fairy."
+    },
+    "usted": {
+      "s": "устЭд",
+      "k": "устав",
+      "h": "Рядовой вытянулся в струнку перед усатым генералом и почтительно отдаёт честь, под мышкой у него толстая книга устава со звездой. Usted читается «устэд», начало слова звучит как «устав». По уставу к старшему обращаются только на «Вы».",
+      "p": "A young soldier stands rigidly at attention and salutes respectfully in front of one important moustached general with many medals on his chest. Under his arm the soldier holds a thick green military rulebook with a gold star on the cover. The general stands with his hands behind his back and nods graciously. Parade ground, formal and respectful mood."
+    },
+    "nosotros": {
+      "s": "носОтрос",
+      "k": "«нос отрос»",
+      "h": "Четверо друзей-мужчин с очень длинными носами обнялись за плечи и показывают большими пальцами на себя. Nosotros читается «носотрос», на слух это «нос отрос». Показывают на себя, значит «мы», окончание -os говорит, что это мужчины.",
+      "p": "Exactly four cheerful male friends with extremely long noses stand in a row with their arms around each other's shoulders and point at themselves with their thumbs, grinning at the viewer. They wear simple shirts and trousers of different bright colors. Sunny park, warm friendly mood, the long noses are clearly visible in profile."
+    },
+    "nosotras": {
+      "s": "носОтрас",
+      "k": "«нос отрос», женщины",
+      "h": "Четыре подруги с очень длинными носами обнялись за плечи и показывают большими пальцами на себя. Та же шутка «нос отрос», что и в nosotros, меняется только конец слова: -as вместо -os. Это тоже «мы», но в компании одни женщины.",
+      "p": "Exactly four cheerful female friends with extremely long noses stand in a row with their arms around each other's shoulders and point at themselves with their thumbs, grinning at the viewer. They wear bright dresses and earrings. Sunny park, warm friendly mood, the long noses are clearly visible in profile."
+    },
+    "vosotros": {
+      "s": "босОтрос",
+      "k": "«босые», нос отрос",
+      "h": "Четверо босых мужчин с длинными носами удивлённо смотрят на зрителя, а на них из переднего плана указывает большая рука. Буква v читается как «б», поэтому vosotros звучит «босотрос»: «босые, у кого нос отрос». На компанию показывают: вы. Окончание -os значит, что это мужчины.",
+      "p": "Exactly four barefoot men with extremely long noses stand in a row, with trousers rolled up and bare feet clearly visible, and look at the viewer in surprise. A large hand in the foreground, seen from behind, points an index finger straight at the whole group. Sandy beach, bright daylight, comic puzzled faces."
+    },
+    "vosotras": {
+      "s": "босОтрас",
+      "k": "«босые», нос отрос, женщины",
+      "h": "Четыре босые женщины с длинными носами удивлённо смотрят на зрителя, а на них указывает большая рука. Та же сцена, что в vosotros: «босые, у кого нос отрос», то есть «вы». Окончание -as вместо -os значит, что в компании одни женщины.",
+      "p": "Exactly four barefoot women with extremely long noses stand in a row in bright summer dresses, bare feet clearly visible, and look at the viewer in surprise. A large hand in the foreground, seen from behind, points an index finger straight at the whole group. Sandy beach, bright daylight, comic puzzled faces."
+    },
+    "ellos": {
+      "s": "Эйос",
+      "k": "эльфы",
+      "h": "Две сплетницы на переднем плане показывают пальцем на компанию из четырёх эльфов, которые стоят в стороне и о чём-то спорят. Ellos начинается так же, как él, «он» с эльфом, и читается «эйос». Много эльфов: они, мужчины.",
+      "p": "In the foreground two gossiping women, seen from behind, whisper to each other, and one of them points a finger at a group of exactly four male elves standing apart in the middle distance. The elves have long pointed ears, green hats and bows on their backs, they argue among themselves and notice nothing. Sunny forest glade."
+    },
+    "ellas": {
+      "s": "Эйас",
+      "k": "феи",
+      "h": "Двое гномов на переднем плане показывают пальцем на стайку из четырёх фей, которые парят в стороне и болтают. Ellas это ella, «она» с феей, во множественном числе, читается «эйас». Много фей: они, женщины.",
+      "p": "In the foreground two bearded garden gnomes, seen from behind, whisper to each other, and one of them points a finger at a group of exactly four fairy women hovering apart in the middle distance. The fairies have transparent glowing wings and sparkling dresses, they chat among themselves and notice nothing. Sunny blooming garden."
+    },
+    "ustedes": {
+      "s": "устЭдес",
+      "k": "устав, много генералов",
+      "h": "Тот же рядовой с книгой устава вытянулся и отдаёт честь, но теперь перед ним целый ряд из пяти важных генералов. Ustedes это usted, вежливое «Вы», во множественном числе. По уставу обращаются сразу к нескольким старшим: Вы, господа.",
+      "p": "A young soldier stands rigidly at attention and salutes respectfully in front of a row of exactly five important moustached generals with many medals. Under his arm the soldier holds a thick green military rulebook with a gold star on the cover. The generals stand side by side and nod graciously. Parade ground, formal and respectful mood."
+    }
+  }
+}

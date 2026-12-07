@@ -1,0 +1,77 @@
+{
+  "lesson": 7,
+  "words": {
+    "la madera": {
+      "s": "мадЭра",
+      "k": "матрёшка",
+      "h": "Мастерица вырезает из свежего бревна большую матрёшку: летит стружка, видны годовые кольца, вокруг лежат поленья. Madera на слух похоже на «матрёшка», а её всегда делают из дерева. Дерево как материал, древесина.",
+      "p": "A woman woodcarver in an apron carves a big nesting doll shape with a round head out of a fresh light wooden log, with a chisel and a mallet. The doll is unpainted, the wood grain and growth rings are clearly visible, curls of wood shavings fly around. Logs and planks are stacked in the workshop."
+    },
+    "la piedra": {
+      "s": "пьЕдра",
+      "k": "пьедестал",
+      "h": "Обычный серый булыжник торжественно стоит на мраморном пьедестале в музее, на нём лавровый венок, а посетительница любуется им, как статуей. Piedra начинается как слово «пьедестал». Камень на пьедестале.",
+      "p": "An ordinary rough grey cobblestone lies solemnly on top of a tall white marble pedestal in a museum hall, crowned with a golden laurel wreath and lit by a spotlight like a precious sculpture, behind a velvet rope. A woman visitor clasps her hands and admires it with delight. Polished floor, reverent mood."
+    },
+    "la plata": {
+      "s": "плАта",
+      "k": "платье",
+      "h": "Дама кружится в длинном платье из чистого серебра: оно блестит, как зеркало, и звенит серебряными монетами. Plata начинается как слово «платье». Платье из серебра. Родня в русском: «платина».",
+      "p": "A lady whirls in a long evening dress made entirely of pure polished silver: the metal fabric shines like a mirror, and its hem is fringed with small silver coins that fly out and ring as she spins. She wears a silver necklace and holds a silver bar. Dark ballroom, bright silver reflections."
+    },
+    "el metal": {
+      "s": "метАль",
+      "k": "металл, металлист",
+      "h": "Длинноволосый рокер-металлист в рыцарских латах рубит аккорды на гитаре из цельного куска железа, летят искры. Metal это наш «металл», слова родственные. Ударение на последний слог: «металь».",
+      "p": "A long-haired heavy rock musician dressed in a full suit of shiny knight's plate armor plays an electric guitar forged from a solid piece of steel, shaking his hair. Bright sparks fly from the steel strings under his armored fingers. Stage with chains, gears and iron beams, dramatic light, he roars with joy."
+    },
+    "el oro": {
+      "s": "Оро",
+      "k": "орех",
+      "h": "Белка, как в сказке, грызёт орехи с золотой скорлупой и складывает скорлупки в сверкающую золотую кучу. Oro звучит как начало слова «орех». Золотые орехи: золото. Родня в русском: «ореол».",
+      "p": "A red squirrel with a fluffy tail sits on a tree stump and cracks a nut whose shell is made of pure shining gold. Beside it lies a glittering heap of golden nutshells and whole golden nuts, sparkling in the sun. The squirrel holds one golden nut up proudly. Green fairy-tale forest, warm golden light."
+    },
+    "el vidrio": {
+      "s": "бИдрьо",
+      "k": "бидон",
+      "h": "Молочник несёт бидон из прозрачного стекла: сквозь стенки видно молоко, а от стука по бидону расходится тонкая трещина. Буква v читается как «б»: vidrio звучит «бидрьо», начало как у слова «бидон». Стеклянный бидон: стекло.",
+      "p": "A male milkman in a cap and an apron carries a big milk can with a handle and a lid, made entirely of clear transparent glass, so the white milk inside is fully visible. He taps the can with his finger, a thin crack spreads across the shiny glass and he winces. Morning village street, glass highlights sparkle."
+    },
+    "ruso": {
+      "s": "ррУсо",
+      "k": "русский",
+      "h": "Весёлый мужик в шапке-ушанке играет на балалайке, рядом пыхтит самовар, а медведь подпевает. Ruso это и есть «русский», слова почти одинаковые. Читается «руссо» с раскатистым «р».",
+      "p": "A cheerful bearded man in a fur hat with ear flaps and a warm coat plays a triangular balalaika and sings. Beside him a shiny brass samovar steams on a wooden table, and a friendly brown bear sits next to it and sings along, holding a cup of tea. Snowy village with birch trees, winter day."
+    },
+    "español": {
+      "s": "эспаньОль",
+      "k": "эспаньолка",
+      "h": "Мужчина с острой бородкой-эспаньолкой, в расшитом костюме тореадора, играет на гитаре и притопывает каблуком. Español значит «испанский, испанец», и бородка «эспаньолка» названа в честь испанцев. Буква ñ читается как «нь».",
+      "p": "A proud man with a small pointed goatee beard and a thin moustache, dressed in a richly embroidered bullfighter's jacket and a black flat-brimmed hat, plays a guitar passionately and stamps his heel. A red rose is tucked into his lapel. Sunny white town square with orange trees, warm evening light."
+    },
+    "inglés": {
+      "s": "инглЭс",
+      "k": "«инглиш»",
+      "h": "Джентльмен в котелке, с зонтом-тростью под мышкой, невозмутимо пьёт чай из чашечки под проливным дождём у красной телефонной будки. Inglés значит «английский, англичанин», в нём слышен знакомый «инглиш».",
+      "p": "A calm gentleman in a bowler hat and a dark suit, with a furled umbrella under his arm, stands in pouring rain beside a classic red telephone booth and calmly sips tea from a porcelain cup, his little finger raised. A red double-decker bus passes behind him. Grey rainy city street, he is perfectly unbothered."
+    },
+    "francés": {
+      "s": "франсЭс",
+      "k": "француз",
+      "h": "Усатый мужчина в берете и полосатой кофте катит на велосипеде с длинным батоном под мышкой, вдали стоит высокая ажурная башня. Francés значит «французский, француз», слова родственные. Читается «франсэс».",
+      "p": "A moustached man in a black beret, a striped sailor shirt and a red neckerchief rides an old bicycle along a cobbled street with a very long baguette under his arm and a basket with cheese on the handlebars. In the distance stands a tall iron lattice tower. Sunny morning, cafe tables on the sidewalk."
+    },
+    "italiano": {
+      "s": "итальЯно",
+      "k": "итальянец",
+      "h": "Усатый повар подбрасывает в воздух пиццу и одновременно наматывает на вилку спагетти, за окном по каналу плывёт гондола. Italiano значит «итальянский, итальянец», слова родственные.",
+      "p": "A cheerful moustached male cook in a white hat tosses a spinning pizza high into the air with one hand and twirls a huge forkful of spaghetti with the other, singing with his mouth wide open. Through the open window behind him a gondola with a gondolier glides along a canal. Warm kitchen, tomatoes and basil."
+    },
+    "aleman": {
+      "s": "алемАн",
+      "k": "«а лимон»",
+      "h": "Мужчина в кожаных шортах на подтяжках и шляпе с пером гордо несёт на подносе гигантский лимон вместо кружек. Alemán читается «алеман», на слух похоже на «а лимон». Немец с лимоном: немецкий, немец. Германия по-испански Alemania.",
+      "p": "A sturdy man in traditional leather shorts with suspenders, knee socks and a green felt hat with a feather proudly carries a tray on which lies one gigantic bright yellow lemon, as big as a barrel. A big pretzel hangs on his arm. Alpine village with wooden houses and mountains, sunny day, he beams with pride."
+    }
+  }
+}

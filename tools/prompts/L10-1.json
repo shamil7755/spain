@@ -1,0 +1,53 @@
+{
+  "lesson": 10,
+  "words": {
+    "el lunes": {
+      "s": "лУнес",
+      "k": "лунатик",
+      "h": "Лунатик в пижаме и колпаке бредёт на работу с закрытыми глазами и вытянутыми руками, в одной руке портфель. Над ним полоска из семи клеток, первая горит. Lunes начинается как слово «лунатик», и это родня: lunes значит «день Луны». Первый день недели: понедельник.",
+      "p": "A sleepwalker man in striped pajamas and a nightcap walks along a morning street with his eyes closed and both arms stretched forward, a briefcase hanging from one hand, a pale moon still visible in the dawn sky. Above him floats a strip of exactly seven blank squares in a row, and only the first square glows brightly."
+    },
+    "el martes": {
+      "s": "мАртес",
+      "k": "мартышка",
+      "h": "Мартышка в галстуке сидит за офисным столом и показывает два пальца. Над ней полоска из семи клеток, горит вторая. Martes начинается как слово «мартышка». Второй день недели: вторник. Название значит «день Марса».",
+      "p": "A small monkey in a shirt and tie sits at an office desk with a laptop and a banana and holds up exactly two fingers, looking at the viewer with a businesslike face. Above the monkey floats a strip of exactly seven blank squares in a row, and only the second square glows brightly. Bright office."
+    },
+    "el miércoles": {
+      "s": "мьЕрколес",
+      "k": "«мир колёс»",
+      "h": "Земной шар на четырёх колёсах катится по дороге, а человек бежит рядом. Над ним полоска из семи клеток, горит третья. Miércoles на слух это «мир колёс». Третий день, середина недели: среда. Название значит «день Меркурия».",
+      "p": "A globe of the planet Earth with blue oceans and green continents rolls along a road on exactly four car wheels like a vehicle, leaving a dust trail. A man in an office suit runs beside it, trying to keep up. Above them floats a strip of exactly seven blank squares in a row, and only the third square glows brightly."
+    },
+    "el jueves": {
+      "s": "хуЭбес",
+      "k": "бес под дождиком",
+      "h": "Маленький красный бес с рожками и хвостом стоит под зонтом под мелким дождиком. Над ним полоска из семи клеток, горит четвёртая. Jueves читается «хуэбес» и кончается на «бес». А дождик напоминает поговорку «после дождичка в четверг». Четверг.",
+      "p": "A small red imp with little horns, a pointed tail and a mischievous face stands under a tiny umbrella in a light drizzle of rain, puddles around his hooves. Above him floats a strip of exactly seven blank squares in a row, and only the fourth square glows brightly. Grey rainy street, comic mood."
+    },
+    "el viernes": {
+      "s": "бьЕрнес",
+      "k": "сенбернар",
+      "h": "Сенбернар с бочонком на ошейнике радостно выбегает из офиса, отшвырнув портфель: рабочая неделя кончилась. Над ним полоска из семи клеток, горит пятая. Буква v читается как «б»: viernes звучит «бьернес», похоже на «сенбернар». Пятница. Название значит «день Венеры».",
+      "p": "A big fluffy white-and-brown rescue dog with a small wooden barrel hanging from its collar runs joyfully out of an office building door, tossing a briefcase away into the air, tongue out, ears flying. Above the dog floats a strip of exactly seven blank squares in a row, and only the fifth square glows brightly. Evening street, festive lights."
+    },
+    "el sábado": {
+      "s": "сАбадо",
+      "k": "суббота, «с обеда»",
+      "h": "Мужчина в маске для сна блаженно спит в кровати, хотя солнце уже стоит высоко и светит в окно: встанет он только с обеда. Над ним полоска из семи клеток, горит шестая. Sábado родня слову «суббота», а на слух это ещё и «с обеда». Суббота.",
+      "p": "A man in a sleep mask sleeps blissfully in his bed with a smile, hugging a pillow, although the sun is already high in the sky and shines brightly through the window, and the alarm clock lies switched off on the floor. Above the bed floats a strip of exactly seven blank squares in a row, and only the sixth square glows brightly."
+    },
+    "el domingo": {
+      "s": "домИнго",
+      "k": "домино",
+      "h": "Мужчина в домашнем халате и тапочках сидит дома и строит длинную змейку из костяшек домино. Над ним полоска из семи клеток, горит последняя. Domingo начинается как слово «домино». День, когда сидят дома за домино: воскресенье.",
+      "p": "A man in a cozy home bathrobe and slippers sits on the carpet in his living room and builds a long winding line of standing black domino tiles with white dots across the floor, carefully placing one more. A cup of tea steams beside him. Above him floats a strip of exactly seven blank squares in a row, and only the seventh square glows brightly."
+    },
+    "el fin de semana": {
+      "s": "фин дэ семАна",
+      "k": "финиш недели",
+      "h": "Офисный работник в галстуке рвёт грудью финишную ленту и с разбега падает в гамак между пальмами. Над ним полоска из семи клеток, горят две последние. Fin родня слову «финиш», semana значит «неделя». Финиш недели: выходные.",
+      "p": "A male office worker in a shirt and tie breaks a finish tape with his chest and dives straight into a hammock stretched between two palm trees, throwing his briefcase and papers into the air. Above him floats a strip of exactly seven blank squares in a row, and only the last two squares glow brightly. Sunny beach, pure relief."
+    }
+  }
+}

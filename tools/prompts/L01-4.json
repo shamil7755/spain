@@ -1,0 +1,77 @@
+{
+  "lesson": 1,
+  "words": {
+    "¡Hola!": {
+      "s": "Ола",
+      "k": "олень",
+      "h": "Олень в ярком шарфе стоит на пороге и радостно машет копытом: здоровается. Буква h в испанском не читается никогда, поэтому hola звучит «ола», как начало слова «олень». Олень говорит «привет».",
+      "p": "A cheerful deer with big antlers and a bright striped scarf stands in an open doorway and waves its raised front hoof in a friendly greeting, smiling widely straight at the viewer. Small birds sitting on its antlers wave their wings too. Sunny porch of a cozy house, warm welcoming mood."
+    },
+    "¡Buenos días!": {
+      "s": "буЭнос дИас",
+      "k": "бубен и день",
+      "h": "Усатый бубен в цилиндре встречает рассвет: приподнял шляпу и здоровается с восходящим солнцем. Buenos читается «буэнос», в нём слышен «бубен», а día это «день», слова похожи. Бубен желает доброго дня. Так здороваются с утра и до обеда.",
+      "p": "A living round tambourine with a cartoon face, a curled moustache, thin arms and legs politely lifts his top hat to greet the huge smiling sun rising over the rooftops of a sleepy town. A rooster crows on a fence beside him. Early morning, golden light, fresh and joyful mood."
+    },
+    "¡Buenas tardes!": {
+      "s": "буЭнас тАрдес",
+      "k": "бубен и торт",
+      "h": "Бубен с бантом и длинными ресницами на закате несёт гостям большой торт к вечернему чаю и приветливо кланяется. Buenas читается «буэнас» и похоже на «бубен», а tardes на «торты». Бубен с тортом желает доброго вечера. Так здороваются после обеда и до темноты.",
+      "p": "A living round tambourine with a cartoon face, long eyelashes and a pink bow, with thin arms and legs, carries a big cream cake on a tray and bows politely in greeting at the door of a house. Orange sunset sky, long evening shadows, the first street lamp lights up. Warm friendly evening mood."
+    },
+    "¡Buenas noches!": {
+      "s": "буЭнас нОчес",
+      "k": "бубен и ночь",
+      "h": "Бубен с бантом, в ночном колпаке и со свечой, зевает и машет рукой под луной и звёздами. Buenas похоже на «бубен», а noches это «ночи», слова почти одинаковые. Бубен желает доброй ночи. Так и здороваются после заката, и прощаются перед сном.",
+      "p": "A living round tambourine with a cartoon face, long eyelashes and a pink bow, wearing a nightcap, holds a small candle, yawns sleepily and waves good night with its free hand. A big full moon and bright stars shine in the dark blue sky above a quiet sleeping town. Calm cozy night."
+    },
+    "¡Adiós!": {
+      "s": "адьОс",
+      "k": "Одиссей",
+      "h": "Одиссей в шлеме стоит на корме уплывающего корабля и машет рукой, жена на берегу машет ему платком. Adiós читается «адьос», на слух похоже на «Одиссей». Одиссей уплывает надолго и прощается. Дословно a Dios значит «с Богом».",
+      "p": "An ancient Greek hero in a bronze helmet with a red crest and a short cloak stands at the stern of a wooden sailing ship leaving the shore and waves goodbye with his raised hand. On the pier his wife in a long dress waves a white handkerchief after him. Calm sea, sunset, a sad but warm farewell."
+    },
+    "¡Hasta la vista!": {
+      "s": "Аста ла бИста",
+      "k": "киборг из фильма",
+      "h": "Киборг в кожаной куртке, с красным глазом, уезжает на мотоцикле в закат и показывает большой палец, мальчик машет ему вслед. Фразу знают все по фильму про этого киборга. Читается «аста ла биста»: h не произносится, v звучит как «б». Дословно «до вида», то есть до встречи.",
+      "p": "A muscular cyborg in a black leather jacket and dark sunglasses, with metal showing on half of his face and a glowing red eye, rides away on a big motorcycle toward the sunset and looks back over his shoulder, raising a thumbs-up in farewell. A boy standing on the road waves after him. Desert highway, warm evening light."
+    },
+    "Gracias": {
+      "s": "грАсьяс",
+      "k": "грация",
+      "h": "Балерина в белой пачке делает глубокий реверанс и благодарит зал, а к её ногам летят букеты. Gracias и русская «грация» родственные слова. Грациозный поклон и есть «спасибо».",
+      "p": "A graceful ballerina in a white tutu makes a deep elegant curtsy on a theater stage, one hand on her heart, thanking the audience. Bouquets of flowers fly toward her from the dark hall and pile up at her feet. A bright spotlight shines on her, her face glows with gratitude."
+    },
+    "Por favor": {
+      "s": "пор фабОр",
+      "k": "пар и фарфор",
+      "h": "Джентльмен стоит на коленях с умоляющими глазами и протягивает пустую фарфоровую чашку к чайнику, из которого валит пар. Por favor читается «пор фабор», на слух почти «пар, фарфор». Он просит чаю: «пожалуйста!». Favor это ещё и наш «фавор», милость.",
+      "p": "A gentleman in a tailcoat kneels on the floor with huge pleading puppy eyes and holds out an empty delicate porcelain teacup with both hands, begging for tea. Above him a stern lady holds a big porcelain teapot with thick white steam pouring from its spout. Elegant living room, the man looks touchingly hopeful."
+    },
+    "De nada": {
+      "s": "дэ нАда",
+      "k": "«да не надо!»",
+      "h": "Пожарный снял с дерева кота, хозяйка суёт ему в благодарность огромный торт и цветы, а он смущённо отмахивается обеими руками. De nada читается «дэ нада», на слух это «да не надо!». Так отвечают на «спасибо»: не за что.",
+      "p": "A firefighter in a helmet has just rescued a fluffy cat from a tree. The grateful old lady, holding the cat under one arm, pushes a giant cake and a bouquet of flowers toward him, while he smiles shyly and waves both hands in front of his chest, refusing the gifts. Sunny garden with a ladder by the tree."
+    },
+    "¿Cómo te llamas?": {
+      "s": "кОмо тэ йАмас",
+      "k": "комод и лама",
+      "h": "Лама знакомится с живым комодом: протягивает копыто, над её головой знак вопроса, а у комода на груди пустая табличка для имени. Фраза собрана из знакомых героев: cómo («как») звучит как «комод», llamas это форма глагола llamar, «звать», с ламой. Лама спрашивает комод, как его зовут.",
+      "p": "A friendly llama stands on its hind legs and holds out a hoof for a handshake to a living wooden chest of drawers with a cartoon face, small arms and legs. A big question mark floats above the llama's head. The chest of drawers has a blank empty name badge pinned to its front. Party room with balloons, both look curious."
+    },
+    "Mucho gusto": {
+      "s": "мУчо гУсто",
+      "k": "мачо и «густо»",
+      "h": "Усатый мачо знакомится с дамой и жмёт ей руку, а между их ладонями тянется густой золотой мёд, оба блаженно улыбаются. Mucho gusto читается «мучо густо»: слышны «мачо» и «густо». Mucho значит «много», gusto «удовольствие»: очень приятно.",
+      "p": "A muscular moustached man in an unbuttoned white shirt shakes hands with an elegant lady at their first meeting, and thick golden honey stretches in long sticky threads between their palms. Both smile blissfully, enjoying the handshake. A honey jar stands on a small table nearby. Sunny terrace, warm happy mood."
+    },
+    "¡Encantado/a!": {
+      "s": "энкантАдо, энкантАда",
+      "k": "кентавр очаровал пением",
+      "h": "Дама знакомится с поющим кентавром и тает от восторга: ноги оторвались от земли, глаза стали звёздами, вокруг сердечки и ноты. Внутри encantado сидит cantar, «петь», с тем же кентавром: дословно «околдованный пением». Мужчина говорит encantado, женщина encantada: я очарован, я очарована.",
+      "p": "A centaur, half man and half horse, sings with a hand on his chest, and a lady in an evening dress who has just met him is completely enchanted: she floats a little above the ground with clasped hands, her eyes have turned into sparkling stars, hearts and musical notes swirl around her. Forest clearing at dusk, magical glow."
+    }
+  }
+}

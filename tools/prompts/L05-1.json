@@ -1,0 +1,53 @@
+{
+  "lesson": 5,
+  "words": {
+    "aquí": {
+      "s": "акИ",
+      "k": "акула",
+      "h": "Моряк в маленькой лодке испуганно показывает пальцем вниз, прямо себе под ноги: у самого борта из воды высунулась акула. Aquí читается «аки», начало как у слова «акула». Акула совсем рядом, вот тут: здесь, сюда.",
+      "p": "A sailor in a striped shirt sits in a small wooden rowboat and points his finger straight down at the water right beside the boat, eyes wide with alarm. Exactly there, touching the side of the boat, a big shark has stuck its head out of the water and grins. Calm blue sea, the shark is very close to him."
+    },
+    "ahí": {
+      "s": "аИ",
+      "k": "аист",
+      "h": "Тот же моряк в лодке показывает рукой на камень в нескольких шагах от себя: на нём стоит аист. Буква h не читается, поэтому ahí звучит «аи», как начало слова «аист». Аист недалеко, рукой подать: там, близко.",
+      "p": "A sailor in a striped shirt sits in a small wooden rowboat and points with an outstretched arm at a rock sticking out of the water just a few meters away from the boat. On that rock stands a white stork with a red beak on one leg, looking back at him. Calm blue sea, short distance between them."
+    },
+    "allí": {
+      "s": "айИ",
+      "k": "айсберг",
+      "h": "Тот же моряк в лодке приставил ладонь козырьком и показывает вдаль, на самый горизонт, где белеет крошечный айсберг. Двойная ll читается как «й», поэтому allí звучит «айи», начало как у слова «айсберг». Айсберг очень далеко: там, далеко.",
+      "p": "A sailor in a striped shirt stands in a small wooden rowboat, shades his eyes with one hand and points with the other arm far away toward the horizon. There, at a great distance, a tiny white iceberg is barely visible on the edge of the sea. Wide empty ocean between them, bright sky, sense of huge distance."
+    },
+    "abogado": {
+      "s": "абогАдо",
+      "k": "авокадо",
+      "h": "Авокадо в адвокатской мантии и белом парике горячо защищает в суде перепуганный помидор, размахивая папкой. Abogado читается «абогадо», почти как «авокадо». Авокадо работает адвокатом.",
+      "p": "A living green avocado with a cartoon face, wearing a black lawyer's robe and a white curly court wig, stands in a courtroom and passionately defends its client, waving a folder of papers and raising one finger. Behind it a frightened tomato sits on the defendant's bench. A stern judge listens from a high desk."
+    },
+    "profesor": {
+      "s": "професОр",
+      "k": "профессор",
+      "h": "Взъерошенный профессор в твидовом пиджаке читает лекцию с кафедры, а в аудитории рядами сидят совы в очках и старательно записывают. Profesor это наш «профессор», только по-испански так называют любого преподавателя. Ударение на последний слог: «професор».",
+      "p": "A dishevelled elderly professor with wild grey hair, in a tweed jacket with elbow patches, stands at a lectern in a university lecture hall and teaches with a pointer in his raised hand. The rows of seats are filled with owls wearing round glasses, diligently taking notes with feathers. Tall windows, serious academic mood."
+    },
+    "traductor": {
+      "s": "традуктОр",
+      "k": "страус-переводчик",
+      "h": "Страус в строгом костюме и наушниках сидит в стеклянной кабинке переводчика и говорит в микрофон. Это тот же страус, что переводит в карточке traducir: traductor тот, кто переводит. Страус по профессии переводчик.",
+      "p": "An ostrich in a formal dark suit and tie, wearing a headset, sits inside a small glass interpreter's booth at an international conference and speaks into a microphone with a serious professional look, one wing raised in an explaining gesture. A glass of water stands in front of it. Below the booth, delegates listen through earpieces."
+    },
+    "programador": {
+      "s": "програмадОр",
+      "k": "программист",
+      "h": "Бородатый программист в худи печатает сразу на четырёх клавиатурах руками и босыми ногами, вокруг мониторы и башня из кофейных стаканчиков. Programador это наш «программист», слова родственные. Ударение на последний слог: «програмадор».",
+      "p": "A bearded programmer in a hoodie and headphones sits in a dark room and types on exactly four keyboards at once, two with his hands and two with his bare feet. Several monitors glow around him with colorful abstract blocks and lines. A tall wobbly tower of empty coffee cups stands beside him. Night, blue screen light."
+    },
+    "doctor": {
+      "s": "доктОр",
+      "k": "доктор",
+      "h": "Доктор в белом халате стоит на стремянке и слушает фонендоскопом длинную шею жирафа, обмотанную шарфом. Doctor это наш «доктор», только ударение на последний слог: «доктор». Доктор лечит жирафу горло: врач.",
+      "p": "A male doctor in a white coat and round glasses stands on a stepladder and listens with a stethoscope to the very long neck of a sick giraffe, which is wrapped in a striped scarf and holds a thermometer in its mouth. The giraffe looks miserable, the doctor is calm and attentive. Bright clinic room with a high ceiling."
+    }
+  }
+}

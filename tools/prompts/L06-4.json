@@ -1,0 +1,71 @@
+{
+  "lesson": 6,
+  "words": {
+    "el ayuntamiento": {
+      "s": "аюнтамьЕнто",
+      "k": "«а юнга»",
+      "h": "В кабинете мэрии в огромном кресле мэра сидит юнга в матроске и бескозырке, на шее у него тяжёлая золотая цепь, и он важно ставит печати. Ayuntamiento читается «аюнтамьенто», начало звучит как «а юнга». А юнга-то сидит в мэрии.",
+      "p": "Inside a solemn town hall office with flags and tall windows, a small ship's boy in a sailor suit and a sailor cap sits in the mayor's huge leather chair behind a massive desk, wearing a heavy golden mayor's chain around his neck. He importantly stamps papers with a big seal. Two officials in suits wait respectfully."
+    },
+    "el hospital": {
+      "s": "оспитАль",
+      "k": "госпиталь",
+      "h": "Здание больницы с красным крестом само заболело: лежит в гигантской кровати с градусником во рту и грелкой на крыше, а врач слушает его стену фонендоскопом. Hospital это наш «госпиталь», только буква h не читается: «оспиталь».",
+      "p": "A hospital building with a red cross on its wall and a cartoon face has fallen ill itself: it lies in a gigantic bed under a blanket, with a thermometer in its mouth and a hot water bottle on its roof. A male doctor in a white coat stands on a ladder and listens to its wall with a stethoscope. Soft light."
+    },
+    "el bar": {
+      "s": "бар",
+      "k": "бар, барс",
+      "h": "За стойкой бара стоит бармен-барс в жилетке и бабочке и ловко трясёт шейкер, перед ним ряд коктейлей с зонтиками. Bar это наш «бар», слово то же самое. А барс за стойкой помогает его запомнить.",
+      "p": "Behind a polished wooden bar counter stands a bartender who is a snow leopard with spotted grey fur, wearing a black vest and a bow tie. He skillfully shakes a cocktail shaker above his shoulder. A row of colorful cocktails with little umbrellas stands on the counter, shelves with bottles without labels glow behind him. Cozy evening bar."
+    },
+    "el mercado": {
+      "s": "меркАдо",
+      "k": "мерка",
+      "h": "Усатый продавец на рынке не взвешивает арбузы, а снимает с каждого мерку портновской лентой, вокруг прилавки с горами фруктов. Mercado читается «меркадо», начало как у слова «мерка». Рынок, где товар меряют меркой. Родня в русском: «маркет».",
+      "p": "A busy open-air market with stalls full of colorful fruit and vegetables under striped awnings. A moustached male seller in an apron does not weigh a huge watermelon but carefully measures it around with a yellow tailor's measuring tape, like a tailor taking measurements. A pyramid of watermelons stands beside him, shoppers with baskets wait. Sunny morning."
+    },
+    "el supermercado": {
+      "s": "супермеркАдо",
+      "k": "супермаркет и супергерой",
+      "h": "Супергерой в плаще и маске летит между полками супермаркета, толкая перед собой тележку, доверху набитую продуктами. Supermercado это наш «супермаркет»: super и mercado, «рынок». В супермаркет ходит супергерой.",
+      "p": "A muscular male superhero in a bright blue suit, a red cape and a mask flies horizontally through the aisle of a huge supermarket, pushing in front of him a shopping cart piled high with groceries. Long shelves with colorful products without labels stretch on both sides. Shoppers look up in surprise. Bright white light."
+    },
+    "el parque": {
+      "s": "пАрке",
+      "k": "парк",
+      "h": "В парке на скамейках сидят деревья, закинув корни один на другой, и кормят голубей, а дворник с метлой застыл от удивления. Parque это наш «парк», слова родственные. Читается «парке».",
+      "p": "A city park with paths, lawns and a pond. On the park benches sit living trees with cartoon faces, their roots crossed like legs, and they feed pigeons with crumbs from their branch hands. A male street sweeper with a broom stands frozen with his mouth open. Sunny autumn day, yellow leaves on the ground."
+    },
+    "el aparcamiento": {
+      "s": "апаркамьЕнто",
+      "k": "парковка",
+      "h": "На парковке в размеченных местах ровным рядом стоят машина, слон, летающая тарелка и лошадь, а парковщик в жилете машет жезлом. В середине слова aparcamiento слышно «парк», как в наших «парковке» и «паркинге». Стоянка для всех подряд.",
+      "p": "A parking lot with neat white painted lines dividing the spaces. Parked side by side in a perfect row are a small red car, an elephant, a flying saucer and a horse, each exactly inside its own space. A male parking attendant in a reflective vest waves a striped baton, directing the next arrival. Sunny day."
+    },
+    "el restaurante": {
+      "s": "рестаурАнте",
+      "k": "ресторан",
+      "h": "Шикарный ресторан устроился на облаке: столики со свечами парят в небе, а официант с крыльями разносит блюда под блестящими крышками. Restaurante это наш «ресторан», слова родственные. Читается «рестауранте».",
+      "p": "A luxurious restaurant set on a fluffy white cloud high in the evening sky: tables with white tablecloths and candles stand right on the cloud, elegant guests dine. A male waiter in a tailcoat with a pair of white wings flies between the tables, carrying dishes under shiny silver domes. Stars and a sunset glow."
+    },
+    "el colegio": {
+      "s": "колЕхьо",
+      "k": "колёса",
+      "h": "Школьное здание с колоколом на крыше катится по дороге на огромных колёсах, из окон машут дети, а учитель рулит из окна первого этажа. Colegio читается «колехьо» (g перед i звучит как х), начало как у слова «колесо». Школа на колёсах. Родня в русском: «колледж».",
+      "p": "A school building with a bell on its roof and big windows rolls along a country road on four enormous rubber wheels like a bus. Happy children wave from the windows, and a male teacher in glasses steers the school with a big steering wheel from a ground-floor window. Dust flies from under the wheels. Sunny morning."
+    },
+    "el museo": {
+      "s": "мусЕо",
+      "k": "музей",
+      "h": "В музее всё наоборот: мраморная статуя и скелет динозавра сошли с постаментов и разглядывают посетителя, который стоит на подставке в золотой раме. Museo это наш «музей», слова родственные. Читается «мусео».",
+      "p": "Inside a museum hall with marble floors, everything is reversed: a white marble statue and a huge dinosaur skeleton have stepped down from their pedestals and curiously examine a visitor, a man in a jacket, who stands frozen on a pedestal inside a big golden picture frame like an exhibit. The statue takes a photo of him."
+    },
+    "el banco": {
+      "s": "бАнко",
+      "k": "банка",
+      "h": "Здание банка с колоннами и горой золотых монет закатано в огромную стеклянную банку с крышкой, а внутри банкир в цилиндре пересчитывает монеты. Banco читается «банко», почти как «банка». Банк в банке.",
+      "p": "A small classical bank building with white columns and a heap of gold coins around it is sealed inside one enormous glass jar with a metal lid. Inside the jar, on the steps of the bank, a male banker in a top hat counts gold coins. The jar stands on a wooden table. Soft light, gold glitters behind the glass."
+    }
+  }
+}

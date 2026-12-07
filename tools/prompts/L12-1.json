@@ -1,0 +1,65 @@
+{
+  "lesson": 12,
+  "words": {
+    "blanco": {
+      "s": "блАнко",
+      "k": "бланк",
+      "h": "Белый медведь на белом снегу держит в лапах чистый белый бланк и растерянно его разглядывает: кругом всё белое. Blanco это родня слову «бланк», а бланк и есть чистый белый лист. Белый.",
+      "p": "A white polar bear stands on white snow under a white sky and holds a completely blank white sheet of paper in its paws, turning it over in confusion. A white hare and a white owl sit nearby. Everything in the picture is pure white, only the bear's black nose and eyes stand out. Arctic landscape."
+    },
+    "negro": {
+      "s": "нЕгро",
+      "k": "некромант",
+      "h": "Тёмный маг-некромант в чёрном плаще с капюшоном стоит в чёрном замке, на плече у него чёрный ворон, у ног чёрный кот. Negro на слух похоже на «некро», как в слове «некромант». У некроманта всё чёрное: чёрный.",
+      "p": "A dark wizard in a long black hooded cloak stands in a hall of a black stone castle, holding a black staff. A black raven sits on his shoulder, a black cat with glowing eyes sits at his feet, black candles burn on a black table. Everything in the picture is black and dark grey, only eyes and candle flames glow."
+    },
+    "rojo": {
+      "s": "ррОхо",
+      "k": "горох",
+      "h": "Повар в красном колпаке удивлённо раскрыл стручок гороха, а он ярко-красный, и горошины в нём красные, как и всё вокруг. Rojo читается «ррохо» (j звучит как х), в рифму со словом «горох». Красный горох: красный.",
+      "p": "A cook in a red hat and a red apron stands in a red kitchen and opens a large pea pod with both hands in amazement: the pod is bright red and the round peas inside it are bright red too. A red bowl full of red peas stands on a red tablecloth. Everything in the picture is in shades of red."
+    },
+    "verde": {
+      "s": "бЕрдэ",
+      "k": "берет",
+      "h": "Зелёная лягушка в зелёном берете сидит на зелёном листе кувшинки посреди зелёного болота. Буква v читается как «б»: verde звучит «бердэ», почти как «берет». Зелёный берет: зелёный.",
+      "p": "A bright green frog wearing a green military beret tilted to one side sits proudly on a big green water lily leaf in the middle of a green swamp, surrounded by green reeds and green trees. A green dragonfly hovers nearby. Everything in the picture is in shades of green, the beret is clearly visible."
+    },
+    "azul": {
+      "s": "асУль",
+      "k": "сосулька",
+      "h": "Синий снеговик с синим ведром на голове лижет огромную синюю сосульку под синим небом. Azul читается «асуль», ударный слог тот же, что в слове «сосулька». Синяя сосулька: синий, голубой. Родня в русском: «лазурь».",
+      "p": "A blue snowman with a blue bucket on its head and a blue scarf happily licks an enormous bright blue icicle that it holds like an ice cream. Blue snow lies around, blue fir trees stand behind, the sky is deep blue. Everything in the picture is in shades of blue, the giant icicle sparkles."
+    },
+    "gris": {
+      "s": "грис",
+      "k": "гризли",
+      "h": "Серый медведь гризли в сером костюме и серой шляпе стоит под серым дождём у серой стены с серым зонтом. Gris звучит как начало слова «гризли», а оно и значит «серый, с проседью». Серый.",
+      "p": "A big grey grizzly bear in a grey business suit and a grey hat stands under grey rain beside a grey concrete wall, holding a grey umbrella and a grey briefcase. A grey pigeon sits on a grey lamp post, grey clouds cover the sky. Everything in the picture is in shades of grey."
+    },
+    "marrón": {
+      "s": "маррОн",
+      "k": "макароны",
+      "h": "Повар в коричневом фартуке мешает в кастрюле шоколадные макароны и поливает их шоколадом, а медвежонок облизывается. Marrón читается «маррон», начало и конец как у слова «макарон». Коричневые макароны: коричневый.",
+      "p": "A cook in a brown apron and a brown hat stirs a big brown pot full of chocolate-colored brown pasta and pours melted brown chocolate over it from a ladle. A brown bear cub sits at a brown wooden table and licks its lips. Brown wooden kitchen, everything in the picture is in shades of brown."
+    },
+    "la falda": {
+      "s": "фАльда",
+      "k": "фольга",
+      "h": "Девушка кружится в пышной юбке из блестящей серебряной фольги, которая шуршит и пускает солнечных зайчиков. Falda на слух похоже на «фольга». Юбка из фольги: юбка.",
+      "p": "A young woman spins around in a wide puffy skirt made entirely of shiny crumpled silver aluminium foil, which flares out, rustles and throws bright reflections of light onto the walls. She wears a simple white blouse and laughs. The glittering foil skirt is the center of the picture. Sunny room."
+    },
+    "la camisa": {
+      "s": "камИса",
+      "k": "камыши",
+      "h": "Женщина у озера примеряет рубашку, сплетённую из зелёных камышей, из воротника и манжет торчат коричневые початки. Camisa на слух похоже на «камыши». Рубашка из камышей: рубашка.",
+      "p": "A woman stands on the shore of a lake and proudly wears a long-sleeved shirt with a collar and buttons, woven entirely from green reed stalks. Brown fluffy cattail heads stick out of the collar and the cuffs. She smooths the shirt with her hands. A duck looks at her from the reeds. Sunny lake."
+    },
+    "el vestido": {
+      "s": "бестИдо",
+      "k": "«невеста»",
+      "h": "Белое свадебное платье с фатой само убегает со свадьбы, придерживая подол, а жених с букетом гонится за ним. В слове vestido слышно «невеста», только буква v читается как «б»: «бестидо». Платье невесты без невесты: платье.",
+      "p": "An empty white wedding dress with a long veil, with nobody inside it, runs away by itself down the church steps, holding up its own hem with its sleeves, the veil flying behind. A male groom in a black suit with a bouquet chases after it with his arms stretched out. Sunny day, flower petals in the air."
+    }
+  }
+}

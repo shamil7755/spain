@@ -1,0 +1,53 @@
+{
+  "lesson": 5,
+  "words": {
+    "peluquero": {
+      "s": "пелукЕро",
+      "k": "пеликан",
+      "h": "Пеликан в фартуке парикмахера стрижёт клиента в кресле, а ножницы и расчёски достаёт из мешка под клювом. Peluquero читается «пелукеро», начало как у слова «пеликан». Пеликан работает парикмахером.",
+      "p": "A big white pelican in a barber's apron stands on a stool behind a customer sitting in a barber chair and cuts his hair with scissors held in its wing. Combs, brushes and a spray bottle stick out of the large pouch under its beak like out of a tool bag. The customer looks nervous. Bright barbershop with a mirror."
+    },
+    "estudiante": {
+      "s": "эстудьЯнте",
+      "k": "студент",
+      "h": "Студент с рюкзаком уснул прямо на лекции, построив себе из учебников подушку и стену от преподавателя. Estudiante это наш «студент», слова родственные. Вспомните estudiar, «учиться»: estudiante тот, кто учится.",
+      "p": "A young male student with a backpack has fallen asleep at his desk in a lecture hall, his head resting on a pillow made of thick textbooks, hidden behind a wall he has built from other books. A pencil is still in his hand, his glasses have slipped to the tip of his nose. Other students sit in the rows behind."
+    },
+    "economista": {
+      "s": "экономИста",
+      "k": "экономист",
+      "h": "Экономист в очках и костюме кормит монетками огромную свинью-копилку и показывает указкой на график со стрелкой вверх. Economista это наш «экономист», слова родственные. Слово кончается на -a, но мужчину тоже называют el economista.",
+      "p": "A neat male economist in a grey suit and glasses stands in an office next to a wall chart with colored bars and one big arrow rising steeply upward, and points at it with a pointer. With his other hand he drops a gold coin into a giant pink piggy bank standing on the desk. He smiles with satisfaction."
+    },
+    "cocinero": {
+      "s": "косинЕро",
+      "k": "коса",
+      "h": "Повар в белом колпаке размахнулся и косит крестьянской косой гигантский пучок петрушки прямо на кухонном столе, зелень летит во все стороны. Cocinero читается «косинеро», начало звучит как «коси», «коса». Повар косит зелень косой.",
+      "p": "A male chef in a tall white hat and a white jacket stands in a restaurant kitchen and swings a big farmer's scythe with a long wooden handle, mowing a giant bunch of green parsley that grows right on the kitchen table like a meadow. Green leaves fly in all directions. Pots steam on the stove behind him."
+    },
+    "camarero": {
+      "s": "камарЕро",
+      "k": "камера",
+      "h": "Официант в бабочке торжественно снимает с подноса блестящую крышку, а под ней вместо блюда лежит старая кинокамера. Camarero читается «камареро», начало как у слова «камера». Камеру подаёт официант.",
+      "p": "A male waiter in a black vest and a bow tie stands at a restaurant table and solemnly lifts a shiny silver dome from a tray. Under it, instead of a dish, lies an old movie camera with two film reels. A hungry guest with a fork and a knife in his hands stares at it in bewilderment. Elegant restaurant."
+    },
+    "dependiente": {
+      "s": "депендьЕнте",
+      "k": "пингвин",
+      "h": "Пингвин в фартуке стоит за прилавком магазина, взвешивает рыбу на весах и протягивает покупательнице пакет. Dependiente читается «депендьенте», середина слова похожа на «пингвин». Пингвин работает продавцом.",
+      "p": "A penguin in a shop apron stands behind the counter of a small grocery store, weighs a fresh fish on old-fashioned scales with one flipper and holds out a paper bag to a lady customer with the other. Shelves with jars and boxes without labels behind it, a cash register on the counter. Friendly helpful mood."
+    },
+    "periodista": {
+      "s": "перьодИста",
+      "k": "парашютист",
+      "h": "Журналист с микрофоном и фотоаппаратом на шее спускается на парашюте прямо к балкону короля и тянет к нему микрофон. Periodista читается «перьодиста», на слух похоже на «парашютист». Журналист добывает интервью с неба. Слово кончается на -a, но мужчину тоже называют el periodista.",
+      "p": "A male journalist in a vest with many pockets, with a photo camera hanging on his neck, descends on an open parachute straight toward a palace balcony and stretches a microphone toward a surprised king in a crown. A notebook flies out of his pocket. Bright sky, palace towers, comic boldness."
+    },
+    "maestro": {
+      "s": "маЭстро",
+      "k": "маэстро",
+      "h": "Дирижёр во фраке и с растрёпанной гривой стоит у школьной доски и учит первоклассников, размахивая дирижёрской палочкой вместо указки. Maestro это наше «маэстро», но по-испански так зовут обычного школьного учителя. Маэстро ведёт урок.",
+      "p": "An orchestra conductor in a black tailcoat with wild flowing hair stands at a school blackboard and teaches a class of small first-grade children, waving his conductor's baton like a pointer at simple chalk drawings of a sun, a cat and a tree. The children sit at their desks and raise their hands. Bright classroom."
+    }
+  }
+}

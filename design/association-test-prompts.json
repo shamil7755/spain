@@ -1,0 +1,465 @@
+{
+  "_comment": "Проба ассоциаций 2026-12-06: 13 слов x 3 ассоциации x 3 уровня силы. Номер: ассоциация.уровень (1 обычный, 2 усиленный, 3 максимальный). В блоке слова: номер -> сцена на английском, _ru -> то же по-русски, _why -> на чём держится созвучие, _best -> самая удачная ассоциация. Картинки: python tools/gen_images.py --test design/association-test-prompts.json. Одна картинка на слово (лучшая ассоциация, обычная сила): то же с ключом --pick best. Лист для чтения: то же с ключом --sheet.",
+  "_title": "На будущее: 9 вариантов на слово (3 ассоциации × 3 уровня силы)",
+  "_sheet": "На будущее - 9 вариантов на слово.md",
+  "_note": "Этот вариант отложен 2026-12-07: пока делаем по одной картинке на слово, смотрите файл «Готовые промпты - 13 слов.md». К девяти вариантам на слово решено вернуться позже. Порядок ассоциаций не означает «от лучшей к худшей»: первой чаще всего стоит идея из старой карточки, иногда доработанная.",
+  "_best_title": "Готовые промпты: 13 слов, по одной картинке",
+  "_best_sheet": "Готовые промпты - 13 слов.md",
+  "_best_note": "Вариант «3 ассоциации × 3 уровня силы на каждое слово» отложен на будущее. Все 117 промптов для него лежат в файле «На будущее - 9 вариантов на слово.md».",
+  "_style": "Vivid cartoon illustration in the style of a modern animated film, expressive exaggerated characters, bold clean shapes, rich saturated colors, cinematic lighting, one clear focal point, main subject centered. Square image, aspect ratio 1:1. No text, no letters, no numbers, no captions, no speech bubbles, no watermark.",
+  "tomar": {
+    "_title": "tomar — брать",
+    "_sound": "томАр",
+    "_best": 1,
+    "_assoc": [
+      "кот Том и томаты",
+      "живой томат сам всё берёт",
+      "бабушка берёт томагавки"
+    ],
+    "_why": [
+      "Том + томаты → томар",
+      "«томат берёт» → томар",
+      "«тома-гавк» → томар"
+    ],
+    "1.1": "A lanky grey-blue cartoon cat with a white muzzle and chest, with exactly eight long arms, stands at a farmers' market stall and calmly takes ripe red tomatoes with all eight paws at once, placing them into a wicker basket. A surprised vegetable seller watches from behind the stall. Sunny morning market.",
+    "1.2": "A huge lanky grey-blue cartoon cat with a white muzzle and dozens of long stretchy arms sweeps an entire mountain of ripe red tomatoes off a market stall. Overflowing baskets are stacked into wobbly towers, tomatoes fly through the air, a tiny shocked vegetable seller drops his scales. The cat grins greedily.",
+    "1.3": "A gigantic crazed grey-blue cartoon cat with a white muzzle, bulging wild eyes and countless stretchy arms looms over an entire street market, grabbing every tomato in sight. Tomato juice splashes everywhere, stalls collapse, awnings tear, terrified shoppers run away screaming. Pure chaos, the cat cackles maniacally.",
+    "2.1": "A big living red tomato with a green leafy top, a cartoon face, little arms and legs stands at a hotel breakfast buffet and takes food onto its plate with tongs: a croissant, a sausage, a slice of melon. Hotel guests in bathrobes glance at it in surprise.",
+    "2.2": "A human-sized living red tomato with ten arms grabs everything from a hotel buffet at once: cakes, roast chickens, fruit bowls and even candlesticks. The tower of food on its plate reaches the ceiling and wobbles. A waiter freezes with his mouth wide open.",
+    "2.3": "A monstrous living tomato the size of a banquet hall, with a greedy maniacal grin and a hundred arms, grabs everything: tables, chandeliers, trays, and the screaming guests and waiters themselves. People dangle in the air, dishes fly, food rains down. Total chaos.",
+    "3.1": "A sweet little grandmother with a grey bun, a cardigan and glasses calmly takes a feathered tomahawk from a supermarket shelf and puts it into her shopping basket like a loaf of bread. The whole shelf is stocked with identical feathered tomahawks. Bright supermarket aisle.",
+    "3.2": "A grandmother with six arms grabs armfuls of feathered tomahawks from the supermarket shelves, her shopping cart is piled with tomahawks higher than her head. Feathers swirl in the air, a nervous shop assistant hides behind a rack.",
+    "3.3": "A wild-eyed cackling grandmother with a dozen arms grabs every feathered tomahawk in the supermarket at once: armfuls in each hand, one clenched in her teeth, more sticking out of her cardigan. A blizzard of feathers fills the aisle, shoppers crawl away on the floor in panic.",
+    "_ru": {
+      "1.1": "Серо-голубой мультяшный кот с белой мордой и восемью лапами стоит у прилавка на рынке и всеми лапами сразу берёт красные томаты в плетёную корзину. Продавец удивлённо смотрит.",
+      "1.2": "Огромный кот с десятками длинных лап сгребает с прилавка целую гору томатов, переполненные корзины стоят шаткими башнями. Томаты летят по воздуху, маленький продавец роняет весы.",
+      "1.3": "Обезумевший кот-великан с выпученными глазами навис над всем рынком и бесчисленными лапами хватает каждый томат вокруг. Сок брызжет во все стороны, прилавки падают, люди с криками разбегаются.",
+      "2.1": "Большой живой томат с ручками и ножками стоит у шведского стола в отеле и щипцами берёт еду себе на тарелку: круассан, сосиску, ломтик дыни. Гости в халатах удивлённо косятся.",
+      "2.2": "Томат ростом с человека десятью руками берёт со стола всё сразу: торты, жареных кур, вазы с фруктами и даже подсвечники. Башня еды на тарелке шатается под потолком, официант застыл с открытым ртом.",
+      "2.3": "Чудовищный томат размером с банкетный зал с жадной безумной ухмылкой сотней рук хватает всё подряд: столы, люстры, подносы и самих гостей с официантами. Люди висят в воздухе и вопят, посуда летит.",
+      "3.1": "Милая бабушка в кофте и очках спокойно берёт в супермаркете с полки томагавк с перьями и кладёт в корзинку, как батон. Вся полка заставлена такими же томагавками.",
+      "3.2": "Бабушка с шестью руками охапками берёт томагавки с полок, тележка завалена ими выше её головы. В воздухе кружат перья, продавец прячется за стеллажом.",
+      "3.3": "Бабушка с безумными глазами и дюжиной рук хохочет и хватает все томагавки в магазине разом: охапки в каждой руке, один в зубах, остальные торчат из кофты. Перья летят, как метель, покупатели расползаются по полу."
+    }
+  },
+  "hablar": {
+    "_title": "hablar — говорить",
+    "_sound": "аблАр",
+    "_best": 1,
+    "_assoc": [
+      "«облаял»: пёс-оратор на трибуне",
+      "«облако»: слова вылетают облаками",
+      "«облава»: мегафон у скворечника"
+    ],
+    "_why": [
+      "«обла-ял» → аблар",
+      "«обла-ко» → аблар",
+      "«обла-ва» → аблар"
+    ],
+    "1.1": "A dog in a business suit and tie stands at a speaker's podium and barks into a microphone like a politician giving a speech. Visible sound waves come from its open mouth, a small audience in a conference hall listens politely.",
+    "1.2": "A dog in a suit barks into ten microphones on a podium so loudly that a visible shockwave blows off the front row's hairpieces, ties and papers. Listeners cling to their chairs, hair streaming back. The dog barks with passionate fury.",
+    "1.3": "An enraged dog in a torn business suit leans over a podium crammed with dozens of microphones, barking with all its might, drool flying. A colossal sound shockwave shatters the windows and blasts the audience and their chairs through the air. Total chaos in the conference hall.",
+    "2.1": "A man sits on a park bench talking to a woman, and with every word small fluffy white clouds come out of his mouth and float up into the blue sky. The woman looks at the clouds with mild curiosity. Calm sunny park.",
+    "2.2": "A chatterbox man talks non-stop, and a thick stream of hundreds of fluffy clouds pours out of his mouth, covering the entire sky over the park. His bored neighbor on the bench is buried in clouds up to her neck.",
+    "2.3": "A red-faced chatterbox with bulging eyes talks endlessly, and a hurricane of dark thunderclouds with lightning bursts out of his gigantic open mouth, swallowing the whole city. People cover their ears, cry and flee, umbrellas flip inside out.",
+    "3.1": "A night police raid: police cars with flashing lights surround a tiny birdhouse on a tree. One police officer speaks into a megaphone toward it, a frightened little sparrow peeks out of the birdhouse.",
+    "3.2": "A whole squad of police with helicopters and searchlights surrounds a single birdhouse on a tree. The police chief speaks into a megaphone three times bigger than himself, the sound wave shakes the tree and blows feathers off the terrified sparrow.",
+    "3.3": "A red-faced police chief screams into a megaphone the size of a truck. Tanks, helicopters and hundreds of police officers surround a single birdhouse. The sound wave uproots trees, flips cars and blows away a completely bald, shocked sparrow. Night, searchlights, total chaos.",
+    "_ru": {
+      "1.1": "Пёс в костюме и галстуке стоит на трибуне и лает в микрофон, как политик на выступлении. Из пасти идут звуковые волны, зал вежливо слушает.",
+      "1.2": "Пёс лает в десять микрофонов так громко, что звуковая волна сдувает первым рядам причёски, галстуки и бумаги. Слушатели вцепились в кресла.",
+      "1.3": "Взбешённый пёс в разорванном костюме навалился на трибуну с десятками микрофонов и лает изо всех сил, слюна летит. Звуковая волна выбивает окна и швыряет зрителей вместе с креслами по воздуху.",
+      "2.1": "Мужчина на скамейке в парке говорит с женщиной, и с каждым словом у него изо рта вылетают маленькие пушистые облачка и уплывают в небо.",
+      "2.2": "Болтун говорит без остановки: изо рта густым потоком валят сотни облаков и закрывают всё небо над парком. Скучающую соседку по скамейке засыпало облаками по шею.",
+      "2.3": "Багровый болтун с выпученными глазами тараторит без умолку, и из его огромного рта вырывается ураган грозовых туч с молниями, который накрывает весь город. Люди затыкают уши, плачут и убегают.",
+      "3.1": "Ночная облава: полицейские машины с мигалками окружили крошечный скворечник на дереве. Один полицейский говорит в мегафон, из скворечника испуганно выглядывает воробей.",
+      "3.2": "Целый отряд с вертолётами и прожекторами окружил один скворечник. Начальник говорит в мегафон втрое больше себя, звуковая волна трясёт дерево и сдувает с воробья перья.",
+      "3.3": "Красный от крика начальник полиции орёт в мегафон размером с грузовик. Вокруг одного скворечника танки, вертолёты и сотни полицейских. Звуковая волна вырывает деревья, переворачивает машины и уносит лысого воробья."
+    }
+  },
+  "trabajar": {
+    "_title": "trabajar — работать",
+    "_sound": "трабахАр",
+    "_best": 1,
+    "_assoc": [
+      "«раб пахал»: клерк в кандалах пашет",
+      "«трах-бабах»: рабочий с кувалдой",
+      "«краб пахал»: краб тянет плуг"
+    ],
+    "_why": [
+      "«раб пахал» → т-раба-хар",
+      "«трах-бабах» → тра-ба-хар",
+      "«краб пахал» → (к)раба-хар"
+    ],
+    "1.1": "An exhausted office clerk in a white shirt and tie, with iron shackles and a ball and chain on his ankle, is harnessed to an old wooden plough and ploughs a field. Behind him walks his boss in a suit holding a cup of coffee. Early morning countryside.",
+    "1.2": "An office clerk in heavy chains drags a giant plough across an endless field, sweat pouring down his face. Stacks of paper documents grow from the furrows instead of crops. His smug boss rides on the plough, sipping coffee and cracking a whip.",
+    "1.3": "A desperate office clerk in a torn shirt, with tears and bulging eyes, strains with all his strength to drag a monstrous plough loaded with mountains of paper, computers and an entire office building. A gigantic laughing boss sits on top, pouring coffee on the clerk's head.",
+    "2.1": "A worker in a hard hat and overalls strikes an anvil with a sledgehammer: a bright starburst flash and sparks fly from the impact. He is focused on his work. Workshop with tools on the walls.",
+    "2.2": "A burly worker swings a huge sledgehammer, and every strike produces an explosion of fire and smoke, the whole workshop shakes. Tools fall off the walls, a coworker covers his ears in shock.",
+    "2.3": "A worker with a maniacal laugh pounds with two colossal sledgehammers, every blow sends up a fiery mushroom explosion that wrecks the factory. Walls collapse, coworkers fly through the air, his hard hat is on fire, yet he keeps working happily.",
+    "3.1": "A big red crab wearing a little straw hat is harnessed to a small plough and diligently ploughs the sand on a beach, leaving a neat straight furrow. Seagulls watch curiously. Sunny seaside.",
+    "3.2": "A sweating crab the size of a horse pulls a heavy plough across a huge field, cutting dozens of straight furrows, clods of earth fly. A farmer in overalls stares with his mouth wide open.",
+    "3.3": "A colossal crab the size of a house, with bulging eyes on stalks and its tongue hanging out, furiously drags an iron plough and ploughs up the whole countryside: fields, fences, a barn and the road. A tiny farmer rides on its back screaming with delight.",
+    "_ru": {
+      "1.1": "Измученный офисный клерк в рубашке и галстуке, с кандалами и ядром на ноге, впряжён в деревянный плуг и пашет поле. За ним идёт начальник в костюме с чашкой кофе.",
+      "1.2": "Клерк в тяжёлых цепях тащит по бескрайнему полю гигантский плуг, пот льёт ручьями. Из борозд вместо всходов растут стопки бумаг. Начальник едет на плуге, пьёт кофе и щёлкает кнутом.",
+      "1.3": "Клерк в разорванной рубашке, со слезами и выпученными глазами, из последних сил тащит чудовищный плуг, на котором стоят горы бумаг, компьютеры и целое офисное здание. Сверху хохочет начальник-великан и льёт ему на голову кофе.",
+      "2.1": "Рабочий в каске и комбинезоне бьёт кувалдой по наковальне: яркая вспышка и искры от удара. Он сосредоточен на работе.",
+      "2.2": "Здоровенный рабочий бьёт огромной кувалдой так, что каждый удар даёт взрыв с огнём и дымом, вся мастерская трясётся. Инструменты слетают со стен, напарник зажимает уши.",
+      "2.3": "Рабочий с безумным смехом молотит двумя исполинскими кувалдами, каждый удар поднимает огненный гриб и разносит завод. Стены рушатся, коллеги летят по воздуху, каска на нём горит, а он счастливо продолжает работать.",
+      "3.1": "Большой красный краб в соломенной шляпке впряжён в маленький плуг и старательно пашет песок на пляже, оставляя ровную борозду. Чайки наблюдают.",
+      "3.2": "Потный краб размером с лошадь тянет тяжёлый плуг по огромному полю и нарезает десятки ровных борозд, комья земли летят. Фермер смотрит, разинув рот.",
+      "3.3": "Исполинский краб размером с дом, с выпученными глазами на стебельках и высунутым языком, яростно тащит железный плуг и перепахивает всю округу: поля, заборы, сарай и дорогу. Маленький фермер у него на спине вопит от восторга."
+    }
+  },
+  "descansar": {
+    "_title": "descansar — отдыхать",
+    "_sound": "дескансАр",
+    "_best": 2,
+    "_assoc": [
+      "десантник отдыхает",
+      "диско-шар отдыхает",
+      "«где стакан, сэр?»"
+    ],
+    "_why": [
+      "«десан-т» → дескансар",
+      "диско-шар → дескан-сар",
+      "«(г)де с(та)кан, сэр?» → дескансар"
+    ],
+    "1.1": "A tired paratrooper in a blue-and-white striped undershirt and a blue beret sits on the grass leaning against his spread-out parachute, resting with his eyes closed and boots off. Calm summer field.",
+    "1.2": "A paratrooper in a striped undershirt and a blue beret relaxes in a hammock made of his own parachute, stretched between two airplanes flying high in the sky. He sips a cocktail with a little umbrella while other paratroopers fall past below.",
+    "1.3": "In the middle of a cartoon battle with explosions, tanks and shouting soldiers, a blissful paratrooper in a striped undershirt and a blue beret sleeps on an inflatable flamingo inside his parachute, drooling and hugging a pillow. A red-faced officer screams at him in fury.",
+    "2.1": "A tired mirrored disco ball with a sleepy cartoon face lies in a hammock between two palm trees, a sleep mask on its forehead and a cocktail in its little hand. Calm tropical beach.",
+    "2.2": "A huge mirrored disco ball with a blissful face sprawls on a beach lounger placed in the middle of a nightclub dance floor, the lounger bending under its weight. Cucumber slices on its eyes, slippers on its little feet, five cocktails around it. Bored dancers stand around waiting.",
+    "2.3": "A gigantic mirrored disco ball has crashed down onto the dance floor of a packed nightclub and snores in a bubble bath, wearing a nightcap and hugging a teddy bear, having crushed the DJ console. Sweaty dancers scream, cry and pound on it with their fists.",
+    "3.1": "An English gentleman in a tailcoat and a monocle rests in a deck chair on a green lawn with his eyes half closed. A butler bows and offers him a glass of water on a silver tray. Calm manor garden.",
+    "3.2": "An English gentleman in a monocle sprawls blissfully in a deck chair, feet up on a mountain of pillows. His butler staggers toward him carrying a glass the size of a barrel on a tiny silver tray.",
+    "3.3": "An English gentleman in a monocle snores in a deck chair while his manor house burns and collapses behind him. A sweating butler in a torn tailcoat holds above his head a silver tray with a teetering tower of a hundred glasses, about to fall.",
+    "_ru": {
+      "1.1": "Уставший десантник в тельняшке и голубом берете сидит на траве, прислонившись к своему парашюту: глаза закрыты, ботинки сняты.",
+      "1.2": "Десантник в тельняшке и берете отдыхает в гамаке из собственного парашюта, натянутом между двумя летящими самолётами. Он пьёт коктейль с зонтиком, а мимо вниз пролетают другие десантники.",
+      "1.3": "Посреди мультяшного боя со взрывами, танками и орущими солдатами счастливый десантник спит на надувном фламинго в своём парашюте: пускает слюни и обнимает подушку. Над ним орёт багровый от ярости офицер.",
+      "2.1": "Уставший зеркальный диско-шар с сонным лицом лежит в гамаке между двух пальм: на лбу маска для сна, в ручке коктейль.",
+      "2.2": "Огромный диско-шар с блаженным лицом развалился на пляжном лежаке посреди танцпола ночного клуба, лежак прогнулся. На глазах кружочки огурца, на ножках тапочки, вокруг пять коктейлей. Танцоры скучают и ждут.",
+      "2.3": "Гигантский диско-шар рухнул на танцпол переполненного клуба и храпит в ванне с пеной, в ночном колпаке и с плюшевым мишкой. Он раздавил пульт диджея. Потные танцоры орут, плачут и колотят по нему кулаками.",
+      "3.1": "Английский джентльмен во фраке и с моноклем отдыхает в шезлонге на лужайке, прикрыв глаза. Дворецкий с поклоном подаёт ему стакан воды на серебряном подносе.",
+      "3.2": "Джентльмен с моноклем блаженно развалился в шезлонге, ноги на горе подушек. Дворецкий, шатаясь, несёт ему на маленьком подносе стакан размером с бочку.",
+      "3.3": "Джентльмен с моноклем храпит в шезлонге, а за ним горит и рушится его поместье. Взмокший дворецкий в разорванном фраке держит над головой поднос с башней из сотни стаканов, которая вот-вот рухнет."
+    }
+  },
+  "cantar": {
+    "_title": "cantar — петь",
+    "_sound": "кантАр",
+    "_best": 2,
+    "_assoc": [
+      "философ Кант поёт в опере",
+      "кентавр поёт",
+      "ковбой поёт кантри"
+    ],
+    "_why": [
+      "Кант → кантар",
+      "кентавр → кантар",
+      "кантри → кантар"
+    ],
+    "1.1": "A thin 18th-century philosopher in a white powdered wig and a dark frock coat stands on an opera stage and sings an aria, hand pressed to his chest. Musical notes float from his mouth, red velvet curtains behind him.",
+    "1.2": "A thin 18th-century philosopher in a white powdered wig sings so powerfully that a stream of musical notes blasts from his mouth: his wig flies off, the chandelier swings, the conductor's sheet music blows away. Spectators cling to their seats.",
+    "1.3": "A wild-eyed 18th-century philosopher in a white powdered wig screams an aria, mouth stretched impossibly wide, veins bulging. A tornado of musical notes shatters the chandeliers, tears the curtains and blows the orchestra and the audience out of the opera house.",
+    "2.1": "A centaur, half man and half horse, stands on a small forest stage and sings into a vintage microphone with eyes closed and a hand on his chest. Forest animals sit and listen. Evening light.",
+    "2.2": "A mighty centaur rock star rears up on his hind legs on a huge concert stage and sings so powerfully that a wave of musical notes washes over a crowd of thousands of cheering fans. Stage lights blaze.",
+    "2.3": "A bulging-eyed centaur screams a song into three microphones at once, smashing the stage with his hooves. An explosion of musical notes and fire bursts from his mouth, speakers explode, fans faint and tear their hair out.",
+    "3.1": "A cowboy in a wide-brimmed hat and a plaid shirt sits on a hay bale and sings, strumming an acoustic guitar. A cow stands beside him listening. Ranch at sunset.",
+    "3.2": "A cowboy sings at the top of his lungs while a whole herd of cows stands on their hind legs around him, swaying and singing along with open mouths. The sky over the ranch is full of musical notes.",
+    "3.3": "A wild-eyed cowboy howls a song while standing on a bucking bull, tears streaming, guitar strings snapping. Hundreds of cows, horses and chickens scream along with him, a whirlwind of musical notes lifts the whole ranch into the air.",
+    "_ru": {
+      "1.1": "Худой философ XVIII века в белом парике и тёмном сюртуке стоит на оперной сцене и поёт арию, прижав руку к груди. Изо рта летят ноты.",
+      "1.2": "Философ в парике поёт с такой силой, что ноты бьют изо рта потоком: парик слетает, люстра качается, у дирижёра уносит ноты. Зрители вцепились в кресла.",
+      "1.3": "Философ в парике с безумными глазами орёт арию, рот растянут невозможно широко, жилы вздулись. Вихрь нот разбивает люстры, рвёт занавес и выдувает из театра оркестр и зрителей.",
+      "2.1": "Кентавр стоит на маленькой лесной сцене и поёт в старинный микрофон, закрыв глаза и прижав руку к груди. Лесные звери сидят и слушают.",
+      "2.2": "Могучий кентавр-рок-звезда встаёт на дыбы на огромной сцене и поёт так, что волна нот накрывает многотысячную толпу фанатов.",
+      "2.3": "Кентавр с выпученными глазами орёт песню сразу в три микрофона и крушит копытами сцену. Изо рта рвётся взрыв нот и огня, колонки взрываются, фанаты падают в обморок и рвут на себе волосы.",
+      "3.1": "Ковбой в широкополой шляпе и клетчатой рубашке сидит на тюке сена и поёт под гитару. Рядом стоит и слушает корова. Ранчо на закате.",
+      "3.2": "Ковбой поёт во всё горло, а вокруг целое стадо коров стоит на задних ногах, раскачивается и подпевает с открытыми ртами. Небо над ранчо заполнено нотами.",
+      "3.3": "Ковбой с безумными глазами воет песню, стоя на скачущем быке: по лицу текут слёзы, струны рвутся. Сотни коров, лошадей и кур орут вместе с ним, вихрь нот поднимает всё ранчо в воздух."
+    }
+  },
+  "bailar": {
+    "_title": "bailar — танцевать",
+    "_sound": "байлАр",
+    "_best": 2,
+    "_assoc": [
+      "балет: сумоист в пачке",
+      "байкер танцует",
+      "бойлер танцует"
+    ],
+    "_why": [
+      "балер-ина, балет → байлар (родственные слова)",
+      "байкер → байлар",
+      "бойлер → байлар"
+    ],
+    "1.1": "An enormous sumo wrestler in a pink ballet tutu and pointe shoes dances gracefully on a theater stage, balancing on the tip of one toe with arms raised. Soft stage spotlight.",
+    "1.2": "A giant sumo wrestler in a tiny pink tutu leaps into the air in a full split, with twenty identical sumo wrestlers in tutus dancing in sync around him. The stage bends and cracks under them.",
+    "1.3": "A sumo wrestler in a pink tutu, crying with joy, spins a pirouette so fast he becomes a tornado that breaks through the stage. Instruments fly out of the orchestra pit, spectators are blown out of their seats.",
+    "2.1": "A bearded biker in a black leather jacket and a bandana dances happily next to his motorcycle, arms raised. Other bikers watch in surprise. Roadside diner parking lot.",
+    "2.2": "A burly bearded biker dances right on the seat of his motorcycle as it speeds down the highway by itself. Behind him the whole biker gang dances on their moving motorcycles too.",
+    "2.3": "A giant bearded biker with an ecstatic grin breakdances on a burning motorcycle flying over a canyon, his beard on fire. Around him hundreds of bikers dance on exploding motorcycles.",
+    "3.1": "A white cylindrical water heater tank with a cheerful cartoon face and little arms and legs dances in a bathroom, kicking one leg up and puffing small clouds of steam. A man holding a towel watches in surprise.",
+    "3.2": "A big white water heater tank passionately dances a tango with a mop in the middle of a flooded bathroom. Its pipes fly out in all directions, spraying jets of boiling water and steam.",
+    "3.3": "A red-hot water heater tank with a crazed face dances wildly, smashing through the walls of a house, its pipes whipping like tentacles, geysers of boiling water everywhere. A family in towels floats screaming out of the window on a door.",
+    "_ru": {
+      "1.1": "Огромный борец сумо в розовой балетной пачке и пуантах грациозно танцует на сцене театра, стоя на одном носке.",
+      "1.2": "Гигантский сумоист в крошечной пачке взлетает в прыжке-шпагате, вокруг синхронно танцуют двадцать таких же. Сцена под ними прогибается и трещит.",
+      "1.3": "Счастливый до слёз сумоист в пачке крутит пируэт так быстро, что превращается в смерч и проламывает сцену. Из оркестровой ямы вылетают инструменты, зрителей сдувает с кресел.",
+      "2.1": "Бородатый байкер в чёрной кожаной куртке и бандане весело танцует рядом со своим мотоциклом, подняв руки. Другие байкеры удивлённо смотрят.",
+      "2.2": "Здоровенный бородатый байкер танцует прямо на сиденье мотоцикла, который сам несётся по шоссе. За ним так же танцует на ходу вся банда.",
+      "2.3": "Байкер-великан с безумной счастливой улыбкой крутит брейк-данс на горящем мотоцикле, летящем над каньоном, борода горит. Вокруг сотни байкеров танцуют на взрывающихся мотоциклах.",
+      "3.1": "Белый бойлер (бак водонагревателя) с весёлым лицом, ручками и ножками танцует в ванной, задрав ногу и пуская облачка пара. Мужчина с полотенцем удивлённо смотрит.",
+      "3.2": "Большой бойлер страстно танцует танго со шваброй посреди затопленной ванной. Его трубы разлетаются в стороны и бьют струями кипятка и пара.",
+      "3.3": "Раскалённый докрасна бойлер с безумным лицом пляшет, проламывая стены дома: трубы хлещут, как щупальца, повсюду гейзеры кипятка. Семья в полотенцах с криками выплывает в окно на двери."
+    }
+  },
+  "ayudar": {
+    "_title": "ayudar — помогать",
+    "_sound": "аюдАр",
+    "_best": 1,
+    "_assoc": [
+      "«ай, удар!»: шлепок по спине",
+      "Айболит лечит зверей",
+      "злодей в чёрном шлеме помогает старушке"
+    ],
+    "_why": [
+      "«ай, удар!» → аюдар",
+      "Айболит: «ай» в начале, и он всем помогает",
+      "«ай, у Дар(та)…» → аюдар"
+    ],
+    "1.1": "A man at a dinner table is choking, eyes wide. His friend helps him with a strong slap on the back: a bright starburst flash at the impact, a piece of food flies out of his mouth. Cozy kitchen.",
+    "1.2": "A friend winds up and helps a choking man with a mighty slap of his huge hand. An entire roast chicken flies out of the man's mouth across the room, the dishes on the table jump.",
+    "1.3": "A choking man has turned purple, eyes popping out. His panicking, screaming friend hits him on the back with a giant spring-loaded boxing glove. A turkey, a fish and a boot fly out of his mouth like cannonballs and smash through the windows.",
+    "2.1": "A kind old doctor with a white beard, round glasses, a white coat and a white cap with a red cross gently bandages the head of a little bunny with a bruise. Other forest animals wait in line. Sunny forest clearing.",
+    "2.2": "A kind old doctor with a white beard, round glasses and six arms helps everyone at once: bandaging a bear, a fox and a bunny simultaneously. A line of a hundred bruised animals stretches behind them.",
+    "2.3": "A sweating old doctor with a white beard and crooked glasses rushes across a field of a thousand groaning bruised animals, bandaging ten patients at once with ten arms. A syringe in his teeth, an elephant on his shoulders, a sobbing hippo clinging to his leg.",
+    "3.1": "A tall space villain in a long black cape and a glossy black helmet with a mask carefully helps a tiny old lady cross the street, carrying her shopping bag. Cars wait politely. Sunny city street.",
+    "3.2": "A tall space villain in a black cape and a glossy black helmet helps twenty old ladies cross the street at once, carrying three of them in his arms along with their bags, stopping the traffic with one raised palm.",
+    "3.3": "Amid a space battle with laser beams, explosions and a falling starship, a giant villain in a black cape and a glossy black helmet helps a tiny old lady cross the street, shielding her with his cape and holding up the falling ship with one hand. The old lady calmly pats his helmet.",
+    "_ru": {
+      "1.1": "Мужчина за обеденным столом подавился, глаза вытаращены. Друг помогает ему сильным шлепком по спине: вспышка-звезда от удара, кусок вылетает изо рта.",
+      "1.2": "Друг размахивается и помогает подавившемуся могучим шлепком огромной ладонью. Изо рта через всю комнату вылетает целая жареная курица, посуда на столе подпрыгивает.",
+      "1.3": "Подавившийся побагровел, глаза лезут на лоб. Орущий в панике друг бьёт его по спине гигантской боксёрской перчаткой на пружине. Изо рта, как ядра, вылетают индейка, рыба и ботинок и выбивают окна.",
+      "2.1": "Добрый старый доктор с белой бородой, в круглых очках, белом халате и шапочке с красным крестом бережно бинтует голову зайчонку с синяком. Другие лесные звери ждут очереди.",
+      "2.2": "Добрый доктор с белой бородой и шестью руками помогает сразу всем: одновременно бинтует медведя, лису и зайца. За ними тянется очередь из сотни побитых зверей.",
+      "2.3": "Взмокший доктор в съехавших очках носится по полю, где стонет тысяча побитых зверей, и бинтует десятью руками десятерых сразу. В зубах шприц, на плечах слон, за ногу держится рыдающий бегемот.",
+      "3.1": "Высокий космический злодей в длинном чёрном плаще и глянцевом чёрном шлеме с маской бережно переводит через дорогу маленькую старушку и несёт её сумку. Машины вежливо ждут.",
+      "3.2": "Злодей в чёрном плаще и шлеме помогает перейти улицу сразу двадцати старушкам: троих несёт на руках вместе с сумками, а поток машин останавливает одной поднятой ладонью.",
+      "3.3": "Вокруг космическая битва: лазеры, взрывы, падающий звездолёт. Огромный злодей в чёрном шлеме переводит через дорогу крошечную старушку: закрывает её плащом и одной рукой держит падающий корабль. Старушка спокойно гладит его по шлему."
+    }
+  },
+  "llamar": {
+    "_title": "llamar — звать, звонить",
+    "_sound": "йамАр",
+    "_best": 1,
+    "_assoc": [
+      "лама звонит по телефону",
+      "человек зовёт из ямы",
+      "«я — мэр»: мэр созывает город"
+    ],
+    "_why": [
+      "лама → llamar (по-испански лама так и пишется: llama)",
+      "яма → йамар",
+      "«я — мэр» → йамар"
+    ],
+    "1.1": "A llama stands on its hind legs in a living room and makes a phone call on an old rotary telephone, holding the receiver to its ear with one hoof and dialing with the other. Cozy room.",
+    "1.2": "A llama makes calls on five telephones at once: receivers at both ears, in its hooves and wrapped around its long neck, shouting into all of them. Tangled cords everywhere.",
+    "1.3": "A hysterical llama screams into a gigantic telephone receiver, spitting. It is tangled in hundreds of phone cords, dozens of ringing telephones hang from its neck and legs, sparking and exploding.",
+    "2.1": "A man has fallen into a deep pit and calls for help from the bottom, cupping his hands around his mouth. Sound waves rise out of the pit, a dog peeks over the edge from above.",
+    "2.2": "A tiny man stands at the bottom of a pit hundreds of meters deep and calls out with all his strength. Huge sound waves rise up, and at the top a crowd leans over the edge listening.",
+    "2.3": "A man with tears and bulging eyes screams from the bottom of a bottomless pit that reaches the red-hot core of the Earth. His scream shakes the planet, people, cows and houses tumble from the edge into the pit.",
+    "3.1": "A pompous chubby mayor in a top hat, a sash across his chest and a gold chain of office stands on the balcony of a town hall and summons the townspeople by ringing a hand bell. Old European square.",
+    "3.2": "A mayor in a top hat and a sash summons the whole town, shouting into a giant megaphone and swinging an enormous bell. Thousands of townspeople, dogs and pigeons run into the square from every street.",
+    "3.3": "A red-faced mayor in a top hat hangs from a colossal bell at the top of a tower, screaming at the top of his lungs. The sound wave rips the roofs off houses, the whole town rushes to the square in panic: people, cows, fire trucks.",
+    "_ru": {
+      "1.1": "Лама стоит на задних ногах в гостиной и звонит по старому дисковому телефону: одним копытом держит трубку у уха, другим крутит диск.",
+      "1.2": "Лама звонит сразу по пяти телефонам: трубки у обоих ушей, в копытах и на длинной шее. Она кричит во все сразу, вокруг клубки проводов.",
+      "1.3": "Лама в истерике орёт в гигантскую трубку и брызжет слюной. Она запуталась в сотнях проводов, на шее и ногах висят десятки звонящих телефонов, они искрят и взрываются.",
+      "2.1": "Мужчина упал в глубокую яму и зовёт на помощь со дна, сложив ладони рупором. Из ямы поднимаются звуковые волны, сверху заглядывает собака.",
+      "2.2": "Крошечный человек стоит на дне ямы глубиной в сотни метров и зовёт изо всех сил. Огромные звуковые волны идут вверх, наверху толпа свесилась через край и слушает.",
+      "2.3": "Человек со слезами и выпученными глазами орёт со дна бездонной ямы, уходящей к раскалённому ядру Земли. От его крика трясётся планета, с края в яму сыплются люди, коровы и дома.",
+      "3.1": "Важный толстый мэр в цилиндре, с лентой через грудь и золотой цепью стоит на балконе ратуши и созывает горожан, звоня в колокольчик.",
+      "3.2": "Мэр в цилиндре созывает весь город: орёт в гигантский мегафон и раскачивает огромный колокол. На площадь со всех улиц бегут тысячи горожан, собаки и голуби.",
+      "3.3": "Багровый мэр в цилиндре висит на исполинском колоколе на вершине башни и орёт во всё горло. Звуковая волна срывает крыши, на площадь в панике несётся весь город: люди, коровы, пожарные машины."
+    }
+  },
+  "estudiar": {
+    "_title": "estudiar — учиться",
+    "_sound": "эстудьАр",
+    "_best": 1,
+    "_assoc": [
+      "студент учится",
+      "студень (холодец) за партой",
+      "стадион учится"
+    ],
+    "_why": [
+      "студе-нт → эстуди-ар (родственные слова)",
+      "студень → эстудиар",
+      "стади-он → эстуди-ар"
+    ],
+    "1.1": "A tired student in glasses sits at a desk at night reading a thick textbook among tall stacks of books, a desk lamp and a cup of coffee beside him. Cozy dorm room.",
+    "1.2": "A student with six arms reads four textbooks at once, writes notes and pours coffee into his mouth. Towers of books reach the ceiling around him.",
+    "1.3": "A sleepless student with huge red eyes and smoking hair studies inside a collapsing mountain of thousands of books, reading ten textbooks with ten arms, drinking coffee from a bucket through a hose.",
+    "2.1": "A wobbly translucent aspic (savory meat jelly) with a cartoon face and round glasses sits at a school desk and diligently reads a textbook, holding a pencil. Schoolchildren look at it in surprise.",
+    "2.2": "A big wobbly aspic jelly in glasses and a graduation cap trembles with effort, reading five textbooks at once with five jelly arms, dripping on the floor. The teacher stares with her mouth open.",
+    "2.3": "A gigantic wobbly aspic jelly with crazy eyes fills the whole classroom, sucking in hundreds of textbooks and reading them inside its translucent body. Desks and screaming students are stuck inside it, the teacher hangs from the chandelier.",
+    "3.1": "A football stadium where all the fans in the stands are quietly reading textbooks. On the pitch, both teams sit at school desks writing in notebooks. Calm sunny day.",
+    "3.2": "A huge stadium of a hundred thousand people studies in complete silence, each person bent over a textbook under a desk lamp. Footballers at school desks raise their hands, the referee points at a globe with a pointer.",
+    "3.3": "A colossal stadium studies in hysteria: fans tear their hair, sob and wave textbooks like flags. On the pitch, sweaty footballers fight over a giant book instead of a ball.",
+    "_ru": {
+      "1.1": "Уставший студент в очках ночью сидит за столом и читает толстый учебник среди высоких стопок книг, рядом лампа и кофе.",
+      "1.2": "Студент с шестью руками читает сразу четыре учебника, пишет конспект и льёт в рот кофе. Башни книг вокруг упираются в потолок.",
+      "1.3": "Невыспавшийся студент с огромными красными глазами и дымящимися волосами учится внутри рушащейся горы из тысяч книг: читает десять учебников десятью руками, кофе пьёт из ведра через шланг.",
+      "2.1": "Дрожащий прозрачный студень (холодец) с лицом и в круглых очках сидит за школьной партой и прилежно читает учебник, держа карандаш. Школьники удивлённо смотрят.",
+      "2.2": "Большой студень в очках и шапочке выпускника трясётся от усердия и читает пять учебников сразу пятью желейными руками, капая на пол. Учительница смотрит, разинув рот.",
+      "2.3": "Гигантский студень с безумными глазами заполнил весь класс: он втягивает в себя сотни учебников и читает их прямо внутри своего прозрачного тела. В нём увязли парты и орущие ученики, учительница висит на люстре.",
+      "3.1": "Футбольный стадион, где все болельщики на трибунах тихо читают учебники. На поле обе команды сидят за партами и пишут в тетрадях.",
+      "3.2": "Огромный стадион на сто тысяч человек учится в полной тишине, каждый склонился над учебником под настольной лампой. Футболисты за партами тянут руки, судья показывает указкой на глобус.",
+      "3.3": "Исполинский стадион учится в истерике: фанаты рвут на себе волосы, рыдают и машут учебниками, как флагами. На поле потные футболисты дерутся за огромную книгу вместо мяча."
+    }
+  },
+  "llegar": {
+    "_title": "llegar — прибывать",
+    "_sound": "йегАр",
+    "_best": 1,
+    "_assoc": [
+      "Баба-Яга прилетает в аэропорт",
+      "ягуар приезжает на вокзал",
+      "егерь прибыл на звериную вечеринку"
+    ],
+    "_why": [
+      "Яга → йегар",
+      "ягуар → йегар",
+      "егерь → йегар"
+    ],
+    "1.1": "An old fairy-tale witch with a long hooked nose and a headscarf arrives at an airport: she lands in a wooden mortar, steering with a broom, holding a suitcase, and steps out into the arrivals hall.",
+    "1.2": "An old witch in a wooden mortar lands right on the runway between two huge airplanes, a tower of twenty suitcases tied behind the mortar. Airport ground crew wave signal batons at her.",
+    "1.3": "A cackling old witch in a wooden mortar crashes like a meteor through the glass roof of an airport arrivals hall, her broom on fire, followed by falling suitcases, black cats and a wooden hut on chicken legs. Passengers run in all directions.",
+    "2.1": "A jaguar, a big spotted wild cat in a travel hat, walks on its hind legs off a train onto a station platform carrying a suitcase. The conductor tips his cap.",
+    "2.2": "A huge jaguar arrives at the station riding on the roof of a speeding train, standing proudly among ten suitcases. A brass band and a crowd with flowers greet him on the platform.",
+    "2.3": "A gigantic roaring jaguar arrives at the station carrying an entire train on its back like a backpack, smashing through the station roof. The welcoming crowd scatters, suitcases rain from the sky.",
+    "3.1": "A gamekeeper in a green uniform and a hat with a feather, with binoculars and a hunting dog, steps out of the bushes into a forest clearing. Animals having a picnic freeze and stare at him.",
+    "3.2": "A stern gamekeeper in a green uniform arrives at a forest party by parachute, landing right on the table. A hundred animals freeze mid-dance with guilty faces.",
+    "3.3": "A furious gamekeeper in a green uniform arrives riding a roaring bear that bursts out of the thicket onto an animal disco. Animals flee shrieking: a moose faints, rabbits dive into burrows, disco lights spin.",
+    "_ru": {
+      "1.1": "Старая сказочная ведьма с длинным крючковатым носом, в платке, прибывает в аэропорт: приземляется в деревянной ступе с метлой и чемоданом и выходит в зал прилёта.",
+      "1.2": "Ведьма в ступе садится прямо на взлётную полосу между двумя огромными самолётами, за ступой привязана башня из двадцати чемоданов. Работники аэродрома машут ей жезлами.",
+      "1.3": "Хохочущая ведьма в ступе, как метеор, пробивает стеклянную крышу зала прилёта: метла горит, следом сыплются чемоданы, чёрные коты и избушка на курьих ножках. Пассажиры разбегаются.",
+      "2.1": "Ягуар, большой пятнистый кот в дорожной шляпе, сходит с поезда на перрон на задних лапах с чемоданом. Проводник приподнимает фуражку.",
+      "2.2": "Огромный ягуар прибывает на вокзал на крыше несущегося поезда, гордо стоя среди десяти чемоданов. На перроне его встречают духовой оркестр и толпа с цветами.",
+      "2.3": "Гигантский рычащий ягуар прибывает на вокзал с целым поездом на спине, как с рюкзаком, и проламывает крышу вокзала. Встречающие разбегаются, с неба сыплются чемоданы.",
+      "3.1": "Егерь в зелёной форме и шляпе с пером, с биноклем и охотничьей собакой, выходит из кустов на лесную поляну. Звери, устроившие пикник, замерли и смотрят на него.",
+      "3.2": "Строгий егерь в зелёной форме прибывает на лесную вечеринку на парашюте и приземляется прямо на стол. Сотня зверей застыла посреди танца с виноватыми мордами.",
+      "3.3": "Разъярённый егерь прибывает верхом на ревущем медведе, который вылетает из чащи на звериную дискотеку. Звери с визгом разбегаются: лось падает в обморок, зайцы ныряют в норы."
+    }
+  },
+  "terminar": {
+    "_title": "terminar — заканчивать",
+    "_sound": "терминАр",
+    "_best": 1,
+    "_assoc": [
+      "Терминатор финиширует",
+      "финиш у платёжного терминала",
+      "термиты доедают дом"
+    ],
+    "_why": [
+      "термина-тор → терминар",
+      "терминал → терминар",
+      "терми-ты → терминар: они доедают, то есть заканчивают"
+    ],
+    "1.1": "A muscular cyborg in a black leather jacket and dark sunglasses, with metal showing on half of his face and a glowing red eye, finishes a marathon and breaks the finish tape with his chest. A checkered flag waves.",
+    "1.2": "A huge muscular cyborg with a glowing red eye and a metal half-face crashes through the finish tape at insane speed, a trail of fire behind him on the track. The other runners are far behind.",
+    "1.3": "A grinning cyborg with a chrome skull and blazing red eyes, his leather jacket on fire, smashes through the finish line like a rocket and blows apart the finish arch. Runners sob, spectators are thrown back by the shockwave.",
+    "2.1": "A marathon runner finishes the race by tapping his bank card on a payment terminal standing right on the finish line. A checkered flag waves beside it.",
+    "2.2": "A marathon runner breaks the finish tape and slams his bank card onto a payment terminal as tall as a house. The terminal lights up green and shoots out an endless paper receipt like streamers.",
+    "2.3": "An exhausted screaming marathon runner dives through the finish tape and slams a flaming bank card into a payment terminal as tall as a skyscraper. The terminal explodes in fireworks, an avalanche of receipts buries the crowd.",
+    "3.1": "Termites with napkins tied around their necks are finishing eating a wooden house: only the front door and one last plank are left. The owner stands beside it holding his keys in disbelief.",
+    "3.2": "A million termites finish eating an entire house in seconds: the last wall vanishes, and a man in a bathtub suddenly finds himself under the open sky. Full termites lie around patting their bellies.",
+    "3.3": "An army of termites finishes devouring an entire wooden town, swallowing the last windmill. Fat giant termites pick their teeth with fence posts. Townspeople weep on bare ground, one still holding a doorknob.",
+    "_ru": {
+      "1.1": "Мускулистый киборг в чёрной кожаной куртке и тёмных очках, с металлом на половине лица и красным светящимся глазом, заканчивает марафон и рвёт грудью финишную ленту. Машут клетчатым флагом.",
+      "1.2": "Огромный киборг с красным глазом и наполовину металлическим лицом на бешеной скорости влетает в финишную ленту, за ним на дорожке полоса огня. Остальные бегуны далеко позади.",
+      "1.3": "Ухмыляющийся киборг с хромовым черепом и пылающими красными глазами, в горящей куртке, как ракета пробивает финиш и разносит финишную арку. Бегуны рыдают, зрителей отбрасывает ударной волной.",
+      "2.1": "Марафонец заканчивает забег, прикладывая банковскую карту к платёжному терминалу, который стоит прямо на финишной черте. Рядом машут клетчатым флагом.",
+      "2.2": "Марафонец рвёт ленту и с размаху прикладывает карту к платёжному терминалу высотой с дом. Терминал загорается зелёным и выстреливает бесконечный чек, как серпантин.",
+      "2.3": "Измученный орущий марафонец ныряет через финишную ленту и вбивает горящую карту в терминал высотой с небоскрёб. Терминал взрывается фейерверком, лавина чеков засыпает толпу.",
+      "3.1": "Термиты с салфетками на шее заканчивают есть деревянный дом: остались только входная дверь и последняя доска. Рядом стоит хозяин с ключами в руке и не верит глазам.",
+      "3.2": "Миллион термитов доедает целый дом за секунды: последняя стена исчезает, и мужчина в ванне вдруг оказывается под открытым небом. Вокруг лежат сытые термиты и гладят животы.",
+      "3.3": "Армия термитов заканчивает пожирать целый деревянный городок и заглатывает последнюю мельницу. Жирные термиты-великаны ковыряют в зубах столбами от забора. Жители плачут на голой земле, у одного в руке осталась дверная ручка."
+    }
+  },
+  "buscar": {
+    "_title": "buscar — искать",
+    "_sound": "бускАр",
+    "_best": 1,
+    "_assoc": [
+      "ищут рассыпанные бусы",
+      "буксир ищет прожектором",
+      "водитель ищет спрятавшийся автобус"
+    ],
+    "_why": [
+      "бус-ы → бускар",
+      "буксир → бускар",
+      "авто-бус → бускар"
+    ],
+    "1.1": "A woman crawls on the floor with a magnifying glass, searching for scattered beads from a broken necklace. The beads are hidden all over the room: under the sofa, in a slipper, in a flower pot.",
+    "1.2": "A detective in a trench coat and hat with a huge magnifying glass searches for beads in a room turned upside down. Thousands of beads roll everywhere, a sniffer dog helps him search.",
+    "1.3": "A disheveled wild-eyed woman searches for beads in total chaos: the house is taken apart, floors ripped up, a crane lifts off the roof, a helicopter shines a searchlight. A sea of beads floods the street, neighbors slip and fall.",
+    "2.1": "A small tugboat with a cartoon face and a big searchlight sails on the night sea, searching with its light beam, looking around anxiously.",
+    "2.2": "A stubborn tugboat with five huge searchlights searches a stormy sea, beams shooting in all directions. A little paper boat hides from it behind a buoy.",
+    "2.3": "A panicking tugboat with bulging eyes searches desperately in a monstrous storm, dozens of searchlights sweeping the sea and sky. With its crane it lifts a whole lighthouse and a whale to look underneath them.",
+    "3.1": "A bus driver in a uniform cap searches for his bus with a magnifying glass at an empty bus stop. A big yellow bus hides behind a thin tree, peeking out slyly.",
+    "3.2": "A bus driver with a giant magnifying glass and a sniffer dog searches the whole city for his bus, peering under a manhole cover. The bus hides on a rooftop, standing on tiptoe.",
+    "3.3": "A sobbing bus driver searches for his bus like a madman, lifting whole houses and shaking them. Helicopters, divers and a crowd with torches search too. Meanwhile a giant yellow bus sits in a tree giggling until it cries.",
+    "_ru": {
+      "1.1": "Женщина ползает по полу с лупой и ищет рассыпавшиеся бусины от порванных бус. Они спрятались по всей комнате: под диваном, в тапке, в цветочном горшке.",
+      "1.2": "Сыщик в плаще и шляпе с огромной лупой ищет бусины в перевёрнутой вверх дном комнате. Повсюду катятся тысячи бусин, искать помогает собака-ищейка.",
+      "1.3": "Растрёпанная женщина с безумными глазами ищет бусины в полном хаосе: дом разобран, полы вскрыты, кран снимает крышу, сверху светит прожектором вертолёт. Улицу затопило море бусин, соседи скользят и падают.",
+      "2.1": "Маленький буксир с лицом и большим прожектором плывёт по ночному морю и ищет что-то лучом, тревожно оглядываясь.",
+      "2.2": "Упрямый буксир с пятью огромными прожекторами ищет в штормовом море, лучи бьют во все стороны. За буйком от него прячется бумажный кораблик.",
+      "2.3": "Буксир в панике, с выпученными глазами, отчаянно ищет в чудовищный шторм, десятки прожекторов шарят по морю и небу. Краном он поднимает целый маяк и кита, чтобы заглянуть под них.",
+      "3.1": "Водитель в форменной фуражке ищет свой автобус с лупой на пустой остановке. Большой жёлтый автобус прячется за тонким деревом и хитро выглядывает.",
+      "3.2": "Водитель с гигантской лупой и собакой-ищейкой ищет автобус по всему городу и заглядывает под крышку люка. Автобус прячется на крыше дома, стоя на цыпочках.",
+      "3.3": "Рыдающий водитель ищет автобус как безумный: поднимает целые дома и трясёт их. Ищут вертолёты, водолазы и толпа с факелами. А гигантский жёлтый автобус сидит на дереве и хихикает до слёз."
+    }
+  },
+  "pasear": {
+    "_title": "pasear — гулять",
+    "_sound": "пасеАр",
+    "_best": 1,
+    "_assoc": [
+      "пасечник гуляет с девушкой",
+      "пастух гуляет с овцами на поводках",
+      "пассажир гуляет по крылу самолёта"
+    ],
+    "_why": [
+      "пасе-ка, пасечник → пасеар",
+      "пасё-т → пасеар",
+      "паса-жир → пасеар"
+    ],
+    "1.1": "A young beekeeper in a wide hat with a veil strolls leisurely arm in arm with a young woman through a blooming meadow among wooden beehives. Bees buzz peacefully around them. Warm golden afternoon light.",
+    "1.2": "A beekeeper in a veiled hat strolls arm in arm with a young woman through a meadow of a thousand beehives, walking a huge swarm of bees on a leash like a dog. The swarm forms a heart shape above them.",
+    "1.3": "A blissfully smiling beekeeper strolls arm in arm with a young woman screaming in horror, both covered in a living fur coat of millions of bees. A bee the size of a cow walks beside them on a leash, beehives erupt like volcanoes.",
+    "2.1": "A shepherd in a felt hat with a crook strolls leisurely through a city park, walking three fluffy sheep on leashes like dogs. Passersby smile.",
+    "2.2": "A shepherd proudly strolls down a busy boulevard holding a hundred leashes with a hundred sheep in one hand. The flock fills the whole street, cars stand still.",
+    "2.3": "A stroll gone wrong: a thousand stampeding sheep on leashes drag a screaming shepherd on roller skates through the whole city. A woolly avalanche flips cars and carries away a hot dog stand.",
+    "3.1": "An airplane passenger in a suit strolls leisurely along the wing of a flying airliner, hands clasped behind his back. Other passengers stare at him through the windows in surprise. Blue sky, clouds.",
+    "3.2": "An airplane passenger strolls along the wing of a flying airliner walking a little dog on a leash and eating an ice cream, followed by a line of other passengers out for a walk.",
+    "3.3": "A carefree passenger whistles as he strolls with a little dog along the wing of an airliner flying upside down through a thunderstorm. One engine is on fire, passengers and pilots press against the windows screaming.",
+    "_ru": {
+      "1.1": "Молодой пасечник в широкой шляпе с сеткой неспешно гуляет под руку с девушкой по цветущему лугу среди деревянных ульев. Вокруг мирно жужжат пчёлы.",
+      "1.2": "Пасечник в шляпе с сеткой гуляет под руку с девушкой по лугу с тысячей ульев и ведёт на поводке, как собаку, огромный рой пчёл. Рой сложился над ними в сердце.",
+      "1.3": "Блаженно улыбающийся пасечник гуляет под руку с орущей от ужаса девушкой: оба покрыты живой шубой из миллионов пчёл. Рядом на поводке идёт пчела размером с корову, ульи извергаются, как вулканы.",
+      "2.1": "Пастух в войлочной шляпе и с посохом неспешно гуляет по городскому парку и ведёт на поводках, как собак, трёх пушистых овец. Прохожие улыбаются.",
+      "2.2": "Пастух гордо гуляет по людному бульвару и держит в одной руке сто поводков с сотней овец. Стадо заняло всю улицу, машины стоят.",
+      "2.3": "Прогулка сорвалась: тысяча взбесившихся овец на поводках несёт орущего пастуха на роликах через весь город. Шерстяная лавина переворачивает машины и уносит ларёк с хот-догами.",
+      "3.1": "Пассажир в костюме неспешно гуляет по крылу летящего самолёта, заложив руки за спину. Другие пассажиры удивлённо смотрят на него в иллюминаторы.",
+      "3.2": "Пассажир гуляет по крылу летящего самолёта с собачкой на поводке и ест мороженое, за ним вереницей вышли прогуляться другие пассажиры.",
+      "3.3": "Беззаботный пассажир, насвистывая, гуляет с собачкой по крылу самолёта, который летит вверх ногами сквозь грозу. Один двигатель горит, пассажиры и пилоты прилипли к иллюминаторам и орут."
+    }
+  }
+}

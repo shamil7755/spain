@@ -29,3 +29,20 @@ server/.env
 
 # Веб-сборка собирается на сервере командой npm run build:web
 dist-web
+
+# скриншоты проверки (tools/screenshots.py)
+tools/screenshots/
+
+# служебное: кеш страниц Полиглота и журналы озвучки
+tools/.polyglot-cache/
+tools/.voice-done.json
+design/voices/
+tools/.gstory-profile/
+tools/.image-done.json
+design/image-test/
+
+# кеш Python
+__pycache__/
+
+# исходные JPG из Flow (в проекте лежат сжатые WebP)
+design/flow-originals/

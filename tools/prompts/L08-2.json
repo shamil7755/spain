@@ -1,0 +1,53 @@
+{
+  "lesson": 8,
+  "words": {
+    "Inglaterra": {
+      "s": "инглатЭрра",
+      "k": "«инглиш» и «терра», земля",
+      "h": "Королевский гвардеец в красном мундире и высокой меховой шапке пьёт чай у башни с часами, мимо едет красный двухэтажный автобус. Inglaterra это «земля англичан»: слышны «инглиш» и «терра», как в слове «территория». Англия.",
+      "p": "A royal guardsman in a red uniform and a very tall black bearskin hat stands at his post and calmly drinks tea from a porcelain cup. Behind him rises a tall gothic clock tower, a red double-decker bus drives past, and a red telephone booth stands nearby. Light drizzle, grey sky, green lawn."
+    },
+    "Argentina": {
+      "s": "архентИна",
+      "k": "Аргентина",
+      "h": "Пара страстно танцует танго посреди бескрайней степи, рядом пастух на коне пьёт чай из тыквенной чашки, в небе сияет солнце с лицом. Argentina это «Аргентина», только g перед e читается как «х»: «архентина».",
+      "p": "A passionate couple dances tango in the middle of an endless grassy plain: a man in a black suit and hat dips a woman in a red dress. Beside them a horseman in a wide hat and a poncho sips a drink from a small gourd cup through a metal straw. A golden sun with a face shines in the blue sky."
+    },
+    "salsa": {
+      "s": "сАльса",
+      "k": "сальса и соус",
+      "h": "Два красных перчика чили танцуют зажигательный парный танец прямо в миске с красным соусом, брызги летят во все стороны. Salsa это и танец сальса, и просто «соус». Сальса в соусе.",
+      "p": "Exactly two living red chili peppers with cartoon faces, thin arms and legs dance a fiery partner dance together, one spinning the other, right inside a big bowl of red tomato sauce, splashing sauce in all directions. Maracas and tortilla chips lie around the bowl. Warm party lights, the peppers are full of passion."
+    },
+    "jazz": {
+      "s": "йас",
+      "k": "джаз",
+      "h": "Кот в шляпе и тёмных очках, надув щёки, играет на саксофоне в прокуренном клубе, из раструба вылетают ноты. Jazz это наш «джаз». Испанцы произносят его то как «йас», то на английский лад.",
+      "p": "A cool cat in a fedora hat and dark sunglasses plays a golden saxophone with puffed cheeks on the small stage of a dim smoky club, golden musical notes flying out of the saxophone bell. Behind it a mouse plays the piano and a frog plays the drums. Blue and purple stage light."
+    },
+    "ayer": {
+      "s": "айЕр",
+      "k": "«ай, ел!»",
+      "h": "Мужчина в мятом праздничном колпаке держится за живот среди остатков вчерашнего пира: грязные тарелки, сдувшиеся шарики, увядший букет, на полу оторванный лист календаря. Ayer звучит как «ай, ел!». Это было вчера.",
+      "p": "The morning after a party: a man in a crumpled paper party hat sits at a table and holds his aching stomach with a suffering face. Around him are the remains of yesterday's feast: dirty plates, deflated balloons, a wilted bouquet in a vase, and one torn-off blank calendar page lying on the floor. Dull morning light."
+    },
+    "anteayer": {
+      "s": "антеайЕр",
+      "k": "«ай, ел!» два дня назад",
+      "h": "Тот же мужчина в колпаке, но уже заросший щетиной: шарики совсем сморщились, от букета остались голые стебли, на тарелках паутина, а на полу два оторванных листа календаря. Anteayer это ante, «перед», и ayer, «вчера». День перед вчерашним: позавчера.",
+      "p": "Two days after a party: a man in a crumpled paper party hat, now with stubble on his face, sits at a table and holds his stomach. The balloons are completely shrivelled, the bouquet in the vase has lost all petals and only bare stems remain, cobwebs cover the dirty plates, and exactly two torn-off blank calendar pages lie on the floor."
+    },
+    "hace": {
+      "s": "Асэ",
+      "k": "оса крутит время назад",
+      "h": "Оса в строительной каске изо всех сил крутит стрелки огромных часов назад, и листы календаря летят в обратную сторону. Hace это форма глагола hacer, «делать», с той же осой. Буква h не читается: «асэ». Hace dos días значит «два дня тому назад».",
+      "p": "A striped yellow-and-black wasp in a construction hard hat hovers in front of a huge round wall clock without numbers and pushes its hands backward with all its strength, turning time back. A curved arrow around the clock shows the backward direction, and blank calendar pages fly back toward a wall calendar. Workshop, focused effort."
+    },
+    "la hora": {
+      "s": "Ора",
+      "k": "«орёт»",
+      "h": "Башенные часы с лицом распахнули рот и орут на всю площадь, отбивая час, а женщина внизу зажимает уши. Буква h не читается: hora звучит «ора», как «ор», «орёт». Часы орут каждый час. Слово женского рода: la hora.",
+      "p": "A tall clock tower with a cartoon face on its round dial without numbers opens a huge mouth and yells at the top of its voice across the town square, striking the hour, visible sound waves bursting from its mouth and its bell swinging wildly. A woman on the square below covers her ears with both hands. Pigeons scatter."
+    }
+  }
+}
