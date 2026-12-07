@@ -5,7 +5,7 @@ import { ALL_LESSON_WORDS } from './section1'
 import { mountApp } from './mount'
 import { displayName, ensureAuthorized } from './auth/gate'
 import { hydrateFromServer, startProgressSync } from './auth/sync'
-import { resendPendingFeedback } from './section1/cardFeedback'
+import { hydrateFeedbackFromServer } from './section1/cardFeedback'
 import { setupTelegramUi } from './auth/telegramUi'
 
 const root = document.querySelector<HTMLElement>('#app')
@@ -29,10 +29,10 @@ async function start(host: HTMLElement): Promise<void> {
   // До авторизации приложение не монтируем: на экране заглушка или ввод пароля.
   const session = await ensureAuthorized(host)
 
-  // Прогресс подтягиваем до первой отрисовки, чтобы счётчики уроков были сразу верные.
-  await hydrateFromServer()
+  // Прогресс и отметки «переделать» подтягиваем до первой отрисовки, чтобы счётчики уроков
+  // и кнопки на карточках были сразу верные.
+  await Promise.all([hydrateFromServer(), hydrateFeedbackFromServer()])
   startProgressSync()
-  resendPendingFeedback()
 
   host.replaceChildren()
   mountApp(host, { userName: displayName(session) })
