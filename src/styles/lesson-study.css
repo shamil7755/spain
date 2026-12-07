@@ -635,7 +635,7 @@ html.lesson-open {
 /* Отступ снизу: системный и телеграмовский отступ — это одна и та же полоса жестов,
    складывать их нельзя (выходил двойной отступ, особенно в горизонтальном положении). */
 .app-lesson-overlay {
-  padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--tg-safe-bottom, 0px));
+  padding-bottom: var(--inset-bottom);
 }
 
 .lesson-study {

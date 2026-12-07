@@ -35,11 +35,12 @@ function applyInsets(tg: TelegramWebApp): void {
   const content = tg.contentSafeAreaInset ?? {}
   const root = document.documentElement
 
-  const top = (safe.top ?? 0) + (content.top ?? 0)
-  const bottom = (safe.bottom ?? 0) + (content.bottom ?? 0)
-
-  root.style.setProperty('--tg-safe-top', `${top}px`)
-  root.style.setProperty('--tg-safe-bottom', `${bottom}px`)
+  // safeAreaInset — это та же вырезка/полоса жестов, что и env(safe-area-inset-*) в CSS,
+  // поэтому в CSS их не складываем, а берём большее. contentSafeAreaInset — кнопки
+  // самого Telegram поверх страницы, они добавляются сверху отдельно.
+  root.style.setProperty('--tg-safe-top', `${safe.top ?? 0}px`)
+  root.style.setProperty('--tg-content-top', `${content.top ?? 0}px`)
+  root.style.setProperty('--tg-safe-bottom', `${(safe.bottom ?? 0) + (content.bottom ?? 0)}px`)
   root.classList.toggle('tg-fullscreen', Boolean(tg.isFullscreen))
 }
 

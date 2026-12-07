@@ -13,6 +13,11 @@
   --safe-bottom: env(safe-area-inset-bottom, 0px);
   /* В PWA-режиме на iPhone контент уходит под статус-бар — этот отступ его возвращает. */
   --safe-top: env(safe-area-inset-top, 0px);
+  /* Итоговые отступы от краёв. Системный отступ и safeAreaInset от Telegram — одна и та же
+     полоса, поэтому берём большее из двух, а не сумму (иначе отступ выходил двойным).
+     Снизу полоса жестов шире, чем нужно кнопкам: прижимаем ближе, оставляя полоску под жест. */
+  --inset-top: calc(max(var(--safe-top), var(--tg-safe-top, 0px)) + var(--tg-content-top, 0px));
+  --inset-bottom: max(calc(max(var(--safe-bottom), var(--tg-safe-bottom, 0px)) - 14px), 4px);
   --radius: 14px;
   --shadow-nav: 0 -4px 24px rgba(0, 0, 0, 0.35);
 }
