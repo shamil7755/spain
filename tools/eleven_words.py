@@ -5,22 +5,29 @@
 Все варианты урока скачиваются одним JSON-файлом. Этот скрипт делает остальное.
 
 Запуск из корня проекта:
-    python tools/eleven_words.py texts --lesson 2
-        список того, что озвучивать (JSON для страницы ElevenLabs) и сколько это символов
-    python tools/eleven_words.py install путь/к/eleven_lesson02.json --lesson 2
-        для каждого слова: Whisper слушает оба варианта, берётся лучший, срезается тишина,
+    python tools/eleven_words.py texts --lesson 2-16
+        список того, что озвучивать (JSON для страницы ElevenLabs, без повторов) и сколько это символов
+    python tools/eleven_words.py install файл.json [ещё.json ...] --lesson 2-16
+        для каждого слова: Whisper слушает все его варианты, берётся лучший, срезается тишина,
         выравнивается громкость, файл ложится в src/assets/audio/lesson-XX/ вместо старого.
         Сомнительные слова — в отчёте tools/eleven-report.md.
+
+Вариант засчитывается слову, если тексты совпадают без учёта регистра и знаков препинания:
+«Ayudar.» и «ayudar,» — тоже варианты для «ayudar». Так переозвучивают слово, которое вышло плохо.
 
 Голос, модель и настройки: tools/eleven-voice.md.
 """
 import argparse
 import base64
 import difflib
+import hashlib
 import json
+import os
+import re
 import subprocess
 import sys
 import tempfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import numpy as np
@@ -38,13 +45,21 @@ GOOD = 0.8
 
 
 def spoken(es: str) -> str:
-    """Что произносить. «¡Encantado/a!» → «¡Encantado! ¡Encantada!»: обе формы, без «барра»."""
-    if "/" not in es:
-        return es
-    base = es.strip("¡!")
+    """Что произносить.
+
+    «¡Encantado/a!» → «¡Encantado! ¡Encantada!»: обе формы, без «барра».
+    «tener frío (tengo frío)» → «tener frío, tengo frío»: скобки — просто пауза.
+    """
+    text = re.sub(r"\s*\(([^)]*)\)", lambda m: ", " + m.group(1), es).strip()
+    if "/" not in text:
+        return text
+    base = text.strip("¡!")
     first, ending = base.split("/", 1)
-    second = (first[:-1] if first.endswith("o") else first) + ending
-    if es.startswith("¡"):
+    if len(ending) <= 2:  # окончание: «bueno/a» → «buena»
+        second = (first[:-1] if first.endswith("o") else first) + ending
+    else:  # два слова: «este/esta»
+        second = ending
+    if text.startswith("¡"):
         return f"¡{first}! ¡{second}!"
     return f"{first}, {second}"
 
@@ -64,10 +79,30 @@ def lesson_words(lesson: int):
     return out
 
 
+def lessons_arg(values) -> list:
+    """«2-16», «3 5 7» → [2, ..., 16], [3, 5, 7]."""
+    out = []
+    for v in values:
+        for part in str(v).split(","):
+            a, _, b = part.partition("-")
+            out += list(range(int(a), int(b or a) + 1))
+    return out
+
+
+def take_key(text: str) -> str:
+    """Чей это вариант: без регистра и знаков, ударения остаются («qué» ≠ «que»)."""
+    return " ".join(re.sub(r"[^\w\s]", " ", text.lower()).split())
+
+
 def cmd_texts(args) -> int:
-    words = lesson_words(args.lesson)
-    print(json.dumps([t for _, _, t in words], ensure_ascii=False))
-    print(f"Слов: {len(words)}, символов (= кредитов): {sum(len(t) for _, _, t in words)}", file=sys.stderr)
+    seen, texts = set(), []
+    for lesson in lessons_arg(args.lesson):
+        for _, _, t in lesson_words(lesson):
+            if t not in seen:
+                seen.add(t)
+                texts.append(t)
+    print(json.dumps(texts, ensure_ascii=False))
+    print(f"Текстов: {len(texts)}, символов (= кредитов): {sum(len(t) for t in texts)}", file=sys.stderr)
     return 0
 
 
@@ -83,68 +118,120 @@ def hear(model, path: Path):
     return text, logprob
 
 
+NUMBERS = {"0": "cero", "1": "uno", "2": "dos", "3": "tres", "4": "cuatro", "5": "cinco", "6": "seis",
+           "7": "siete", "8": "ocho", "9": "nueve", "10": "diez"}
+
+
 def similarity(expected: str, heard: str) -> float:
+    # Whisper пишет числа цифрами: «tres» → «3».
+    heard = re.sub(r"\d+", lambda m: NUMBERS.get(m.group(), m.group()), heard)
     return difflib.SequenceMatcher(None, plain(heard), plain(expected)).ratio()
 
 
-def cmd_install(args) -> int:
-    items = json.loads(Path(args.json).read_text("utf-8"))
-    takes = {}
-    for it in items:
-        takes.setdefault(it["text"], []).append(it)
+def take_id(it) -> str:
+    return hashlib.sha1(it["b64"].encode()).hexdigest()
 
-    words = lesson_words(args.lesson)
-    missing = [t for _, _, t in words if t not in takes]
-    if missing:
-        print("! нет вариантов для:", ", ".join(missing))
 
+def listen_all(pool, cache_path: Path, tmp: Path) -> dict:
+    """Whisper по всем вариантам, параллельно. Услышанное хранится рядом с JSON: повторный запуск не слушает заново."""
+    heard = json.loads(cache_path.read_text("utf-8")) if cache_path.exists() else {}
+    todo = {take_id(it): it for it in pool}
+    todo = [(k, it) for k, it in todo.items() if k not in heard]
+    if not todo:
+        return heard
     from faster_whisper import WhisperModel
 
-    model = WhisperModel("small", device="cpu", compute_type="int8")
-    folder = AUDIO / f"lesson-{args.lesson:02d}"
-    folder.mkdir(parents=True, exist_ok=True)
+    workers = max(1, (os.cpu_count() or 4) // 4)
+    model = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=4, num_workers=workers)
+
+    def job(pair):
+        k, it = pair
+        raw = tmp / f"{k}.mp3"
+        raw.write_bytes(base64.b64decode(it["b64"]))
+        return k, hear(model, raw)
+
+    print(f"Whisper: {len(todo)} вариантов, потоков {workers}", flush=True)
+    with ThreadPoolExecutor(workers) as ex:
+        for n, (k, res) in enumerate(ex.map(job, todo), 1):
+            heard[k] = list(res)
+            if n % 50 == 0 or n == len(todo):
+                cache_path.write_text(json.dumps(heard, ensure_ascii=False), "utf-8")
+                print(f"  услышано {n}/{len(todo)}", flush=True)
+    return heard
+
+
+def cmd_install(args) -> int:
+    items = []
+    for path in args.json:
+        items += json.loads(Path(path).read_text("utf-8"))
+    takes = {}
+    for it in items:
+        takes.setdefault(take_key(it["text"]), []).append(it)
+
     media_done = set(json.loads(MEDIA_DONE.read_text("utf-8"))) if MEDIA_DONE.exists() else set()
-    rows, doubtful = [], []
+    lessons = lessons_arg(args.lesson)
+    words = {lesson: lesson_words(lesson) for lesson in lessons}
+    per_lesson, doubtful, missing = {}, [], []
 
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
-        for name, key, text in words:
-            if text not in takes:
-                continue
-            scored = []
-            for i, it in enumerate(takes[text]):
-                raw = tmp / f"{key}.{i}.raw.mp3"
+        pool = [it for ws in words.values() for _, _, text in ws for it in takes.get(take_key(text), [])]
+        heard_by_id = listen_all(pool, Path(args.json[0] + ".heard.json"), tmp)
+        for lesson in lessons:
+            folder = AUDIO / f"lesson-{lesson:02d}"
+            folder.mkdir(parents=True, exist_ok=True)
+            rows = per_lesson.setdefault(lesson, [])
+            for name, key, text in words[lesson]:
+                pool = takes.get(take_key(text))
+                if not pool:
+                    missing.append(f"{lesson}: {text}")
+                    continue
+                scored = []
+                for i, it in enumerate(pool):
+                    heard, logprob = heard_by_id[take_id(it)]
+                    scored.append((similarity(text, heard), logprob, i, it, heard))
+                # Сначала верно ли услышано, при равенстве — насколько уверенно (чище произнесено).
+                sim, logprob, i, it, heard = max(scored, key=lambda s: (round(s[0], 2), s[1]))
+                raw = tmp / f"{take_id(it)}.pick.mp3"
                 raw.write_bytes(base64.b64decode(it["b64"]))
-                heard, logprob = hear(model, raw)
-                scored.append((similarity(text, heard), logprob, i, raw, heard))
-            # Сначала верно ли услышано, при равенстве — насколько уверенно (чище произнесено).
-            sim, logprob, i, raw, heard = max(scored, key=lambda s: (round(s[0], 2), s[1]))
 
-            target = folder / f"{name}.mp3"
-            for old in folder.glob("*.mp3"):  # старый звук этого слова (в git остаётся)
-                if asset_key(old.stem) == key:
-                    old.unlink()
-            finish(raw, target)
-            media_done.add(target.relative_to(ROOT).as_posix())
+                target = folder / f"{name}.mp3"
+                for old in folder.glob("*.mp3"):  # старый звук этого слова (в git остаётся)
+                    if asset_key(old.stem) == key:
+                        old.unlink()
+                finish(raw, target)
+                media_done.add(target.relative_to(ROOT).as_posix())
 
-            mark = "OK" if sim >= GOOD else "??"
-            rows.append((name, text, heard, round(sim, 2), round(logprob, 2), i + 1))
-            if sim < GOOD:
-                doubtful.append(rows[-1])
-            print(f"{mark} {text!r} -> {heard!r} (вариант {i + 1}, сходство {sim:.2f})", flush=True)
+                row = (lesson, name, it["text"], heard, round(sim, 2), f"{i + 1} из {len(pool)}")
+                rows.append(row)
+                if sim < GOOD:
+                    doubtful.append(row)
+                mark = "OK" if sim >= GOOD else "??"
+                print(f"{mark} урок {lesson}: {it['text']!r} -> {heard!r} (вариант {i + 1} из {len(pool)}, "
+                      f"сходство {sim:.2f})", flush=True)
 
     MEDIA_DONE.write_text(json.dumps(sorted(media_done), ensure_ascii=False, indent=1), "utf-8")
     voice = items[0].get("voice", "?") if items else "?"
-    lines = [f"# Озвучка урока {args.lesson} (ElevenLabs)", "",
-             f"Голос: **{voice}**. Слов: **{len(rows)}**, под вопросом: **{len(doubtful)}**.", ""]
+    total = sum(len(r) for r in per_lesson.values())
+    span = f"{lessons[0]}–{lessons[-1]}" if len(lessons) > 1 else str(lessons[0])
+    lines = [f"# Озвучка уроков {span} (ElevenLabs)", "",
+             f"Голос: **{voice}**. Слов: **{total}**, под вопросом: **{len(doubtful)}**.", ""]
+    if missing:
+        lines += ["## Нет вариантов", "", *[f"- {m}" for m in missing], ""]
     if doubtful:
-        lines += ["## Послушать вручную", "", "| Файл | Текст | Whisper услышал | Сходство |", "|---|---|---|---|"]
-        lines += [f"| {n} | {t} | {h} | {s} |" for n, t, h, s, _, _ in doubtful]
+        lines += ["## Послушать вручную", "", "| Урок | Файл | Текст | Whisper услышал | Сходство |",
+                  "|---|---|---|---|---|"]
+        lines += [f"| {l} | {n} | {t} | {h} | {s} |" for l, n, t, h, s, _ in doubtful]
         lines.append("")
-    lines += ["## Все слова", "", "| Файл | Текст | Whisper услышал | Сходство | Вариант |", "|---|---|---|---|---|"]
-    lines += [f"| {n} | {t} | {h} | {s} | {v} |" for n, t, h, s, _, v in rows]
-    REPORT.write_text("\n".join(lines) + "\n", "utf-8")
-    print(f"Готово: {len(rows)} слов, под вопросом {len(doubtful)}. Отчёт: {REPORT}")
+    for lesson, rows in per_lesson.items():
+        lines += [f"## Урок {lesson}", "", "| Файл | Текст | Whisper услышал | Сходство | Вариант |",
+                  "|---|---|---|---|---|"]
+        lines += [f"| {n} | {t} | {h} | {s} | {v} |" for _, n, t, h, s, v in rows]
+        lines.append("")
+    REPORT.write_text("\n".join(lines), "utf-8")
+    if missing:
+        print("! нет вариантов для:", "; ".join(missing))
+    print(f"Готово: {total} слов, под вопросом {len(doubtful)}. Отчёт: {REPORT}")
     return 0
 
 
@@ -152,10 +239,10 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
     t = sub.add_parser("texts")
-    t.add_argument("--lesson", type=int, required=True)
+    t.add_argument("--lesson", nargs="+", required=True, help="2, 2-16 или 3 5 7")
     i = sub.add_parser("install")
-    i.add_argument("json")
-    i.add_argument("--lesson", type=int, required=True)
+    i.add_argument("json", nargs="+")
+    i.add_argument("--lesson", nargs="+", required=True, help="2, 2-16 или 3 5 7")
     args = ap.parse_args()
     return cmd_texts(args) if args.cmd == "texts" else cmd_install(args)
 
