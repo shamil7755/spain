@@ -1,0 +1,582 @@
+/*
+ * Оформление «Ночная фиеста» (раскладка, шрифты, формы) + цветовые палитры.
+ * Цвета задаются только переменными --p-*; палитра выбирается в «Настройках»
+ * (атрибут data-palette на <html>, см. src/settings/palette.ts).
+ * Шрифты лежат внутри сборки (@fontsource) — работают без интернета.
+ */
+@import '@fontsource/unbounded/500.css';
+@import '@fontsource/unbounded/700.css';
+@import '@fontsource/manrope/400.css';
+@import '@fontsource/manrope/600.css';
+@import '@fontsource/manrope/700.css';
+@import '@fontsource/manrope/800.css';
+
+/* ---------- Палитры (сгенерировано; список и подписи — src/settings/palette.ts) ---------- */
+
+/* Сумерки */
+:root,
+:root[data-palette='dusk'] {
+  --p-bg: #1a1c2a;
+  --p-bg-glow: rgba(120,110,190, 0.16);
+  --p-nav-solid: #161826;
+  --p-text: #e6e6f0;
+  --p-muted: #9497ad;
+  --p-soft: #c4c3d6;
+  --p-accent: #a89cf0;
+  --p-accent-2: #8f86d8;
+  --p-word: #e8d6a8;
+  --p-know: #34c08d;
+  --p-know-2: #26a87a;
+  --p-learn: #e2708f;
+  --p-learn-2: #cc5f7f;
+  --p-on-btn: #ffffff;
+  --p-accent-rgb: 168,156,240;
+  --p-word-rgb: 232,214,168;
+  --p-know-rgb: 52,192,141;
+  --p-learn-rgb: 226,112,143;
+}
+
+/* Море */
+:root[data-palette='sea'] {
+  --p-bg: #0f1d24;
+  --p-bg-glow: rgba(70,150,160, 0.14);
+  --p-nav-solid: #0c181e;
+  --p-text: #e2ecec;
+  --p-muted: #86a1a6;
+  --p-soft: #b9d0d0;
+  --p-accent: #63b3b0;
+  --p-accent-2: #4f9e9b;
+  --p-word: #d7ece6;
+  --p-know: #3cc48a;
+  --p-know-2: #2fab77;
+  --p-learn: #ec7f66;
+  --p-learn-2: #d66d55;
+  --p-on-btn: #ffffff;
+  --p-accent-rgb: 99,179,176;
+  --p-word-rgb: 215,236,230;
+  --p-know-rgb: 60,196,138;
+  --p-learn-rgb: 236,127,102;
+}
+
+/* Шалфей */
+:root[data-palette='sage'] {
+  --p-bg: #1b1e1c;
+  --p-bg-glow: rgba(140,170,140, 0.12);
+  --p-nav-solid: #171a18;
+  --p-text: #e7e5dc;
+  --p-muted: #9a9e94;
+  --p-soft: #cbc9bd;
+  --p-accent: #93b59c;
+  --p-accent-2: #7fa189;
+  --p-word: #ece3c9;
+  --p-know: #5cbf72;
+  --p-know-2: #4aa860;
+  --p-learn: #e58365;
+  --p-learn-2: #cf7254;
+  --p-on-btn: #ffffff;
+  --p-accent-rgb: 147,181,156;
+  --p-word-rgb: 236,227,201;
+  --p-know-rgb: 92,191,114;
+  --p-learn-rgb: 229,131,101;
+}
+
+/* Тихая фиеста */
+:root[data-palette='fiesta'] {
+  --p-bg: #1a1526;
+  --p-bg-glow: rgba(160,90,140, 0.16);
+  --p-nav-solid: #161221;
+  --p-text: #ece4f2;
+  --p-muted: #a093b2;
+  --p-soft: #cbbfd8;
+  --p-accent: #c886a8;
+  --p-accent-2: #b37394;
+  --p-word: #e2c890;
+  --p-know: #3cc08e;
+  --p-know-2: #2da87b;
+  --p-learn: #e0739f;
+  --p-learn-2: #c9628c;
+  --p-on-btn: #ffffff;
+  --p-accent-rgb: 200,134,168;
+  --p-word-rgb: 226,200,144;
+  --p-know-rgb: 60,192,142;
+  --p-learn-rgb: 224,115,159;
+}
+
+/* Сланец */
+:root[data-palette='slate'] {
+  --p-bg: #181c22;
+  --p-bg-glow: rgba(110,150,210, 0.12);
+  --p-nav-solid: #14181d;
+  --p-text: #e8ebf0;
+  --p-muted: #8e97a5;
+  --p-soft: #c3cad5;
+  --p-accent: #82a8d8;
+  --p-accent-2: #6f95c6;
+  --p-word: #f2f4f7;
+  --p-know: #3fbf8a;
+  --p-know-2: #30a877;
+  --p-learn: #e8737a;
+  --p-learn-2: #d16269;
+  --p-on-btn: #ffffff;
+  --p-accent-rgb: 130,168,216;
+  --p-word-rgb: 242,244,247;
+  --p-know-rgb: 63,191,138;
+  --p-learn-rgb: 232,115,122;
+}
+
+/* Мокко */
+:root[data-palette='mocha'] {
+  --p-bg: #1e1e2e;
+  --p-bg-glow: rgba(203,166,247, 0.16);
+  --p-nav-solid: #181825;
+  --p-text: #cdd6f4;
+  --p-muted: #9399b2;
+  --p-soft: #bac2de;
+  --p-accent: #cba6f7;
+  --p-accent-2: #b48ef0;
+  --p-word: #fab387;
+  --p-know: #a6e3a1;
+  --p-know-2: #8fd88a;
+  --p-learn: #f38ba8;
+  --p-learn-2: #ee7598;
+  --p-on-btn: #1e1e2e;
+  --p-accent-rgb: 203,166,247;
+  --p-word-rgb: 250,179,135;
+  --p-know-rgb: 166,227,161;
+  --p-learn-rgb: 243,139,168;
+}
+
+/* Токио */
+:root[data-palette='tokyo'] {
+  --p-bg: #1a1b26;
+  --p-bg-glow: rgba(122,162,247, 0.16);
+  --p-nav-solid: #16161e;
+  --p-text: #c0caf5;
+  --p-muted: #7a82a8;
+  --p-soft: #a9b1d6;
+  --p-accent: #7aa2f7;
+  --p-accent-2: #6390f0;
+  --p-word: #e0af68;
+  --p-know: #9ece6a;
+  --p-know-2: #86c04f;
+  --p-learn: #f7768e;
+  --p-learn-2: #f0607b;
+  --p-on-btn: #1a1b26;
+  --p-accent-rgb: 122,162,247;
+  --p-word-rgb: 224,175,104;
+  --p-know-rgb: 158,206,106;
+  --p-learn-rgb: 247,118,142;
+}
+
+/* Роза и сосна */
+:root[data-palette='rose'] {
+  --p-bg: #191724;
+  --p-bg-glow: rgba(196,167,231, 0.16);
+  --p-nav-solid: #151320;
+  --p-text: #e0def4;
+  --p-muted: #908caa;
+  --p-soft: #c8c5df;
+  --p-accent: #c4a7e7;
+  --p-accent-2: #b08fdc;
+  --p-word: #f6c177;
+  --p-know: #9ccfd8;
+  --p-know-2: #84c2cd;
+  --p-learn: #eb6f92;
+  --p-learn-2: #e2577f;
+  --p-on-btn: #191724;
+  --p-accent-rgb: 196,167,231;
+  --p-word-rgb: 246,193,119;
+  --p-know-rgb: 156,207,216;
+  --p-learn-rgb: 235,111,146;
+}
+
+/* Вампир */
+:root[data-palette='dracula'] {
+  --p-bg: #282a36;
+  --p-bg-glow: rgba(189,147,249, 0.16);
+  --p-nav-solid: #21222c;
+  --p-text: #f8f8f2;
+  --p-muted: #9ea3c0;
+  --p-soft: #d6d6e2;
+  --p-accent: #bd93f9;
+  --p-accent-2: #a97ef5;
+  --p-word: #f1fa8c;
+  --p-know: #50fa7b;
+  --p-know-2: #3ee66a;
+  --p-learn: #ff79c6;
+  --p-learn-2: #f562b6;
+  --p-on-btn: #21222c;
+  --p-accent-rgb: 189,147,249;
+  --p-word-rgb: 241,250,140;
+  --p-know-rgb: 80,250,123;
+  --p-learn-rgb: 255,121,198;
+}
+
+/* Ретро */
+:root[data-palette='retro'] {
+  --p-bg: #282828;
+  --p-bg-glow: rgba(254,128,25, 0.12);
+  --p-nav-solid: #1d2021;
+  --p-text: #ebdbb2;
+  --p-muted: #a89984;
+  --p-soft: #d5c4a1;
+  --p-accent: #fe8019;
+  --p-accent-2: #e8730f;
+  --p-word: #fabd2f;
+  --p-know: #b8bb26;
+  --p-know-2: #a2a514;
+  --p-learn: #fb4934;
+  --p-learn-2: #e5392a;
+  --p-on-btn: #1d2021;
+  --p-accent-rgb: 254,128,25;
+  --p-word-rgb: 250,189,47;
+  --p-know-rgb: 184,187,38;
+  --p-learn-rgb: 251,73,52;
+}
+
+/* ---------- Токены приложения из палитры ---------- */
+:root,
+:root:root {
+  color-scheme: dark;
+  --font-sans: 'Manrope', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Unbounded', 'Manrope', system-ui, sans-serif;
+
+  --color-bg: var(--p-bg);
+  --color-surface: rgba(255, 255, 255, 0.05);
+  --color-surface-raised: rgba(255, 255, 255, 0.08);
+  --color-border: rgba(255, 255, 255, 0.1);
+  --color-text: var(--p-text);
+  --color-text-muted: var(--p-muted);
+  --color-accent: var(--p-accent);
+  --color-accent-soft: rgba(var(--p-accent-rgb), 0.15);
+  --radius: 18px;
+  --nav-height: 64px;
+  --shadow-nav: 0 -6px 20px rgba(0, 0, 0, 0.35);
+}
+
+/* Полоса прокрутки страницы то появлялась, то исчезала (длинные и короткие вкладки), и всё
+   приложение вместе с нижним меню прыгало вбок, а справа оставалась лишняя полоса. Прячем её —
+   прокрутка колесом и пальцем работает как прежде, как в мобильных приложениях. */
+html {
+  scrollbar-width: none;
+}
+html::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  background:
+    radial-gradient(110% 55% at 85% -5%, var(--p-bg-glow) 0%, transparent 65%),
+    var(--p-bg);
+  background-attachment: fixed;
+}
+
+/* ---------- Заголовки ---------- */
+.app-panel h1 {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* ---------- Список уроков ---------- */
+.section1-card {
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.9rem;
+  padding: 0.85rem 1rem;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(var(--p-accent-rgb), 0.22);
+  border-radius: var(--radius);
+}
+.section1-card:active {
+  background: rgba(var(--p-accent-rgb), 0.1);
+}
+.section1-card-num {
+  flex: none;
+  width: 2rem;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--p-accent);
+  text-align: center;
+}
+.section1-card-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.section1-card-title {
+  font-weight: 700;
+  font-size: 1rem;
+}
+.section1-card-status {
+  max-width: none;
+  text-align: left;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+.section1-card-bar {
+  display: block;
+  height: 5px;
+  margin-top: 6px;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+.section1-card-bar i {
+  display: block;
+  height: 100%;
+  border-radius: 5px;
+  background: linear-gradient(90deg, var(--p-accent), var(--p-word));
+  transition: width 0.6s ease;
+}
+.section1-card--done {
+  border-color: rgba(var(--p-word-rgb), 0.35);
+}
+.section1-card--done .section1-card-num,
+.section1-card--done .section1-card-status {
+  color: var(--p-word);
+}
+.section1-card--empty {
+  opacity: 0.45;
+  border-color: var(--color-border);
+}
+.section1-card--empty .section1-card-num {
+  color: var(--color-text-muted);
+}
+
+/* ---------- Нижнее меню ---------- */
+.app-bottom-nav {
+  /* Сплошной фон: сквозь полупрозрачный просвечивал текст и мешал читать. */
+  background: var(--p-nav-solid);
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+.app-bottom-nav [role='tab'] {
+  flex-direction: column;
+  gap: 3px;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--p-muted);
+  border-top: 0;
+  background: none;
+}
+.app-bottom-nav [role='tab'] svg {
+  width: 23px;
+  height: 23px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 0.2s ease;
+}
+.app-bottom-nav [role='tab'][aria-selected='true'] {
+  color: var(--p-accent);
+  background: none;
+}
+.app-bottom-nav [role='tab'][aria-selected='true'] svg {
+  transform: translateY(-1px) scale(1.08);
+}
+
+/* ---------- Экран карточки ---------- */
+.app-lesson-overlay {
+  background:
+    radial-gradient(110% 50% at 80% 0%, var(--p-bg-glow) 0%, transparent 65%),
+    var(--p-bg);
+}
+/* Полоса прокрутки внутри карточки появлялась только на длинных карточках и сдвигала
+   содержимое влево — слово и подсказка «гуляли» от карточки к карточке. Прячем её. */
+.lesson-study-scroll {
+  margin: 0 -10px;
+  padding: 4px 10px 0;
+  scrollbar-width: none;
+}
+.lesson-study-scroll::-webkit-scrollbar {
+  display: none;
+}
+.lesson-study-back {
+  color: var(--p-accent);
+  background: rgba(var(--p-accent-rgb), 0.14);
+  border-radius: 14px;
+}
+.lesson-study-vis-toggle {
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+}
+.lesson-study-vis-toggle[aria-pressed='true'] {
+  color: var(--p-accent);
+  border-color: rgba(var(--p-accent-rgb), 0.6);
+  background: rgba(var(--p-accent-rgb), 0.12);
+}
+.lesson-study-top-counter {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 0.85rem;
+  color: var(--p-word);
+}
+.lesson-study-img-wrap {
+  border: 1.5px solid rgba(var(--p-accent-rgb), 0.55);
+  border-radius: 22px;
+  box-shadow: 0 0 24px rgba(var(--p-accent-rgb), 0.18);
+  background: rgba(255, 255, 255, 0.03);
+}
+.lesson-study-img-wrap.is-loading::after {
+  border-color: rgba(255, 255, 255, 0.12);
+  border-top-color: var(--p-accent);
+}
+.lesson-study-heart {
+  font-size: 1.1rem;
+}
+.lesson-study-heart.is-on {
+  color: var(--p-learn);
+}
+.lesson-study-heart.is-off {
+  color: rgba(255, 255, 255, 0.14);
+}
+.lesson-study-es {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--p-word);
+}
+.lesson-study-es.lesson-study-es--hidden,
+.lesson-study-ru.lesson-study-ru--hidden {
+  font-family: var(--font-sans);
+  border-color: rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--color-text-muted);
+}
+.lesson-study-ru {
+  font-size: 1.1rem;
+  color: var(--p-soft);
+}
+
+/* Строка подсказки: три колонки — пустая, кнопка, звук. Кнопка подсказки стоит ровно
+   по центру карточки (раньше её сдвигала влево кнопка звука в той же строке). */
+.lesson-study-hint-row {
+  grid-template-columns: 1fr auto 1fr;
+}
+.lesson-study-hint-toggle {
+  grid-column: 2;
+  border-radius: 999px;
+  padding: 0.55rem 1.2rem;
+  border: 1px solid rgba(var(--p-word-rgb), 0.4);
+  background: rgba(var(--p-word-rgb), 0.09);
+  color: var(--p-word);
+}
+.lesson-study-controls {
+  grid-column: 3;
+  justify-self: end;
+}
+.lesson-study-audio-toggle {
+  width: 2.6rem;
+  height: 2.6rem;
+  border: 0;
+  background: var(--p-accent);
+  color: var(--p-bg);
+}
+.lesson-study-hint-text {
+  border: 0;
+  border-left: 3px solid var(--p-word);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--p-soft);
+}
+.lesson-study-actions {
+  gap: 0.75rem;
+}
+.lesson-study-action {
+  padding: 1rem 0.5rem;
+  border-radius: 16px;
+  font-size: 1rem;
+  font-weight: 800;
+  border: 0;
+}
+.lesson-study-action:first-child,
+.lesson-study-action:last-child {
+  color: var(--p-on-btn);
+  letter-spacing: 0.01em;
+}
+.lesson-study-action:first-child {
+  background: linear-gradient(135deg, var(--p-know), var(--p-know-2));
+  box-shadow: 0 6px 18px rgba(var(--p-know-rgb), 0.3);
+}
+.lesson-study-action:last-child {
+  background: linear-gradient(135deg, var(--p-learn), var(--p-learn-2));
+  box-shadow: 0 6px 18px rgba(var(--p-learn-rgb), 0.3);
+}
+.lesson-study-restart {
+  border-radius: 16px;
+  border-color: var(--p-word);
+  background: rgba(var(--p-word-rgb), 0.1);
+  color: var(--p-word);
+}
+.lesson-study-swipe-fill--know {
+  background: radial-gradient(circle, var(--p-know) 0%, var(--p-know) 38%, rgba(var(--p-know-rgb), 0.45) 62%, transparent 82%);
+}
+.lesson-study-swipe-fill--learn {
+  background: radial-gradient(circle, var(--p-learn) 0%, var(--p-learn) 38%, rgba(var(--p-learn-rgb), 0.45) 62%, transparent 82%);
+}
+
+/* ---------- Настройки ---------- */
+.settings-group {
+  background: rgba(255, 255, 255, 0.045);
+  border-color: rgba(255, 255, 255, 0.07);
+}
+.settings-group-title {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1rem;
+}
+.settings-chip[aria-checked='true'] {
+  color: var(--p-bg);
+  background: var(--p-accent);
+  border-color: transparent;
+}
+.settings-switch input:checked {
+  background: var(--p-accent);
+}
+
+/* Выбор палитры */
+.settings-palettes {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+}
+.settings-palette {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 2px;
+  border-radius: 14px;
+  border: 1.5px solid transparent;
+  font-size: 0.7rem;
+  color: var(--p-muted);
+}
+.settings-palette[aria-checked='true'] {
+  border-color: var(--p-accent);
+  color: var(--p-text);
+}
+.settings-subtitle {
+  margin: 0.25rem 0 -0.25rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--p-muted);
+}
+.settings-palette-swatch {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* ---------- Словарь (раздел 3) ---------- */
+.section3-word-es {
+  color: var(--p-word);
+}

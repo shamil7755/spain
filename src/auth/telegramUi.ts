@@ -52,16 +52,27 @@ export function setupTelegramUi(): void {
   const tg = telegram()
   if (!tg) return
 
-  tg.ready?.()
-  tg.expand?.()
+  // Старые клиенты Telegram и обычный браузер (скрипт Telegram подгрузился, а мы не внутри
+  // Telegram) бросают WebAppMethodUnsupported на новых методах — и запуск приложения
+  // обрывался на пустом экране. Каждый вызов необязателен, поэтому ошибки глушим.
+  const safely = (fn: () => void) => {
+    try {
+      fn()
+    } catch {
+      /* метод не поддерживается этой версией */
+    }
+  }
+
+  safely(() => tg.ready?.())
+  safely(() => tg.expand?.())
 
   // Свайп вниз закрывал приложение прямо посреди урока — в карточках это мешает.
-  tg.disableVerticalSwipes?.()
-  tg.requestFullscreen?.()
+  safely(() => tg.disableVerticalSwipes?.())
+  safely(() => tg.requestFullscreen?.())
 
   const color = themeColor()
-  tg.setHeaderColor?.(color)
-  tg.setBackgroundColor?.(color)
+  safely(() => tg.setHeaderColor?.(color))
+  safely(() => tg.setBackgroundColor?.(color))
 
   applyInsets(tg)
   tg.onEvent?.('fullscreenChanged', () => applyInsets(tg))

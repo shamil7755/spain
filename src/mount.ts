@@ -3,6 +3,9 @@ import { panelHint, panelTitle } from './content'
 import { addToHomeScreen, checkHomeScreen } from './auth/telegramUi'
 import { createSection1TopicList } from './section1/render'
 import { createSection3Categories } from './section3/render'
+import { createSettingsPanel } from './settings/render'
+import { playUiSound } from './settings/uiSounds'
+import { pulse } from './settings/motion'
 import { getLessonWords } from './section1'
 import { flattenLessonWords } from './section1/flattenLessonWords'
 import { createLessonStudyView, type StudyCard } from './section1/lessonStudyView'
@@ -33,6 +36,26 @@ function el<K extends keyof HTMLElementTagNameMap>(
     }
   }
   return node
+}
+
+/** Иконки (контур, currentColor) и подписи нижнего меню. */
+const TAB_META: Record<TabId, { label: string; icon: string }> = {
+  '1': {
+    label: 'Уроки',
+    icon: '<rect x="3" y="4" width="13" height="16" rx="2.5"/><path d="M19 7v12a2 2 0 0 1-2 2H8"/><path d="M7 9h5M7 13h5"/>',
+  },
+  '2': {
+    label: 'Наборы',
+    icon: '<path d="M12 3l8 4.5-8 4.5-8-4.5z"/><path d="M4 12l8 4.5 8-4.5"/><path d="M4 16.5L12 21l8-4.5"/>',
+  },
+  '3': {
+    label: 'Словарь',
+    icon: '<path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 2h13v-4"/><path d="M9 8h6"/>',
+  },
+  '4': {
+    label: 'Настройки',
+    icon: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/>',
+  },
 }
 
 export type MountOptions = {
@@ -101,8 +124,12 @@ export function mountApp(root: HTMLElement, options: MountOptions = {}): void {
     btn.setAttribute('aria-controls', 'panel-main')
     btn.setAttribute('aria-selected', String(id === store.get()))
     btn.tabIndex = id === store.get() ? 0 : -1
-    btn.textContent = id
-    btn.addEventListener('click', () => store.set(id))
+    const meta = TAB_META[id]
+    btn.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${meta.icon}</svg><span>${meta.label}</span>`
+    btn.addEventListener('click', () => {
+      if (store.get() !== id) playUiSound('tab')
+      store.set(id)
+    })
     tabElements.set(id, btn)
     nav.appendChild(btn)
   }
@@ -216,9 +243,12 @@ export function mountApp(root: HTMLElement, options: MountOptions = {}): void {
       )
     } else if (tab === '3') {
       body.appendChild(createSection3Categories({ onOpenReview: openReview }))
+    } else if (tab === '4') {
+      body.appendChild(createSettingsPanel())
     } else {
       body.appendChild(defaultBody)
     }
+    pulse(body, 'fx-fade-in')
 
     for (const id of TAB_IDS) {
       const b = tabElements.get(id)!

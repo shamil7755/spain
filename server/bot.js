@@ -1,5 +1,5 @@
 import { callTelegram, sendMessage, describeUser } from './lib/telegram.js'
-import { createPassword, listAllowedUsers, revokeUser, allowUser } from './lib/store.js'
+import { createPassword, listAllowedUsers, revokeUser, allowUser, readAllFeedback } from './lib/store.js'
 
 const ADMIN_CHAT_ID = String(process.env.ADMIN_CHAT_ID || '')
 const APP_URL = process.env.APP_URL || 'https://spainlearn123.duckdns.org'
@@ -127,6 +127,49 @@ async function handleRevoke(msg, arg) {
   await sendMessage(chatId, removed ? `Доступ отозван: <code>tg_${targetId}</code>` : 'Такого пользователя нет.')
 }
 
+/** Сводка отметок «переделать»: по каждому слову — кто отметил картинку, кто звук. */
+async function handleFeedback(msg) {
+  const chatId = msg.chat.id
+  if (!isAdmin(chatId)) {
+    await sendMessage(chatId, 'Эта команда доступна только администратору.')
+    return
+  }
+
+  const byWord = { image: new Map(), audio: new Map() }
+  for (const [userId, file] of Object.entries(readAllFeedback())) {
+    for (const mark of Object.values(file?.marks ?? {})) {
+      for (const kind of ['image', 'audio']) {
+        if (!mark[kind]) continue
+        const key = `Урок ${mark.lesson} — ${mark.es}`
+        if (!byWord[kind].has(key)) byWord[kind].set(key, { lesson: mark.lesson, users: [] })
+        byWord[kind].get(key).users.push(userId)
+      }
+    }
+  }
+
+  const esc = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+  const section = (title, map) => {
+    if (!map.size) return `<b>${title}:</b> нет`
+    const rows = [...map.entries()]
+      .sort((a, b) => a[1].lesson - b[1].lesson || a[0].localeCompare(b[0]))
+      .map(([key, v]) => `• ${esc(key)}${v.users.length > 1 ? ` (×${v.users.length})` : ''}`)
+    return [`<b>${title} (${map.size}):</b>`, ...rows].join('\n')
+  }
+
+  // У Telegram предел 4096 символов на сообщение — длинный список режем на части.
+  for (const text of [section('🖼 Переделать картинку', byWord.image), section('🔊 Переделать звук', byWord.audio)]) {
+    let chunk = ''
+    for (const line of text.split('\n')) {
+      if (chunk.length + line.length + 1 > 3800) {
+        await sendMessage(chatId, chunk)
+        chunk = ''
+      }
+      chunk += (chunk ? '\n' : '') + line
+    }
+    if (chunk) await sendMessage(chatId, chunk)
+  }
+}
+
 async function handleMessage(msg) {
   const text = msg.text?.trim()
   if (!text?.startsWith('/')) return
@@ -153,6 +196,8 @@ async function handleMessage(msg) {
           inline_keyboard: [[{ text: 'Открыть проверку', web_app: { url: `${APP_URL}/test.html` } }]],
         },
       })
+    case '/feedback':
+      return handleFeedback(msg)
     case '/id':
       return sendMessage(msg.chat.id, `Твой chat id: <code>${msg.chat.id}</code>`)
     default:

@@ -14,6 +14,8 @@ import {
   readProgress,
   writeProgress,
   getDataDir,
+  readFeedback,
+  writeFeedback,
 } from './lib/store.js'
 import { startBot, notifyAdmin } from './bot.js'
 
@@ -171,6 +173,24 @@ async function handle(req, res) {
     if (method === 'PUT') {
       const body = await readBody(req)
       writeProgress(session.userId, { progress: body.progress ?? {}, prefs: body.prefs ?? {} })
+      json(res, 200, { ok: true })
+      return
+    }
+  }
+
+  if (path === '/api/feedback') {
+    const session = requireSession(req, res)
+    if (!session) return
+
+    if (method === 'GET') {
+      json(res, 200, { ok: true, data: readFeedback(session.userId) })
+      return
+    }
+
+    if (method === 'PUT') {
+      const body = await readBody(req)
+      const marks = body.marks && typeof body.marks === 'object' ? body.marks : {}
+      writeFeedback(session.userId, marks)
       json(res, 200, { ok: true })
       return
     }

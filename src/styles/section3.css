@@ -351,3 +351,8 @@
   color: var(--color-text-muted);
   font-size: 0.9rem;
 }
+
+/* display: flex выше перебивал атрибут hidden — панель была видна без выбора слов. */
+.section3-bulk-bar[hidden] {
+  display: none;
+}

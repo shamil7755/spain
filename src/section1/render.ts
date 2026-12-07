@@ -6,57 +6,57 @@ export type Section1ListOptions = {
   getLessonProgress?: (lessonNumber: number) => { mastered: number; total: number }
 }
 
-/** Список карточек тем (раздел 1) */
+function span(className: string, text = ''): HTMLSpanElement {
+  const s = document.createElement('span')
+  s.className = className
+  s.textContent = text
+  return s
+}
+
+function statusText(mastered: number, total: number): string {
+  if (total === 0) return 'скоро'
+  if (mastered >= total) return `пройден · ${total} слов`
+  if (mastered === 0) return `${total} слов · ещё не начат`
+  return `${mastered} из ${total} освоено`
+}
+
+/** Список карточек тем (раздел 1): номер, название, подпись и полоска прогресса. */
 export function createSection1TopicList(options: Section1ListOptions): HTMLElement {
   const { onLessonSelect, getLessonProgress } = options
   const list = document.createElement('div')
   list.className = 'section1-list'
 
   for (const topic of getSection1Topics()) {
+    const lessonNum = lessonNumberFromId(topic.id)
+    const progress = lessonNum > 0 ? (getLessonProgress?.(lessonNum) ?? { mastered: 0, total: 0 }) : { mastered: 0, total: 0 }
+    const isEmpty = progress.total === 0
+    const isDone = !isEmpty && progress.mastered >= progress.total
+
     const card = document.createElement('button')
     card.type = 'button'
     card.className = 'section1-card'
-    const title = document.createElement('span')
-    title.className = 'section1-card-title'
-    title.textContent = topic.title
-    card.appendChild(title)
-    card.setAttribute('aria-label', topic.title)
-    const lessonNum = lessonNumberFromId(topic.id)
-    if (lessonNum > 0) {
-      const progress = getLessonProgress?.(lessonNum) ?? { mastered: 0, total: 0 }
-      if (progress.total === 0) {
-        // Урок ещё не наполнен словами — не даём открыть пустой экран изучения.
-        card.classList.add('section1-card--empty')
-        card.disabled = true
-        card.setAttribute('aria-disabled', 'true')
+    if (isDone) card.classList.add('section1-card--done')
 
-        const right = document.createElement('span')
-        right.className = 'section1-card-right'
-        const status = document.createElement('span')
-        status.className = 'section1-card-status'
-        status.textContent = 'скоро'
-        right.appendChild(status)
-        card.appendChild(right)
-        list.appendChild(card)
-        continue
-      }
+    const num = span('section1-card-num', lessonNum > 0 ? String(lessonNum) : '•')
+    const body = span('section1-card-body')
+    const title = span('section1-card-title', topic.title)
+    const status = span('section1-card-status', statusText(progress.mastered, progress.total))
+    const bar = span('section1-card-bar')
+    const fill = document.createElement('i')
+    fill.style.width = isEmpty ? '0' : `${Math.round((progress.mastered / progress.total) * 100)}%`
+    bar.append(fill)
+    body.append(title, status, bar)
+    card.append(num, body)
+    card.setAttribute('aria-label', `${topic.title}: ${status.textContent}`)
 
-      const right = document.createElement('span')
-      right.className = 'section1-card-right'
-
-      const status = document.createElement('span')
-      status.className = 'section1-card-status'
-      if (progress.mastered >= progress.total) {
-        status.textContent = `${progress.total}/${progress.total}`
-      } else {
-        status.textContent = `${progress.mastered}/${progress.total}`
-      }
-      right.appendChild(status)
-      card.appendChild(right)
+    if (isEmpty) {
+      // Урок ещё не наполнен словами — не даём открыть пустой экран изучения.
+      card.classList.add('section1-card--empty')
+      card.disabled = true
+      card.setAttribute('aria-disabled', 'true')
+    } else {
+      card.addEventListener('click', () => onLessonSelect(lessonNum))
     }
-    card.addEventListener('click', () => {
-      if (lessonNum > 0) onLessonSelect(lessonNum)
-    })
     list.appendChild(card)
   }
 

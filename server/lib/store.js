@@ -1,4 +1,4 @@
-import { existsSync, mkdirSync, readFileSync, writeFileSync, renameSync } from 'node:fs'
+import { existsSync, mkdirSync, readFileSync, writeFileSync, renameSync, readdirSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 
 /**
@@ -153,4 +153,29 @@ export function readProgress(userId) {
 
 export function writeProgress(userId, payload) {
   writeJson(paths.progress(userId), { ...payload, updatedAt: new Date().toISOString() })
+}
+
+// --- Отметки «переделать» (картинка/ассоциация или звук карточки) ---
+
+const feedbackPath = (userId) => join(DATA_DIR, 'feedback', `${userId}.json`)
+
+/** Клиент присылает весь свой набор отметок целиком — как прогресс, поэтому запись идемпотентна. */
+export function writeFeedback(userId, marks) {
+  writeJson(feedbackPath(userId), { marks, updatedAt: new Date().toISOString() })
+}
+
+export function readFeedback(userId) {
+  return readJson(feedbackPath(userId), null)
+}
+
+/** Все отметки всех пользователей: { userId: { marks, updatedAt } }. */
+export function readAllFeedback() {
+  const dir = join(DATA_DIR, 'feedback')
+  if (!existsSync(dir)) return {}
+  const out = {}
+  for (const name of readdirSync(dir)) {
+    if (!name.endsWith('.json')) continue
+    out[name.slice(0, -5)] = readJson(join(dir, name), null)
+  }
+  return out
 }

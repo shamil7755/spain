@@ -1,8 +1,11 @@
 import './styles/main.css'
+// Палитру ставим до первой отрисовки и до setupTelegramUi (он берёт цвет фона для шапки Telegram).
+import './settings/palette'
 import { ALL_LESSON_WORDS } from './section1'
 import { mountApp } from './mount'
 import { displayName, ensureAuthorized } from './auth/gate'
 import { hydrateFromServer, startProgressSync } from './auth/sync'
+import { resendPendingFeedback } from './section1/cardFeedback'
 import { setupTelegramUi } from './auth/telegramUi'
 
 const root = document.querySelector<HTMLElement>('#app')
@@ -29,6 +32,7 @@ async function start(host: HTMLElement): Promise<void> {
   // Прогресс подтягиваем до первой отрисовки, чтобы счётчики уроков были сразу верные.
   await hydrateFromServer()
   startProgressSync()
+  resendPendingFeedback()
 
   host.replaceChildren()
   mountApp(host, { userName: displayName(session) })

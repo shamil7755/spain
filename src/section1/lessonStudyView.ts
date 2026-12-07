@@ -1,7 +1,10 @@
 import type { WordPair } from './lessons/types'
 import { getCardImageSrc, queueCardImages } from './cardImages'
 import { getCardAudioSrc, playCardAudio } from './cardAudio'
+import { isMarked, toggleMark, type FeedbackKind } from './cardFeedback'
 import { normalizeWord } from '../shared/wordKey'
+import { playUiSound } from '../settings/uiSounds'
+import { burstConfetti, pulse } from '../settings/motion'
 import { getVisibilityPrefs, toggleGlobalFieldVisible, type VisibleField } from './visibilityPrefs'
 
 /** Слово карточки + свой номер урока — нужен на каждом слове, а не один на всю сессию,
@@ -184,6 +187,41 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
   audioBtn.textContent = '🔊'
   audioBtn.setAttribute('aria-label', 'Озвучить слово')
 
+  // Две отметки «переделать» под кнопкой звука: картинка/ассоциация не работает, звук плохой.
+  function makeFlagButton(kind: FeedbackKind, icon: string, label: string): HTMLButtonElement {
+    const btn = document.createElement('button')
+    btn.type = 'button'
+    btn.className = 'lesson-study-flag'
+    btn.dataset.kind = kind
+    btn.title = label
+    btn.setAttribute('aria-label', label)
+    btn.innerHTML = `<span aria-hidden="true">${icon}</span><span class="lesson-study-flag__x" aria-hidden="true">✕</span>`
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation()
+      if (btn.disabled || !currentEs) return
+      const on = toggleMark(currentLessonNumber, currentEs, kind)
+      setFlagState(btn, on)
+      playUiSound('tap')
+    })
+    return btn
+  }
+
+  function setFlagState(btn: HTMLButtonElement, on: boolean): void {
+    btn.classList.toggle('lesson-study-flag--on', on)
+    btn.setAttribute('aria-pressed', String(on))
+  }
+
+  const flagImageBtn = makeFlagButton('image', '🖼', 'Картинку или ассоциацию нужно переделать')
+  const flagAudioBtn = makeFlagButton('audio', '🔊', 'Звук нужно переделать')
+
+  function renderFlags(): void {
+    const enabled = Boolean(currentEs)
+    for (const btn of [flagImageBtn, flagAudioBtn]) {
+      btn.disabled = !enabled
+      setFlagState(btn, enabled && isMarked(currentLessonNumber, currentEs, btn.dataset.kind as FeedbackKind))
+    }
+  }
+
   const ruEl = document.createElement('p')
   ruEl.className = 'lesson-study-ru'
 
@@ -294,9 +332,13 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
   })
 
   let isHintOpen = false
+  /** Был ли в этой сессии хоть один ответ — праздник «урок завершён» только тогда. */
+  let answeredThisSession = false
+  let completionCelebrated = false
   hintToggle.addEventListener('click', () => {
     if (hintToggle.disabled) return
     isHintOpen = !isHintOpen
+    playUiSound('tap')
     hintText.hidden = !isHintOpen
     playCurrentAudio()
   })
@@ -309,7 +351,7 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
 
   const controls = document.createElement('div')
   controls.className = 'lesson-study-controls'
-  controls.append(audioBtn)
+  controls.append(audioBtn, flagImageBtn, flagAudioBtn)
 
   headline.append(esEl)
   hintRow.append(hintToggle, controls)
@@ -417,11 +459,25 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
       b.disabled = true
     }
     audioBtn.disabled = true
+    flagImageBtn.disabled = true
+    flagAudioBtn.disabled = true
     hintToggle.disabled = true
 
     const idx = timeline[cursor]!
     const current = words[idx]!
     const state = onWordAction?.(current.lessonNumber, current.es, action)
+    answeredThisSession = true
+    if (state?.mastered && action === 'know') {
+      playUiSound('mastered')
+      renderHearts(3)
+      pulse(hearts)
+    } else {
+      playUiSound(action)
+      if (action === 'know' && state) {
+        renderHearts(state.consecutiveKnow)
+        pulse(hearts)
+      }
+    }
     // В режиме review — просто следующая карточка по списку, без перемешивания и без
     // повторной вставки неотвеченных слов (в отличие от урока).
     if (!isReview) {
@@ -440,12 +496,14 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
    * при необходимости проигрывает произношение — чтобы поспешный ответ не пропустил слово.
    *
    * - Если звук на этой карточке ещё не звучал и файл для него есть — проигрываем его,
-   *   пауза = длительность звука + 0.1с, но не короче 1.5с.
-   * - Если звук уже звучал (или файла нет) — просто раскрываем скрытое, пауза ровно 1.5с.
+   *   пауза = длительность звука + 0.4с, но не короче 1.8с.
+   * - Если звук уже звучал (или файла нет) — просто раскрываем скрытое, пауза ровно 1.8с.
    * - Если раскрывать нечего и звук уже звучал — переходим сразу, без искусственной паузы.
    */
   function revealBeforeAdvancing(): void {
-    const minPauseMs = 1500
+    const minPauseMs = 1800
+    /** Тишина после произношения перед следующей карточкой (было 0.1с — слово не успевало «осесть»). */
+    const afterAudioMs = 400
     const hiddenFields = (['image', 'es', 'ru'] as const).filter((f) => !isFieldVisible(f))
     for (const f of hiddenFields) {
       cardOverride[f] = true
@@ -484,7 +542,7 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
       audioEl.removeEventListener('error', onEnded)
       window.clearTimeout(safetyTimer)
       const elapsed = performance.now() - startedAt
-      const remaining = Math.max(100, minPauseMs - elapsed)
+      const remaining = Math.max(afterAudioMs, minPauseMs - elapsed)
       window.setTimeout(nextCard, remaining)
     }
     const onEnded = () => proceed()
@@ -505,6 +563,12 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
     ensurePlayableQueue()
 
     if (isSessionComplete()) {
+      // Праздник — только если урок закончили сейчас, а не открыли уже пройденный.
+      if (!completionCelebrated && answeredThisSession) {
+        completionCelebrated = true
+        playUiSound('complete')
+        burstConfetti()
+      }
       esEl.classList.remove('lesson-study-es--hidden')
       esEl.lang = 'ru'
       esEl.textContent = completedTitle
@@ -516,6 +580,8 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
       currentImgSrc = undefined
       audioPlayedThisCard = false
       audioBtn.disabled = true
+      flagImageBtn.disabled = true
+      flagAudioBtn.disabled = true
       renderHearts(3)
       renderCounter()
       hintText.textContent = ''
@@ -548,6 +614,8 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
       hintText.hidden = true
       hintToggle.disabled = true
       audioBtn.disabled = true
+      flagImageBtn.disabled = true
+      flagAudioBtn.disabled = true
       renderImage()
       for (const b of actionButtons) {
         b.disabled = true
@@ -567,6 +635,7 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
     cardOverride = {}
     audioPlayedThisCard = false
     audioBtn.disabled = false
+    renderFlags()
     img.alt = w.es
     const seenState = onWordSeen?.(w.lessonNumber, w.es)
     renderCounter()
@@ -604,6 +673,7 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
     for (const b of actionButtons) {
       b.disabled = false
     }
+    pulse(swipeCard, 'fx-card-in')
   }
 
   function nextCard(): void {
@@ -671,6 +741,7 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
       return
     }
     swipeAnimating = true
+    playUiSound('swipe')
     for (const b of actionButtons) {
       b.disabled = true
     }

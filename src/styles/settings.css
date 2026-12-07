@@ -1,0 +1,259 @@
+.settings {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding-bottom: 1rem;
+}
+
+.settings-group {
+  padding: 1rem;
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.settings-group-title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.settings-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: 40px;
+}
+
+.settings-row-label {
+  font-size: 0.95rem;
+}
+
+/* Раскрывающийся раздел (звуки внутри карточки) */
+.settings-collapsible {
+  gap: 0;
+}
+.settings-summary {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  cursor: pointer;
+  list-style: none;
+  min-height: 28px;
+}
+.settings-summary::-webkit-details-marker {
+  display: none;
+}
+.settings-summary .settings-group-title {
+  flex: 1;
+}
+.settings-summary-state {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+.settings-summary::after {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid var(--color-text-muted);
+  border-bottom: 2px solid var(--color-text-muted);
+  transform: rotate(45deg) translateY(-2px);
+  transition: transform 0.2s ease;
+}
+.settings-collapsible[open] .settings-summary::after {
+  transform: rotate(225deg) translateY(-2px);
+}
+.settings-collapsible-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding-top: 0.75rem;
+}
+
+.settings-note {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+/* Переключатель */
+.settings-switch input {
+  appearance: none;
+  width: 46px;
+  height: 28px;
+  flex: none;
+  border-radius: 999px;
+  background: var(--color-border);
+  position: relative;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.settings-switch input::after {
+  content: '';
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease;
+}
+.settings-switch input:checked {
+  background: var(--color-accent);
+}
+.settings-switch input:checked::after {
+  transform: translateX(18px);
+}
+
+.settings-volume input {
+  flex: 1;
+  accent-color: var(--color-accent);
+}
+.settings-volume-value {
+  width: 3.2em;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text-muted);
+}
+
+.settings-sound-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  transition: opacity 0.2s ease;
+}
+.settings-sound-actions.is-disabled {
+  opacity: 0.45;
+}
+
+.settings-sound-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.settings-chips {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+}
+
+.settings-chip {
+  padding: 8px 0;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  background: var(--color-surface-raised);
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  cursor: pointer;
+  transition:
+    background 0.15s ease,
+    color 0.15s ease,
+    transform 0.1s ease;
+}
+.settings-chip:active {
+  transform: scale(0.95);
+}
+.settings-chip[aria-checked='true'] {
+  color: #fff;
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+/* ---------- Анимации ---------- */
+
+.confetti-layer {
+  position: fixed;
+  left: 50%;
+  top: 45%;
+  width: 0;
+  height: 0;
+  z-index: 1000;
+  pointer-events: none;
+}
+.confetti-piece {
+  position: absolute;
+  width: 9px;
+  height: 14px;
+  border-radius: 2px;
+  opacity: 0;
+  animation: confetti-fly 1.6s cubic-bezier(0.2, 0.7, 0.3, 1) var(--delay, 0ms) forwards;
+}
+@keyframes confetti-fly {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) rotate(0);
+  }
+  70% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--dx), calc(var(--dy) + 420px)) rotate(var(--rot));
+  }
+}
+
+.fx-pop {
+  animation: fx-pop 0.45s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+@keyframes fx-pop {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.35);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Появление новой карточки */
+.fx-card-in {
+  animation: fx-card-in 0.28s ease-out;
+}
+@keyframes fx-card-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Плавная смена вкладки */
+.fx-fade-in {
+  animation: fx-fade-in 0.22s ease-out;
+}
+@keyframes fx-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Кнопки чуть «нажимаются» */
+button:not(:disabled):active {
+  transform: scale(0.97);
+}
+
+.no-motion *,
+.no-motion *::before,
+.no-motion *::after {
+  animation: none !important;
+  transition: none !important;
+}
