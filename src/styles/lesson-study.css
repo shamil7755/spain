@@ -641,3 +641,52 @@ html.lesson-open {
 .lesson-study {
   padding-bottom: 0.5rem;
 }
+
+/* Сверху в полноэкранном Telegram лежат его кнопки «Закрыть» и «⋯» — опускаем верхнюю строку под них. */
+.app-lesson-overlay {
+  padding-top: var(--inset-top);
+}
+
+/* Телефон боком: картинка слева, слово и подсказка справа, экран на всю ширину. */
+@media (orientation: landscape) and (max-height: 560px) {
+  .app-lesson-overlay {
+    max-width: 960px;
+    padding-left: max(env(safe-area-inset-left, 0px), 0.5rem);
+    padding-right: max(env(safe-area-inset-right, 0px), 0.5rem);
+  }
+
+  .lesson-study-scroll {
+    flex-direction: row;
+    align-items: stretch;
+    gap: 1rem;
+  }
+
+  .lesson-study-visual {
+    flex: 1 1 55%;
+    min-width: 0;
+    flex-shrink: 1;
+  }
+
+  .lesson-study-topbar {
+    height: 40px;
+  }
+
+  .lesson-study-img {
+    max-height: calc(100dvh - var(--inset-top) - var(--inset-bottom) - 120px);
+  }
+
+  .lesson-study-words {
+    flex: 1 1 45%;
+    min-width: 0;
+    justify-content: center;
+    padding-top: 40px;
+  }
+
+  .lesson-study-actions {
+    padding-top: 0.25rem;
+  }
+
+  .lesson-study-action {
+    padding: 0.6rem 0.5rem;
+  }
+}
