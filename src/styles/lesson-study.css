@@ -704,13 +704,14 @@ html.lesson-open {
 }
 
 @media (display-mode: standalone) {
-  /* Верхняя строка урока уходила под Dynamic Island и размывалась — фиксированный запас сверху. */
+  /* Высота — от краёв экрана (inset: 0), без svh; сверху — под сплошной планкой (layout.css). */
   .app-lesson-overlay {
-    padding-top: calc(env(safe-area-inset-top, 0px) + 12px);
+    min-height: 0;
+    padding-top: var(--top-band);
   }
 }
 
-@media (display-mode: standalone) and (orientation: landscape) {
+@media (display-mode: standalone) and (orientation: landscape) and (max-height: 560px) {
   .app-lesson-overlay {
     padding-top: 4px;
   }

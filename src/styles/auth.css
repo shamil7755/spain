@@ -100,3 +100,11 @@
   font-size: 0.9rem;
   color: #ff8080;
 }
+
+/* Экран «Домой» на iPhone: vh/dvh там бывают больше видимой области — тянемся по #app. */
+@media (display-mode: standalone) {
+  .auth-screen {
+    min-height: 0;
+    flex: 1 0 auto;
+  }
+}

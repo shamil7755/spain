@@ -139,37 +139,71 @@
   padding-right: env(safe-area-inset-right, 0px);
 }
 
-/* Экран «Домой» на iPhone. iOS 26 сама размывает верх страницы, когда страница прокручена
-   (системный эффект под часами и Dynamic Island) — выключить его из CSS нельзя. Поэтому
-   страница целиком не прокручивается вовсе: листается только внутренний блок, и начинается
-   он строго под часами — контент обрезается ровной линией, без размытия. */
+/* ---------- Экран «Домой» на iPhone ----------
+
+   iOS 26+ размывает верх страницы под часами и Dynamic Island (системный эффект, полоса
+   тянется ниже часов). Со страницы его не выключить. Система убирает размытие сама, когда
+   находит у самого верха закреплённый элемент со сплошным фоном: настоящий элемент (не
+   ::before), position: fixed, во всю ширину, выше 10px, без прозрачности и backdrop-filter.
+   Тогда полоса с часами закрашивается его цветом. Это работает только при обычной полосе
+   часов (apple-mobile-web-app-status-bar-style не black-translucent, см. index.html):
+   страница начинается под часами, а не заходит под них.
+
+   .app-top-band из index.html — этот элемент. Не уменьшать ниже 11px, не делать
+   прозрачным, не заменять псевдоэлементом: размытие вернётся. */
+.app-top-band {
+  display: none;
+}
+
 @media (display-mode: standalone) {
-  html,
-  body {
-    height: 100%;
-    overflow: hidden;
+  :root {
+    /* Высота планки. env() здесь равен 0 при обычной полосе часов; у значка, добавленного
+       ещё при black-translucent, он равен высоте часов — планка закрывает и их. */
+    --top-band: calc(env(safe-area-inset-top, 0px) + 12px);
+    /* Снизу — почти вплотную к полосе жестов. */
+    --inset-bottom: max(calc(env(safe-area-inset-bottom, 0px) - 26px), 4px);
   }
 
-  #app {
-    height: 100dvh;
+  /* Высоты считаем от страницы, а не в vh/dvh: в приложении с экрана «Домой» они бывают
+     больше видимой области на высоту часов. Прибавка к html нужна старому значку
+     (black-translucent): без неё закреплённое нижнее меню повисает выше низа экрана. */
+  html {
+    min-height: calc(100% + env(safe-area-inset-top, 0px));
+    overscroll-behavior-y: none;
+  }
+  body {
+    height: 100%;
     min-height: 0;
-    overflow: hidden auto;
+  }
+  #app {
+    min-height: 100%;
+  }
+
+  .app-top-band {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: var(--top-band);
+    background-color: var(--color-bg);
+    z-index: 2000;
   }
 
   .app-main {
-    margin-top: env(safe-area-inset-top, 0px);
-    padding-top: 12px;
-    overflow-y: auto;
-    -webkit-overflow-scrolling: touch;
-    overscroll-behavior: contain;
-    scrollbar-width: none;
+    padding-top: calc(var(--top-band) + 4px);
   }
-  .app-main::-webkit-scrollbar {
+}
+
+/* Телефон боком: часов нет, размывать нечего — планка не нужна и место не занимает. */
+@media (display-mode: standalone) and (orientation: landscape) and (max-height: 560px) {
+  :root {
+    --top-band: 0px;
+  }
+  .app-top-band {
     display: none;
   }
-
-  /* Снизу — почти вплотную к полосе жестов. */
-  :root {
-    --inset-bottom: max(calc(env(safe-area-inset-bottom, 0px) - 26px), 4px);
+  .app-main {
+    padding-top: 12px;
   }
 }

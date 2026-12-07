@@ -15,7 +15,12 @@
     -->
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <!--
+      Полоса с часами — обычная (default), НЕ black-translucent. При black-translucent
+      страница заходит под часы, и iOS 26+ размывает её верх; убрать это со страницы нельзя.
+      Значение запоминается при добавлении значка: после смены значок нужно добавить заново.
+    -->
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="Карточки" />
     <link rel="apple-touch-icon" href="/icon-180.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
@@ -92,6 +97,8 @@
     </script>
   </head>
   <body>
+    <!-- Сплошная планка у верха экрана: по ней iOS убирает размытие под часами (см. layout.css). -->
+    <div class="app-top-band" aria-hidden="true"></div>
     <div id="app"></div>
     <script type="module" src="/src/main.ts"></script>
   </body>
