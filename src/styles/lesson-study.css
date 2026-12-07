@@ -709,3 +709,9 @@ html.lesson-open {
     padding-top: calc(env(safe-area-inset-top, 0px) + 12px);
   }
 }
+
+@media (display-mode: standalone) and (orientation: landscape) {
+  .app-lesson-overlay {
+    padding-top: 4px;
+  }
+}

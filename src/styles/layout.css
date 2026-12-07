@@ -144,3 +144,22 @@
     padding-top: calc(env(safe-area-inset-top, 0px) + 12px);
   }
 }
+
+/* Экран «Домой»: сплошная полоса под часами и Dynamic Island — контент под неё
+   уходит без размытия, а не просвечивает. Снизу — почти вплотную к полосе жестов. */
+@media (display-mode: standalone) {
+  body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: env(safe-area-inset-top, 0px);
+    background: var(--color-bg);
+    z-index: 1000;
+    pointer-events: none;
+  }
+  :root {
+    --inset-bottom: max(calc(env(safe-area-inset-bottom, 0px) - 26px), 4px);
+  }
+}
