@@ -150,6 +150,20 @@ export function createSettingsPanel(): HTMLElement {
   motion.append(h('h2', 'settings-group-title', 'Анимации'))
   motion.append(switchRow('Анимации и конфетти', getMotionEnabled(), setMotionEnabled))
 
-  root.append(createColorsGroup(), motion, createSoundsGroup())
+  root.append(createColorsGroup(), motion, createSoundsGroup(), createVersionNote())
   return root
+}
+
+/** Подпись внизу настроек: какая версия открыта и когда её собрали на сервере. */
+function createVersionNote(): HTMLElement {
+  const built = new Date(__BUILD_TIME__)
+  const when = built.toLocaleString('ru-RU', {
+    day: '2-digit',
+    month: '2-digit',
+    year: 'numeric',
+    hour: '2-digit',
+    minute: '2-digit',
+  })
+  const commit = __APP_COMMIT__ ? ` (${__APP_COMMIT__})` : ''
+  return h('p', 'settings-version', `Версия ${__APP_VERSION__}${commit} · обновлена ${when}`)
 }

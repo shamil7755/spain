@@ -257,3 +257,10 @@ button:not(:disabled):active {
   animation: none !important;
   transition: none !important;
 }
+
+.settings-version {
+  margin: 1.5rem 0 0.5rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}

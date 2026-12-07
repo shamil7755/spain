@@ -1,4 +1,23 @@
 import { defineConfig, type Plugin } from 'vite'
+import { execSync } from 'node:child_process'
+import { readFileSync } from 'node:fs'
+
+/** Версия и время сборки — показываются внизу «Настроек»; сборка идёт на сервере при выкладке. */
+function buildInfo() {
+  const version = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8')).version
+  let commit = ''
+  try {
+    commit = execSync('git rev-parse --short HEAD').toString().trim()
+  } catch {
+    // нет git — обойдёмся без хеша
+  }
+  return {
+    __APP_VERSION__: JSON.stringify(version),
+    __APP_COMMIT__: JSON.stringify(commit),
+    __BUILD_TIME__: JSON.stringify(new Date().toISOString()),
+  }
+}
+
 
 /**
  * Из файла на диске (file://) браузер не выполняет ES-модули: origin считается чужим,
@@ -29,6 +48,7 @@ function classicScriptForFileProtocol(): Plugin {
  * и грузятся они по мере надобности, а не все сразу.
  */
 export default defineConfig({
+  define: buildInfo(),
   base: './',
   plugins: [classicScriptForFileProtocol()],
   build: {
