@@ -642,11 +642,6 @@ html.lesson-open {
   padding-bottom: 0.5rem;
 }
 
-/* Сверху в полноэкранном Telegram лежат его кнопки «Закрыть» и «⋯» — опускаем верхнюю строку под них. */
-.app-lesson-overlay {
-  padding-top: var(--inset-top);
-}
-
 /* Телефон боком: картинка слева, слово и подсказка справа, экран на всю ширину. */
 @media (orientation: landscape) and (max-height: 560px) {
   .app-lesson-overlay {
