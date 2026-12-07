@@ -151,6 +151,9 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
   const imgWrap = document.createElement('div')
   imgWrap.className = 'lesson-study-img-wrap'
 
+  const hearts = document.createElement('div')
+  hearts.className = 'lesson-study-hearts'
+
   const img = document.createElement('img')
   img.className = 'lesson-study-img'
   img.alt = ''
@@ -167,14 +170,14 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
   imgPlaceholder.innerHTML = '<span class="lesson-study-hidden-field-icon">👁</span><span>Нажми, чтобы показать</span>'
 
   imgWrap.append(img, imgPlaceholder)
+  // Сердечки на карточке не висят постоянно: всплывают поверх картинки только после «знаю».
+  hearts.setAttribute('aria-live', 'polite')
   topbar.append(backBtn, visToggles, lessonLabel, topCounter)
-  visual.append(topbar, imgWrap)
+  visual.append(topbar, imgWrap, hearts)
 
   const wordsBlock = document.createElement('div')
   wordsBlock.className = 'lesson-study-words'
 
-  const hearts = document.createElement('div')
-  hearts.className = 'lesson-study-hearts'
 
   const esEl = document.createElement('p')
   esEl.id = 'lesson-study-es'
@@ -335,12 +338,18 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
   /** Был ли в этой сессии хоть один ответ — праздник «урок завершён» только тогда. */
   let answeredThisSession = false
   let completionCelebrated = false
-  hintToggle.addEventListener('click', () => {
-    if (hintToggle.disabled) return
+  /** Подсказка встаёт на место кнопки «Подсказка» и обратно; тап по пустому месту строки — то же самое. */
+  function toggleHint(): void {
+    if (hintToggle.disabled || !hintText.textContent) return
     isHintOpen = !isHintOpen
     playUiSound('tap')
     hintText.hidden = !isHintOpen
-    playCurrentAudio()
+    hintToggle.hidden = isHintOpen
+    if (isHintOpen) playCurrentAudio()
+  }
+  hintToggle.addEventListener('click', (e) => {
+    e.stopPropagation()
+    toggleHint()
   })
 
   const headline = document.createElement('div')
@@ -351,11 +360,24 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
 
   const controls = document.createElement('div')
   controls.className = 'lesson-study-controls'
-  controls.append(audioBtn, flagImageBtn, flagAudioBtn)
+  controls.append(flagImageBtn, flagAudioBtn)
 
-  headline.append(esEl)
-  hintRow.append(hintToggle, controls)
-  wordsBlock.append(hearts, headline, ruEl, hintRow, hintText)
+  // Слово по центру, кнопка звука прижата к правому краю той же строки.
+  const headlineSpacer = document.createElement('span')
+  headlineSpacer.setAttribute('aria-hidden', 'true')
+  headline.append(headlineSpacer, esEl, audioBtn)
+
+  const hintSlot = document.createElement('div')
+  hintSlot.className = 'lesson-study-hint-slot'
+  hintSlot.append(hintToggle, hintText)
+  const hintSpacer = document.createElement('span')
+  hintSpacer.setAttribute('aria-hidden', 'true')
+  hintRow.append(hintSpacer, hintSlot, controls)
+  hintRow.addEventListener('click', (e) => {
+    if ((e.target as HTMLElement).closest('.lesson-study-controls')) return
+    toggleHint()
+  })
+  wordsBlock.append(headline, ruEl, hintRow)
 
   const scroll = document.createElement('div')
   scroll.className = 'lesson-study-scroll'
@@ -368,6 +390,20 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
       ;[arr[i], arr[j]] = [arr[j]!, arr[i]!]
     }
     return arr
+  }
+
+  /** Всплывающие поверх картинки сердечки — сколько «знаю» подряд из трёх. */
+  let heartsShown = false
+  function showHearts(progress: number): void {
+    renderHearts(progress)
+    heartsShown = true
+    hearts.classList.remove('is-visible')
+    void hearts.offsetWidth // перезапуск анимации
+    hearts.classList.add('is-visible')
+  }
+  function hideHearts(): void {
+    heartsShown = false
+    hearts.classList.remove('is-visible')
   }
 
   function renderHearts(progress: number): void {
@@ -469,14 +505,10 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
     answeredThisSession = true
     if (state?.mastered && action === 'know') {
       playUiSound('mastered')
-      renderHearts(3)
-      pulse(hearts)
+      showHearts(3)
     } else {
       playUiSound(action)
-      if (action === 'know' && state) {
-        renderHearts(state.consecutiveKnow)
-        pulse(hearts)
-      }
+      if (action === 'know' && state) showHearts(state.consecutiveKnow)
     }
     // В режиме review — просто следующая карточка по списку, без перемешивания и без
     // повторной вставки неотвеченных слов (в отличие от урока).
@@ -516,7 +548,7 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
     const needsAudio = !audioPlayedThisCard && hasAudioSrc
     const needsReveal = hiddenFields.length > 0
 
-    if (!needsAudio && !needsReveal) {
+    if (!needsAudio && !needsReveal && !heartsShown) {
       nextCard()
       return
     }
@@ -582,10 +614,11 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
       audioBtn.disabled = true
       flagImageBtn.disabled = true
       flagAudioBtn.disabled = true
-      renderHearts(3)
+      hideHearts()
       renderCounter()
       hintText.textContent = ''
       hintText.hidden = true
+      hintToggle.hidden = false
       hintToggle.disabled = true
       renderImage()
       for (const b of actionButtons) {
@@ -608,10 +641,11 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
       currentAsset = undefined
       currentImgSrc = undefined
       audioPlayedThisCard = false
-      hearts.replaceChildren()
+      hideHearts()
       renderCounter()
       hintText.textContent = ''
       hintText.hidden = true
+      hintToggle.hidden = false
       hintToggle.disabled = true
       audioBtn.disabled = true
       flagImageBtn.disabled = true
@@ -637,12 +671,13 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
     audioBtn.disabled = false
     renderFlags()
     img.alt = w.es
-    const seenState = onWordSeen?.(w.lessonNumber, w.es)
+    onWordSeen?.(w.lessonNumber, w.es)
     renderCounter()
-    renderHearts(seenState?.consecutiveKnow ?? 0)
+    hideHearts()
     const hint = w.hint
     isHintOpen = false
     hintText.hidden = true
+    hintToggle.hidden = false
     hintText.textContent = hint ?? ''
     hintToggle.disabled = !hint
 

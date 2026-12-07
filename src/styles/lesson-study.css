@@ -534,3 +534,110 @@ html.lesson-open {
   opacity: 0.3;
   cursor: not-allowed;
 }
+
+/* --- Правки карточки 2026-12-07 --- */
+
+/* Слово по центру, кнопка звука прижата к правому краю той же строки. */
+.lesson-study-headline {
+  display: grid;
+  grid-template-columns: 2.2rem 1fr 2.2rem;
+  align-items: center;
+  column-gap: 0.4rem;
+}
+
+.lesson-study-headline .lesson-study-es {
+  text-align: center;
+  justify-self: center;
+}
+
+/* Строка подсказки: подсказка встаёт на место кнопки, справа — две отметки «переделать». */
+.lesson-study-hint-row {
+  grid-template-columns: 2.2rem 1fr 2.2rem;
+  cursor: pointer;
+  min-height: 2.8rem;
+}
+
+.lesson-study-hint-slot {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 0;
+}
+
+.lesson-study-hint-slot .lesson-study-hint-text {
+  margin: 0;
+  text-align: center;
+}
+
+.lesson-study-controls {
+  cursor: default;
+}
+
+/* Сердечки всплывают поверх картинки после «знаю», в остальное время их нет. */
+.lesson-study-visual .lesson-study-hearts {
+  position: absolute;
+  left: 50%;
+  top: calc(50px + 50%);
+  z-index: 3;
+  margin: 0;
+  gap: 0.45rem;
+  padding: 0.55rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(4px);
+  pointer-events: none;
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0.6);
+}
+
+.lesson-study-visual .lesson-study-hearts .lesson-study-heart {
+  font-size: 2rem;
+}
+
+.lesson-study-visual .lesson-study-hearts .lesson-study-heart.is-off {
+  color: rgba(255, 255, 255, 0.35);
+}
+
+.lesson-study-visual .lesson-study-hearts.is-visible {
+  animation: lesson-hearts-pop 1.6s ease forwards;
+}
+
+@keyframes lesson-hearts-pop {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -30%) scale(0.6);
+  }
+  18% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.08);
+  }
+  30% {
+    transform: translate(-50%, -50%) scale(1);
+  }
+  80% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -70%) scale(0.95);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lesson-study-visual .lesson-study-hearts.is-visible {
+    animation: none;
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+/* Отступ снизу: системный и телеграмовский отступ — это одна и та же полоса жестов,
+   складывать их нельзя (выходил двойной отступ, особенно в горизонтальном положении). */
+.app-lesson-overlay {
+  padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--tg-safe-bottom, 0px));
+}
+
+.lesson-study {
+  padding-bottom: 0.5rem;
+}
