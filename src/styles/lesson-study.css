@@ -685,3 +685,27 @@ html.lesson-open {
     padding: 0.6rem 0.5rem;
   }
 }
+
+/* --- Установленное приложение (экран «Домой» на iPhone) --- */
+
+/* Боковые вырезы (Dynamic Island, когда телефон боком) — отступ слева и справа всегда. */
+.app-lesson-overlay {
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+}
+
+/* Снизу полоса жестов: кнопки ставим почти вплотную к ней, без лишнего зазора. */
+.app-lesson-overlay {
+  padding-bottom: var(--inset-bottom);
+}
+
+.lesson-study {
+  padding-bottom: 0;
+}
+
+@media (display-mode: standalone) {
+  /* Верхняя строка урока уходила под Dynamic Island и размывалась — фиксированный запас сверху. */
+  .app-lesson-overlay {
+    padding-top: calc(env(safe-area-inset-top, 0px) + 12px);
+  }
+}

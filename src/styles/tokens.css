@@ -17,7 +17,7 @@
      полоса, поэтому берём большее из двух, а не сумму (иначе отступ выходил двойным).
      Снизу полоса жестов шире, чем нужно кнопкам: прижимаем ближе, оставляя полоску под жест. */
   --inset-top: calc(max(var(--safe-top), var(--tg-safe-top, 0px)) + var(--tg-content-top, 0px));
-  --inset-bottom: max(calc(max(var(--safe-bottom), var(--tg-safe-bottom, 0px)) - 14px), 4px);
+  --inset-bottom: max(calc(max(var(--safe-bottom), var(--tg-safe-bottom, 0px)) - 22px), 6px);
   --radius: 14px;
   --shadow-nav: 0 -4px 24px rgba(0, 0, 0, 0.35);
 }
