@@ -4,9 +4,12 @@ python tools/redo_apply.py <проект> <apply.json>   (запускать п�
 apply.json: {"date": "ГГГГ-ММ-ДД",
              "accepted": ["урок/слово", ...],               установлены, вопрос закрыт
              "interim": {"урок/слово": "что не так", ...},  установлены, но промпт ещё уточнить
-             "rejected": {"урок/слово": "что не так", ...}} не установлены, промпт уточнить
+             "rejected": {"урок/слово": "что не так", ...}, не установлены, промпт уточнить
+             "rewrite": {"урок/слово": {"scene": "...", "hint": "..."}}}  новый промпт для следующей
+                                                            попытки; hint — подсказка к будущей картинке
 Сцена установленной картинки переносится в image-prompts.json, принятые удаляются из redo-файла,
-у остальных в redo-файле копится история попыток (attempts).
+у остальных в redo-файле копится история попыток (attempts). Новую подсказку из redo-файла
+ставит tools/redo_take.py вместе с картинкой.
 """
 import json
 import sys
@@ -47,10 +50,17 @@ for key, note in ap.get("rejected", {}).items():
     lesson, es = split(key)
     redo[lesson][es].setdefault("attempts", []).append({"date": date, "installed": False, "result": note})
 for key in ap.get("accepted", []):
+    if key in ap.get("rewrite", {}):
+        sys.exit(f"{key}: принят, переписывать нечего")
     lesson, es = split(key)
     del redo[lesson][es]
     if not redo[lesson]:
         del redo[lesson]
+for key, new in ap.get("rewrite", {}).items():
+    lesson, es = split(key)
+    redo[lesson][es]["scene"] = new["scene"]
+    if new.get("hint"):
+        redo[lesson][es]["hint"] = new["hint"]
 
 P_PATH.write_text(json.dumps(prompts, ensure_ascii=False, indent=2) + "\n", "utf-8")
 R_PATH.write_text(json.dumps(redo, ensure_ascii=False, indent=1) + "\n", "utf-8")
@@ -82,4 +92,5 @@ MD_PATH.write_text("\n".join(md), "utf-8")
 
 left = sum(1 for _ in items)
 print("принято:", len(ap.get("accepted", [])), "| временно:", len(ap.get("interim", {})),
-      "| не взято:", len(ap.get("rejected", {})), "| осталось в redo-файле:", left)
+      "| не взято:", len(ap.get("rejected", {})), "| переписано:", len(ap.get("rewrite", {})),
+      "| осталось в redo-файле:", left)
