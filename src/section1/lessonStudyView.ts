@@ -727,6 +727,7 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
     return timeline[cursor] !== undefined
   }
 
+  const SWIPE_ENABLED = false
   let touchStartX = 0
   let touchStartY = 0
   let swipeDx = 0
@@ -801,6 +802,8 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
   root.addEventListener(
     'pointerdown',
     (e) => {
+      // Свайп карточкой выключен по просьбе пользователя: отвечать только кнопками.
+      if (!SWIPE_ENABLED) return
       if (swipeAnimating) return
       if (e.pointerType === 'mouse' && e.button !== 0) return
       activePointerId = e.pointerId

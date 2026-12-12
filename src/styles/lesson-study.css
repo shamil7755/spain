@@ -36,7 +36,7 @@ html.lesson-open {
   min-height: 0;
   padding: 0 1rem 1rem;
   position: relative;
-  touch-action: pan-y;
+  touch-action: manipulation;
   overflow: hidden;
 }
 
