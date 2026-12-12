@@ -33,3 +33,25 @@ button:focus-visible {
   outline: 2px solid var(--color-accent);
   outline-offset: 2px;
 }
+
+/* Как у нативного приложения: без приближения двойным тапом и щипком,
+   без выделения текста и меню по долгому нажатию. Поля ввода выделяются как обычно. */
+html {
+  touch-action: manipulation;
+  -webkit-text-size-adjust: 100%;
+}
+* {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+input,
+textarea,
+[contenteditable='true'] {
+  -webkit-user-select: text;
+  user-select: text;
+}
+img {
+  -webkit-user-drag: none;
+}

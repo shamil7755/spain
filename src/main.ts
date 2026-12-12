@@ -1,4 +1,27 @@
 import './styles/main.css'
+
+// iOS игнорирует user-scalable=no: гасим щипок и двойной тап вручную.
+for (const ev of ['gesturestart', 'gesturechange', 'gestureend']) {
+  document.addEventListener(ev, (e) => e.preventDefault(), { passive: false })
+}
+let lastTouchEnd = 0
+let lastTouchTarget: EventTarget | null = null
+document.addEventListener(
+  'touchend',
+  (e) => {
+    const now = Date.now()
+    // Только второй быстрый тап по тому же месту: разные кнопки подряд нажимаются как обычно.
+    if (now - lastTouchEnd < 350 && e.target === lastTouchTarget) e.preventDefault()
+    lastTouchEnd = now
+    lastTouchTarget = e.target
+  },
+  { passive: false },
+)
+document.addEventListener('dblclick', (e) => e.preventDefault(), { passive: false })
+document.addEventListener('contextmenu', (e) => {
+  const t = e.target as HTMLElement | null
+  if (!t?.closest('input, textarea')) e.preventDefault()
+})
 // Палитру ставим до первой отрисовки и до setupTelegramUi (он берёт цвет фона для шапки Telegram).
 import './settings/palette'
 import { ALL_LESSON_WORDS } from './section1'
