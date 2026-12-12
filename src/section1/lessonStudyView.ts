@@ -411,7 +411,9 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
     const filled = Math.max(0, Math.min(3, progress))
     for (let i = 0; i < 3; i++) {
       const span = document.createElement('span')
-      span.className = `lesson-study-heart ${i < filled ? 'is-on' : 'is-off'}`
+      // Новое сердечко сначала пустое (только контур) и заполняется с анимацией.
+      const isNew = i === filled - 1
+      span.className = `lesson-study-heart ${i < filled - 1 ? 'is-on' : 'is-off'}${isNew ? ' is-new' : ''}`
       span.textContent = '❤'
       hearts.appendChild(span)
     }

@@ -202,7 +202,10 @@ html.lesson-open {
 
 .lesson-study-img-wrap {
   position: relative;
-  width: 100%;
+  /* Квадрат одного размера и со скрытой, и с открытой картинкой: текст под ним не прыгает. */
+  width: min(100%, 48vh, 360px);
+  aspect-ratio: 1 / 1;
+  margin-inline: auto;
   border-radius: var(--radius);
   overflow: hidden;
   background: var(--color-surface);
@@ -211,7 +214,7 @@ html.lesson-open {
 
 /* Пока картинка качается, держим высоту блока — иначе вёрстка прыгает при загрузке. */
 .lesson-study-img-wrap.is-loading {
-  min-height: min(48vh, 360px);
+  min-height: 0;
 }
 
 .lesson-study-img-wrap.is-loading::after {
@@ -242,10 +245,9 @@ html.lesson-open {
 
 .lesson-study-img {
   width: 100%;
-  height: auto;
+  height: 100%;
   display: block;
-  max-height: min(48vh, 360px);
-  object-fit: contain;
+  object-fit: cover;
 }
 
 .lesson-study-img--hidden {
@@ -268,7 +270,8 @@ html.lesson-open {
   align-items: center;
   justify-content: center;
   gap: 0.4rem;
-  min-height: 200px;
+  height: 100%;
+  box-sizing: border-box;
   padding: 1.5rem 1rem;
 }
 
@@ -595,7 +598,30 @@ html.lesson-open {
 }
 
 .lesson-study-visual .lesson-study-hearts .lesson-study-heart.is-off {
-  color: rgba(255, 255, 255, 0.35);
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.8);
+}
+
+/* Новое сердечко: пустой контур, потом заполняется и подпрыгивает. */
+.lesson-study-visual .lesson-study-hearts.is-visible .lesson-study-heart.is-new {
+  display: inline-block;
+  animation: lesson-heart-fill 0.5s ease 0.35s forwards;
+}
+
+@keyframes lesson-heart-fill {
+  0% {
+    transform: scale(1);
+  }
+  45% {
+    color: #ff4d6d;
+    -webkit-text-stroke: 0 transparent;
+    transform: scale(1.45);
+  }
+  100% {
+    color: #ff4d6d;
+    -webkit-text-stroke: 0 transparent;
+    transform: scale(1);
+  }
 }
 
 .lesson-study-visual .lesson-study-hearts.is-visible {
@@ -625,6 +651,11 @@ html.lesson-open {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .lesson-study-visual .lesson-study-hearts.is-visible .lesson-study-heart.is-new {
+    animation: none;
+    color: #ff4d6d;
+    -webkit-text-stroke: 0 transparent;
+  }
   .lesson-study-visual .lesson-study-hearts.is-visible {
     animation: none;
     opacity: 1;
@@ -666,8 +697,8 @@ html.lesson-open {
     height: 40px;
   }
 
-  .lesson-study-img {
-    max-height: calc(100dvh - var(--inset-top) - var(--inset-bottom) - 120px);
+  .lesson-study-img-wrap {
+    width: min(100%, calc(100dvh - var(--inset-top) - var(--inset-bottom) - 120px));
   }
 
   .lesson-study-words {
