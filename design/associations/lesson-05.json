@@ -1,0 +1,246 @@
+{
+ "_comment": "Урок 5: 3 ассоциации x 3 уровня силы на каждое слово. Номер: ассоциация.уровень (1 обычный, 2 усиленный, 3 максимальный). В блоке слова: номер -> сцена на английском, _ru -> то же по-русски, _key -> ключ, _assoc -> название ассоциации, _why -> созвучие, _best -> самая удачная ассоциация. Файл собирает python tools/assoc.py build из tools/assoc/, руками его не править. Картинки: python tools/gen_images.py --test этот_файл.",
+ "_title": "Урок 5: 9 вариантов на слово (3 ассоциации × 3 уровня силы)",
+ "_sheet": "Промпты - урок 05.md",
+ "_style": "Vivid cartoon illustration in the style of a modern animated film, expressive exaggerated characters, bold clean shapes, rich saturated colors, cinematic lighting, one clear focal point, main subject centered. Landscape image, aspect ratio 4:3. No text, no letters, no numbers, no captions, no speech bubbles, no watermark.",
+ "aquí": {
+  "_title": "aquí — здесь, сюда",
+  "_sound": "акИ",
+  "_best": 1,
+  "_key": [
+   "акула",
+   "аквалангист",
+   "кит"
+  ],
+  "_assoc": [
+   "моряк показывает себе под ноги: у самого борта высунулась акула",
+   "аквалангист на дне подзывает друга «сюда!» и показывает себе под ласты",
+   "прохожий показывает себе под ноги: прямо тут, в луже, вынырнул кит"
+  ],
+  "_why": [
+   "aquí читается «аки», начало как у слова «акула»",
+   "«аквалангИст» → акИ: то же «ак-» в начале и ударное «и»",
+   "«А, кит!» → акИ: возглас «а» и «кит» вместе звучат «акит»"
+  ],
+  "1.1": "A sailor in a striped shirt sits in a small wooden rowboat and points his finger straight down at the water right beside the boat, eyes wide with alarm. Exactly there, touching the side of the boat, a big shark has stuck its head out of the water and grins. Calm blue sea, the shark is very close to him.",
+  "1.2": "A sailor in a striped shirt sits in a small wooden rowboat and points down with both hands at the water right beside the boat, his hair standing on end: exactly five sharks have stuck their heads out all around the boat, touching its sides and grinning at him. Calm blue sea, the sharks are as close as can be.",
+  "1.3": "A sailor in a striped shirt sits in a small wooden rowboat and points straight down in horror: right here, directly under his boat, a gigantic shark as big as a ship has surfaced, and the tiny rowboat now rests on its huge nose. The shark grins with teeth as big as doors. Calm blue sea around.",
+  "2.1": "On a sunny coral reef a scuba diver in a mask, flippers and an air tank turns to his diving buddy and beckons him closer with a big sweeping wave of his arm. With his other hand he points straight down at the spot right beside his own flippers, where a big orange starfish lies on the white sand. Fish swim around, clear blue water.",
+  "2.2": "On a sunny coral reef a scuba diver in a mask, flippers and an air tank beckons a whole crowd of exactly ten diving buddies closer with both arms at once, and above his head floats a big arrow pointing straight down at the spot right beside his flippers, where a pile of orange starfish lies on the sand. Fish swirl around.",
+  "2.3": "A gigantic scuba diver as big as a submarine floats above a coral reef and beckons a crowd of tiny divers closer with a huge sweeping wave of his hand, while with his other hand he points straight down at the spot right beside his enormous flippers, where a starfish as big as a carpet lies. Fish dart around. Clear blue water.",
+  "3.1": "On a sunny city sidewalk a man in a brown hat and a beige coat stops and points straight down at his feet in amazement: right here, in a small puddle next to his shoes, a whale has surfaced, its back glistening, blowing a spout of water and winking at him. Passers-by freeze around him. Bright morning.",
+  "3.2": "On a sunny city sidewalk a man in a brown hat and a beige coat points down at his feet with both hands, his jaw dropped: right here, in exactly three small puddles around his shoes, three whales have surfaced at once, blowing spouts of water that splash his trousers. A crowd gathers around. Bright morning.",
+  "3.3": "On a city sidewalk a tiny man in a brown hat points straight down at his feet: right here, out of a small puddle next to his shoes, rises a gigantic whale as big as a house, far bigger than the puddle, blowing a spout of water higher than the rooftops. The whole street stops and stares. Bright morning.",
+  "_ru": {
+   "1.1": "Моряк в маленькой лодке испуганно показывает пальцем вниз, прямо себе под ноги: у самого борта из воды высунулась акула.",
+   "1.2": "Моряк в тельняшке сидит в маленькой деревянной лодке и обеими руками показывает в воду у самого борта, волосы дыбом: вокруг лодки из воды высунулись пять акул, касаются бортов и скалятся на него. Спокойное синее море, акулы ближе некуда.",
+   "1.3": "Моряк в тельняшке сидит в маленькой деревянной лодке и в ужасе показывает прямо вниз: тут же, прямо под его лодкой, вынырнула исполинская акула величиной с корабль, и крошечная лодка теперь лежит у неё на носу. Акула скалится зубами размером с дверь. Вокруг спокойное синее море.",
+   "2.1": "На солнечном коралловом рифе аквалангист в маске, ластах и с баллоном оборачивается к напарнику и широким взмахом руки подзывает его: сюда! Другой рукой он показывает прямо вниз, на место у самых своих ласт, где на белом песке лежит большая оранжевая морская звезда. Вокруг плавают рыбки, прозрачная синяя вода.",
+   "2.2": "На солнечном коралловом рифе аквалангист в маске, ластах и с баллоном обеими руками подзывает к себе целую толпу из десяти напарников, а над его головой висит большая стрелка, указывающая прямо вниз, на место у самых его ласт, где на песке лежит груда оранжевых морских звёзд. Вокруг кружат рыбки.",
+   "2.3": "Аквалангист-великан величиной с подводную лодку парит над коралловым рифом и широким взмахом руки подзывает к себе толпу крошечных аквалангистов, а другой рукой показывает прямо вниз, на место у своих огромных ласт, где лежит морская звезда размером с ковёр. Вокруг снуют рыбки. Прозрачная синяя вода.",
+   "3.1": "На солнечном городском тротуаре мужчина в коричневой шляпе и бежевом пальто останавливается и в изумлении показывает прямо себе под ноги: тут же, в маленькой луже у его ботинок, вынырнул кит, блестит спиной, пускает фонтан и подмигивает ему. Прохожие вокруг застыли.",
+   "3.2": "На солнечном тротуаре мужчина в коричневой шляпе и бежевом пальто обеими руками показывает себе под ноги, разинув рот: тут же, в трёх маленьких лужах вокруг его ботинок, разом вынырнули три кита и пускают фонтаны, обрызгивая ему брюки. Вокруг собирается толпа.",
+   "3.3": "На городском тротуаре крошечный мужчина в коричневой шляпе показывает прямо себе под ноги: тут же, из маленькой лужи у его ботинок, поднимается исполинский кит величиной с дом, куда больше самой лужи, и пускает фонтан выше крыш. Вся улица остановилась и глазеет."
+  }
+ },
+ "ahí": {
+  "_title": "ahí — там (близко), туда (близко)",
+  "_sound": "аИ",
+  "_best": 1,
+  "_key": [
+   "аист",
+   "мозаика",
+   "ива"
+  ],
+  "_assoc": [
+   "моряк показывает на камень в нескольких шагах: там стоит аист",
+   "девочка показывает на мозаичную ящерицу в нескольких шагах от себя",
+   "мальчик показывает на иву в двух шагах, где застрял его воздушный змей"
+  ],
+  "_why": [
+   "h не читается, ahí звучит «аи», как начало слова «аист»",
+   "«мозаИка» → аИ: внутри то же «аи» с ударным «и»",
+   "«А, ива!» → аИ: возглас «а» и «ива» вместе звучат «аива»"
+  ],
+  "1.1": "A sailor in a striped shirt sits in a small wooden rowboat and points with an outstretched arm at a rock sticking out of the water just a few meters away from the boat. On that rock stands a white stork with a red beak on one leg, looking back at him. Calm blue sea, short distance between them.",
+  "1.2": "A sailor in a striped shirt sits in a small wooden rowboat and points with an outstretched arm at a rock sticking out of the water just a few meters away: on it stand exactly five white storks with red beaks, all on one leg in a neat row, all looking back at him. Calm blue sea, short distance between them.",
+  "1.3": "A sailor in a striped shirt sits in a small wooden rowboat and points with an outstretched arm at a rock just a few meters away: on it stands a gigantic white stork as tall as a lighthouse, on one leg, bending its long neck down to look at him, its red beak as long as a mast. Calm blue sea.",
+  "2.1": "In a sunny park a little girl in a blue dress points with an outstretched arm at a big colorful mosaic lizard lying on the park stairs just a few steps away from her: its body is made of thousands of small shiny tiles in blue, green and orange, and it seems to wink at her. Short distance between them, bright day.",
+  "2.2": "In a sunny park a little girl in a blue dress points with both arms at the park stairs just a few steps away, where exactly five colorful mosaic animals made of small shiny tiles have come alive: a lizard, a turtle, a hedgehog, a snail and a frog, all sitting in a row and waving at her. Short distance, bright day.",
+  "2.3": "In a sunny park a little girl in a blue dress points with an outstretched arm at a gigantic colorful mosaic lizard as long as a train, made of thousands of shiny tiles in blue, green and orange, which lies across the park stairs just a few steps away from her and turns its huge head to look at her. Bright day.",
+  "3.1": "At a quiet pond a little boy points with an outstretched arm at a weeping willow growing on the bank just a few steps away from him: his red kite has got stuck in its long hanging branches. The willow's branches sway gently. Short distance between them, warm sunny afternoon.",
+  "3.2": "At a quiet pond a little boy points with both arms at a weeping willow just a few steps away: in its long hanging branches hangs a whole collection of stuck things: exactly five red kites, a ball, a toy airplane, a hat and a sleepy cat. The boy's friends stand beside him and point too. Warm sunny afternoon.",
+  "3.3": "At a quiet pond a tiny boy points with an outstretched arm at a gigantic weeping willow as tall as a tower growing on the bank just a few steps away: its long branches hang down like a green waterfall, and his little red kite is stuck high in them. Its shadow covers the whole pond. Warm sunny afternoon.",
+  "_ru": {
+   "1.1": "Тот же моряк в лодке показывает рукой на камень в нескольких шагах от себя: на нём стоит аист.",
+   "1.2": "Моряк в тельняшке сидит в маленькой деревянной лодке и вытянутой рукой показывает на камень, торчащий из воды в нескольких метрах: на нём ровным рядом стоят на одной ноге пять белых аистов с красными клювами и все смотрят на него. Спокойное синее море, до камня рукой подать.",
+   "1.3": "Моряк в тельняшке сидит в маленькой деревянной лодке и вытянутой рукой показывает на камень в нескольких метрах: на нём на одной ноге стоит исполинский белый аист высотой с маяк, наклонив длинную шею, чтобы посмотреть на моряка, а его красный клюв длиной с мачту. Спокойное синее море.",
+   "2.1": "В солнечном парке маленькая девочка в голубом платье вытянутой рукой показывает на большую разноцветную мозаичную ящерицу, которая лежит на парковой лестнице в нескольких шагах от неё: её тело сложено из тысяч маленьких блестящих плиток, синих, зелёных и оранжевых, и кажется, что она подмигивает девочке.",
+   "2.2": "В солнечном парке маленькая девочка в голубом платье обеими руками показывает на парковую лестницу в нескольких шагах, где ожили пять разноцветных мозаичных зверей из маленьких блестящих плиток: ящерица, черепаха, ёжик, улитка и лягушка, и все сидят в ряд и машут ей.",
+   "2.3": "В солнечном парке маленькая девочка в голубом платье вытянутой рукой показывает на исполинскую разноцветную мозаичную ящерицу длиной с поезд, сложенную из тысяч блестящих синих, зелёных и оранжевых плиток: она лежит поперёк парковой лестницы в нескольких шагах от девочки и поворачивает к ней огромную голову.",
+   "3.1": "У тихого пруда маленький мальчик вытянутой рукой показывает на плакучую иву, растущую на берегу в нескольких шагах от него: в её длинных свисающих ветвях застрял его красный воздушный змей. Ветви ивы мягко покачиваются. Тёплый солнечный день.",
+   "3.2": "У тихого пруда маленький мальчик обеими руками показывает на плакучую иву в нескольких шагах: в её длинных свисающих ветвях висит целая коллекция застрявших вещей: пять красных воздушных змеев, мяч, игрушечный самолётик, шляпа и сонный кот. Друзья мальчика стоят рядом и тоже показывают.",
+   "3.3": "У тихого пруда крошечный мальчик вытянутой рукой показывает на исполинскую плакучую иву высотой с башню, растущую на берегу в нескольких шагах: её длинные ветви свисают, как зелёный водопад, а высоко в них застрял его маленький красный воздушный змей. Её тень накрывает весь пруд."
+  }
+ },
+ "allí": {
+  "_title": "allí — там (далеко), туда (далеко)",
+  "_sound": "айИ",
+  "_best": 1,
+  "_key": [
+   "айсберг",
+   "двойник",
+   "лайнер"
+  ],
+  "_assoc": [
+   "моряк приставил ладонь козырьком и показывает на крошечный айсберг на горизонте",
+   "человек показывает вдаль: на далёком острове стоит его точный двойник",
+   "моряк показывает на огромный лайнер у самого горизонта"
+  ],
+  "_why": [
+   "ll читается как «й», allí звучит «айи», начало как у слова «айсберг»",
+   "«двойнИк» → айИ: внутри «ай» и ударное «и»",
+   "«лАйнер» → айИ: то же «ай», что и в «айсберге»"
+  ],
+  "1.1": "A sailor in a striped shirt stands in a small wooden rowboat, shades his eyes with one hand and points with the other arm far away toward the horizon. There, at a great distance, a tiny white iceberg is barely visible on the edge of the sea. Wide empty ocean between them, bright sky, sense of huge distance.",
+  "1.2": "A sailor in a striped shirt stands in a small wooden rowboat, shades his eyes with one hand and points with the other arm far away toward the horizon, where exactly three tiny white icebergs are barely visible in a row on the edge of the sea. A seagull on the bow also points with its wing. Wide empty ocean, a huge distance.",
+  "1.3": "A sailor in a small wooden rowboat shades his eyes and points far away toward the horizon, where a gigantic iceberg as big as a mountain range rises from the sea, so huge that its white peaks touch the clouds even from such a great distance. Wide empty ocean between them, a sense of enormous distance.",
+  "2.1": "A man in a bright red cap and a yellow jacket stands on a sandy shore, shades his eyes with one hand and points with the other arm far away across the sea: on a tiny island at the very horizon stands his exact double in the same red cap and yellow jacket, waving back at him. Wide empty sea between them, huge distance.",
+  "2.2": "A man in a bright red cap and a yellow jacket stands on a sandy shore, shades his eyes and points far away across the sea in astonishment: on exactly five tiny islands along the horizon stand five of his exact doubles in the same red caps and yellow jackets, all waving back at him at once. Wide empty sea, huge distance.",
+  "2.3": "A man in a bright red cap and a yellow jacket stands on a hill at night, shades his eyes and points far away into the sky: on the full moon stands his exact double in the same red cap and yellow jacket, tiny with distance, waving back at him. Starry sky, an enormous distance between them.",
+  "3.1": "A sailor in a striped shirt stands on a lonely rocky shore, shades his eyes with one hand and points with the other arm far away to the horizon, where a huge white ocean liner with four tall funnels sails along the edge of the sea, tiny with distance. Wide empty ocean between them, a sense of huge distance.",
+  "3.2": "A sailor in a striped shirt stands on a lonely rocky shore and points with both arms far away to the horizon, where exactly five huge white ocean liners sail in a long row along the edge of the sea, tiny with distance, their funnels puffing smoke. Wide empty ocean, a huge distance between them.",
+  "3.3": "A sailor in a striped shirt stands on a lonely rocky shore, shades his eyes and points far away to the horizon, where a gigantic white ocean liner as long as a whole city sails along the edge of the sea, so huge that even from such a distance its funnels reach the clouds. Wide empty ocean between them.",
+  "_ru": {
+   "1.1": "Тот же моряк в лодке приставил ладонь козырьком и показывает вдаль, на самый горизонт, где белеет крошечный айсберг.",
+   "1.2": "Моряк в тельняшке стоит в маленькой деревянной лодке, приставил ладонь козырьком, а другой рукой показывает далеко-далеко на горизонт, где на самом краю моря едва виднеются в ряд три крошечных белых айсберга. Чайка на носу лодки тоже показывает туда крылом. Широкий пустой океан, огромное расстояние.",
+   "1.3": "Моряк в маленькой деревянной лодке приставил ладонь козырьком и показывает далеко на горизонт, где из моря поднимается исполинский айсберг величиной с горный хребет, такой огромный, что его белые вершины касаются облаков даже на таком большом расстоянии. Между ними широкий пустой океан.",
+   "2.1": "Мужчина в ярко-красной кепке и жёлтой куртке стоит на песчаном берегу, приставил ладонь козырьком, а другой рукой показывает далеко через море: на крошечном острове у самого горизонта стоит его точный двойник в такой же красной кепке и жёлтой куртке и машет ему в ответ. Между ними широкое пустое море.",
+   "2.2": "Мужчина в ярко-красной кепке и жёлтой куртке стоит на песчаном берегу, приставил ладонь козырьком и в изумлении показывает далеко через море: на пяти крошечных островах вдоль горизонта стоят пять его точных двойников в таких же красных кепках и жёлтых куртках и все разом машут ему.",
+   "2.3": "Мужчина в ярко-красной кепке и жёлтой куртке стоит ночью на холме, приставил ладонь козырьком и показывает далеко в небо: на полной луне стоит его точный двойник в такой же красной кепке и жёлтой куртке, крошечный от расстояния, и машет ему в ответ. Звёздное небо, огромное расстояние.",
+   "3.1": "Моряк в тельняшке стоит на пустынном скалистом берегу, приставил ладонь козырьком, а другой рукой показывает далеко на горизонт, где по самому краю моря плывёт огромный белый лайнер с четырьмя высокими трубами, крошечный от расстояния. Между ними широкий пустой океан.",
+   "3.2": "Моряк в тельняшке стоит на пустынном скалистом берегу и обеими руками показывает далеко на горизонт, где по самому краю моря длинным рядом плывут пять огромных белых лайнеров, крошечных от расстояния, и дымят трубами. Широкий пустой океан, огромное расстояние.",
+   "3.3": "Моряк в тельняшке стоит на пустынном скалистом берегу, приставил ладонь козырьком и показывает далеко на горизонт, где по краю моря плывёт исполинский белый лайнер длиной с целый город, такой огромный, что даже издали его трубы достают до облаков. Между ними широкий пустой океан."
+  }
+ },
+ "abogado": {
+  "_title": "abogado — адвокат",
+  "_sound": "абогАдо",
+  "_best": 1,
+  "_key": [
+   "авокадо",
+   "богатырь",
+   "богомол"
+  ],
+  "_assoc": [
+   "авокадо в мантии и парике горячо защищает в суде помидор",
+   "богатырь в адвокатской мантии поверх кольчуги заслоняет щитом подзащитного зайчика",
+   "богомол в мантии и парике произносит пламенную речь в защиту божьей коровки"
+  ],
+  "_why": [
+   "abogado читается «абогадо», почти как «авокадо»",
+   "«а-бога-до» → «бога-тырь»: то же «бога» внутри; и богатырь, как адвокат, защитник",
+   "«а-бога-до» → «бого-мол»: то же «бога/бого» внутри"
+  ],
+  "1.1": "A living green avocado with a cartoon face, wearing a black lawyer's robe and a white curly court wig, stands in a courtroom and passionately defends its client, waving a folder of papers and raising one finger. Behind it a frightened tomato sits on the defendant's bench. A stern judge listens from a high desk.",
+  "1.2": "A living green avocado with a cartoon face, in a black lawyer's robe and a white curly court wig, stands in a courtroom and defends its client with all its might: it waves exactly five folders of papers at once, pounds the table with its fist and shields a frightened tomato on the defendant's bench with its whole body. The judge gapes.",
+  "1.3": "A gigantic living green avocado with a cartoon face, as big as a house, in a black lawyer's robe and a white curly court wig, stands in a courtroom as big as a stadium and passionately defends a tiny frightened tomato on the defendant's bench, raising a finger as big as a column. A tiny stern judge listens from his high desk.",
+  "2.1": "In a courtroom a bogatyr, a mighty hero of old Russian epics with a long fair beard, a pointed steel helmet and chainmail, wears a black lawyer's robe over his armor and passionately defends his client, a frightened little hare on the defendant's bench, shielding it with his huge round red shield. A stern judge listens from a high desk.",
+  "2.2": "In a courtroom a bogatyr, a mighty hero of old Russian epics with a long fair beard, a pointed steel helmet and chainmail under a black lawyer's robe, defends a whole bench of exactly ten frightened little hares at once: he covers them all with his huge round red shield, holds up a thick folder of papers like a sword and thunders at the judge. The judge's wig flies off.",
+  "2.3": "A gigantic bogatyr, a hero of old Russian epics as tall as a tower, with a long fair beard, a pointed steel helmet and a black lawyer's robe over his chainmail, kneels in a courtroom as big as a stadium and shields a tiny frightened hare on the defendant's bench with a round red shield as big as a house, passionately addressing a tiny judge.",
+  "3.1": "In a courtroom a big green praying mantis in a black lawyer's robe and a white curly court wig stands at the lawyer's table and makes a passionate speech to the judge, pointing one folded front leg upward like a raised finger, defending its client, a frightened little ladybug on the defendant's bench. A stern judge listens from a high desk.",
+  "3.2": "In a courtroom a big green praying mantis in a black lawyer's robe and a white curly court wig defends its client with all six legs at once: with the front ones it gestures passionately at the judge, with the middle ones it waves exactly four folders of papers, and with the back ones it shields a frightened little ladybug on the defendant's bench. The jury of beetles weeps.",
+  "3.3": "A gigantic green praying mantis as tall as a tower, in a black lawyer's robe and a white curly court wig, stands in a courtroom as big as a stadium and makes a passionate speech to a tiny judge, raising one huge folded front leg like a finger, defending a tiny frightened ladybug on the defendant's bench. Tiny spectators hold their breath.",
+  "_ru": {
+   "1.1": "Авокадо в адвокатской мантии и белом парике горячо защищает в суде перепуганный помидор, размахивая папкой.",
+   "1.2": "Живое зелёное авокадо с лицом, в чёрной адвокатской мантии и белом кудрявом парике изо всех сил защищает в суде своего подзащитного: размахивает сразу пятью папками с бумагами, стучит кулаком по столу и закрывает собой перепуганный помидор на скамье подсудимых. Судья разинул рот.",
+   "1.3": "Живое зелёное авокадо-великан с лицом, величиной с дом, в чёрной адвокатской мантии и белом кудрявом парике стоит в зале суда величиной со стадион и горячо защищает крошечный перепуганный помидор на скамье подсудимых, подняв палец размером с колонну. Крошечный строгий судья слушает со своего высокого стола.",
+   "2.1": "В зале суда богатырь, могучий герой старинных былин, с длинной русой бородой, в остроконечном стальном шлеме и кольчуге, надел поверх доспехов чёрную адвокатскую мантию и горячо защищает подзащитного, перепуганного зайчика на скамье подсудимых, заслоняя его огромным круглым красным щитом. Строгий судья слушает с высокого стола.",
+   "2.2": "В зале суда богатырь, могучий герой старинных былин, с длинной русой бородой, в остроконечном шлеме и кольчуге под чёрной адвокатской мантией, защищает сразу целую скамью из десяти перепуганных зайчиков: накрывает их всех огромным круглым красным щитом, поднимает толстую папку с бумагами, как меч, и громогласно обращается к судье. С судьи слетает парик.",
+   "2.3": "Богатырь-великан, герой старинных былин ростом с башню, с длинной русой бородой, в остроконечном стальном шлеме и чёрной адвокатской мантии поверх кольчуги, опустился на колено в зале суда величиной со стадион и заслоняет крошечного перепуганного зайчика на скамье подсудимых круглым красным щитом величиной с дом, горячо обращаясь к крошечному судье.",
+   "3.1": "В зале суда большой зелёный богомол в чёрной адвокатской мантии и белом кудрявом парике стоит у адвокатского стола и произносит пламенную речь, подняв сложенную переднюю лапку, как палец, в защиту подзащитной, перепуганной божьей коровки на скамье подсудимых. Строгий судья слушает с высокого стола.",
+   "3.2": "В зале суда большой зелёный богомол в чёрной адвокатской мантии и белом кудрявом парике защищает подзащитную всеми шестью лапками сразу: передними пламенно жестикулирует перед судьёй, средними размахивает четырьмя папками с бумагами, а задними заслоняет перепуганную божью коровку на скамье подсудимых. Присяжные жуки плачут.",
+   "3.3": "Зелёный богомол-великан ростом с башню, в чёрной адвокатской мантии и белом кудрявом парике, стоит в зале суда величиной со стадион и произносит пламенную речь перед крошечным судьёй, подняв огромную сложенную лапку, как палец, в защиту крошечной перепуганной божьей коровки на скамье подсудимых. Крошечные зрители затаили дыхание."
+  }
+ },
+ "profesor": {
+  "_title": "profesor — преподаватель",
+  "_sound": "професОр",
+  "_best": 1,
+  "_key": [
+   "профессор",
+   "пылесос",
+   "процессор"
+  ],
+  "_assoc": [
+   "взъерошенный профессор читает лекцию совам в очках",
+   "живой пылесос в очках читает лекцию в университете",
+   "живой процессор в очках читает лекцию маленьким роботам"
+  ],
+  "_why": [
+   "profesor это наш «профессор»; по-испански так называют любого преподавателя",
+   "«пылесОс» → професОр: тот же конец «-есос / -есор» с ударением на последнем слоге",
+   "«процессор» почти «профессор»: одна буква разницы, «ц» вместо «ф»"
+  ],
+  "1.1": "A dishevelled elderly professor with wild grey hair, in a tweed jacket with elbow patches, stands at a lectern in a university lecture hall and teaches with a pointer in his raised hand. The rows of seats are filled with owls wearing round glasses, diligently taking notes with feathers. Tall windows, serious academic mood.",
+  "1.2": "A dishevelled elderly professor with wild grey hair, in a tweed jacket with elbow patches, lectures so passionately that he teaches with exactly three pointers at once, one in each hand and one in his teeth, while a huge lecture hall is packed to the ceiling with owls in round glasses, sitting even on the chandeliers and the windowsills, all furiously taking notes with feathers.",
+  "1.3": "A gigantic dishevelled professor with wild grey hair, as tall as a tower, in a tweed jacket with elbow patches, stands at a lectern as big as a house in a lecture hall as vast as a stadium and teaches with a pointer as long as a mast, while thousands of tiny owls in round glasses fill the rows, diligently taking notes with feathers.",
+  "2.1": "In a university lecture hall a living red vacuum cleaner with a cartoon face, round glasses and a little bow tie stands at the lectern and gives a lecture, gesturing with its long hose like an arm toward a big poster with a diagram of its own insides. Rows of students take notes. Tall windows, serious academic mood.",
+  "2.2": "In a huge university lecture hall a living red vacuum cleaner with a cartoon face, round glasses and a bow tie lectures with great passion, waving exactly three hoses at once toward three posters, while its cord whips around like a pointer, and the rows of students write so fast that sparks fly from their pens. Papers swirl in the air.",
+  "2.3": "A gigantic living red vacuum cleaner as big as a house, with a cartoon face, round glasses and a bow tie, stands at the front of a lecture hall as vast as a stadium and gives a lecture, pointing with its hose as long as a bridge at a poster as big as a sail. Thousands of tiny students take notes.",
+  "3.1": "In a bright lecture hall a living square computer processor chip with a shiny silver lid, a cartoon face, round glasses and little legs made of its golden pins stands at the lectern and gives a lecture, raising one pin like a finger. Rows of small white robots sit at the desks and diligently take notes. Serious academic mood.",
+  "3.2": "In a bright lecture hall a living computer processor chip with a shiny silver lid, a cartoon face and round glasses lectures so fast that it glows red-hot and a little fan on its head spins like a propeller, while it points at exactly five posters at once with five of its golden pins. Rows of small white robots furiously take notes.",
+  "3.3": "A gigantic living computer processor chip as big as a house, with a shiny silver lid, a cartoon face and round glasses, stands at the front of a lecture hall as vast as a stadium and gives a lecture, raising one golden pin as tall as a lamppost like a finger. Thousands of tiny white robots fill the rows, taking notes.",
+  "_ru": {
+   "1.1": "Взъерошенный профессор в твидовом пиджаке читает лекцию с кафедры, а в аудитории рядами сидят совы в очках и старательно записывают.",
+   "1.2": "Взъерошенный пожилой профессор с торчащими седыми волосами, в твидовом пиджаке с заплатками на локтях, читает лекцию так увлечённо, что орудует сразу тремя указками: по одной в каждой руке и одной в зубах, а огромная аудитория до потолка набита совами в круглых очках, они сидят даже на люстрах и подоконниках и яростно строчат конспекты перьями.",
+   "1.3": "Взъерошенный профессор-великан с торчащими седыми волосами, ростом с башню, в твидовом пиджаке с заплатками на локтях, стоит за кафедрой величиной с дом в аудитории размером со стадион и объясняет с указкой длиной с мачту, а тысячи крошечных сов в круглых очках заполняют ряды и старательно записывают перьями.",
+   "2.1": "В университетской аудитории живой красный пылесос с лицом, в круглых очках и с маленькой бабочкой стоит за кафедрой и читает лекцию, указывая длинным шлангом, как рукой, на большой плакат со схемой собственного устройства. Ряды студентов конспектируют. Высокие окна, серьёзная академическая атмосфера.",
+   "2.2": "В огромной университетской аудитории живой красный пылесос с лицом, в круглых очках и с бабочкой страстно читает лекцию, размахивая сразу тремя шлангами в сторону трёх плакатов, а провод хлещет вокруг, как указка, и студенты пишут так быстро, что из-под ручек летят искры. В воздухе кружат листы.",
+   "2.3": "Живой красный пылесос-великан величиной с дом, с лицом, в круглых очках и с бабочкой, стоит перед аудиторией размером со стадион и читает лекцию, указывая шлангом длиной с мост на плакат величиной с парус. Тысячи крошечных студентов конспектируют.",
+   "3.1": "В светлой аудитории живой квадратный компьютерный процессор с блестящей серебристой крышкой, с лицом, в круглых очках и на ножках из своих золотых контактов стоит за кафедрой и читает лекцию, подняв один контакт, как палец. За партами рядами сидят маленькие белые роботы и старательно конспектируют.",
+   "3.2": "В светлой аудитории живой компьютерный процессор с блестящей серебристой крышкой, с лицом и в круглых очках читает лекцию так быстро, что раскалился докрасна, а маленький вентилятор на его макушке крутится, как пропеллер; пятью золотыми контактами он показывает сразу на пять плакатов. Ряды маленьких белых роботов яростно конспектируют.",
+   "3.3": "Живой компьютерный процессор-великан величиной с дом, с блестящей серебристой крышкой, с лицом и в круглых очках, стоит перед аудиторией размером со стадион и читает лекцию, подняв, как палец, золотой контакт высотой с фонарный столб. Тысячи крошечных белых роботов заполняют ряды и конспектируют."
+  }
+ },
+ "traductor": {
+  "_title": "traductor — переводчик",
+  "_sound": "традуктОр",
+  "_best": 1,
+  "_key": [
+   "страус-переводчик",
+   "трубочист",
+   "трамвай"
+  ],
+  "_assoc": [
+   "страус в костюме и наушниках работает в кабинке синхронного переводчика",
+   "трубочист в галстуке и наушниках работает переводчиком на конференции",
+   "живой трамвай в галстуке и наушниках втиснулся в кабинку переводчика"
+  ],
+  "_why": [
+   "тот же страус, что переводит в карточке traducir: traductor тот, кто переводит",
+   "тот же трубочист, что в traducir; «трубочист» → традуктОр: «тр» в начале и ударение на последнем слоге",
+   "тот же трамвай, что в traducir; «трамвай» → традуктОр: то же начало «тра-»"
+  ],
+  "1.1": "An ostrich in a formal dark suit and tie, wearing a headset, sits inside a small glass interpreter's booth at an international conference and speaks into a microphone with a serious professional look, one wing raised in an explaining gesture. A glass of water stands in front of it. Below the booth, delegates listen through earpieces.",
+  "1.2": "An ostrich in a formal dark suit and tie, wearing a headset, works in a glass interpreter's booth at an international conference so hard that it interprets into exactly three microphones at once, turning its long neck from one to another, with one wing raised in an explaining gesture and papers flying. Below the booth delegates from all over the world listen through earpieces.",
+  "1.3": "A gigantic ostrich as tall as a tower, in a formal dark suit and tie, wearing a headset, sits in a glass interpreter's booth as big as a house above a conference hall as vast as a stadium and speaks into a microphone as big as a lamppost. Thousands of tiny delegates below listen through earpieces.",
+  "2.1": "A chimney sweep in a black top hat and sooty clothes, with a neat tie and a headset, sits in a small glass interpreter's booth at an international conference and speaks into a microphone with a serious professional look, his round brush leaning beside him. Soot drifts onto his papers. Below the booth, delegates listen through earpieces.",
+  "2.2": "A chimney sweep in a black top hat and sooty clothes, with a tie and exactly three headsets on his head, interprets for a whole international conference at once: he runs between three glass booths, speaking into all the microphones, papers and clouds of soot flying behind him. Below, delegates in earpieces stare at the soot falling on them.",
+  "2.3": "A gigantic chimney sweep as tall as a tower, in a black top hat, sooty clothes and a tie, sits on the roof of a congress hall as big as a stadium with a headset and speaks his translation down into its chimney, while through the glass roof thousands of tiny delegates are seen listening through earpieces.",
+  "3.1": "A living red tram with a cartoon face on its front, thin arms, a neat tie and a headset has squeezed into a glass interpreter's booth at an international conference and speaks into a microphone with a serious professional look, its pantograph poking through the booth's roof. Below, delegates listen through earpieces.",
+  "3.2": "A living red tram with a cartoon face, thin arms, a tie and exactly three headsets interprets for a whole international conference at once: it drives along rails laid right through the hall from one glass booth to another, speaking into every microphone, ringing its bell between sentences. Delegates in earpieces jump aside as it passes.",
+  "3.3": "A gigantic living red tram as long as a whole street, with a cartoon face, a tie and a headset, stands beside a congress hall as big as a stadium and interprets for the conference, leaning to a microphone as big as a lamppost that sticks out of the hall's window. Through the glass walls thousands of tiny delegates listen through earpieces.",
+  "_ru": {
+   "1.1": "Страус в строгом костюме и наушниках сидит в стеклянной кабинке переводчика и говорит в микрофон.",
+   "1.2": "Страус в строгом тёмном костюме с галстуком и в наушниках так усердно работает в стеклянной кабинке переводчика на международной конференции, что переводит сразу в три микрофона, вертя длинной шеей от одного к другому, одно крыло поднято в объясняющем жесте, летят бумаги. Внизу делегаты со всего мира слушают через наушники.",
+   "1.3": "Страус-великан ростом с башню, в строгом тёмном костюме с галстуком и в наушниках, сидит в стеклянной кабинке переводчика величиной с дом над залом конференций размером со стадион и говорит в микрофон высотой с фонарный столб. Тысячи крошечных делегатов внизу слушают через наушники.",
+   "2.1": "Трубочист в чёрном цилиндре и закопчённой одежде, при аккуратном галстуке и в наушниках, сидит в маленькой стеклянной кабинке переводчика на международной конференции и с серьёзным профессиональным видом говорит в микрофон, рядом прислонён его круглый ёршик. На бумаги сыплется сажа. Внизу делегаты слушают через наушники.",
+   "2.2": "Трубочист в чёрном цилиндре и закопчённой одежде, при галстуке и сразу в трёх наушниках, переводит для целой международной конференции: бегает между тремя стеклянными кабинками и говорит во все микрофоны, а за ним летят бумаги и облака сажи. Внизу делегаты в наушниках изумлённо смотрят на сыплющуюся на них сажу.",
+   "2.3": "Трубочист-великан ростом с башню, в чёрном цилиндре, закопчённой одежде и при галстуке, сидит в наушниках на крыше конгресс-холла величиной со стадион и говорит свой перевод прямо в трубу, а сквозь стеклянную крышу видно, как тысячи крошечных делегатов слушают через наушники.",
+   "3.1": "Живой красный трамвай с лицом спереди, тонкими ручками, при аккуратном галстуке и в наушниках втиснулся в стеклянную кабинку переводчика на международной конференции и с серьёзным профессиональным видом говорит в микрофон, а его токоприёмник торчит сквозь крышу кабинки. Внизу делегаты слушают через наушники.",
+   "3.2": "Живой красный трамвай с лицом, тонкими ручками, при галстуке и сразу в трёх наушниках переводит для целой международной конференции: едет по рельсам, проложенным прямо через зал, от одной стеклянной кабинки к другой, говорит во все микрофоны и звенит между фразами. Делегаты в наушниках отпрыгивают, когда он проезжает.",
+   "3.3": "Живой красный трамвай-великан длиной с целую улицу, с лицом, при галстуке и в наушниках, стоит у конгресс-холла величиной со стадион и переводит для конференции, наклонившись к микрофону высотой с фонарный столб, который торчит из окна зала. Сквозь стеклянные стены видно, как тысячи крошечных делегатов слушают через наушники."
+  }
+ }
+}
