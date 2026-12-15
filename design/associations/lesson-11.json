@@ -482,5 +482,245 @@
    "3.2": "На заснеженной городской улице три женщины в длинных серых шерстяных пальто стоят в очереди спиной к зрителю, и кто-то приколол каждой посередине спины большое красное бумажное сердце. Они ничего не замечают и спокойно ждут, а люди вокруг улыбаются и показывают на их спины. Спины в центре картинки.",
    "3.3": "Гигантская женщина в длинном сером шерстяном пальто, ростом с башню, стоит спиной к зрителю на заснеженной городской площади, а посередине спины её пальто приколото большое красное бумажное сердце размером с дом. Она ничего не замечает, а крошечные горожане внизу улыбаются и показывают вверх на её спину."
   }
+ },
+ "la rodilla": {
+  "_title": "la rodilla — колено",
+  "_sound": "рродИйа",
+  "_best": 1,
+  "_key": [
+   "радио",
+   "ролики",
+   "родник"
+  ],
+  "_assoc": [
+   "женщина сидит на стуле и крутит ручку маленького радиоприёмника с антенной, встроенного прямо в её колено, из колена летят ноты",
+   "женщина на роликах в огромных наколенниках на полной скорости падает на колени и лихо скользит по асфальту прямо на наколенниках",
+   "женщина опустилась на одно колено у лесного родника и пьёт холодную воду из ладоней"
+  ],
+  "_why": [
+   "двойная ll читается как «й»: rodilla звучит «родийа», похоже на «радио»",
+   "«РОЛИки» → РОДИйа: похожее начало «роли/роди»",
+   "«РОДник» → РОДийа: то же начало «род»"
+  ],
+  "1.1": "A woman sits on a chair with one bare leg stretched forward, and a small retro radio with a round speaker, a dial knob and a thin antenna is built right into her knee instead of the kneecap. She turns the knob with her fingers, and musical notes fly out of the knee. The knee is in the center of the picture. Living room.",
+  "1.2": "Exactly three women sit in a row on chairs, each with one leg stretched forward and her trouser leg rolled up above the knee, and a small retro radio with a round speaker, a dial knob and a thin antenna is built right into each knee instead of the kneecap. They turn the knobs, and musical notes fly out of the knees. Living room.",
+  "1.3": "A gigantic woman, as tall as a tower, sits on a chair in a town square with one leg stretched forward, her trouser leg rolled up above the knee, and a retro radio as big as a house with a round speaker, a dial knob and a tall antenna is built into her knee. She turns the knob, and huge musical notes fly out over the rooftops. Tiny people dance.",
+  "2.1": "On a sunny city promenade, a woman on roller skates in a helmet and enormous padded knee pads drops to both knees at full speed and slides along the asphalt on her knee pads, sparks and dust flying from under them, arms spread wide in delight. Passers-by jump aside. Her knees in the knee pads are the center of the picture.",
+  "2.2": "On a sunny city promenade, exactly three women on roller skates in helmets and enormous padded knee pads drop to their knees at full speed side by side and slide along the asphalt on their knee pads, sparks and dust flying, arms spread wide in delight. Passers-by jump aside. Their knees are the center of the picture.",
+  "2.3": "A gigantic woman on roller skates, as tall as a tower, in a helmet and huge padded knee pads, slides on her knees along a long seaside promenade, a trail of sparks and dust behind her knee pads. Tiny passers-by jump aside and stare up in amazement. Her knees are the center of the picture.",
+  "3.1": "In a green forest, a woman in a long skirt has gone down on one knee beside a clear water source that bubbles out from between mossy stones into a little stone basin, and drinks cold water from her cupped hands. Her knee rests on the soft moss in the center of the picture. Sunbeams fall through the trees.",
+  "3.2": "In a green forest, exactly three women in long skirts have gone down on one knee in a row beside a clear water source that bubbles out from between mossy stones, and drink cold water from their cupped hands. Their knees rest on the soft moss in the center of the picture. Sunbeams fall through the trees.",
+  "3.3": "A gigantic clear water source gushes up from between mossy boulders as big as houses in a green forest, its stream as tall as a tower, and a woman in a long skirt has gone down on one knee on the moss beside it, drinking cold water from her cupped hands. Tiny passers-by on the forest path stare up. Sunbeams fall through the trees.",
+  "_ru": {
+   "1.1": "Женщина сидит на стуле и крутит ручку маленького радиоприёмника с антенной, встроенного прямо в её колено, из колена летят ноты.",
+   "1.2": "Три женщины сидят в ряд на стульях, у каждой одна нога вытянута вперёд, штанина закатана выше колена, и прямо в каждое колено вместо коленной чашечки встроен маленький ретро-радиоприёмник с круглым динамиком, ручкой настройки и тонкой антенной. Они крутят ручки, и из колен вылетают ноты. Гостиная.",
+   "1.3": "Гигантская женщина ростом с башню сидит на стуле посреди городской площади, вытянув одну ногу вперёд, штанина закатана выше колена, а в колено встроен ретро-радиоприёмник размером с дом с круглым динамиком, ручкой настройки и высокой антенной. Она крутит ручку, и над крышами разлетаются огромные ноты. Крошечные люди танцуют.",
+   "2.1": "На солнечной городской набережной женщина на роликах, в шлеме и огромных мягких наколенниках, на полной скорости падает на оба колена и лихо скользит по асфальту на наколенниках, из-под них летят искры и пыль, руки раскинуты от восторга. Прохожие отскакивают в стороны. Колени в наколенниках в центре картинки.",
+   "2.2": "На солнечной городской набережной три женщины на роликах, в шлемах и огромных мягких наколенниках, на полной скорости бок о бок падают на колени и скользят по асфальту на наколенниках, летят искры и пыль, руки раскинуты от восторга. Прохожие отскакивают в стороны. Колени в центре картинки.",
+   "2.3": "Гигантская женщина на роликах ростом с башню, в шлеме и огромных мягких наколенниках, скользит на коленях по длинной приморской набережной, а за её наколенниками тянется шлейф искр и пыли. Крошечные прохожие отскакивают и в изумлении смотрят вверх. Колени в центре картинки.",
+   "3.1": "В зелёном лесу женщина в длинной юбке опустилась на одно колено у прозрачного родника, который бьёт из-под замшелых камней в маленькую каменную чашу, и пьёт холодную воду из ладоней. Её колено упирается в мягкий мох в центре картинки. Сквозь деревья падают солнечные лучи.",
+   "3.2": "В зелёном лесу три женщины в длинных юбках опустились в ряд на одно колено у прозрачного родника, который бьёт из-под замшелых камней, и пьют холодную воду из ладоней. Их колени упираются в мягкий мох в центре картинки. Сквозь деревья падают солнечные лучи.",
+   "3.3": "Гигантский прозрачный родник бьёт вверх из-под замшелых валунов размером с дом посреди зелёного леса, его струя высотой с башню, а рядом на мху опустилась на одно колено женщина в длинной юбке и пьёт холодную воду из ладоней. Крошечные прохожие на лесной тропинке смотрят вверх. Сквозь деревья падают солнечные лучи."
+  }
+ },
+ "el pescado": {
+  "_title": "el pescado — рыба",
+  "_sound": "пескАдо",
+  "_best": 1,
+  "_key": [
+   "песок",
+   "скат",
+   "песец"
+  ],
+  "_assoc": [
+   "рыбак сидит с удочкой на бархане посреди пустыни и вытягивает из песка здоровенную рыбу",
+   "на рыбном рынке торговец гордо поднимает огромного плоского ската, а покупатели ахают",
+   "белый пушистый песец удирает по снегу с большой рыбой в зубах, а рыбак в меховой шапке гонится за ним"
+  ],
+  "_why": [
+   "pescado начинается как «песка», «песок»: рыба из песка",
+   "«СКАТ» → пеСКАДо: внутри почти те же звуки «скат/скад»",
+   "«ПЕСец» → ПЕСкадо: то же начало «пес»"
+  ],
+  "1.1": "A male fisherman in a bucket hat sits on a folding chair on top of a sand dune in the middle of a hot desert, holding a fishing rod, and pulls a big silver fish on his line straight out of the sand, grains of sand flying from it. A bucket full of sandy fish stands beside him. Cactus, blazing sun.",
+  "1.2": "Exactly three male fishermen in bucket hats sit in a row on folding chairs on top of a sand dune in the middle of a hot desert, holding fishing rods, and each pulls a big silver fish on his line straight out of the sand, grains of sand flying. Buckets full of sandy fish stand beside them. Cactus, blazing sun.",
+  "1.3": "A gigantic male fisherman in a bucket hat, as tall as a tower, sits on a folding chair on top of a sand dune in a hot desert and with an enormous fishing rod pulls a silver fish as big as a house straight out of the sand, clouds of sand flying. Tiny people stare. Blazing sun.",
+  "2.1": "At a busy fish market by the sea, a male fishmonger in a rubber apron proudly holds up an enormous flat grey stingray with a long thin tail, wider than his outstretched arms. Customers with shopping bags gasp and step back, seagulls circle overhead. Ice-covered counters full of fish.",
+  "2.2": "At a busy fish market by the sea, exactly three male fishmongers in rubber aprons stand in a row and proudly hold up three enormous flat grey stingrays with long thin tails, each wider than their outstretched arms. Customers with shopping bags gasp and step back, seagulls circle overhead. Ice-covered counters full of fish.",
+  "2.3": "A gigantic flat grey stingray as big as a house, with a long thin tail, lies on the ice-covered counter of a seaside fish market, its edges hanging down to the ground. A tiny male fishmonger in a rubber apron stands proudly on top of it, arms spread wide, and tiny customers below gasp and step back. Seagulls circle.",
+  "3.1": "On a snowy northern seashore, a fluffy white arctic fox with black eyes runs away across the snow with a big silver fish in its teeth, its tail held high. A male fisherman in a fur hat and a thick sweater runs after it waving his arms, his empty bucket rolling behind him. Pale winter sky.",
+  "3.2": "On a snowy northern seashore, exactly three fluffy white arctic foxes run away across the snow in a row, each with a big silver fish in its teeth, tails held high. A male fisherman in a fur hat and a thick sweater runs after them waving his arms, his empty bucket rolling behind him. Pale winter sky.",
+  "3.3": "A gigantic fluffy white arctic fox as big as a hill runs across a snowy northern seashore with a silver fish as big as a house in its teeth, its tail held high. A tiny male fisherman in a fur hat runs after it waving his arms, and tiny villagers stare. Pale winter sky.",
+  "_ru": {
+   "1.1": "Рыбак сидит с удочкой на бархане посреди пустыни и вытягивает из песка здоровенную рыбу.",
+   "1.2": "Три рыбака в панамках сидят в ряд на раскладных стульях на вершине бархана посреди жаркой пустыни с удочками, и каждый вытягивает прямо из песка большую серебристую рыбу, во все стороны летят песчинки. Рядом стоят вёдра, полные рыбы в песке. Кактус, палящее солнце.",
+   "1.3": "Гигантский рыбак в панамке ростом с башню сидит на раскладном стуле на вершине бархана в жаркой пустыне и огромной удочкой вытягивает прямо из песка серебристую рыбу размером с дом, во все стороны летят тучи песка. Крошечные люди глазеют. Палящее солнце.",
+   "2.1": "На оживлённом рыбном рынке у моря торговец в резиновом фартуке гордо поднимает огромного плоского серого ската с длинным тонким хвостом, шире его раскинутых рук. Покупатели с сумками ахают и отступают, над головами кружат чайки. Прилавки, засыпанные льдом и полные рыбы.",
+   "2.2": "На оживлённом рыбном рынке у моря три торговца в резиновых фартуках стоят в ряд и гордо поднимают трёх огромных плоских серых скатов с длинными тонкими хвостами, каждый шире их раскинутых рук. Покупатели с сумками ахают и отступают, над головами кружат чайки. Прилавки, засыпанные льдом и полные рыбы.",
+   "2.3": "Гигантский плоский серый скат размером с дом, с длинным тонким хвостом, лежит на засыпанном льдом прилавке приморского рыбного рынка, его края свисают до земли. Крошечный торговец в резиновом фартуке гордо стоит на нём, широко раскинув руки, а крошечные покупатели внизу ахают и отступают. Кружат чайки.",
+   "3.1": "На заснеженном северном берегу моря пушистый белый песец с чёрными глазками удирает по снегу с большой серебристой рыбой в зубах, задрав хвост. Рыбак в меховой шапке и толстом свитере бежит за ним, размахивая руками, а позади катится его пустое ведро. Бледное зимнее небо.",
+   "3.2": "На заснеженном северном берегу моря три пушистых белых песца удирают в ряд по снегу, у каждого в зубах большая серебристая рыба, хвосты задраны. Рыбак в меховой шапке и толстом свитере бежит за ними, размахивая руками, а позади катится его пустое ведро. Бледное зимнее небо.",
+   "3.3": "Гигантский пушистый белый песец размером с холм мчится по заснеженному северному берегу моря с серебристой рыбой размером с дом в зубах, задрав хвост. Крошечный рыбак в меховой шапке бежит за ним, размахивая руками, а крошечные жители деревни глазеют. Бледное зимнее небо."
+  }
+ },
+ "el problema": {
+  "_title": "el problema — проблема",
+  "_sound": "проблЕма",
+  "_best": 1,
+  "_key": [
+   "проблема",
+   "блин",
+   "облепиха"
+  ],
+  "_assoc": [
+   "мужчина с ключами схватился за голову: на его маленькую машину уселся слон и спокойно читает газету",
+   "мужчина на ярмарке лихо подбрасывает блин со сковородки, а блин шлёпается ему прямо на голову: «Блин!»",
+   "мужчина пытается собрать облепиху с колючего куста: руки исколоты, ягоды лопаются и брызжут ему в лицо оранжевым соком"
+  ],
+  "_why": [
+   "problema — это наша «проблема», слова родственные; слово мужского рода: el problema",
+   "«БЛИН» → проБЛЕма: похоже на ударное «бле», а «блин!» как раз говорят, когда случилась проблема",
+   "«ОБЛЕпиха» → прОБЛЕма: внутри те же звуки «обле»"
+  ],
+  "1.1": "A man with car keys in his hand clutches his head in despair: a huge grey elephant sits comfortably on the roof of his small flattened car, legs crossed, calmly reading a newspaper and paying no attention to him. The car's wheels are splayed out, the windows cracked. Sunny parking lot, comic catastrophe.",
+  "1.2": "A man with car keys in his hand clutches his head in despair: exactly three huge grey elephants sit comfortably on the roofs of his three small flattened cars parked in a row, legs crossed, calmly reading blank newspapers without any writing and paying no attention to him. The wheels of the cars are splayed out, the windows cracked. Sunny parking lot, comic catastrophe.",
+  "1.3": "A gigantic grey elephant as big as a house sits comfortably on the roof of a small flattened car in the middle of a parking lot, legs crossed, calmly reading a huge blank newspaper without any writing. A tiny man with car keys in his hand clutches his head in despair, and tiny passers-by stare. Sunny day, comic catastrophe.",
+  "2.1": "At a winter fair, a man in an apron at a pancake stall tosses a pancake high from a frying pan, but it comes down flat right on his head and hangs over his ears, dripping butter. He freezes with the empty pan, eyes wide, a big exclamation mark above him. Customers laugh.",
+  "2.2": "At a winter fair, exactly three men in aprons stand in a row at a pancake stall and toss pancakes high from frying pans, but all three pancakes come down flat right on their heads and hang over their ears, dripping butter. They freeze with empty pans, eyes wide, big exclamation marks above them. Customers laugh.",
+  "2.3": "A gigantic browned pancake as big as a house has fallen flat from the sky onto a winter fair and covered a man in an apron at a pancake stall, only his surprised face peeking out from under its edge, a frying pan in his hand and a big exclamation mark above him. Tiny customers around laugh. Snowy day.",
+  "3.1": "In a sunny autumn garden, a man in a straw hat tries to pick sea buckthorn from a thorny bush whose branches are densely covered with bright orange berries. His hands are pricked by the thorns, the berries burst between his fingers and squirt orange juice into his face, and a big question mark hangs above him. His bucket is almost empty.",
+  "3.2": "In a sunny autumn garden, exactly three men in straw hats stand in a row at three thorny sea buckthorn bushes densely covered with bright orange berries and try to pick them. Their hands are pricked by the thorns, the berries burst between their fingers and squirt orange juice into their faces, big question marks above them. Their buckets are almost empty.",
+  "3.3": "A gigantic thorny sea buckthorn bush as tall as a building, densely covered with huge bright orange berries, rises in an autumn garden. A tiny man in a straw hat tries to pick one berry, but it bursts and soaks him with orange juice from head to toe, a big question mark above him. Tiny passers-by stare.",
+  "_ru": {
+   "1.1": "Мужчина с ключами в руке схватился за голову: на его маленькую машину уселся слон и спокойно читает газету.",
+   "1.2": "Мужчина с ключами от машины в руке в отчаянии схватился за голову: три огромных серых слона удобно уселись на крыши трёх его маленьких сплющенных машин, стоящих в ряд, закинули ногу на ногу и спокойно читают газеты без всяких надписей, не обращая на него внимания. Колёса машин разъехались в стороны, стёкла треснули. Солнечная парковка, комичная катастрофа.",
+   "1.3": "Гигантский серый слон размером с дом удобно сидит на крыше маленькой сплющенной машины посреди парковки, закинув ногу на ногу, и спокойно читает огромную газету без всяких надписей. Крошечный мужчина с ключами от машины в руке в отчаянии схватился за голову, а крошечные прохожие глазеют. Солнечный день, комичная катастрофа.",
+   "2.1": "На зимней ярмарке мужчина в фартуке у лотка с блинами лихо подбрасывает блин со сковородки, но тот шлёпается плашмя прямо ему на голову и свисает на уши, с него капает масло. Он застыл с пустой сковородкой, глаза круглые, над ним большой восклицательный знак. Покупатели смеются.",
+   "2.2": "На зимней ярмарке трое мужчин в фартуках стоят в ряд у лотка с блинами и лихо подбрасывают блины со сковородок, но все три блина шлёпаются плашмя прямо им на головы и свисают на уши, с них капает масло. Они застыли с пустыми сковородками, глаза круглые, над ними большие восклицательные знаки. Покупатели смеются.",
+   "2.3": "Гигантский румяный блин размером с дом упал с неба плашмя на зимнюю ярмарку и накрыл мужчину в фартуке у лотка с блинами: из-под края выглядывает только его изумлённое лицо, в руке сковородка, над ним большой восклицательный знак. Крошечные покупатели вокруг смеются. Снежный день.",
+   "3.1": "В солнечном осеннем саду мужчина в соломенной шляпе пытается собрать облепиху с колючего куста, ветки которого густо облеплены ярко-оранжевыми ягодами. Руки исколоты шипами, ягоды лопаются между пальцами и брызжут ему в лицо оранжевым соком, а над ним висит большой вопросительный знак. Ведро почти пустое.",
+   "3.2": "В солнечном осеннем саду трое мужчин в соломенных шляпах стоят в ряд у трёх колючих кустов облепихи, густо облепленных ярко-оранжевыми ягодами, и пытаются их собрать. Руки исколоты шипами, ягоды лопаются между пальцами и брызжут им в лица оранжевым соком, над ними большие вопросительные знаки. Вёдра почти пустые.",
+   "3.3": "Гигантский колючий куст облепихи высотой с дом, густо облепленный огромными ярко-оранжевыми ягодами, возвышается в осеннем саду. Крошечный мужчина в соломенной шляпе пытается сорвать одну ягоду, но она лопается и окатывает его оранжевым соком с головы до ног, над ним большой вопросительный знак. Крошечные прохожие глазеют."
+  }
+ },
+ "el ruido": {
+  "_title": "el ruido — шум",
+  "_sound": "ррУйдо",
+  "_best": 1,
+  "_key": [
+   "рой",
+   "круиз",
+   "рупор"
+  ],
+  "_assoc": [
+   "мужчина зажал уши и зажмурился, а вокруг его головы с оглушительным гудением кружит огромный рой пчёл",
+   "огромный белый круизный лайнер проходит мимо рыбацкой деревушки и оглушительно гудит: дрожат окна, бельё срывает с верёвок, все зажимают уши",
+   "мужчина на берегу горного озера кричит в огромный жестяной рупор, и эхо грохочет по всей долине, туристы зажимают уши"
+  ],
+  "_why": [
+   "ruido читается «руйдо», начало звучит как «рой»: рой гудит так, что закладывает уши",
+   "«кРУИз» → РУИдо: внутри то же «руи»",
+   "«РУпор» → РУидо: то же ударное начало «ру»"
+  ],
+  "1.1": "A man squeezes his ears shut with both palms and screws up his eyes in suffering, while an enormous dense swarm of bees whirls around his head with a deafening buzz. Jagged sound waves radiate in all directions from the swarm, the leaves on the nearby tree tremble from the noise. Garden with beehives.",
+  "1.2": "A man squeezes his ears shut with both palms and screws up his eyes in suffering, while exactly three enormous dense swarms of bees whirl around his head with a deafening buzz. Jagged sound waves radiate in all directions from the swarms, the leaves on the nearby tree tremble from the noise. Garden with beehives.",
+  "1.3": "A gigantic dense swarm of bees as big as a house whirls with a deafening buzz over a little village, jagged sound waves radiating in all directions, and under it a tiny man squeezes his ears shut with both palms and screws up his eyes in suffering. Tiny villagers cover their ears too, roof tiles tremble from the noise.",
+  "2.1": "A huge white cruise liner with many decks sails right past a quiet little fishing village and blasts its horn: enormous jagged sound waves roll over the shore, windows rattle, laundry flies off the lines, and a man on the pier squeezes his ears shut with both hands, his hat flying off. Sunny day.",
+  "2.2": "Exactly three huge white cruise liners with many decks sail one after another past a quiet little fishing village and blast their horns at the same moment: enormous jagged sound waves roll over the shore, windows rattle, laundry flies off the lines, and a man on the pier squeezes his ears shut with both hands. Sunny day.",
+  "2.3": "A gigantic white cruise liner, taller than the coastal hills, sails past a tiny fishing village and blasts its horn: jagged sound waves as high as the hills roll over the shore, roofs tremble and laundry flies into the sky. Tiny villagers squeeze their ears shut, and a tiny man on the pier loses his hat.",
+  "3.1": "On the shore of a calm mountain lake, a man shouts at the top of his lungs into a big old tin megaphone, and his voice bounces back from the mountains as huge jagged sound waves, rippling the water. Tourists on the path squeeze their ears shut, birds fly up from the trees. Clear sunny day.",
+  "3.2": "On the shore of a calm mountain lake, exactly three men stand in a row and shout at the top of their lungs into three big old tin megaphones, and their voices bounce back from the mountains as huge jagged sound waves, rippling the water. Tourists on the path squeeze their ears shut, birds fly up from the trees.",
+  "3.3": "A gigantic old tin megaphone as big as a house stands on the shore of a mountain lake, and a man shouts into its narrow end: his voice thunders out of the wide end as enormous jagged sound waves that shake the mountain peaks and splash the lake. Tiny tourists squeeze their ears shut.",
+  "_ru": {
+   "1.1": "Мужчина зажал уши ладонями и зажмурился, а вокруг его головы с оглушительным гудением кружит огромный рой пчёл.",
+   "1.2": "Мужчина зажал уши обеими ладонями и страдальчески зажмурился, а вокруг его головы с оглушительным гудением кружат три огромных плотных роя пчёл. От роёв во все стороны расходятся зубчатые звуковые волны, листья на соседнем дереве дрожат от шума. Сад с ульями.",
+   "1.3": "Гигантский плотный рой пчёл размером с дом с оглушительным гудением кружит над деревушкой, во все стороны расходятся зубчатые звуковые волны, а под ним крошечный мужчина зажал уши обеими ладонями и страдальчески зажмурился. Крошечные жители тоже зажимают уши, черепица на крышах дрожит от шума.",
+   "2.1": "Огромный белый многопалубный круизный лайнер проходит прямо мимо тихой рыбацкой деревушки и оглушительно гудит: на берег накатываются огромные зубчатые звуковые волны, дрожат окна, бельё срывает с верёвок, а мужчина на пристани зажимает уши обеими руками, и с него слетает шляпа. Солнечный день.",
+   "2.2": "Три огромных белых многопалубных круизных лайнера один за другим проходят мимо тихой рыбацкой деревушки и одновременно гудят: на берег накатываются огромные зубчатые звуковые волны, дрожат окна, бельё срывает с верёвок, а мужчина на пристани зажимает уши обеими руками. Солнечный день.",
+   "2.3": "Гигантский белый круизный лайнер выше прибрежных холмов проходит мимо крошечной рыбацкой деревушки и гудит: на берег накатываются зубчатые звуковые волны высотой с холмы, крыши дрожат, бельё улетает в небо. Крошечные жители зажимают уши, а с крошечного мужчины на пристани слетает шляпа.",
+   "3.1": "На берегу спокойного горного озера мужчина во всё горло кричит в большой старый жестяной рупор, и его голос отражается от гор огромными зубчатыми звуковыми волнами, по воде бежит рябь. Туристы на тропинке зажимают уши, с деревьев взлетают птицы. Ясный солнечный день.",
+   "3.2": "На берегу спокойного горного озера трое мужчин стоят в ряд и во всё горло кричат в три больших старых жестяных рупора, и их голоса отражаются от гор огромными зубчатыми звуковыми волнами, по воде бежит рябь. Туристы на тропинке зажимают уши, с деревьев взлетают птицы.",
+   "3.3": "Гигантский старый жестяной рупор размером с дом стоит на берегу горного озера, а мужчина кричит в его узкий конец: из широкого конца вырываются огромные зубчатые звуковые волны, которые трясут горные вершины и плещут озеро. Крошечные туристы зажимают уши."
+  }
+ },
+ "el vecino": {
+  "_title": "el vecino — сосед",
+  "_sound": "бесИно",
+  "_best": 1,
+  "_key": [
+   "бассейн",
+   "беседка",
+   "веснушки"
+  ],
+  "_assoc": [
+   "сосед в плавках перелез через забор и плюхнулся в чужой надувной бассейн, а хозяин в халате кипит от злости",
+   "деревянная беседка стоит прямо на границе двух участков, забор проходит через её середину, а два соседа сидят в ней по разные стороны забора и болтают",
+   "весёлый рыжий сосед с лицом в веснушках перегнулся через забор и машет рукой"
+  ],
+  "_why": [
+   "буква v читается как «б»: vecino звучит «бесино», похоже на «бассейн»",
+   "«БЕСЕдка» → БЕСИно: похожее начало «бесе/беси»",
+   "«ВЕСНушки» → VECIno: по написанию vecino читается «весино», те же звуки «в-с-н»"
+  ],
+  "1.1": "A cheeky male neighbor in swimming trunks and a swim ring has climbed over the garden fence and happily splashes in someone else's small inflatable backyard pool, water flying everywhere, one leg still hanging over the fence. The owner in a bathrobe stands beside the pool, red with anger, fists clenched. Sunny suburban garden.",
+  "1.2": "Exactly three cheeky male neighbors in swimming trunks and swim rings have climbed over the garden fence and happily splash together in a small inflatable backyard pool that belongs to another man, water flying everywhere. The owner in a bathrobe stands beside the pool, red with anger, fists clenched. Sunny suburban garden.",
+  "1.3": "A gigantic inflatable backyard pool as big as a house stands in a suburban garden, and a cheeky male neighbor in swimming trunks and a swim ring has climbed over the fence and happily splashes in it, sending up waves as high as trees. The tiny owner in a bathrobe stands beside it, red with anger, fists clenched.",
+  "2.1": "A wooden garden gazebo with a pointed roof stands right on the border between two neighboring gardens, and the wooden fence runs straight through its middle. Inside, two male neighbors sit on benches on either side of the fence, leaning on it and chatting cheerfully, one in a straw hat, the other in a cap. Sunny summer day.",
+  "2.2": "Exactly three wooden garden gazebos with pointed roofs stand in a row right on the border between neighboring gardens, and the wooden fence runs through the middle of each. In every gazebo two male neighbors sit on either side of the fence, leaning on it and chatting cheerfully. Sunny summer day.",
+  "2.3": "A gigantic wooden garden gazebo with a pointed roof, as big as a house, stands right on the border between two neighboring gardens, and the long wooden fence runs straight through its middle. Inside, two tiny male neighbors sit on either side of the fence, leaning on it and chatting cheerfully. Tiny people in the gardens stare.",
+  "3.1": "Over a low garden fence leans a cheerful red-haired male neighbor with a face completely covered in big orange freckles, from forehead to chin, and waves hello with a wide grin. On this side of the fence a man watering his flowers waves back. Sunny summer garden, the freckled face is the center of the picture.",
+  "3.2": "Over a low garden fence lean exactly three cheerful red-haired male neighbors in a row, their faces completely covered in big orange freckles, and all three wave hello with wide grins. On this side of the fence a man watering his flowers waves back. Sunny summer garden, the freckled faces are the center of the picture.",
+  "3.3": "A gigantic cheerful red-haired male neighbor, as tall as a tower, leans over the fence of the next garden, his huge face completely covered in enormous orange freckles, and waves hello with a wide grin. A tiny man watering his flowers on this side of the fence waves back, and tiny passers-by stare.",
+  "_ru": {
+   "1.1": "Сосед в плавках перелез через забор и с разбега плюхнулся в чужой надувной бассейн, а хозяин в халате кипит от злости.",
+   "1.2": "Три нахальных соседа в плавках и с надувными кругами перелезли через садовый забор и весело плещутся в маленьком надувном бассейне, который принадлежит другому мужчине, во все стороны летят брызги. Хозяин в халате стоит у бассейна, красный от злости, сжав кулаки. Солнечный пригородный сад.",
+   "1.3": "Гигантский надувной бассейн размером с дом стоит в пригородном саду, а нахальный сосед в плавках и с надувным кругом перелез через забор и весело плещется в нём, поднимая волны выше деревьев. Крошечный хозяин в халате стоит рядом, красный от злости, сжав кулаки.",
+   "2.1": "Деревянная садовая беседка с островерхой крышей стоит прямо на границе двух соседних участков, и деревянный забор проходит точно через её середину. Внутри на скамейках по разные стороны забора сидят два соседа, облокотившись на него, и весело болтают: один в соломенной шляпе, другой в кепке. Солнечный летний день.",
+   "2.2": "Три деревянные садовые беседки с островерхими крышами стоят в ряд прямо на границе соседних участков, и деревянный забор проходит через середину каждой. В каждой беседке по разные стороны забора сидят два соседа, облокотившись на него, и весело болтают. Солнечный летний день.",
+   "2.3": "Гигантская деревянная садовая беседка с островерхой крышей, размером с дом, стоит прямо на границе двух соседних участков, и длинный деревянный забор проходит точно через её середину. Внутри по разные стороны забора сидят два крошечных соседа, облокотившись на него, и весело болтают. Крошечные люди в садах глазеют.",
+   "3.1": "Через низкий садовый забор перегнулся весёлый рыжий сосед, у которого всё лицо от лба до подбородка усыпано крупными оранжевыми веснушками, и с широкой улыбкой машет рукой. По эту сторону забора мужчина, поливающий цветы, машет ему в ответ. Солнечный летний сад, лицо в веснушках в центре картинки.",
+   "3.2": "Через низкий садовый забор в ряд перегнулись три весёлых рыжих соседа, у всех лица сплошь усыпаны крупными оранжевыми веснушками, и все трое с широкими улыбками машут руками. По эту сторону забора мужчина, поливающий цветы, машет им в ответ. Солнечный летний сад, лица в веснушках в центре картинки.",
+   "3.3": "Гигантский весёлый рыжий сосед ростом с башню перегнулся через забор соседнего сада, его огромное лицо сплошь усыпано громадными оранжевыми веснушками, и он с широкой улыбкой машет рукой. Крошечный мужчина, поливающий цветы по эту сторону забора, машет ему в ответ, а крошечные прохожие глазеют."
+  }
+ },
+ "el estómago": {
+  "_title": "el estómago — живот (желудок)",
+  "_sound": "эстОмаго",
+  "_best": 1,
+  "_key": [
+   "томат",
+   "есть много",
+   "столовая"
+  ],
+  "_assoc": [
+   "мужчина расстегнул рубашку, а его живот раздулся в гигантский красный помидор с зелёным хвостиком, и он довольно его поглаживает",
+   "на конкурсе едоков мужчина с вилкой в каждой руке уплетает гору тефтелей, а живот у него раздувается идеально круглым",
+   "в столовой мужчина несёт поднос, заставленный тарелками до самого носа, и радостно поглаживает свой круглый живот"
+  ],
+  "_why": [
+   "в середине слова estómago слышен «томат»: живот как томат",
+   "«ЕСТЬ МНОго» → ЭСТОМАго: если сказать быстро, «есть много» звучит почти как «эстомаго»",
+   "«СТОловая» → эСТОмаго: то же ударное «сто»"
+  ],
+  "1.1": "A cheerful man has unbuttoned his shirt, and his belly has swollen into one gigantic round shiny red tomato with a little green stem and leaves where the navel should be. He pats it contentedly with both hands. An empty plate and a fork lie on the table beside him. Kitchen, the round belly is the center of the picture.",
+  "1.2": "Exactly three cheerful men stand in a row with unbuttoned shirts, and the belly of each has swollen into one gigantic round shiny red tomato with a little green stem and leaves where the navel should be. All three pat their bellies contentedly with both hands. Empty plates and forks lie on the table beside them. Kitchen, the round bellies are the center of the picture.",
+  "1.3": "A gigantic cheerful man, as tall as a tower, stands in a town square with his shirt unbuttoned, and his belly has swollen into one enormous round shiny red tomato as big as a house, with a green stem and leaves where the navel should be. He pats it contentedly with both hands. Tiny passers-by stare up in amazement.",
+  "2.1": "In a festive hall during an eating contest, a man in a striped T-shirt eats meatballs one after another from a huge mountain of meatballs on a giant plate, a fork in each hand, and his belly swells perfectly round. The judges at the side table stare in amazement, and the crowd cheers.",
+  "2.2": "In a festive hall during an eating contest, exactly three men in striped T-shirts sit in a row and eat meatballs one after another from three huge mountains of meatballs on giant plates, a fork in each hand, and their bellies swell perfectly round. The judges at the side table stare in amazement, and the crowd cheers.",
+  "2.3": "A gigantic mountain of meatballs as tall as a building rises on a giant plate in a town square during an eating contest, and a man in a striped T-shirt sits at its foot eating meatballs one after another with a fork in each hand, his belly swelling perfectly round. Tiny judges and a tiny crowd stare in amazement.",
+  "3.1": "In a big bright canteen with a long serving counter and steaming pots, a cheerful man carries a tray loaded with plates stacked up to his nose: soup, cutlets with mashed potatoes, salad, buns and a glass of fruit compote. With his free hand he happily pats his round belly, licking his lips. Other diners turn and stare.",
+  "3.2": "In a big bright canteen with a long serving counter, exactly three cheerful men walk in a row, each carrying a tray loaded with plates stacked up to his nose: soup, cutlets with mashed potatoes, salad, buns and fruit compote. With their free hands they happily pat their round bellies, licking their lips. Other diners stare.",
+  "3.3": "In a gigantic canteen as big as a stadium, with an endless serving counter and steaming pots as big as houses, a cheerful man carries a tray loaded with a tower of plates up to the ceiling and happily pats his round belly with his free hand. Tiny diners at the tables stare in amazement.",
+  "_ru": {
+   "1.1": "Мужчина расстегнул рубашку, а его живот раздулся в гигантский красный помидор с зелёным хвостиком, и он довольно его поглаживает.",
+   "1.2": "Трое весёлых мужчин стоят в ряд в расстёгнутых рубашках, и у каждого живот раздулся в один гигантский круглый блестящий красный помидор с зелёным хвостиком и листиками на месте пупка. Все трое довольно поглаживают животы обеими руками. На столе рядом лежат пустые тарелки и вилки. Кухня, круглые животы в центре картинки.",
+   "1.3": "Гигантский весёлый мужчина ростом с башню стоит на городской площади в расстёгнутой рубашке, а его живот раздулся в огромный круглый блестящий красный помидор размером с дом, с зелёным хвостиком и листиками на месте пупка. Он довольно поглаживает его обеими руками. Крошечные прохожие в изумлении смотрят вверх.",
+   "2.1": "В праздничном зале на конкурсе едоков мужчина в полосатой футболке с вилкой в каждой руке уплетает тефтели одну за другой с огромной горы тефтелей на гигантском блюде, и живот у него раздувается идеально круглым. Судьи за боковым столом изумлённо смотрят, зрители ликуют.",
+   "2.2": "В праздничном зале на конкурсе едоков трое мужчин в полосатых футболках сидят в ряд и с вилкой в каждой руке уплетают тефтели одну за другой с трёх огромных гор тефтелей на гигантских блюдах, и животы у них раздуваются идеально круглыми. Судьи за боковым столом изумлённо смотрят, зрители ликуют.",
+   "2.3": "Гигантская гора тефтелей высотой с дом возвышается на исполинском блюде посреди городской площади во время конкурса едоков, а у её подножия мужчина в полосатой футболке с вилкой в каждой руке уплетает тефтели одну за другой, и живот у него раздувается идеально круглым. Крошечные судьи и крошечная толпа изумлённо смотрят.",
+   "3.1": "В большой светлой столовой с длинной раздачей и дымящимися кастрюлями весёлый мужчина несёт поднос, заставленный тарелками до самого носа: суп, котлеты с пюре, салат, булочки и стакан компота. Свободной рукой он радостно поглаживает свой круглый живот и облизывается. Другие посетители оборачиваются и глазеют.",
+   "3.2": "В большой светлой столовой с длинной раздачей трое весёлых мужчин идут в ряд, и каждый несёт поднос, заставленный тарелками до самого носа: суп, котлеты с пюре, салат, булочки и компот. Свободными руками они радостно поглаживают свои круглые животы и облизываются. Другие посетители глазеют.",
+   "3.3": "В гигантской столовой размером со стадион, с бесконечной раздачей и дымящимися кастрюлями размером с дом, весёлый мужчина несёт поднос с башней тарелок до самого потолка и свободной рукой радостно поглаживает круглый живот. Крошечные посетители за столиками изумлённо смотрят."
+  }
  }
 }
