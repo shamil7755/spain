@@ -1922,5 +1922,365 @@
    "3.2": "На переднем плане целый ряд из шести чаек на перилах причала, видных со спины, шепчется, и все показывают крыльями на одного дельфина в бескозырке, который застыл высоко в прыжке над морем в луче солнца. Он держит мяч на носу и ничего не замечает, рыбаки в лодке тоже показывают на него.",
    "3.3": "На переднем плане громадная толпа чаек, крабов и рыбаков, видных со спины, шепчется и показывает крыльями, клешнями и пальцами на одного дельфина-великана в бескозырке, который радугой перелетает через всю бухту, огромный, как корабль. Он держит мяч на носу и ничего не замечает, от его всплеска встаёт волна, луч солнца ведёт его, как прожектор."
   }
+ },
+ "ella": {
+  "_title": "ella — она",
+  "_sound": "Эйа",
+  "_best": 1,
+  "_key": [
+   "фея",
+   "шея",
+   "змея"
+  ],
+  "_assoc": [
+   "гномы показывают на фею",
+   "мужчины показывают на даму с длинной шеей",
+   "кролики показывают на змею-модницу"
+  ],
+  "_why": [
+   "«фея» без первой буквы → Эйа",
+   "«шея» без первой буквы → Эйа",
+   "«змея» кончается на «-ея» → Эйа"
+  ],
+  "1.1": "In the foreground two bearded garden gnomes, seen from behind, whisper to each other, and one of them points a finger at a single fairy woman hovering apart in the middle distance. She has transparent glowing wings, a sparkling dress and a magic wand, and she looks at a flower, noticing nothing. Sunny blooming garden, clear focus on the fairy.",
+  "1.2": "In the foreground a whole row of exactly five bearded garden gnomes, seen from behind, whisper to one another and all point their fingers at a single fairy woman hovering apart in the middle distance. She has transparent glowing wings, a sparkling dress and a magic wand, she admires a flower and notices nothing, glowing in a sunbeam. Sunny blooming garden.",
+  "1.3": "In the foreground a huge crowd of bearded garden gnomes, seen from behind, whispers and points hundreds of fingers at one single fairy woman in the middle distance. She hovers alone above a flower in a blazing halo of light, with huge transparent wings, a sparkling dress and a magic wand, noticing nothing. Every flower in the garden turns toward her, butterflies form arrows pointing at her.",
+  "2.1": "In the foreground exactly two men in hats, seen from behind, whisper to each other, and one of them points a finger at a single elegant woman standing apart in the middle distance. Her neck is extremely long, three times longer than normal, wrapped in many pearl necklaces, and she calmly sniffs the blossoms at the top of a tree, noticing nothing. Sunny park.",
+  "2.2": "In the foreground a whole row of exactly five men in hats, seen from behind, whisper and all point their fingers at one single elegant woman in the middle distance, whose neck is as long as a lamppost and wrapped in a striped scarf from top to bottom. Her head rises above the park trees, she feeds a bird on a rooftop and notices nothing.",
+  "2.3": "In the foreground a crowd of men in hats, seen from behind, tilt their heads back, whisper and point upward at one single elegant woman standing among city buildings, whose colossal neck rises higher than the skyscrapers, wrapped in miles of pearl necklaces. Her head is among the clouds, she smells a passing cloud like a flower and notices nothing. Airplanes circle around her neck.",
+  "3.1": "In the foreground exactly two rabbits, seen from behind, whisper to each other, and one of them points a paw at a single elegant female snake coiled apart in the middle distance. She has long eyelashes, red lipstick, a pink bow and a pearl necklace, and she admires herself in a hand mirror, noticing nothing. Sunny garden, clear focus on the snake.",
+  "3.2": "In the foreground a whole row of exactly six rabbits, seen from behind, whisper together and all point their paws at one single elegant female snake in the middle distance. She is coiled into a tall spiral on a garden bench, with long eyelashes, lipstick, a wide-brimmed hat and exactly three handbags hanging on her body, and she powders her nose, noticing nothing.",
+  "3.3": "In the foreground a huge crowd of rabbits, mice and birds, seen from behind, whisper and point paws and wings at one gigantic elegant female snake in the middle distance, coiled around a whole garden pavilion like a tower. She has long eyelashes, lipstick, a bow as big as a sail and strings of pearls, and she admires herself in a pond like in a mirror, noticing nothing.",
+  "_ru": {
+   "1.1": "Двое гномов на переднем плане шепчутся и показывают пальцем на фею с прозрачными крыльями, которая парит в стороне.",
+   "1.2": "На переднем плане целый ряд из пяти бородатых гномов, видных со спины, шепчется, и все показывают пальцами на одну фею, которая парит в стороне. У неё прозрачные светящиеся крылья, сверкающее платье и волшебная палочка, она любуется цветком и ничего не замечает, сияя в луче солнца.",
+   "1.3": "На переднем плане громадная толпа бородатых гномов, видных со спины, шепчется и показывает сотнями пальцев на одну-единственную фею вдали. Она парит над цветком в пылающем ореоле света, с огромными прозрачными крыльями, в сверкающем платье и с палочкой, и ничего не замечает. Все цветы сада повернулись к ней, бабочки выстроились стрелками.",
+   "2.1": "На переднем плане двое мужчин в шляпах, видных со спины, шепчутся, и один показывает пальцем на элегантную женщину, которая стоит в стороне. Шея у неё втрое длиннее обычной и вся в жемчужных ожерельях, она спокойно нюхает цветы на верхушке дерева и ничего не замечает.",
+   "2.2": "На переднем плане целый ряд из пяти мужчин в шляпах, видных со спины, шепчется, и все показывают пальцами на одну элегантную женщину вдали: шея у неё длиной с фонарный столб и сверху донизу обмотана полосатым шарфом. Голова поднялась над деревьями парка, она кормит птицу на крыше и ничего не замечает.",
+   "2.3": "На переднем плане толпа мужчин в шляпах, видных со спины, задрала головы, шепчется и показывает вверх на одну элегантную женщину среди городских домов: её исполинская шея поднимается выше небоскрёбов и обмотана километрами жемчуга. Голова в облаках, она нюхает проплывающее облако, как цветок, и ничего не замечает, вокруг шеи кружат самолёты.",
+   "3.1": "На переднем плане два кролика, видных со спины, шепчутся, и один показывает лапой на нарядную змею, которая свернулась в стороне. У неё длинные ресницы, красная помада, розовый бант и жемчужное ожерелье, она любуется собой в зеркальце и ничего не замечает.",
+   "3.2": "На переднем плане целый ряд из шести кроликов, видных со спины, шепчется, и все показывают лапами на одну нарядную змею вдали. Она свернулась высокой спиралью на садовой скамейке: длинные ресницы, помада, широкополая шляпа и три сумочки на теле, пудрит нос и ничего не замечает.",
+   "3.3": "На переднем плане громадная толпа кроликов, мышей и птиц, видных со спины, шепчется и показывает лапами и крыльями на одну змею-великаншу вдали, которая башней обвила целую садовую беседку. У неё длинные ресницы, помада, бант размером с парус и нити жемчуга, она любуется собой в пруду, как в зеркале, и ничего не замечает."
+  }
+ },
+ "usted": {
+  "_title": "usted — Вы (вежливо)",
+  "_sound": "устЭд",
+  "_best": 1,
+  "_key": [
+   "устав",
+   "устрица",
+   "уступить"
+  ],
+  "_assoc": [
+   "рядовой отдаёт честь генералу, под мышкой устав",
+   "официант кланяется важной устрице в цилиндре",
+   "два господина уступают друг другу дорогу: «только после Вас»"
+  ],
+  "_why": [
+   "«устав» → устЭд, начало слова",
+   "«устрица» → уст-Эд, начало слова",
+   "«уступить» → уст-Эд, начало слова"
+  ],
+  "1.1": "A young soldier stands rigidly at attention and salutes respectfully in front of one important moustached general with many medals on his chest. Under his arm the soldier holds a thick green military rulebook with a gold star on the cover. The general stands with his hands behind his back and nods graciously. Parade ground, formal and respectful mood.",
+  "1.2": "A young soldier stands rigidly at attention, stretched up like a string on his tiptoes, and salutes with both hands at once before one important moustached general whose chest is covered with medals down to his belt. Under the soldier's arm is a military rulebook as thick as a suitcase, with a gold star on its green cover. The general nods graciously. Parade ground.",
+  "1.3": "A tiny soldier stands at attention and salutes, trembling with respect, before a gigantic moustached general as tall as a tower, whose medals hang like shields and whose moustache spreads like wings. The soldier balances on a military rulebook as big as a house, green with a gold star on the cover. The general nods graciously from the clouds, flags snap, the parade ground shakes.",
+  "2.1": "A waiter in a black tailcoat bows deeply and respectfully, one hand behind his back, before an important oyster sitting on a velvet cushion on a restaurant chair. The oyster has a cartoon face in its open shell, wears a monocle and a tiny top hat, and nods graciously, a shining pearl beside it. Elegant restaurant, candlelight, very formal mood.",
+  "2.2": "A whole line of exactly five waiters in black tailcoats bows to the floor in perfect unison before one very important oyster with a monocle and a top hat, enthroned on a tower of velvet cushions on a restaurant chair. The oyster nods graciously from its open shell, a huge pearl shining beside it. A red carpet leads to its table, candles and silver gleam.",
+  "2.3": "A gigantic oyster as large as a carriage, with a cartoon face in its open shell, a monocle like a window and a top hat like a chimney, is enthroned in a palace hall beside a pearl the size of a globe. Hundreds of tiny waiters, generals and ministers in tailcoats bow to the ground before it in endless rows. It nods graciously, chandeliers blaze, trumpets sound.",
+  "3.1": "At a narrow doorway two gentlemen in top hats bow politely to each other at the same time, each with his hat in one hand and the other hand held out in an inviting gesture, each insisting that the other go through first. Neither moves. A butler holding the door open rolls his eyes. Elegant hall, extremely polite smiles.",
+  "3.2": "At a narrow doorway two gentlemen in top hats have been bowing and inviting each other to go first for so long that their beards have grown to the floor and cobwebs stretch between them and the door frame. Each still holds his hat in one hand and points politely at the door with the other. A queue of exactly six people behind them has fallen asleep standing.",
+  "3.3": "In front of a gigantic palace gate two enormous gentlemen in top hats as tall as towers bow to each other so deeply that their hats sweep the square, each inviting the other with a huge open hand to enter first. Centuries have passed: ivy has grown over their legs, birds nest in their beards, a city of waiting people has risen around their shoes. Neither gives in.",
+  "_ru": {
+   "1.1": "Рядовой вытянулся в струнку перед усатым генералом и почтительно отдаёт честь, под мышкой у него толстая книга устава со звездой.",
+   "1.2": "Молодой рядовой вытянулся в струнку на цыпочках и отдаёт честь сразу двумя руками перед важным усатым генералом, у которого грудь в медалях до самого ремня. Под мышкой у рядового устав толщиной с чемодан, зелёный, с золотой звездой на обложке. Генерал милостиво кивает.",
+   "1.3": "Крошечный рядовой стоит по стойке смирно и отдаёт честь, дрожа от почтения, перед усатым генералом-великаном ростом с башню: медали висят, как щиты, усы раскинулись, как крылья. Рядовой стоит на уставе размером с дом, зелёном, с золотой звездой. Генерал милостиво кивает из облаков, хлопают флаги, плац дрожит.",
+   "2.1": "Официант в чёрном фраке низко и почтительно кланяется, заложив руку за спину, перед важной устрицей, которая сидит на бархатной подушке на ресторанном стуле. У устрицы в раскрытой раковине лицо, монокль и крошечный цилиндр, рядом сияет жемчужина, и она милостиво кивает. Свечи, всё очень чинно.",
+   "2.2": "Целая шеренга из пяти официантов во фраках разом кланяется до пола перед одной очень важной устрицей с моноклем и в цилиндре, которая восседает на башне из бархатных подушек. Устрица милостиво кивает из раскрытой раковины, рядом сияет огромная жемчужина. К её столику ведёт красная дорожка, блестят свечи и серебро.",
+   "2.3": "Устрица-великан размером с карету, с лицом в раскрытой раковине, с моноклем как окно и цилиндром как труба, восседает в дворцовом зале рядом с жемчужиной величиной с глобус. Сотни крошечных официантов, генералов и министров во фраках бесконечными рядами кланяются ей до земли. Она милостиво кивает, пылают люстры, трубят трубы.",
+   "3.1": "У узкой двери два господина в цилиндрах одновременно вежливо кланяются друг другу: у каждого шляпа в одной руке, а другой он приглашающим жестом предлагает собеседнику пройти первым. Ни один не двигается. Дворецкий, который держит дверь, закатывает глаза, улыбки у обоих безупречно учтивые.",
+   "3.2": "У узкой двери два господина в цилиндрах кланяются и уступают друг другу дорогу так давно, что бороды отросли до пола, а между ними и косяком натянулась паутина. Каждый всё ещё держит шляпу в одной руке и вежливо показывает на дверь другой. Очередь из шести человек за ними уснула стоя.",
+   "3.3": "Перед исполинскими дворцовыми воротами два господина-великана в цилиндрах высотой с башни кланяются друг другу так низко, что шляпы метут площадь, и каждый громадной раскрытой ладонью приглашает другого войти первым. Прошли века: ноги заросли плющом, в бородах гнездятся птицы, вокруг ботинок вырос целый город ожидающих. Ни один не уступает."
+  }
+ },
+ "nosotros": {
+  "_title": "nosotros — мы (мужчины)",
+  "_sound": "носОтрос",
+  "_best": 3,
+  "_key": [
+   "«нос отрос»",
+   "носороги на тросе",
+   "«наш остров»"
+  ],
+  "_assoc": [
+   "четверо друзей с длинными носами показывают на себя",
+   "четыре носорога в одной связке показывают на себя",
+   "четверо робинзонов на своём островке показывают на себя"
+  ],
+  "_why": [
+   "«нос отрос» → носОтрос",
+   "«носороги» и «трос» → носО-трос",
+   "«наш остров» → носОтрос, и «наш» значит «мы»"
+  ],
+  "1.1": "Exactly four cheerful male friends with extremely long noses stand shoulder to shoulder in a tight row in a sunny park, grinning at the viewer. All four make the same gesture at the same moment: each man presses the tip of his own index finger into the middle of his own chest, pointing at himself, his elbow bent and his hand close to his body. They wear simple shirts and trousers of different bright colors. Warm friendly mood, their long noses are clearly visible.",
+  "1.2": "Exactly four cheerful male friends stand shoulder to shoulder in a sunny park, and their noses have grown as long as broomsticks, reaching far in front of them, with a bird perched on each nose. All four jab both thumbs into their own chests at the same moment, pointing at themselves, and grin at the viewer. They wear simple bright shirts. Warm friendly mood.",
+  "1.3": "Exactly four gigantic cheerful male friends stand shoulder to shoulder above a town, their noses grown as long as bridges, stretching over the rooftops, with trams running along them and laundry drying on them. All four jab their thumbs into their own chests at the same moment, pointing at themselves and laughing so that the windows rattle. Tiny townspeople stare up from the streets.",
+  "2.1": "Exactly four cheerful male rhinoceroses in neckties stand upright shoulder to shoulder on a mountain ledge, roped together at the waist with one thick steel cable like a team of climbers. All four point at their own chests with their front feet at the same moment and grin at the viewer. Snowy peaks behind, bright sun.",
+  "2.2": "Exactly four male rhinoceroses in neckties and climbing helmets hang on one thick steel cable over a mountain gorge, roped together like beads on a string, swinging, and all four point at their own chests with both front feet at the same moment, laughing at the viewer. The cable sags and creaks under their weight, eagles circle in alarm. Bright sun, snowy peaks.",
+  "2.3": "Exactly four gigantic male rhinoceroses in neckties, each as large as a mountain, stand shoulder to shoulder across a whole mountain range, roped together with a steel cable as thick as a tunnel. All four thump their own chests with their front feet at the same moment, pointing at themselves and roaring with laughter. Avalanches slide, clouds part, tiny climbers below hold on to the rocks.",
+  "3.1": "Exactly four cheerful bearded castaway men in ragged shorts stand shoulder to shoulder on a tiny round sandy island with a driftwood hut and a campfire, surrounded by blue ocean. All four point at their own chests with their thumbs at the same moment and grin at the viewer. A homemade flag made of a striped shirt flies above the hut. Bright sunny day.",
+  "3.2": "Exactly four cheerful bearded castaway men stand tightly shoulder to shoulder on a sandy island so tiny that their feet barely fit on it, hugging one another so as not to fall into the ocean. All four jab their thumbs into their own chests at the same moment, laughing at the viewer. A tiny hut sits on the head of the tallest man, a crab holds their flag. Sharks circle politely.",
+  "3.3": "Exactly four gigantic bearded castaway men sit shoulder to shoulder on a tiny sandy island in the middle of the ocean, each of them bigger than the island itself, their legs dangling in the water like cliffs. All four thump their own chests with their thumbs at the same moment and roar with laughter, raising waves. Whales swim between their ankles, a passing ocean liner looks like a toy.",
+  "_ru": {
+   "1.1": "Четверо друзей-мужчин с очень длинными носами стоят плечом к плечу и показывают пальцами на себя.",
+   "1.2": "Четверо весёлых друзей стоят плечом к плечу в солнечном парке, носы у них отросли длиной с черенок метлы и торчат далеко вперёд, на каждом носу сидит птичка. Все четверо разом тычут большими пальцами себе в грудь, показывают на себя и улыбаются зрителю.",
+   "1.3": "Четверо весёлых друзей-великанов стоят плечом к плечу над городком, носы у них отросли длиной с мосты и тянутся над крышами: по ним ходят трамваи и сушится бельё. Все четверо разом тычут большими пальцами себе в грудь и хохочут так, что дребезжат стёкла. Горожане таращатся снизу.",
+   "2.1": "Четыре весёлых носорога в галстуках стоят на задних ногах плечом к плечу на горном уступе, связанные по поясу одним толстым стальным тросом, как альпинисты в связке. Все четверо разом показывают передними ногами себе в грудь и улыбаются зрителю. Позади снежные вершины.",
+   "2.2": "Четыре носорога в галстуках и альпинистских касках висят на одном толстом стальном тросе над горным ущельем, нанизанные, как бусины, раскачиваются и все разом показывают обеими передними ногами себе в грудь, хохоча в лицо зрителю. Трос провис и скрипит под их весом, орлы тревожно кружат.",
+   "2.3": "Четыре носорога-великана в галстуках, каждый размером с гору, стоят плечом к плечу поперёк целого хребта, связанные стальным тросом толщиной с тоннель. Все четверо разом бьют себя передними ногами в грудь, показывают на себя и ревут от смеха. Сходят лавины, расступаются облака, крошечные альпинисты внизу вцепились в скалы.",
+   "3.1": "Четверо весёлых бородатых робинзонов в рваных шортах стоят плечом к плечу на крошечном круглом песчаном островке с хижиной из плавника и костром, вокруг синий океан. Все четверо разом показывают большими пальцами себе в грудь и улыбаются зрителю. Над хижиной развевается самодельный флаг из полосатой рубашки.",
+   "3.2": "Четверо весёлых бородатых робинзонов стоят вплотную плечом к плечу на островке, таком крошечном, что на нём едва помещаются ступни, и обнимают друг друга, чтобы не упасть в океан. Все четверо разом тычут большими пальцами себе в грудь и хохочут. Хижина стоит на голове самого высокого, флаг держит краб, вокруг вежливо кружат акулы.",
+   "3.3": "Четверо бородатых робинзонов-великанов сидят плечом к плечу на крошечном песчаном островке посреди океана: каждый больше самого острова, ноги свисают в воду, как утёсы. Все четверо разом бьют себя большими пальцами в грудь и ревут от смеха, поднимая волны. Между лодыжками плавают киты, проходящий лайнер кажется игрушкой."
+  }
+ },
+ "nosotras": {
+  "_title": "nosotras — мы (женщины)",
+  "_sound": "носОтрас",
+  "_best": 3,
+  "_key": [
+   "«нос отрос», женщины",
+   "носороги на тросе, женщины",
+   "«наш остров», женщины"
+  ],
+  "_assoc": [
+   "четыре подруги с длинными носами показывают на себя",
+   "четыре носорожихи в одной связке показывают на себя",
+   "четыре робинзонки на своём островке показывают на себя"
+  ],
+  "_why": [
+   "«нос отрос» → носОтрас; -as значит, что это женщины",
+   "«носороги» и «трос» → носО-трас",
+   "«наш остров» → носОтрас, и «наш» значит «мы»"
+  ],
+  "1.1": "Exactly four cheerful female friends with extremely long noses stand in a row with their arms around each other's shoulders and point at themselves with their thumbs, grinning at the viewer. They wear bright dresses and earrings. Sunny park, warm friendly mood, the long noses are clearly visible in profile.",
+  "1.2": "Exactly four cheerful female friends in bright dresses stand in a row with their arms around each other's shoulders, and their noses have grown as long as broomsticks, with a bird perched on each nose. All four point at themselves with their thumbs at the same moment and grin at the viewer. Their earrings sparkle, the long noses are clearly visible in profile. Sunny park, warm friendly mood.",
+  "1.3": "Exactly four gigantic cheerful female friends in bright dresses stand with their arms around each other's shoulders above a town, their noses grown as long as bridges, stretching over the rooftops, with laundry drying on them and cats walking along them. All four point at themselves with their thumbs at the same moment and laugh so that the windows rattle. Tiny townspeople stare up.",
+  "2.1": "Exactly four cheerful female rhinoceroses with long eyelashes, in bright dresses and with bows on their horns, stand upright shoulder to shoulder on a mountain ledge, roped together at the waist with one thick steel cable like a team of climbers. All four point at their own chests with their front feet at the same moment and grin at the viewer. Snowy peaks behind, bright sun.",
+  "2.2": "Exactly four female rhinoceroses with long eyelashes, in bright dresses and climbing helmets, hang on one thick steel cable over a mountain gorge, roped together like beads on a string, swinging, and all four point at their own chests with both front feet at the same moment, laughing at the viewer. The cable sags and creaks, their handbags dangle, eagles circle in alarm.",
+  "2.3": "Exactly four gigantic female rhinoceroses with long eyelashes, in bright dresses, with bows as big as sails on their horns, stand shoulder to shoulder across a whole mountain range, roped together with a steel cable as thick as a tunnel. All four thump their own chests with their front feet at the same moment, pointing at themselves and laughing. Avalanches slide, clouds part, tiny climbers hold on to the rocks.",
+  "3.1": "Exactly four cheerful castaway women in ragged bright dresses, with flowers in their hair, stand shoulder to shoulder on a tiny round sandy island with a driftwood hut and a campfire, surrounded by blue ocean. All four point at their own chests with their thumbs at the same moment and grin at the viewer. A homemade flag made of a flowery scarf flies above the hut. Bright sunny day.",
+  "3.2": "Exactly four cheerful castaway women in ragged bright dresses stand tightly shoulder to shoulder on a sandy island so tiny that their feet barely fit on it, hugging one another so as not to fall into the ocean. All four jab their thumbs into their own chests at the same moment, laughing at the viewer. A tiny hut sits on the head of the tallest woman, a crab holds their flag.",
+  "3.3": "Exactly four gigantic castaway women in ragged bright dresses sit shoulder to shoulder on a tiny sandy island in the middle of the ocean, each of them bigger than the island itself, their legs dangling in the water like cliffs. All four thump their own chests with their thumbs at the same moment and laugh, raising waves. Whales swim between their ankles, a passing ocean liner looks like a toy.",
+  "_ru": {
+   "1.1": "Четыре подруги с очень длинными носами обнялись за плечи и показывают большими пальцами на себя.",
+   "1.2": "Четыре весёлые подруги в ярких платьях стоят в ряд, обнявшись за плечи, носы у них отросли длиной с черенок метлы, на каждом носу сидит птичка. Все четверо разом показывают на себя большими пальцами и улыбаются зрителю. Сверкают серёжки, длинные носы хорошо видны в профиль.",
+   "1.3": "Четыре весёлые подруги-великанши в ярких платьях стоят над городком, обнявшись за плечи, носы у них отросли длиной с мосты и тянутся над крышами: на них сушится бельё и гуляют коты. Все четверо разом показывают на себя большими пальцами и хохочут так, что дребезжат стёкла. Горожане таращатся снизу.",
+   "2.1": "Четыре весёлые носорожихи с длинными ресницами, в ярких платьях и с бантами на рогах, стоят на задних ногах плечом к плечу на горном уступе, связанные по поясу одним толстым стальным тросом, как альпинистки в связке. Все четверо разом показывают передними ногами себе в грудь и улыбаются зрителю.",
+   "2.2": "Четыре носорожихи с длинными ресницами, в ярких платьях и альпинистских касках, висят на одном толстом стальном тросе над горным ущельем, нанизанные, как бусины, раскачиваются и все разом показывают обеими передними ногами себе в грудь, хохоча в лицо зрителю. Трос провис и скрипит, болтаются сумочки, орлы тревожно кружат.",
+   "2.3": "Четыре носорожихи-великанши с длинными ресницами, в ярких платьях и с бантами размером с паруса на рогах, стоят плечом к плечу поперёк целого хребта, связанные стальным тросом толщиной с тоннель. Все четверо разом бьют себя передними ногами в грудь, показывают на себя и хохочут. Сходят лавины, крошечные альпинисты вцепились в скалы.",
+   "3.1": "Четыре весёлые робинзонки в рваных ярких платьях, с цветами в волосах, стоят плечом к плечу на крошечном круглом песчаном островке с хижиной из плавника и костром, вокруг синий океан. Все четверо разом показывают большими пальцами себе в грудь и улыбаются зрителю. Над хижиной развевается флаг из цветастого платка.",
+   "3.2": "Четыре весёлые робинзонки в рваных ярких платьях стоят вплотную плечом к плечу на островке, таком крошечном, что на нём едва помещаются ступни, и обнимают друг друга, чтобы не упасть в океан. Все четверо разом тычут большими пальцами себе в грудь и хохочут. Хижина стоит на голове самой высокой, флаг держит краб.",
+   "3.3": "Четыре робинзонки-великанши в рваных ярких платьях сидят плечом к плечу на крошечном песчаном островке посреди океана: каждая больше самого острова, ноги свисают в воду, как утёсы. Все четверо разом бьют себя большими пальцами в грудь и хохочут, поднимая волны. Между лодыжками плавают киты, проходящий лайнер кажется игрушкой."
+  }
+ },
+ "vosotros": {
+  "_title": "vosotros — вы (мужчины)",
+  "_sound": "босОтрос",
+  "_best": 3,
+  "_key": [
+   "«босые», нос отрос",
+   "боссы на тросе",
+   "«ваш остров»"
+  ],
+  "_assoc": [
+   "на четверых босых мужчин с длинными носами показывает рука",
+   "на четверых боссов в одной связке показывает рука",
+   "рука показывает на четверых робинзонов на их островке"
+  ],
+  "_why": [
+   "«босые, нос отрос» → босОтрос",
+   "«боссы» и «трос» → бос-О-трос",
+   "«ваш остров» → vosotros, как пишется, и «ваш» значит «вы»"
+  ],
+  "1.1": "Exactly four barefoot men with extremely long noses stand in a row, with trousers rolled up and bare feet clearly visible, and look at the viewer in surprise. A large hand in the foreground, seen from behind, points an index finger straight at the whole group. Sandy beach, bright daylight, comic puzzled faces.",
+  "1.2": "Exactly four barefoot men with noses as long as broomsticks stand in a row on a beach, trousers rolled up, their huge bare feet with wiggling toes clearly visible, and stare at the viewer with comic alarm. Exactly two large hands in the foreground, seen from behind, point their index fingers straight at the whole group. Their shoes float away on a wave behind them. Bright daylight.",
+  "1.3": "Exactly four gigantic barefoot men with noses as long as bridges stand in a row in the shallow sea off a beach town, their enormous bare feet as big as fishing boats, and stare down in comic alarm. A colossal hand in the foreground, seen from behind, points its index finger straight at the whole group. Crabs flee from their toes, beach umbrellas fly, tiny bathers point at them too.",
+  "2.1": "Exactly four fat bosses in dark suits and ties, with cigars and briefcases, stand in a row on a mountain ledge, roped together at the waist with one thick steel cable like a team of climbers, and look at the viewer in surprise. A large hand in the foreground, seen from behind, points an index finger straight at the whole group. Snowy peaks, bright sun.",
+  "2.2": "Exactly four fat bosses in dark suits, with cigars and briefcases, hang on one thick steel cable over a mountain gorge, roped together like beads on a string, swinging and staring at the viewer with comic alarm. Exactly two large hands in the foreground, seen from behind, point their index fingers straight at the whole group. Banknotes flutter out of a briefcase, eagles circle.",
+  "2.3": "Exactly four gigantic fat bosses in dark suits, each as large as a mountain, with cigars like factory chimneys, stand in a row across a mountain range, roped together with a steel cable as thick as a tunnel, and stare down in comic alarm. A colossal hand in the foreground, seen from behind, points its index finger straight at the whole group. Avalanches slide, their briefcases crush forests.",
+  "3.1": "In the foreground a large hand, seen from behind, points an index finger across the water at a tiny round sandy island where exactly four bearded castaway men in ragged shorts stand in a row beside a driftwood hut and a campfire, looking back at the viewer in surprise. Blue ocean all around, the edge of a boat is visible in the foreground. Bright sunny day.",
+  "3.2": "In the foreground exactly two large hands, seen from behind, point their index fingers across the water at a sandy island so tiny that the four bearded castaway men on it stand pressed together, each on one foot, hugging one another and staring at the viewer with comic alarm. A tiny hut sits on the head of the tallest man. Sharks circle the island politely.",
+  "3.3": "In the foreground a colossal hand, seen from behind, points its index finger at exactly four gigantic bearded castaway men sitting in a row on a tiny sandy island in the middle of the ocean, each of them bigger than the island itself, their legs dangling in the water like cliffs. They stare back at the viewer in comic surprise. Whales swim between their ankles, an ocean liner looks like a toy.",
+  "_ru": {
+   "1.1": "Четверо босых мужчин с длинными носами удивлённо смотрят на зрителя, а на них из переднего плана указывает большая рука.",
+   "1.2": "Четверо босых мужчин с носами длиной с черенок метлы стоят в ряд на пляже: штаны закатаны, огромные босые ступни с шевелящимися пальцами хорошо видны, и все смотрят на зрителя с комичной тревогой. Две большие руки на переднем плане, видные сзади, показывают указательными пальцами на всю компанию. Позади на волне уплывают их ботинки.",
+   "1.3": "Четверо босых великанов с носами длиной с мосты стоят в ряд на мелководье у приморского городка, их громадные босые ступни размером с рыбацкие лодки, и они с комичной тревогой смотрят вниз. Исполинская рука на переднем плане, видная сзади, показывает указательным пальцем на всю компанию. От их пальцев удирают крабы, летят зонты, купальщики тоже показывают на них.",
+   "2.1": "Четверо толстых боссов в тёмных костюмах и галстуках, с сигарами и портфелями, стоят в ряд на горном уступе, связанные по поясу одним толстым стальным тросом, как альпинисты в связке, и удивлённо смотрят на зрителя. Большая рука на переднем плане, видная сзади, показывает указательным пальцем на всю компанию.",
+   "2.2": "Четверо толстых боссов в тёмных костюмах, с сигарами и портфелями, висят на одном толстом стальном тросе над горным ущельем, нанизанные, как бусины, раскачиваются и смотрят на зрителя с комичной тревогой. Две большие руки на переднем плане, видные сзади, показывают на всю компанию. Из портфеля сыплются купюры, кружат орлы.",
+   "2.3": "Четверо толстых боссов-великанов в тёмных костюмах, каждый размером с гору, с сигарами, как заводские трубы, стоят в ряд поперёк горного хребта, связанные стальным тросом толщиной с тоннель, и с комичной тревогой смотрят вниз. Исполинская рука на переднем плане, видная сзади, показывает указательным пальцем на всю компанию. Сходят лавины, портфели давят леса.",
+   "3.1": "На переднем плане большая рука, видная сзади, показывает указательным пальцем через воду на крошечный круглый песчаный островок, где четверо бородатых робинзонов в рваных шортах стоят в ряд у хижины из плавника и костра и удивлённо смотрят на зрителя. Вокруг синий океан, на переднем плане виден край лодки.",
+   "3.2": "На переднем плане две большие руки, видные сзади, показывают указательными пальцами через воду на островок, такой крошечный, что четверо бородатых робинзонов стоят на нём вплотную, каждый на одной ноге, обнимают друг друга и смотрят на зрителя с комичной тревогой. Хижина стоит на голове самого высокого, вокруг вежливо кружат акулы.",
+   "3.3": "На переднем плане исполинская рука, видная сзади, показывает указательным пальцем на четверых бородатых робинзонов-великанов, которые сидят в ряд на крошечном песчаном островке посреди океана: каждый больше самого острова, ноги свисают в воду, как утёсы. Они с комичным удивлением смотрят на зрителя, между лодыжками плавают киты, лайнер кажется игрушкой."
+  }
+ },
+ "vosotras": {
+  "_title": "vosotras — вы (женщины)",
+  "_sound": "босОтрас",
+  "_best": 3,
+  "_key": [
+   "«босые», нос отрос, женщины",
+   "боссы на тросе, женщины",
+   "«ваш остров», женщины"
+  ],
+  "_assoc": [
+   "на четырёх босых женщин с длинными носами показывает рука",
+   "на четырёх начальниц в одной связке показывает рука",
+   "рука показывает на четырёх робинзонок на их островке"
+  ],
+  "_why": [
+   "«босые, нос отрос» → босОтрас; -as значит, что это женщины",
+   "«боссы» и «трос» → бос-О-трас",
+   "«ваш остров» → vosotras, как пишется, и «ваш» значит «вы»"
+  ],
+  "1.1": "Exactly four barefoot women with extremely long noses stand in a row in bright summer dresses, bare feet clearly visible, and look at the viewer in surprise. A large hand in the foreground, seen from behind, points an index finger straight at the whole group. Sandy beach, bright daylight, comic puzzled faces.",
+  "1.2": "Exactly four barefoot women with noses as long as broomsticks stand in a row on a beach in bright summer dresses, their bare feet with wiggling toes clearly visible, and stare at the viewer with comic alarm. Exactly two large hands in the foreground, seen from behind, point their index fingers straight at the whole group. Their shoes float away on a wave behind them. Bright daylight.",
+  "1.3": "Exactly four gigantic barefoot women with noses as long as bridges stand in a row in the shallow sea off a beach town, in bright summer dresses, their enormous bare feet as big as fishing boats, and stare down in comic alarm. A colossal hand in the foreground, seen from behind, points its index finger straight at the whole group. Crabs flee from their toes, beach umbrellas fly, tiny bathers point too.",
+  "2.1": "Exactly four stern women bosses in dark business suits, with big glasses and briefcases, stand in a row on a mountain ledge, roped together at the waist with one thick steel cable like a team of climbers, and look at the viewer in surprise. A large hand in the foreground, seen from behind, points an index finger straight at the whole group. Snowy peaks, bright sun.",
+  "2.2": "Exactly four stern women bosses in dark business suits, with big glasses and briefcases, hang on one thick steel cable over a mountain gorge, roped together like beads on a string, swinging and staring at the viewer with comic alarm. Exactly two large hands in the foreground, seen from behind, point their index fingers straight at the whole group. Papers flutter out of a briefcase, eagles circle.",
+  "2.3": "Exactly four gigantic stern women bosses in dark business suits, each as large as a mountain, with glasses like lakes, stand in a row across a mountain range, roped together with a steel cable as thick as a tunnel, and stare down in comic alarm. A colossal hand in the foreground, seen from behind, points its index finger straight at the whole group. Avalanches slide, their briefcases crush forests.",
+  "3.1": "In the foreground a large hand, seen from behind, points an index finger across the water at a tiny round sandy island where exactly four castaway women in ragged bright dresses, with flowers in their hair, stand in a row beside a driftwood hut and a campfire, looking back at the viewer in surprise. Blue ocean all around, the edge of a boat is visible in the foreground. Bright sunny day.",
+  "3.2": "In the foreground exactly two large hands, seen from behind, point their index fingers across the water at a sandy island so tiny that the four castaway women in ragged bright dresses on it stand pressed together, each on one foot, hugging one another and staring at the viewer with comic alarm. A tiny hut sits on the head of the tallest woman. Sharks circle the island politely.",
+  "3.3": "In the foreground a colossal hand, seen from behind, points its index finger at exactly four gigantic castaway women in ragged bright dresses sitting in a row on a tiny sandy island in the middle of the ocean, each of them bigger than the island itself, their legs dangling in the water like cliffs. They stare back at the viewer in comic surprise. Whales swim between their ankles, an ocean liner looks like a toy.",
+  "_ru": {
+   "1.1": "Четыре босые женщины с длинными носами удивлённо смотрят на зрителя, а на них указывает большая рука.",
+   "1.2": "Четыре босые женщины с носами длиной с черенок метлы стоят в ряд на пляже в ярких летних платьях: босые ступни с шевелящимися пальцами хорошо видны, и все смотрят на зрителя с комичной тревогой. Две большие руки на переднем плане, видные сзади, показывают указательными пальцами на всю компанию. Позади на волне уплывают их туфли.",
+   "1.3": "Четыре босые великанши с носами длиной с мосты стоят в ряд на мелководье у приморского городка, в ярких летних платьях, их громадные босые ступни размером с рыбацкие лодки, и они с комичной тревогой смотрят вниз. Исполинская рука на переднем плане, видная сзади, показывает указательным пальцем на всю компанию. От их пальцев удирают крабы, летят зонты.",
+   "2.1": "Четыре строгие начальницы в тёмных деловых костюмах, в больших очках и с портфелями, стоят в ряд на горном уступе, связанные по поясу одним толстым стальным тросом, как альпинистки в связке, и удивлённо смотрят на зрителя. Большая рука на переднем плане, видная сзади, показывает указательным пальцем на всю компанию.",
+   "2.2": "Четыре строгие начальницы в тёмных деловых костюмах, в больших очках и с портфелями, висят на одном толстом стальном тросе над горным ущельем, нанизанные, как бусины, раскачиваются и смотрят на зрителя с комичной тревогой. Две большие руки на переднем плане, видные сзади, показывают на всю компанию. Из портфеля летят бумаги, кружат орлы.",
+   "2.3": "Четыре строгие начальницы-великанши в тёмных деловых костюмах, каждая размером с гору, в очках, как озёра, стоят в ряд поперёк горного хребта, связанные стальным тросом толщиной с тоннель, и с комичной тревогой смотрят вниз. Исполинская рука на переднем плане, видная сзади, показывает указательным пальцем на всю компанию. Сходят лавины, портфели давят леса.",
+   "3.1": "На переднем плане большая рука, видная сзади, показывает указательным пальцем через воду на крошечный круглый песчаный островок, где четыре робинзонки в рваных ярких платьях, с цветами в волосах, стоят в ряд у хижины из плавника и костра и удивлённо смотрят на зрителя. Вокруг синий океан, на переднем плане виден край лодки.",
+   "3.2": "На переднем плане две большие руки, видные сзади, показывают указательными пальцами через воду на островок, такой крошечный, что четыре робинзонки в рваных ярких платьях стоят на нём вплотную, каждая на одной ноге, обнимают друг друга и смотрят на зрителя с комичной тревогой. Хижина стоит на голове самой высокой, вокруг вежливо кружат акулы.",
+   "3.3": "На переднем плане исполинская рука, видная сзади, показывает указательным пальцем на четырёх робинзонок-великанш в рваных ярких платьях, которые сидят в ряд на крошечном песчаном островке посреди океана: каждая больше самого острова, ноги свисают в воду, как утёсы. Они с комичным удивлением смотрят на зрителя, между лодыжками плавают киты, лайнер кажется игрушкой."
+  }
+ },
+ "ellos": {
+  "_title": "ellos — они (мужчины)",
+  "_sound": "Эйос",
+  "_best": 1,
+  "_key": [
+   "эльфы",
+   "шмели",
+   "дельфины"
+  ],
+  "_assoc": [
+   "сплетницы показывают на компанию эльфов",
+   "божьи коровки показывают на компанию шмелей",
+   "чайки показывают на стаю дельфинов"
+  ],
+  "_why": [
+   "«эльфы»: то же начало, что у él, «он»",
+   "«шмели»: те же герои, что у él, «он»",
+   "«дельфины»: те же герои, что у él, «он»"
+  ],
+  "1.1": "In the foreground two gossiping women, seen from behind, whisper to each other, and one of them points a finger at a group of exactly four male elves standing apart in the middle distance. The elves have long pointed ears, green hats and bows on their backs, they argue among themselves and notice nothing. Sunny forest glade.",
+  "1.2": "In the foreground a row of exactly five gossiping women, seen from behind, whisper and all point their fingers at a group of exactly four male elves standing apart in the middle distance. The elves, with long pointed ears, green hats and bows on their backs, argue so heatedly among themselves, waving their arms, that they notice nothing. A sunbeam lights the group like a spotlight. Forest glade.",
+  "1.3": "In the foreground a huge crowd of gossiping women, seen from behind, whispers and points hundreds of fingers at a group of exactly four gigantic male elves in the middle distance, as tall as the forest trees. The elves, with long pointed ears, green hats and bows, argue loudly among themselves, shaking the treetops, and notice nothing. Birds scatter, a blazing sunbeam lights the four of them.",
+  "2.1": "In the foreground exactly two ladybugs, seen from behind, sit on a leaf and whisper to each other, and one of them points a leg at a group of exactly four fat fluffy male bumblebees in tiny bow ties hovering apart in the middle distance. The bumblebees hum and argue over one clover flower and notice nothing. Sunny meadow.",
+  "2.2": "In the foreground a row of exactly six ladybugs on a blade of grass, seen from behind, whisper together and all point their legs at a group of exactly four fat fluffy male bumblebees in bow ties and tiny top hats, hovering apart in a sunbeam. The bumblebees play cards on a daisy and notice nothing. Blooming meadow.",
+  "2.3": "In the foreground hundreds of ladybugs, butterflies and ants, seen from behind, crowd on the grass, whispering and pointing at a group of exactly four gigantic fluffy male bumblebees in bow ties, each as big as a blimp, hovering above the meadow in a blazing sunbeam. The bumblebees argue over a sunflower and notice nothing, the wind from their wings flattens the grass.",
+  "3.1": "In the foreground exactly two seagulls, seen from behind, stand on a pier railing and whisper to each other, and one of them points a wing at a group of exactly four male dolphins in small sailor caps leaping out of the sea together in the middle distance. They toss a ball to one another and notice nothing. Sunny blue sea.",
+  "3.2": "In the foreground a row of exactly six seagulls on a pier railing, seen from behind, whisper together and all point their wings at a group of exactly four male dolphins in sailor caps, frozen high in mid-leap above the sea in a sunbeam. The dolphins juggle balls with their noses and notice nothing. Sparkling water, fishermen in a boat point too.",
+  "3.3": "In the foreground a huge crowd of seagulls, crabs and fishermen, seen from behind, whisper and point wings, claws and fingers at a group of exactly four gigantic male dolphins in sailor caps, each as large as a ship, leaping over the whole bay in one arc like a rainbow. They toss a ball as big as a house and notice nothing. Their splash raises a wall of water.",
+  "_ru": {
+   "1.1": "Две сплетницы на переднем плане показывают пальцем на компанию из четырёх эльфов, которые стоят в стороне и о чём-то спорят.",
+   "1.2": "На переднем плане ряд из пяти сплетниц, видных со спины, шепчется, и все показывают пальцами на компанию из четырёх эльфов, которые стоят в стороне. Эльфы с длинными острыми ушами, в зелёных шляпах и с луками за спиной так горячо спорят и машут руками, что ничего не замечают. Солнечный луч освещает их, как прожектор.",
+   "1.3": "На переднем плане громадная толпа сплетниц, видных со спины, шепчется и показывает сотнями пальцев на компанию из четырёх эльфов-великанов вдали, ростом с лесные деревья. Эльфы с острыми ушами, в зелёных шляпах и с луками громко спорят между собой, сотрясая верхушки деревьев, и ничего не замечают. Разлетаются птицы, всех четверых освещает пылающий луч.",
+   "2.1": "На переднем плане две божьи коровки, видные со спины, сидят на листе и шепчутся, и одна показывает лапкой на компанию из четырёх толстых мохнатых шмелей в крошечных бабочках, которые висят в стороне. Шмели гудят, спорят из-за одного цветка клевера и ничего не замечают.",
+   "2.2": "На переднем плане ряд из шести божьих коровок на травинке, видных со спины, шепчется, и все показывают лапками на компанию из четырёх толстых мохнатых шмелей в бабочках и крошечных цилиндрах, которые висят в стороне в луче солнца. Шмели играют в карты на ромашке и ничего не замечают.",
+   "2.3": "На переднем плане сотни божьих коровок, бабочек и муравьёв, видных со спины, столпились на траве, шепчутся и показывают на компанию из четырёх шмелей-великанов в бабочках, каждый размером с дирижабль, которые висят над лугом в пылающем луче. Шмели спорят из-за подсолнуха и ничего не замечают, ветер от их крыльев укладывает траву.",
+   "3.1": "На переднем плане две чайки, видные со спины, стоят на перилах причала и шепчутся, и одна показывает крылом на компанию из четырёх дельфинов в матросских бескозырках, которые вместе выпрыгивают из моря в стороне. Они перебрасываются мячом и ничего не замечают.",
+   "3.2": "На переднем плане ряд из шести чаек на перилах причала, видных со спины, шепчется, и все показывают крыльями на компанию из четырёх дельфинов в бескозырках, которые застыли высоко в прыжке над морем в луче солнца. Дельфины жонглируют мячами на носах и ничего не замечают, рыбаки в лодке тоже показывают на них.",
+   "3.3": "На переднем плане громадная толпа чаек, крабов и рыбаков, видных со спины, шепчется и показывает крыльями, клешнями и пальцами на компанию из четырёх дельфинов-великанов в бескозырках, каждый размером с корабль: они одной дугой, как радуга, перелетают через всю бухту. Они перебрасываются мячом величиной с дом и ничего не замечают, от их всплеска встаёт стена воды."
+  }
+ },
+ "ellas": {
+  "_title": "ellas — они (женщины)",
+  "_sound": "Эйас",
+  "_best": 1,
+  "_key": [
+   "феи",
+   "шеи",
+   "змеи"
+  ],
+  "_assoc": [
+   "гномы показывают на стайку фей",
+   "мужчины показывают на компанию дам с длинными шеями",
+   "кролики показывают на компанию змей-модниц"
+  ],
+  "_why": [
+   "«феи»: те же героини, что у ella, «она»",
+   "«шеи»: те же героини, что у ella, «она»",
+   "«змеи»: те же героини, что у ella, «она»"
+  ],
+  "1.1": "In the foreground two bearded garden gnomes, seen from behind, whisper to each other, and one of them points a finger at a group of exactly four fairy women hovering apart in the middle distance. The fairies have transparent glowing wings and sparkling dresses, they chat among themselves and notice nothing. Sunny blooming garden.",
+  "1.2": "In the foreground a row of exactly five bearded garden gnomes, seen from behind, whisper and all point their fingers at a group of exactly four fairy women hovering apart in the middle distance. The fairies, with transparent glowing wings and sparkling dresses, chat and giggle among themselves and notice nothing. A sunbeam lights the group like a spotlight. Blooming garden.",
+  "1.3": "In the foreground a huge crowd of bearded garden gnomes, seen from behind, whispers and points hundreds of fingers at a group of exactly four gigantic fairy women in the middle distance, as tall as the garden trees. The fairies, with enormous transparent wings and sparkling dresses, chat among themselves and notice nothing. The wind from their wings bends the flowers, a blazing light surrounds the four of them.",
+  "2.1": "In the foreground exactly two men in hats, seen from behind, whisper to each other, and one of them points a finger at a group of exactly four elegant women standing apart in the middle distance. Their necks are extremely long, three times longer than normal, wrapped in pearl necklaces, and they chat high above the park benches, noticing nothing. Sunny park.",
+  "2.2": "In the foreground a row of exactly five men in hats, seen from behind, whisper and all point their fingers at a group of exactly four elegant women in the middle distance, whose necks are as long as lampposts and wrapped in striped scarves. Their heads chat above the park trees, sharing one ice cream, and notice nothing. Birds sit on their hats.",
+  "2.3": "In the foreground a crowd of men in hats, seen from behind, tilt their heads back, whisper and point upward at a group of exactly four elegant women standing among city buildings, whose colossal necks rise higher than the skyscrapers, wrapped in miles of pearls. Their heads gossip among the clouds and notice nothing. Airplanes weave between the four necks.",
+  "3.1": "In the foreground exactly two rabbits, seen from behind, whisper to each other, and one of them points a paw at a group of exactly four elegant female snakes coiled apart in the middle distance. They have long eyelashes, red lipstick, pink bows and pearl necklaces, they chat over tiny teacups and notice nothing. Sunny garden.",
+  "3.2": "In the foreground a row of exactly six rabbits, seen from behind, whisper together and all point their paws at a group of exactly four elegant female snakes in the middle distance, coiled into tall spirals on one garden bench. They have long eyelashes, lipstick, wide-brimmed hats and handbags, they compare hand mirrors and notice nothing. Sunny garden.",
+  "3.3": "In the foreground a huge crowd of rabbits, mice and birds, seen from behind, whisper and point paws and wings at a group of exactly four gigantic elegant female snakes in the middle distance, coiled around the towers of a garden palace. They have long eyelashes, lipstick, bows as big as sails and strings of pearls, they gossip above the rooftops and notice nothing.",
+  "_ru": {
+   "1.1": "Двое гномов на переднем плане показывают пальцем на стайку из четырёх фей, которые парят в стороне и болтают.",
+   "1.2": "На переднем плане ряд из пяти бородатых гномов, видных со спины, шепчется, и все показывают пальцами на стайку из четырёх фей, которые парят в стороне. Феи с прозрачными светящимися крыльями, в сверкающих платьях, болтают, хихикают и ничего не замечают. Солнечный луч освещает их, как прожектор.",
+   "1.3": "На переднем плане громадная толпа бородатых гномов, видных со спины, шепчется и показывает сотнями пальцев на стайку из четырёх фей-великанш вдали, ростом с садовые деревья. Феи с громадными прозрачными крыльями, в сверкающих платьях, болтают между собой и ничего не замечают. Ветер от их крыльев гнёт цветы, всех четверых окружает пылающий свет.",
+   "2.1": "На переднем плане двое мужчин в шляпах, видных со спины, шепчутся, и один показывает пальцем на компанию из четырёх элегантных женщин, которые стоят в стороне. Шеи у них втрое длиннее обычных и все в жемчужных ожерельях, они болтают высоко над парковыми скамейками и ничего не замечают.",
+   "2.2": "На переднем плане ряд из пяти мужчин в шляпах, видных со спины, шепчется, и все показывают пальцами на компанию из четырёх элегантных женщин вдали: шеи у них длиной с фонарные столбы и обмотаны полосатыми шарфами. Головы болтают над деревьями парка, делят одно мороженое и ничего не замечают, на шляпах сидят птицы.",
+   "2.3": "На переднем плане толпа мужчин в шляпах, видных со спины, задрала головы, шепчется и показывает вверх на компанию из четырёх элегантных женщин среди городских домов: их исполинские шеи поднимаются выше небоскрёбов и обмотаны километрами жемчуга. Головы сплетничают в облаках и ничего не замечают, между четырьмя шеями лавируют самолёты.",
+   "3.1": "На переднем плане два кролика, видных со спины, шепчутся, и один показывает лапой на компанию из четырёх нарядных змей, которые свернулись в стороне. У них длинные ресницы, красная помада, розовые банты и жемчужные ожерелья, они болтают за крошечными чашками чая и ничего не замечают.",
+   "3.2": "На переднем плане ряд из шести кроликов, видных со спины, шепчется, и все показывают лапами на компанию из четырёх нарядных змей вдали, которые свернулись высокими спиралями на одной садовой скамейке. У них длинные ресницы, помада, широкополые шляпы и сумочки, они сравнивают зеркальца и ничего не замечают.",
+   "3.3": "На переднем плане громадная толпа кроликов, мышей и птиц, видных со спины, шепчется и показывает лапами и крыльями на компанию из четырёх змей-великанш вдали, которые обвили башни садового дворца. У них длинные ресницы, помада, банты размером с паруса и нити жемчуга, они сплетничают над крышами и ничего не замечают."
+  }
+ },
+ "ustedes": {
+  "_title": "ustedes — Вы (вежливо, мн.ч.)",
+  "_sound": "устЭдес",
+  "_best": 1,
+  "_key": [
+   "устав, много генералов",
+   "устрицы",
+   "уступить, много господ"
+  ],
+  "_assoc": [
+   "рядовой отдаёт честь ряду генералов, под мышкой устав",
+   "официант кланяется столику важных устриц",
+   "толпа господ уступает друг другу дорогу"
+  ],
+  "_why": [
+   "«устав» → устЭдес; генералов много, значит «Вы» о нескольких людях",
+   "«устрицы» → уст-Эдес; их много",
+   "«уступить» → уст-Эдес; их много"
+  ],
+  "1.1": "A young soldier stands rigidly at attention and salutes respectfully in front of a row of exactly five important moustached generals with many medals. Under his arm the soldier holds a thick green military rulebook with a gold star on the cover. The generals stand side by side and nod graciously. Parade ground, formal and respectful mood.",
+  "1.2": "A young soldier stands rigidly at attention on his tiptoes and salutes with both hands at once before a long row of exactly ten important moustached generals whose chests are covered with medals. Under his arm is a military rulebook as thick as a suitcase, green with a gold star on the cover. The generals nod graciously all at the same moment. Parade ground, formal mood.",
+  "1.3": "A tiny soldier stands at attention and salutes, trembling with respect, before a row of exactly five gigantic moustached generals as tall as towers, whose medals hang like shields. The soldier balances on a military rulebook as big as a house, green with a gold star on the cover. The generals nod graciously from the clouds all at once, flags snap, the parade ground shakes.",
+  "2.1": "A waiter in a black tailcoat bows deeply and respectfully, one hand behind his back, before a restaurant table at which exactly four important oysters sit on velvet cushions. Each oyster has a cartoon face in its open shell, a monocle and a tiny top hat, and all four nod graciously, pearls shining beside them. Elegant restaurant, candlelight, very formal mood.",
+  "2.2": "A whole line of exactly five waiters in black tailcoats bows to the floor in perfect unison before a long table at which exactly four very important oysters with monocles and top hats are enthroned on towers of velvet cushions. The oysters nod graciously from their open shells, huge pearls shining. A red carpet leads to the table, candles and silver gleam.",
+  "2.3": "Exactly four gigantic oysters as large as carriages, with cartoon faces in their open shells, monocles like windows and top hats like chimneys, are enthroned in a row in a palace hall beside pearls the size of globes. Hundreds of tiny waiters, generals and ministers in tailcoats bow to the ground before them in endless rows. The oysters nod graciously, chandeliers blaze, trumpets sound.",
+  "3.1": "At a narrow doorway a group of exactly four gentlemen in top hats bow politely to one another at the same time, each with his hat in one hand and the other hand held out in an inviting gesture, each insisting that the others go through first. Nobody moves. A butler holding the door open rolls his eyes. Elegant hall, extremely polite smiles.",
+  "3.2": "At a narrow doorway a crowd of exactly eight gentlemen in top hats have been bowing and inviting one another to go first for so long that their beards have grown to the floor and cobwebs stretch between them and the door frame. Each still holds his hat in one hand and points politely at the door with the other. The butler has fallen asleep holding the door.",
+  "3.3": "In front of a gigantic palace gate a whole crowd of enormous gentlemen in top hats as tall as towers bow to one another so deeply that their hats sweep the square, each inviting all the others with a huge open hand to enter first. Centuries have passed: ivy has grown over their legs, birds nest in their beards, a city of waiting people has risen around their shoes.",
+  "_ru": {
+   "1.1": "Тот же рядовой с книгой устава вытянулся и отдаёт честь, но теперь перед ним целый ряд из пяти важных генералов.",
+   "1.2": "Молодой рядовой вытянулся на цыпочках и отдаёт честь сразу двумя руками перед длинным рядом из десяти важных усатых генералов, у которых вся грудь в медалях. Под мышкой у него устав толщиной с чемодан, зелёный, с золотой звездой. Генералы милостиво кивают все разом.",
+   "1.3": "Крошечный рядовой стоит по стойке смирно и отдаёт честь, дрожа от почтения, перед рядом из пяти усатых генералов-великанов ростом с башни, медали у них висят, как щиты. Рядовой стоит на уставе размером с дом, зелёном, с золотой звездой. Генералы разом милостиво кивают из облаков, хлопают флаги, плац дрожит.",
+   "2.1": "Официант в чёрном фраке низко и почтительно кланяется, заложив руку за спину, перед ресторанным столиком, за которым на бархатных подушках сидят четыре важные устрицы. У каждой в раскрытой раковине лицо, монокль и крошечный цилиндр, рядом сияют жемчужины, и все четыре милостиво кивают.",
+   "2.2": "Целая шеренга из пяти официантов во фраках разом кланяется до пола перед длинным столом, за которым на башнях из бархатных подушек восседают четыре очень важные устрицы с моноклями и в цилиндрах. Устрицы милостиво кивают из раскрытых раковин, сияют огромные жемчужины, к столу ведёт красная дорожка.",
+   "2.3": "Четыре устрицы-великана размером с кареты, с лицами в раскрытых раковинах, с моноклями как окна и цилиндрами как трубы, восседают в ряд в дворцовом зале рядом с жемчужинами величиной с глобус. Сотни крошечных официантов, генералов и министров во фраках бесконечными рядами кланяются им до земли. Устрицы милостиво кивают, пылают люстры.",
+   "3.1": "У узкой двери компания из четырёх господ в цилиндрах одновременно вежливо кланяется друг другу: у каждого шляпа в одной руке, а другой он приглашающим жестом предлагает остальным пройти первыми. Никто не двигается. Дворецкий, который держит дверь, закатывает глаза, улыбки у всех безупречно учтивые.",
+   "3.2": "У узкой двери толпа из восьми господ в цилиндрах кланяется и уступает друг другу дорогу так давно, что бороды отросли до пола, а между ними и косяком натянулась паутина. Каждый всё ещё держит шляпу в одной руке и вежливо показывает на дверь другой. Дворецкий уснул, не выпуская дверной ручки.",
+   "3.3": "Перед исполинскими дворцовыми воротами целая толпа господ-великанов в цилиндрах высотой с башни кланяется друг другу так низко, что шляпы метут площадь, и каждый громадной раскрытой ладонью приглашает остальных войти первыми. Прошли века: ноги заросли плющом, в бородах гнездятся птицы, вокруг ботинок вырос целый город ожидающих."
+  }
  }
 }
