@@ -242,5 +242,245 @@
    "3.2": "На зелёном склоне трое пилотов в шлемах только что приземлились на трёх больших разноцветных дельтапланах после очень долгого полёта и стоят в ряд, растирая плечи: руки и плечи ярко-красные и пульсируют от боли. Лица перекошены, рты широко раскрыты в стоне. Солнечный день.",
    "3.3": "Гигантский разноцветный дельтаплан шире всего холма приземлился на зелёный луг, а под ним крошечный пилот в шлеме растирает плечи: руки и плечи ярко-красные и пульсируют, от них расходятся линии боли, лицо перекошено от стона. Крошечные люди вокруг сочувственно морщатся. Солнечный день."
   }
+ },
+ "la película": {
+  "_title": "la película — фильм",
+  "_sound": "пелИкула",
+  "_best": 1,
+  "_key": [
+   "плёнка",
+   "пилот",
+   "плакала"
+  ],
+  "_assoc": [
+   "женщина-режиссёр с рупором запуталась в километрах киноплёнки, которая хлещет из старого проектора и обмотала её с ног до головы",
+   "женщина-пилот в кожаном шлеме и круглых очках летит на старом биплане, а за самолётом через всё небо разматывается длинная киноплёнка",
+   "на съёмочной площадке актриса играет грустную сцену и так плачет, что слёзы брызжут струями, а операторша снимает её, прячась под зонтиком"
+  ],
+  "_why": [
+   "película на слух похоже на «плёнка»: киноплёнка — это и есть фильм",
+   "«ПИЛот» → ПЕЛИкула: похожее начало «пил/пел»",
+   "«ПЛаКаЛа» → ПеЛиКуЛа: те же согласные «п-л-к-л», а в фильме актриса плакала"
+  ],
+  "1.1": "A woman film director in a beret, holding a megaphone, is hopelessly tangled from head to toe in endless loops of black film strip with perforated edges that pours out of an old movie projector like a waterfall and fills the room. A clapperboard without any writing lies on the floor. Beam of projector light.",
+  "1.2": "Exactly three old movie projectors stand in a row in a dark room and pour out endless loops of black film strip with perforated edges, and a woman film director holding a megaphone is hopelessly tangled in them from head to toe. The film strip fills the whole room in heaps. A clapperboard without any writing lies on the floor. Three beams of projector light.",
+  "1.3": "A gigantic old movie projector as big as a house stands in a town square and pours out endless loops of black film strip with perforated edges that pile up over the rooftops. A tiny woman film director holding a megaphone is hopelessly tangled in them from head to toe, and tiny passers-by stare. A huge beam of projector light.",
+  "2.1": "An old red biplane flies over a little town on a sunny day. In its open cockpit sits a woman pilot in a brown leather flying helmet and round goggles, waving cheerfully, and behind the plane a very long black film strip with perforated edges and tiny picture frames unwinds from a reel and ripples across the whole blue sky. People below look up and point.",
+  "2.2": "Exactly three old red biplanes fly in a row over a little town on a sunny day. In each open cockpit sits a woman pilot in a brown leather flying helmet and round goggles, waving cheerfully, and behind each plane a very long black film strip with perforated edges and tiny picture frames ripples across the blue sky. People below look up and point.",
+  "2.3": "A gigantic old red biplane, wider than the whole town, flies low over the rooftops. In its open cockpit a woman pilot in a brown leather flying helmet and round goggles waves cheerfully, and behind the plane an enormous black film strip with perforated edges and picture frames unwinds across the sky from horizon to horizon. Tiny townspeople look up in amazement.",
+  "3.1": "On a film set, an actress in a long evening dress plays a sad scene and cries so hard that two streams of tears spray from her eyes in arcs and splash into a growing puddle on the floor. A camerawoman films her with an old movie camera on a tripod, hiding under an open umbrella. Bright studio lights.",
+  "3.2": "On a film set, exactly three actresses in long evening dresses stand in a row and play a sad scene, crying so hard that streams of tears spray from their eyes in arcs and splash into a big puddle on the floor. A camerawoman films them with an old movie camera on a tripod, hiding under an open umbrella. Bright studio lights.",
+  "3.3": "A gigantic actress in a long evening dress, as tall as a building, stands on a huge film set and plays a sad scene, crying so hard that streams of tears spray from her eyes and flood the studio floor into a lake. Tiny camerawomen in tiny rowing boats film her with old movie cameras, hiding under umbrellas. Bright studio lights.",
+  "_ru": {
+   "1.1": "Женщина-режиссёр с рупором запуталась в километрах киноплёнки, которая хлещет из старого проектора и обмотала её с ног до головы.",
+   "1.2": "Три старых кинопроектора стоят в ряд в тёмной комнате и выбрасывают бесконечные петли чёрной киноплёнки с перфорацией по краям, а женщина-режиссёр с рупором безнадёжно запуталась в них с ног до головы. Плёнка грудами заполнила всю комнату. На полу лежит хлопушка без всяких надписей. Три луча проекторного света.",
+   "1.3": "Гигантский старый кинопроектор размером с дом стоит на городской площади и выбрасывает бесконечные петли чёрной киноплёнки с перфорацией по краям, которые громоздятся выше крыш. Крошечная женщина-режиссёр с рупором безнадёжно запуталась в них с ног до головы, а крошечные прохожие глазеют. Огромный луч проекторного света.",
+   "2.1": "Старый красный биплан летит над городком в солнечный день. В открытой кабине сидит женщина-пилот в коричневом кожаном лётном шлеме и круглых очках и весело машет рукой, а за самолётом с катушки разматывается очень длинная чёрная киноплёнка с перфорацией по краям и крошечными кадрами и колышется через всё голубое небо. Люди внизу смотрят вверх и показывают пальцами.",
+   "2.2": "Три старых красных биплана летят в ряд над городком в солнечный день. В каждой открытой кабине сидит женщина-пилот в коричневом кожаном лётном шлеме и круглых очках и весело машет рукой, а за каждым самолётом через голубое небо колышется очень длинная чёрная киноплёнка с перфорацией по краям и крошечными кадрами. Люди внизу смотрят вверх и показывают пальцами.",
+   "2.3": "Гигантский старый красный биплан шире всего городка летит низко над крышами. В открытой кабине женщина-пилот в коричневом кожаном лётном шлеме и круглых очках весело машет рукой, а за самолётом через всё небо от горизонта до горизонта разматывается огромная чёрная киноплёнка с перфорацией по краям и кадрами. Крошечные горожане в изумлении смотрят вверх.",
+   "3.1": "На съёмочной площадке актриса в длинном вечернем платье играет грустную сцену и плачет так сильно, что из глаз дугами брызжут две струи слёз и плещутся в растущую лужу на полу. Операторша снимает её на старую кинокамеру на треноге, прячась под раскрытым зонтиком. Яркий свет студийных ламп.",
+   "3.2": "На съёмочной площадке три актрисы в длинных вечерних платьях стоят в ряд и играют грустную сцену, плача так сильно, что из глаз дугами брызжут струи слёз и плещутся в большую лужу на полу. Операторша снимает их на старую кинокамеру на треноге, прячась под раскрытым зонтиком. Яркий свет студийных ламп.",
+   "3.3": "Гигантская актриса в длинном вечернем платье, ростом с дом, стоит на огромной съёмочной площадке и играет грустную сцену, плача так сильно, что струи слёз брызжут из глаз и разливаются по полу студии целым озером. Крошечные операторши в крошечных лодках снимают её на старые кинокамеры, прячась под зонтиками. Яркий свет студийных ламп."
+  }
+ },
+ "la excursión": {
+  "_title": "la excursión — экскурсия",
+  "_sound": "эскурсьОн",
+  "_best": 1,
+  "_key": [
+   "экскурсия",
+   "экскаватор",
+   "эскалатор"
+  ],
+  "_assoc": [
+   "женщина-экскурсовод с поднятым зонтиком ведёт по древним развалинам строй туристов-уток в панамках и с фотоаппаратами",
+   "женщина-экскурсовод ведёт большой жёлтый экскаватор к старинному замку, а туристы с фотоаппаратами едут в его поднятом ковше",
+   "женщина-экскурсовод с флажком ведёт туристов вверх по длинному эскалатору в подземном зале-дворце с люстрами и мозаиками"
+  ],
+  "_why": [
+   "excursión — это наша «экскурсия», слова родственные, ударение на последний слог",
+   "«ЭКСКАватор» → EXCUrsión: то же начало «экск», как в написании слова",
+   "«ЭСКАлатор» → ЭСКУРсьон: то же начало «эск»"
+  ],
+  "1.1": "A woman tour guide holding a raised folded umbrella above her head leads a neat line of ducks dressed as tourists, in sun hats, with tiny cameras around their necks and little backpacks, through ancient ruins with broken columns. She points at a column, and all the ducks obediently look where she points. Sunny day.",
+  "1.2": "Exactly three women tour guides, each holding a raised folded umbrella above her head, lead three neat lines of ducks dressed as tourists, in sun hats, with tiny cameras around their necks and little backpacks, through ancient ruins with broken columns. The guides point at a column, and all the ducks obediently look where they point. Sunny day.",
+  "1.3": "A gigantic woman tour guide, as tall as a tower, holds a raised folded umbrella above her head and leads a long neat line of tiny ducks dressed as tourists, in sun hats, with tiny cameras and little backpacks, through ancient ruins with broken columns. She points at a column, and all the ducks obediently look where she points.",
+  "2.1": "A woman tour guide in a sun hat drives a big plain yellow excavator along a country road toward an old stone castle, waving a small plain red pennant on a stick from the cab window. In the raised bucket of the excavator sits a group of cheerful tourists with cameras, taking photos of the castle. Sunny day, green hills.",
+  "2.2": "Exactly three big yellow excavators drive in a row along a country road toward an old stone castle, a woman tour guide in a sun hat at the wheel of each, waving a small plain red pennant on a stick from the cab window. In each raised bucket sits a group of cheerful tourists with cameras, taking photos of the castle. Sunny day.",
+  "2.3": "A gigantic yellow excavator, taller than the old stone castle beside it, stands on a green hill with its bucket raised high, and the bucket is full of tiny cheerful tourists with cameras taking photos of the castle towers. In the cab a woman tour guide in a sun hat waves a small plain red pennant on a stick. Tiny people below stare.",
+  "3.1": "In a grand underground hall that looks like a palace, with crystal chandeliers, marble arches and colorful mosaics, a woman tour guide holds up a small plain red pennant on a stick and leads a long line of tourists up a very long escalator. All the tourists gaze around in awe and take photos of the ceiling.",
+  "3.2": "In a grand underground hall that looks like a palace, with crystal chandeliers and colorful mosaics, exactly three long escalators run side by side, and on each a woman tour guide holds up a small plain red pennant on a stick and leads a line of tourists upward. All the tourists gaze around in awe and take photos of the ceiling.",
+  "3.3": "A gigantic escalator, as tall as a tower, rises from a city square up into the clouds. On it a woman tour guide holds up a small plain red pennant on a stick and leads an endless line of tiny tourists upward, all gazing around in awe and taking photos. Tiny people in the square below stare up.",
+  "_ru": {
+   "1.1": "Женщина-экскурсовод с поднятым зонтиком ведёт по древним развалинам строй туристов-уток в панамках и с фотоаппаратами.",
+   "1.2": "Три женщины-экскурсовода, каждая с поднятым над головой сложенным зонтиком, ведут по древним развалинам со сломанными колоннами три ровных строя уток, наряженных туристами: в панамках, с крошечными фотоаппаратами на шее и маленькими рюкзачками. Экскурсоводы показывают на колонну, и все утки послушно смотрят туда, куда они показывают. Солнечный день.",
+   "1.3": "Гигантская женщина-экскурсовод ростом с башню держит над головой поднятый сложенный зонтик и ведёт по древним развалинам со сломанными колоннами длинный ровный строй крошечных уток, наряженных туристами: в панамках, с крошечными фотоаппаратами и маленькими рюкзачками. Она показывает на колонну, и все утки послушно смотрят туда, куда она показывает.",
+   "2.1": "Женщина-экскурсовод в панаме ведёт большой однотонный жёлтый экскаватор по сельской дороге к старинному каменному замку и машет из окна кабины маленьким однотонным красным флажком. В поднятом ковше экскаватора сидит группа весёлых туристов с фотоаппаратами и фотографирует замок. Солнечный день, зелёные холмы.",
+   "2.2": "Три больших жёлтых экскаватора едут в ряд по сельской дороге к старинному каменному замку, за рулём каждого — женщина-экскурсовод в панаме, которая машет из окна кабины маленьким однотонным красным флажком. В каждом поднятом ковше сидит группа весёлых туристов с фотоаппаратами и фотографирует замок. Солнечный день.",
+   "2.3": "Гигантский жёлтый экскаватор выше стоящего рядом старинного каменного замка стоит на зелёном холме с высоко поднятым ковшом, а ковш полон крошечных весёлых туристов с фотоаппаратами, которые фотографируют башни замка. В кабине женщина-экскурсовод в панаме машет маленьким однотонным красным флажком. Крошечные люди внизу глазеют.",
+   "3.1": "В величественном подземном зале, похожем на дворец, с хрустальными люстрами, мраморными арками и яркими мозаиками женщина-экскурсовод поднимает маленький однотонный красный флажок и ведёт длинную вереницу туристов вверх по очень длинному эскалатору. Все туристы с восхищением озираются и фотографируют потолок.",
+   "3.2": "В величественном подземном зале, похожем на дворец, с хрустальными люстрами и яркими мозаиками рядом идут три длинных эскалатора, и на каждом женщина-экскурсовод поднимает маленький однотонный красный флажок и ведёт вверх вереницу туристов. Все туристы с восхищением озираются и фотографируют потолок.",
+   "3.3": "Гигантский эскалатор высотой с башню поднимается с городской площади прямо в облака. На нём женщина-экскурсовод поднимает маленький однотонный красный флажок и ведёт вверх бесконечную вереницу крошечных туристов, которые с восхищением озираются и фотографируют. Крошечные люди на площади внизу смотрят вверх."
+  }
+ },
+ "la cabeza": {
+  "_title": "la cabeza — голова",
+  "_sound": "кабЭса",
+  "_best": 1,
+  "_key": [
+   "кабачок",
+   "кабель",
+   "кабина"
+  ],
+  "_assoc": [
+   "женщина с гордым видом несёт на голове огромный зелёный кабачок, как причёску, и показывает пальцем на голову",
+   "женщина в спортивном костюме стоит на голове на большой катушке толстого чёрного электрического кабеля с вилкой на конце",
+   "женщина в кабинке на самом верху колеса обозрения держится обеими руками за голову: голова кружится, вокруг летают звёздочки"
+  ],
+  "_why": [
+   "cabeza начинается почти как «кабачок»: кабачок на голове",
+   "«КАБЕль» → КАБЭса: то же начало «кабе»",
+   "«КАБина» → КАБэса: то же начало «каб»"
+  ],
+  "1.1": "A woman walks proudly along a street balancing one enormous striped green zucchini on top of her head like an elaborate hairdo, tied with a ribbon under her chin. With one finger she points at her own head. Her neck is straight, her chin raised. Passers-by stare. Sunny market street, the head is the center of the picture.",
+  "1.2": "A woman walks proudly along a street balancing exactly three enormous striped green zucchini stacked on top of her head like a tall elaborate hairdo, tied with a ribbon under her chin. With one finger she points at her own head. Her neck is straight, her chin raised. Passers-by stare. Sunny market street, the head is the center of the picture.",
+  "1.3": "A gigantic woman, as tall as a tower, walks proudly through a little market town balancing on top of her head one enormous striped green zucchini as big as a house, like an elaborate hairdo, tied with a ribbon under her chin. With one finger she points at her own head. Tiny passers-by in the streets stare up at her.",
+  "2.1": "In a sunny yard, a woman in a red tracksuit does a headstand on top of a big wooden reel wound with thick black electric cable, a big plug dangling from the loose end. Her legs point straight up, her arms are spread for balance, and her head rests firmly on the reel. Passers-by stop and stare, the head is the center of the picture.",
+  "2.2": "In a sunny yard stand exactly three big wooden reels in a row, each wound with thick black electric cable, a big plug dangling from each loose end, and on top of each reel a woman in a red tracksuit does a headstand, legs pointing straight up, arms spread for balance. Passers-by stop and stare, the heads are the center of the picture.",
+  "2.3": "A gigantic wooden reel as big as a house, wound with enormously thick black electric cable, stands in a town square, a huge plug dangling from the loose end. On top of it a woman in a bright red tracksuit does a headstand, legs pointing straight up, arms spread for balance. Tiny people below stare up.",
+  "3.1": "At the very top of a big Ferris wheel above a sunny amusement park, a woman sits in a small open cabin and clutches her head with both hands: her head is spinning, and little stars and spirals circle around it. Her eyes are crossed, her hair stands on end. The amusement park below, the head is the center of the picture.",
+  "3.2": "At the top of a big Ferris wheel above a sunny amusement park, exactly three small open cabins hang side by side, and in each a woman clutches her head with both hands: their heads are spinning, little stars and spirals circle around them, their eyes are crossed. The amusement park below, the heads are the center of the picture.",
+  "3.3": "A gigantic Ferris wheel, taller than the mountains, rises over a little town, and in its topmost cabin, as big as a house, a woman clutches her head with both hands: her head is spinning, and huge stars and spirals circle around it above the clouds. Tiny people in the streets below look up and hold their own heads too.",
+  "_ru": {
+   "1.1": "Женщина с гордым видом несёт на голове огромный зелёный кабачок, как причёску, и показывает пальцем на голову.",
+   "1.2": "Женщина с гордым видом идёт по улице, балансируя на голове тремя огромными полосатыми зелёными кабачками, сложенными друг на друга, как высокая затейливая причёска, и подвязанными лентой под подбородком. Одним пальцем она показывает на свою голову. Шея прямая, подбородок поднят. Прохожие глазеют. Солнечная рыночная улица, голова в центре картинки.",
+   "1.3": "Гигантская женщина ростом с башню с гордым видом идёт через рыночный городок, балансируя на голове огромным полосатым зелёным кабачком размером с дом, как затейливой причёской, подвязанным лентой под подбородком. Одним пальцем она показывает на свою голову. Крошечные прохожие на улицах глазеют на неё снизу вверх.",
+   "2.1": "В солнечном дворе женщина в красном спортивном костюме стоит на голове на верхушке большой деревянной катушки, на которую намотан толстый чёрный электрический кабель, а со свободного конца свисает большая вилка. Ноги у неё торчат прямо вверх, руки раскинуты для равновесия, голова твёрдо упирается в катушку. Прохожие останавливаются и глазеют, голова в центре картинки.",
+   "2.2": "В солнечном дворе в ряд стоят три большие деревянные катушки, на каждую намотан толстый чёрный электрический кабель, с каждого свободного конца свисает большая вилка, а на верхушке каждой катушки женщина в красном спортивном костюме стоит на голове: ноги прямо вверх, руки раскинуты для равновесия. Прохожие останавливаются и глазеют, головы в центре картинки.",
+   "2.3": "Гигантская деревянная катушка размером с дом, на которую намотан невероятно толстый чёрный электрический кабель, стоит на городской площади, а со свободного конца свисает огромная вилка. На её верхушке женщина в ярко-красном спортивном костюме стоит на голове: ноги прямо вверх, руки раскинуты для равновесия. Крошечные люди внизу смотрят вверх.",
+   "3.1": "На самом верху большого колеса обозрения над солнечным парком аттракционов женщина сидит в маленькой открытой кабинке и обеими руками держится за голову: голова у неё кружится, а вокруг неё летают звёздочки и спиральки. Глаза у неё съехались к носу, волосы встали дыбом. Внизу парк аттракционов, голова в центре картинки.",
+   "3.2": "На вершине большого колеса обозрения над солнечным парком аттракционов рядом висят три маленькие открытые кабинки, и в каждой женщина обеими руками держится за голову: головы у них кружатся, вокруг летают звёздочки и спиральки, глаза съехались к носу. Внизу парк аттракционов, головы в центре картинки.",
+   "3.3": "Гигантское колесо обозрения выше гор возвышается над городком, и в его самой верхней кабинке размером с дом женщина обеими руками держится за голову: голова у неё кружится, а вокруг неё над облаками летают огромные звёздочки и спиральки. Крошечные люди на улицах внизу смотрят вверх и тоже держатся за головы."
+  }
+ },
+ "la pierna": {
+  "_title": "la pierna — нога",
+  "_sound": "пьЕрна",
+  "_best": 1,
+  "_key": [
+   "перина",
+   "таверна",
+   "перила"
+  ],
+  "_assoc": [
+   "из-под горы пышных пуховых перин торчит одна длинная женская нога в полосатом чулке и шевелит пальцами",
+   "в старой приморской таверне женщина в длинной юбке и красных сапожках пляшет на столе и так топает ногой, что подпрыгивают кружки и тарелки",
+   "на лестнице женщина в длинной юбке застряла ногой между столбиками перил и тянет её обеими руками, а соседи чешут затылки"
+  ],
+  "_why": [
+   "pierna на слух похоже на «перина»: нога из-под перины",
+   "«тавЕРНА» → пьЕРНА: тот же конец «-ерна» под ударением",
+   "«ПЕРила» → ПЬЕРна: то же начало «пер»"
+  ],
+  "1.1": "A tall pile of fluffy white feather beds and quilts lies on a wooden bed, and from the middle of the pile sticks out exactly one long woman's leg in a red-and-white striped stocking, raised straight up in the center of the picture. At its top is an ordinary human foot covered by the stocking, with a rounded heel and short toes that wiggle, little motion lines around them. The rest of the sleeper is completely hidden under the featherbeds. Cozy bedroom.",
+  "1.2": "In a cozy room stand exactly three wooden beds in a row, each with a tall pile of fluffy white featherbeds and quilts, and from the middle of each pile sticks out exactly one long slender leg in a red-and-white striped woolen stocking, raised straight up. The stockinged toes wiggle, little motion lines around them. The sleepers are completely hidden under the featherbeds.",
+  "1.3": "A gigantic pile of fluffy white featherbeds and quilts, as tall as a building, stands in the middle of a town square, and from its top sticks out exactly one long slender leg in a red-and-white striped woolen stocking, raised straight up to the clouds, its stockinged toes wiggling. Tiny passers-by stare up and point.",
+  "2.1": "In an old seaside tavern with wooden tables, barrels and hanging lanterns, a woman in a long folk skirt and tall red boots dances on a long wooden table: she raises one leg high and stamps it down so hard that the mugs and plates jump into the air. Her leg in the red boot is the center of the picture. Guests clap and laugh.",
+  "2.2": "In an old seaside tavern with barrels and hanging lanterns, exactly three women in long folk skirts and tall red boots dance in a row on a long wooden table: all three raise one leg high and stamp it down at the same moment, so the mugs and plates jump into the air. Their legs in red boots are the center of the picture. Guests clap and laugh.",
+  "2.3": "A gigantic old seaside tavern, taller than all the houses around it, stands on the shore, and a woman in a long folk skirt and tall red boots, as tall as the tavern itself, dances in front of it: she raises one leg high and stamps it down so hard that the tavern jumps and barrels and mugs fly out of its windows. Tiny townspeople clap and laugh.",
+  "3.1": "On the staircase of an old apartment house, a woman in a long skirt and thick woolen stockings has got one leg stuck between the carved wooden posts of the stair railing up to the knee. She pulls at it with both hands, puffing, while neighbors with shopping bags stop and scratch their heads. Her stuck leg is the center of the picture.",
+  "3.2": "On the staircase of an old apartment house, exactly three women in long skirts and thick woolen stockings stand in a row, and each has got one leg stuck between the carved wooden posts of the stair railing up to the knee. They pull at their legs with both hands, puffing, while neighbors stop and scratch their heads.",
+  "3.3": "A gigantic spiral staircase as tall as a tower, with a carved wooden railing, rises in the middle of a town square, and high up on it a woman in a long skirt and thick woolen stockings has got one leg stuck between the railing posts up to the knee. She pulls at it with both hands, puffing, while tiny passers-by below stare up and scratch their heads.",
+  "_ru": {
+   "1.1": "Из-под горы пышных пуховых перин торчит одна длинная женская нога в полосатом чулке и шевелит пальцами.",
+   "1.2": "В уютной комнате в ряд стоят три деревянные кровати, на каждой высокая гора пышных белых перин и одеял, и из середины каждой горы торчит ровно одна длинная стройная нога в красно-белом полосатом шерстяном чулке, поднятая прямо вверх. Пальцы в чулках шевелятся, вокруг них маленькие линии движения. Спящих совсем не видно под перинами.",
+   "1.3": "Гигантская гора пышных белых перин и одеял высотой с дом стоит посреди городской площади, и из её верхушки торчит ровно одна длинная стройная нога в красно-белом полосатом шерстяном чулке, поднятая прямо к облакам, пальцы в чулке шевелятся. Крошечные прохожие смотрят вверх и показывают пальцами.",
+   "2.1": "В старой приморской таверне с деревянными столами, бочками и висячими фонарями женщина в длинной народной юбке и высоких красных сапожках пляшет на длинном деревянном столе: она высоко поднимает одну ногу и так топает, что кружки и тарелки подпрыгивают в воздух. Нога в красном сапожке в центре картинки. Гости хлопают и смеются.",
+   "2.2": "В старой приморской таверне с бочками и висячими фонарями три женщины в длинных народных юбках и высоких красных сапожках пляшут в ряд на длинном деревянном столе: все три одновременно высоко поднимают одну ногу и топают, так что кружки и тарелки подпрыгивают в воздух. Ноги в красных сапожках в центре картинки. Гости хлопают и смеются.",
+   "2.3": "Гигантская старая таверна выше всех домов вокруг стоит на берегу, а перед ней пляшет женщина в длинной народной юбке и высоких красных сапожках, ростом с саму таверну: она высоко поднимает одну ногу и так топает, что таверна подпрыгивает, а из окон вылетают бочки и кружки. Крошечные горожане хлопают и смеются.",
+   "3.1": "На лестнице старого многоквартирного дома женщина в длинной юбке и толстых шерстяных чулках застряла ногой по колено между резными деревянными столбиками перил. Она пыхтя тянет ногу обеими руками, а соседи с сумками останавливаются и чешут затылки. Застрявшая нога в центре картинки.",
+   "3.2": "На лестнице старого многоквартирного дома в ряд стоят три женщины в длинных юбках и толстых шерстяных чулках, и каждая застряла ногой по колено между резными деревянными столбиками перил. Они пыхтя тянут ноги обеими руками, а соседи останавливаются и чешут затылки.",
+   "3.3": "Гигантская винтовая лестница высотой с башню, с резными деревянными перилами, поднимается посреди городской площади, и высоко на ней женщина в длинной юбке и толстых шерстяных чулках застряла ногой по колено между столбиками перил. Она пыхтя тянет ногу обеими руками, а крошечные прохожие внизу смотрят вверх и чешут затылки."
+  }
+ },
+ "la garganta": {
+  "_title": "la garganta — горло",
+  "_sound": "гаргАнта",
+  "_best": 1,
+  "_key": [
+   "Горгона",
+   "горгулья",
+   "варган"
+  ],
+  "_assoc": [
+   "Медуза Горгона со змеями вместо волос замотала больное горло шарфом и полощет его, запрокинув голову, а змеи на голове чихают",
+   "каменная горгулья с добрым женским лицом сидит на крыше замка в дождь, замотала горло шарфом и полощет его дождевой водой",
+   "женщина на горном склоне играет на варгане, и из её горла над долиной расходятся видимые звуковые волны"
+  ],
+  "_why": [
+   "garganta на слух похоже на «Горгона»: у Горгоны болит горло",
+   "«ГОРГулья» → ГАРГанта: то же начало «горг/гарг», а горгульи и есть водостоки, у которых вода льётся из горла",
+   "«варГАН» → гарГАНта: почти те же звуки «арган» под ударением"
+  ],
+  "1.1": "A mythical woman with green skin and living snakes instead of hair has a sore throat: her neck is wrapped in a thick warm scarf and one hand rests on her throat. She has thrown her head far back, face turned up to the ceiling, and gargles with her mouth wide open, water bubbles rising from it, holding a small clear glass of plain water in her other hand. The snakes on her head wear tiny scarves too and sneeze. Stone cave bathroom with a mirror.",
+  "1.2": "Exactly three mythical women with green skin and living snakes instead of hair stand in a row in a stone cave bathroom, all with sore throats: their necks are wrapped in thick warm scarves, one hand rests on each throat. All three have thrown their heads far back and gargle with mouths wide open, water bubbles rising, each holding a small clear glass of plain water. The snakes sneeze.",
+  "1.3": "A gigantic mythical woman with green skin and living snakes instead of hair, as tall as a tower, sits among rocky hills with a sore throat: her neck is wrapped in an enormous warm scarf, one hand on her throat. She throws her head far back and gargles, huge water bubbles rising from her open mouth. The snakes on her head sneeze. Tiny people stare.",
+  "2.1": "On the roof edge of an old stone castle on a rainy day sits a stone gargoyle with a kind female face, small wings and a thick knitted scarf wrapped around her throat. She has thrown her head far back and gargles rainwater with her mouth wide open, bubbles rising from it, one stone paw resting on her throat. Rain streams off the roof.",
+  "2.2": "On the roof edge of an old stone castle on a rainy day sit exactly three stone gargoyles in a row, each with a kind female face, small wings and a thick knitted scarf wrapped around her throat. All three have thrown their heads far back and gargle rainwater with their mouths wide open, bubbles rising, stone paws resting on their throats.",
+  "2.3": "A gigantic stone gargoyle with a kind female face and small wings, as big as a house, sits on the top of a castle tower above a little town on a rainy day, an enormous knitted scarf wrapped around her throat. She throws her head back and gargles rainwater, huge bubbles rising from her open mouth. Tiny townspeople with umbrellas stare up.",
+  "3.1": "On a rocky mountain slope at sunrise, a woman in a warm knitted sweater and a wool hat sits on a rock, holds a small metal jaw harp to her lips with one hand and plucks its thin tongue with the other. Visible sound waves ripple out from her throat across the valley, and music notes float in the cool air. Her throat is the center of the picture.",
+  "3.2": "On a rocky mountain slope at sunrise, exactly three women in warm knitted sweaters and wool hats sit in a row on rocks, each holding a small metal jaw harp to her lips and plucking its thin tongue. Visible sound waves ripple out from their throats across the valley, and music notes float in the cool air.",
+  "3.3": "A gigantic metal jaw harp, as big as a house, stands upright on a rocky mountain slope at sunrise, and a woman in a warm knitted sweater plucks its long thin tongue with both hands and sings along: visible sound waves ripple out from her throat and roll across the whole valley. Tiny people in the village below listen with open mouths.",
+  "_ru": {
+   "1.1": "Медуза Горгона со змеями вместо волос замотала больное горло шарфом и полощет его, запрокинув голову, змеи на голове тоже чихают.",
+   "1.2": "Три мифические женщины с зелёной кожей и живыми змеями вместо волос стоят в ряд в каменной пещерной ванной, у всех болит горло: шеи замотаны толстыми тёплыми шарфами, одна рука лежит на горле. Все три запрокинули головы и полощут горло, широко раскрыв рты, поднимаются пузыри, каждая держит маленький прозрачный стакан чистой воды. Змеи чихают.",
+   "1.3": "Гигантская мифическая женщина с зелёной кожей и живыми змеями вместо волос, ростом с башню, сидит среди скалистых холмов с больным горлом: шея замотана огромным тёплым шарфом, одна рука на горле. Она запрокидывает голову и полощет горло, из открытого рта поднимаются огромные пузыри. Змеи на её голове чихают. Крошечные люди глазеют.",
+   "2.1": "На краю крыши старого каменного замка в дождливый день сидит каменная горгулья с добрым женским лицом, маленькими крыльями и толстым вязаным шарфом на горле. Она запрокинула голову и полощет горло дождевой водой, широко раскрыв рот, из него поднимаются пузыри, одна каменная лапа лежит на горле. С крыши струями стекает дождь.",
+   "2.2": "На краю крыши старого каменного замка в дождливый день в ряд сидят три каменные горгульи, у каждой доброе женское лицо, маленькие крылья и толстый вязаный шарф на горле. Все три запрокинули головы и полощут горло дождевой водой, широко раскрыв рты, поднимаются пузыри, каменные лапы лежат на горле.",
+   "2.3": "Гигантская каменная горгулья с добрым женским лицом и маленькими крыльями, размером с дом, сидит на верхушке замковой башни над городком в дождливый день, на горле у неё огромный вязаный шарф. Она запрокидывает голову и полощет горло дождевой водой, из открытого рта поднимаются огромные пузыри. Крошечные горожане с зонтиками смотрят вверх.",
+   "3.1": "На каменистом горном склоне на рассвете женщина в тёплом вязаном свитере и шерстяной шапке сидит на камне, одной рукой прижимает к губам маленький металлический варган, а другой щиплет его тонкий язычок. Из её горла над долиной расходятся видимые звуковые волны, в прохладном воздухе парят ноты. Горло в центре картинки.",
+   "3.2": "На каменистом горном склоне на рассвете в ряд на камнях сидят три женщины в тёплых вязаных свитерах и шерстяных шапках, каждая прижимает к губам маленький металлический варган и щиплет его тонкий язычок. Из их горла над долиной расходятся видимые звуковые волны, в прохладном воздухе парят ноты.",
+   "3.3": "Гигантский металлический варган размером с дом стоит торчком на каменистом горном склоне на рассвете, а женщина в тёплом вязаном свитере обеими руками щиплет его длинный тонкий язычок и подпевает: из её горла расходятся видимые звуковые волны и катятся по всей долине. Крошечные люди в деревне внизу слушают, раскрыв рты."
+  }
+ },
+ "la espalda": {
+  "_title": "la espalda — спина",
+  "_sound": "эспАльда",
+  "_best": 1,
+  "_key": [
+   "пальма",
+   "спальник",
+   "пальто"
+  ],
+  "_assoc": [
+   "женщина на пляже стоит спиной к зрителю, а прямо из её спины растёт маленькая пальма с кокосами",
+   "женщина идёт по улице спиной к зрителю и несёт на спине огромный свёрнутый спальник, гораздо шире её плеч",
+   "на заснеженной улице женщина в длинном сером пальто стоит спиной к зрителю, а ей на спину кто-то приколол большое красное бумажное сердце"
+  ],
+  "_why": [
+   "в слове espalda слышна «пальма»: пальма на спине",
+   "«СПАЛЬник» → эСПАЛЬда: почти те же звуки «спаль»",
+   "«ПАЛЬто» → эсПАЛЬда: внутри то же «паль»"
+  ],
+  "1.1": "A woman in a swimsuit stands on a beach with her back turned to the viewer, hands on her hips, and a small green palm tree with coconuts grows straight out of the middle of her back. A tiny monkey climbs the palm. Her bare back fills the center of the picture. Blue sea and sky in the background.",
+  "1.2": "A woman in a one-piece swimsuit stands on a beach with her back turned to the viewer, hands on her hips, and exactly three small green palm trees with coconuts grow straight out of her back in a row from shoulder to shoulder. Tiny monkeys climb the palms. Her back fills the center of the picture. Blue sea and sky in the background.",
+  "1.3": "A woman in a one-piece swimsuit stands on a beach with her back turned to the viewer, hands on her hips, and a gigantic green palm tree as tall as a building grows straight out of the middle of her back, with huge coconuts high above. Monkeys climb its trunk. Tiny people on the beach stare up in amazement. Blue sea and sky.",
+  "2.1": "A woman walks along a busy city street with her back to the viewer, carrying on her back an enormous rolled-up green sleeping bag, much wider than her shoulders, strapped on with two belts. She bends forward under its weight, and passers-by squeeze past her. Her back is the center of the picture.",
+  "2.2": "A woman walks along a busy city street with her back to the viewer, carrying on her back exactly three enormous rolled-up sleeping bags, green, red and blue, stacked one on top of another higher than her head and strapped on with belts. She bends forward under their weight, and passers-by stare. Her back is the center of the picture.",
+  "2.3": "A woman walks along a country road with her back to the viewer, carrying on her back a gigantic rolled-up green sleeping bag as big as a house, strapped on with two belts. She bends forward under it, and its shadow covers the whole road. Tiny people in the fields stop and stare. Her back is the center of the picture.",
+  "3.1": "On a snowy city street, a woman in a long grey wool coat stands with her back to the viewer, and someone has pinned a big red paper heart right in the middle of the back of her coat. She does not notice and waits calmly, while people around smile and point at her back. Her back is the center of the picture.",
+  "3.2": "On a snowy city street, exactly three women in long grey wool coats stand in a queue with their backs to the viewer, and someone has pinned a big red paper heart in the middle of the back of each coat. They do not notice and wait calmly, while people around smile and point at their backs. Their backs are the center of the picture.",
+  "3.3": "A gigantic woman in a long grey wool coat, as tall as a tower, stands with her back to the viewer in a snowy town square, and a big red paper heart as large as a house is pinned in the middle of the back of her coat. She does not notice, while tiny townspeople below smile and point up at her back.",
+  "_ru": {
+   "1.1": "Женщина на пляже стоит спиной к зрителю, а прямо из её спины растёт маленькая пальма с кокосами.",
+   "1.2": "Женщина в слитном купальнике стоит на пляже спиной к зрителю, уперев руки в бока, а прямо из её спины в ряд от плеча до плеча растут три маленькие зелёные пальмы с кокосами. По пальмам карабкаются крошечные обезьянки. Спина в центре картинки. На заднем плане синее море и небо.",
+   "1.3": "Женщина в слитном купальнике стоит на пляже спиной к зрителю, уперев руки в бока, а прямо из середины её спины растёт гигантская зелёная пальма высотой с дом с огромными кокосами высоко наверху. По стволу карабкаются обезьянки. Крошечные люди на пляже в изумлении смотрят вверх. Синее море и небо.",
+   "2.1": "Женщина идёт по оживлённой городской улице спиной к зрителю и несёт на спине огромный свёрнутый зелёный спальник, гораздо шире её плеч, пристёгнутый двумя ремнями. Она согнулась вперёд под его тяжестью, а прохожие протискиваются мимо. Спина в центре картинки.",
+   "2.2": "Женщина идёт по оживлённой городской улице спиной к зрителю и несёт на спине три огромных свёрнутых спальника — зелёный, красный и синий, — сложенных друг на друга выше её головы и пристёгнутых ремнями. Она согнулась вперёд под их тяжестью, а прохожие глазеют. Спина в центре картинки.",
+   "2.3": "Женщина идёт по сельской дороге спиной к зрителю и несёт на спине гигантский свёрнутый зелёный спальник размером с дом, пристёгнутый двумя ремнями. Она согнулась под ним, а его тень накрыла всю дорогу. Крошечные люди в полях останавливаются и глазеют. Спина в центре картинки.",
+   "3.1": "На заснеженной городской улице женщина в длинном сером шерстяном пальто стоит спиной к зрителю, а кто-то приколол ей прямо посередине спины большое красное бумажное сердце. Она ничего не замечает и спокойно ждёт, а люди вокруг улыбаются и показывают на её спину. Спина в центре картинки.",
+   "3.2": "На заснеженной городской улице три женщины в длинных серых шерстяных пальто стоят в очереди спиной к зрителю, и кто-то приколол каждой посередине спины большое красное бумажное сердце. Они ничего не замечают и спокойно ждут, а люди вокруг улыбаются и показывают на их спины. Спины в центре картинки.",
+   "3.3": "Гигантская женщина в длинном сером шерстяном пальто, ростом с башню, стоит спиной к зрителю на заснеженной городской площади, а посередине спины её пальто приколото большое красное бумажное сердце размером с дом. Она ничего не замечает, а крошечные горожане внизу улыбаются и показывают вверх на её спину."
+  }
  }
 }
