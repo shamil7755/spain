@@ -962,5 +962,245 @@
    "3.2": "На маленькой кухне три треугольные чипсины начос с расплавленным жёлтым сыром сверху, каждая такая нелепо широкая, что не проходит в дверной проём, застряли одна за другой в дверной раме, и их края далеко торчат по обе стороны. Двое мужчин растерянно толкают и наклоняют их. Комическое усилие.",
    "3.3": "На городской площади лежит гигантская треугольная чипсина начос с расплавленным жёлтым сыром сверху, шириной со стадион, от одного края площади до другого. Крошечные люди переходят по ней, как по мосту, крошечные машины останавливаются у её края, не в силах объехать. Крошечные прохожие изумлённо глазеют."
   }
+ },
+ "estrecho": {
+  "_title": "estrecho — узкий",
+  "_sound": "эстрЭчо",
+  "_best": 1,
+  "_key": [
+   "стрейч",
+   "встреча",
+   "речка"
+  ],
+  "_assoc": [
+   "мужчина лежит на полу и изо всех сил втискивается в ужасно узкие джинсы-стрейч, молния не сходится",
+   "двое мужчин встретились нос к носу посреди узенького мостика над ущельем и не могут разойтись",
+   "речка такая узкая, что мужчина стоит над ней, поставив одну ногу на один берег, а другую на другой"
+  ],
+  "_why": [
+   "estrecho на слух похоже на «стрейч»; узкие джинсы",
+   "«вСТРЕЧа» → eSTRECHo: внутри то же «стреч», почти всё слово",
+   "«РЕЧка» → estRECHo: то же ударное «реч»"
+  ],
+  "1.1": "A red-faced man lies on his back on the bedroom floor, sucks in his stomach and struggles with all his strength to pull on a pair of extremely narrow skin-tight stretch jeans that are stuck halfway up his thighs. The zipper will not close, a button flies off. A mirror and a wardrobe nearby, comic struggle.",
+  "1.2": "Exactly three red-faced men lie side by side on their backs on a bedroom floor, suck in their stomachs and struggle with all their strength to pull on extremely narrow skin-tight stretch jeans that are stuck halfway up their thighs. The zippers will not close, buttons fly off. A mirror and a wardrobe nearby, comic struggle.",
+  "1.3": "A gigantic red-faced man as tall as a tower lies on his back across a whole city square, sucks in his stomach and struggles to pull on extremely narrow skin-tight stretch jeans as big as a house, stuck halfway up his thighs. A button as big as a wheel flies off, tiny passers-by watch in amazement.",
+  "2.1": "High in sunny mountains, two men walking from opposite ends meet face to face in the middle of an absurdly narrow plank footbridge over a deep ravine: the bridge is only as wide as a single boot, they stand nose to nose, unable to pass each other, balancing with their arms spread out.",
+  "2.2": "High in sunny mountains, exactly three absurdly narrow plank footbridges hang side by side over a deep ravine, each only as wide as a single boot, and on each of them two men walking from opposite ends meet face to face in the middle, unable to pass each other, balancing with their arms spread out.",
+  "2.3": "Two gigantic men as tall as towers, walking from opposite ends, meet face to face in the middle of an absurdly narrow mountain ridge between two peaks, the ridge only as wide as a single boot. They stand nose to nose above the clouds, unable to pass each other, and tiny climbers below stare up in amazement.",
+  "3.1": "In a green summer meadow flows an absurdly narrow river, no wider than a single step, and a man stands right over it with one foot on each bank, looking down in surprise. A tiny paper boat floats between his feet, and a cat jumps across the river in one easy hop. Sunny day.",
+  "3.2": "In a green summer meadow flow exactly three absurdly narrow parallel rivers, each no wider than a single step, and three men stand right over them, each with one foot on each bank, looking down in surprise. Tiny paper boats float between their feet. Sunny day.",
+  "3.3": "Seen from above, a gigantic winding river as long as a whole country crosses green plains and forests, yet it is absurdly narrow, no wider than a single step: a man stands over it with one foot on each bank, and tiny villages, bridges and cows along its banks look on in amazement.",
+  "_ru": {
+   "1.1": "Мужчина лежит на полу и, втянув живот, изо всех сил втискивается в ужасно узкие джинсы-стрейч, молния не сходится.",
+   "1.2": "Трое раскрасневшихся мужчин лежат рядом на спине на полу спальни, втягивают животы и изо всех сил натягивают ужасно узкие джинсы-стрейч, застрявшие на середине бёдер. Молнии не сходятся, отлетают пуговицы. Рядом зеркало и шкаф, комическая борьба.",
+   "1.3": "Гигантский раскрасневшийся мужчина ростом с башню лежит на спине поперёк всей городской площади, втягивает живот и изо всех сил натягивает ужасно узкие джинсы-стрейч размером с дом, застрявшие на середине бёдер. Отлетает пуговица размером с колесо, крошечные прохожие изумлённо смотрят.",
+   "2.1": "Высоко в солнечных горах двое мужчин, идущих с разных концов, встретились нос к носу посреди нелепо узкого дощатого мостика над глубоким ущельем: мостик шириной в один ботинок, они стоят лицом к лицу, не могут разойтись и балансируют, раскинув руки.",
+   "2.2": "Высоко в солнечных горах над глубоким ущельем рядом висят три нелепо узких дощатых мостика, каждый шириной в один ботинок, и на каждом двое мужчин, идущих с разных концов, встретились нос к носу посередине, не могут разойтись и балансируют, раскинув руки.",
+   "2.3": "Двое гигантских мужчин ростом с башню, идущих с разных концов, встретились нос к носу посреди нелепо узкого горного гребня между двумя вершинами, шириной в один ботинок. Они стоят лицом к лицу над облаками и не могут разойтись, а крошечные альпинисты внизу изумлённо смотрят вверх.",
+   "3.1": "По зелёному летнему лугу течёт нелепо узкая речка, шириной не больше одного шага, и мужчина стоит прямо над ней, поставив одну ногу на один берег, а другую на другой, и удивлённо смотрит вниз. Между его ногами плывёт крошечный бумажный кораблик, а кошка перепрыгивает речку одним лёгким прыжком. Солнечный день.",
+   "3.2": "По зелёному летнему лугу текут рядом три нелепо узкие речки, каждая шириной не больше одного шага, и трое мужчин стоят прямо над ними, каждый поставив одну ногу на один берег, а другую на другой, и удивлённо смотрят вниз. Между их ногами плывут крошечные бумажные кораблики. Солнечный день.",
+   "3.3": "Вид сверху: гигантская извилистая речка длиной во всю страну пересекает зелёные равнины и леса, но она нелепо узкая, шириной не больше одного шага: мужчина стоит над ней, поставив одну ногу на один берег, а другую на другой, а крошечные деревни, мостики и коровы по берегам изумлённо на это смотрят."
+  }
+ },
+ "elegante": {
+  "_title": "elegante — элегантный",
+  "_sound": "элегАнте",
+  "_best": 1,
+  "_key": [
+   "элегантный",
+   "баклажан",
+   "электрик"
+  ],
+  "_assoc": [
+   "жираф в цилиндре, фраке и с бабочкой на длинной шее изящно опирается на трость и держит бокал",
+   "живой баклажан во фраке, цилиндре и с тростью изящно стоит на грядке среди простых пыльных овощей",
+   "электрик во фраке, цилиндре и белых перчатках изящно вкручивает лампочку, оттопырив мизинец"
+  ],
+  "_why": [
+   "elegante это наше «элегантный», слова родственные",
+   "«баклаЖАН» → eleGANte: похожий конец «-лажан / -леган» с ударным «ан»",
+   "«ЭЛЕКтрик» → ELEGante: то же начало «элек / элег», «к» почти как «г»"
+  ],
+  "1.1": "A tall giraffe stands upright like a gentleman on exactly two hind legs in black trousers, its two front legs serving as arms in the sleeves of a perfectly tailored black tailcoat: one front hoof rests gracefully on a walking cane, the other holds a champagne glass between two hoof fingers. It wears a black top hat and a white bow tie on its long neck, chin raised, refined posture. Full figure from hat to hooves, exactly four limbs in total. Marble hall with a chandelier, admiring guests in evening dress.",
+  "1.2": "Exactly three tall giraffes stand upright like gentlemen on two hind legs each, in black trousers and perfectly tailored black tailcoats, front legs serving as arms: one front hoof of each rests gracefully on a walking cane, the other holds a champagne glass. Black top hats, white bow ties, chins raised. Marble hall with a chandelier, admiring guests in evening dress.",
+  "1.3": "A gigantic tall giraffe as tall as a tower stands upright like a gentleman on two hind legs in a city square, in black trousers and a perfectly tailored black tailcoat: one front hoof rests gracefully on a walking cane as tall as a lamppost, the other holds a champagne glass. Black top hat, white bow tie, chin raised. Tiny passers-by gaze up with admiration.",
+  "2.1": "In a vegetable garden, among ordinary dusty potatoes and cabbages, stands a living shiny purple eggplant with a cartoon face, thin arms and legs, in a perfectly tailored black tailcoat, a white bow tie and a black top hat. It leans gracefully on a thin walking cane, chin raised, refined posture, while the potatoes stare at it in admiration.",
+  "2.2": "In a vegetable garden, among ordinary dusty potatoes and cabbages, stand exactly three living shiny purple eggplants with cartoon faces, thin arms and legs, in perfectly tailored black tailcoats, white bow ties and black top hats. They lean gracefully on thin walking canes, chins raised, refined posture, while the potatoes stare at them in admiration.",
+  "2.3": "A gigantic living shiny purple eggplant as tall as a tower, with a cartoon face, in a perfectly tailored black tailcoat, a white bow tie and a black top hat, strolls gracefully through a village, leaning on a walking cane as tall as a tree, chin raised. Tiny villagers and tiny potatoes in the gardens gaze up with admiration.",
+  "3.1": "An electrician in a perfectly tailored black tailcoat, a white bow tie, a black top hat and white gloves stands gracefully on a stepladder and screws a light bulb into a ceiling lamp with two fingers, his little finger elegantly raised. A tool belt with pliers and coils of wire hangs over the tailcoat. Refined posture, bright room.",
+  "3.2": "Exactly three electricians in perfectly tailored black tailcoats, white bow ties, black top hats and white gloves stand gracefully on three stepladders in a row and screw light bulbs into ceiling lamps with two fingers, little fingers elegantly raised. Tool belts with pliers and coils of wire hang over the tailcoats. Refined posture, bright hall.",
+  "3.3": "A gigantic electrician as tall as a tower, in a perfectly tailored black tailcoat, a white bow tie, a black top hat and white gloves, stands gracefully in a city square and screws a light bulb as big as a house into a tall street lamp with two fingers, little finger elegantly raised. Tiny passers-by gaze up with admiration.",
+  "_ru": {
+   "1.1": "Жираф в цилиндре, фраке и с бабочкой на длинной шее изящно опирается на трость и держит бокал.",
+   "1.2": "Три высоких жирафа стоят как джентльмены, каждый на двух задних ногах, в чёрных брюках и безупречно сшитых чёрных фраках, передние ноги служат руками: одним копытом каждый изящно опирается на трость, в другом держит бокал шампанского. Чёрные цилиндры, белые бабочки, подбородки подняты. Мраморный зал с люстрой, восхищённые гости в вечерних нарядах.",
+   "1.3": "Гигантский жираф ростом с башню стоит как джентльмен на двух задних ногах посреди городской площади, в чёрных брюках и безупречно сшитом чёрном фраке: одним передним копытом он изящно опирается на трость высотой с фонарный столб, в другом держит бокал шампанского. Чёрный цилиндр, белая бабочка, подбородок поднят. Крошечные прохожие смотрят вверх с восхищением.",
+   "2.1": "На огороде среди простой пыльной картошки и капусты стоит живой блестящий фиолетовый баклажан с мультяшным лицом, тонкими ручками и ножками, в безупречно сшитом чёрном фраке, белой бабочке и чёрном цилиндре. Он изящно опирается на тонкую трость, подбородок поднят, осанка безупречная, а картофелины восхищённо на него глазеют.",
+   "2.2": "На огороде среди простой пыльной картошки и капусты стоят три живых блестящих фиолетовых баклажана с мультяшными лицами, тонкими ручками и ножками, в безупречно сшитых чёрных фраках, белых бабочках и чёрных цилиндрах. Они изящно опираются на тонкие трости, подбородки подняты, осанка безупречная, а картофелины восхищённо на них глазеют.",
+   "2.3": "Гигантский живой блестящий фиолетовый баклажан ростом с башню, с мультяшным лицом, в безупречно сшитом чёрном фраке, белой бабочке и чёрном цилиндре изящно прогуливается по деревне, опираясь на трость высотой с дерево, подбородок поднят. Крошечные жители и крошечные картофелины на огородах смотрят вверх с восхищением.",
+   "3.1": "Электрик в безупречно сшитом чёрном фраке, белой бабочке, чёрном цилиндре и белых перчатках изящно стоит на стремянке и двумя пальцами вкручивает лампочку в потолочный светильник, элегантно оттопырив мизинец. Поверх фрака висит пояс с инструментами, плоскогубцами и мотками провода. Безупречная осанка, светлая комната.",
+   "3.2": "Три электрика в безупречно сшитых чёрных фраках, белых бабочках, чёрных цилиндрах и белых перчатках изящно стоят в ряд на трёх стремянках и двумя пальцами вкручивают лампочки в потолочные светильники, элегантно оттопырив мизинцы. Поверх фраков висят пояса с инструментами, плоскогубцами и мотками провода. Безупречная осанка, светлый зал.",
+   "3.3": "Гигантский электрик ростом с башню, в безупречно сшитом чёрном фраке, белой бабочке, чёрном цилиндре и белых перчатках, изящно стоит посреди городской площади и двумя пальцами вкручивает лампочку размером с дом в высокий уличный фонарь, элегантно оттопырив мизинец. Крошечные прохожие смотрят вверх с восхищением."
+  }
+ },
+ "corto": {
+  "_title": "corto — короткий",
+  "_sound": "кОрто",
+  "_best": 1,
+  "_key": [
+   "корт",
+   "шорты",
+   "корги"
+  ],
+  "_assoc": [
+   "два теннисиста играют на корте длиной в два шага: стоят вплотную к сетке, и ракетки стукаются друг о друга",
+   "мужчина достаёт из стиральной машины любимые длинные брюки, а они сели и превратились в коротенькие шорты",
+   "рыжий корги с нелепо короткими лапками важно трусит по парку, почти касаясь травы животом"
+  ],
+  "_why": [
+   "corto это слово «корт» с буквой «о» на конце; очень короткий корт",
+   "«ШОРТы» → cORTo: то же «орт» под ударением",
+   "«КОРги» → CORto: то же ударное начало «кор»"
+  ],
+  "1.1": "Exactly two male tennis players stand on an absurdly short green tennis court that is only two steps long: they are squeezed right up against the net on both sides, their rackets clash together above it, and the back lines are right behind their heels. A ball is stuck between the rackets. Sunny stadium.",
+  "1.2": "Exactly three absurdly short green tennis courts, each only two steps long, lie side by side in a sunny stadium. On each of them two male tennis players are squeezed right up against the net from both sides, their rackets clash together above it, and the back lines are right behind their heels. Balls are stuck between the rackets.",
+  "1.3": "Two gigantic male tennis players as tall as towers stand on an absurdly short green tennis court in a city square, the court only two of their steps long: they are squeezed right up against the net from both sides, and their gigantic rackets clash together above it. Tiny spectators in the stands stare up in amazement.",
+  "2.1": "In a laundry room, a man pulls his favorite long blue trousers out of an open washing machine and holds them up in shock: they have shrunk into absurdly short little blue shorts that barely cover his palm. His mouth is open, a sock dangles from the drum. Bright laundry room, comic surprise.",
+  "2.2": "In a laundry room, a man pulls exactly three pairs of his favorite long trousers out of an open washing machine and holds them up in shock: all three have shrunk into absurdly short little shorts, blue, red and green, that barely cover his palms. His mouth is open. Bright laundry room, comic surprise.",
+  "2.3": "Over a city square, on a clothesline stretched between two towers, hangs a gigantic pair of blue shorts as big as a house, absurdly short next to the gigantic long trousers hanging beside them. A man stands below and stares at the shorts in shock, and tiny passers-by point at them in amazement.",
+  "3.1": "A fluffy ginger corgi with absurdly short legs trots proudly along a sunny park path: its legs are so short that its belly almost touches the grass, and its tiny paws blur with speed. Beside it walk the long legs of its owner, a man in jeans. The corgi smiles happily, ears up.",
+  "3.2": "Exactly three fluffy ginger corgis with absurdly short legs trot proudly in a row along a sunny park path: their legs are so short that their bellies almost touch the grass, and their tiny paws blur with speed. Beside them walk the long legs of their owner, a man in jeans. The corgis smile happily.",
+  "3.3": "A gigantic fluffy ginger corgi as big as a house trots proudly through a city square on absurdly short legs, each leg no taller than a mailbox, its belly almost touching the paving stones. It smiles happily, ears up, and tiny passers-by stare at its short legs and laugh kindly.",
+  "_ru": {
+   "1.1": "Два теннисиста играют на корте длиной в два шага: стоят вплотную к сетке, и ракетки стукаются друг о друга.",
+   "1.2": "На солнечном стадионе рядом лежат три нелепо коротких зелёных теннисных корта, каждый длиной в два шага. На каждом двое теннисистов стоят вплотную к сетке с обеих сторон, их ракетки стукаются над ней, а задние линии прямо у них за пятками. Мячи застряли между ракетками.",
+   "1.3": "Двое гигантских теннисистов ростом с башню стоят на нелепо коротком зелёном теннисном корте посреди городской площади, длиной всего в два их шага: они стоят вплотную к сетке с обеих сторон, и их гигантские ракетки стукаются над ней. Крошечные зрители на трибунах изумлённо смотрят вверх.",
+   "2.1": "В прачечной мужчина достаёт из открытой стиральной машины свои любимые длинные синие брюки и в шоке поднимает их: они сели и превратились в нелепо коротенькие синие шорты, едва прикрывающие его ладонь. Рот у него открыт, из барабана свисает носок. Светлая прачечная, комическое удивление.",
+   "2.2": "В прачечной мужчина достаёт из открытой стиральной машины три пары своих любимых длинных брюк и в шоке поднимает их: все три сели и превратились в нелепо коротенькие шорты, синие, красные и зелёные, едва прикрывающие его ладони. Рот у него открыт. Светлая прачечная, комическое удивление.",
+   "2.3": "Над городской площадью на бельевой верёвке, натянутой между двумя башнями, висят гигантские синие шорты размером с дом, нелепо короткие рядом с гигантскими длинными брюками, висящими по соседству. Мужчина стоит внизу и в шоке смотрит на шорты, а крошечные прохожие изумлённо показывают на них пальцами.",
+   "3.1": "Пушистый рыжий корги с нелепо короткими лапками гордо трусит по солнечной парковой дорожке: лапки такие короткие, что животом он почти касается травы, а крошечные лапки мелькают от скорости. Рядом шагают длинные ноги его хозяина, мужчины в джинсах. Корги счастливо улыбается, уши торчком.",
+   "3.2": "Три пушистых рыжих корги с нелепо короткими лапками гордо трусят друг за другом по солнечной парковой дорожке: лапки такие короткие, что животами они почти касаются травы, а крошечные лапки мелькают от скорости. Рядом шагают длинные ноги их хозяина, мужчины в джинсах. Корги счастливо улыбаются.",
+   "3.3": "Гигантский пушистый рыжий корги размером с дом гордо трусит через городскую площадь на нелепо коротких лапках, каждая не выше почтового ящика, и животом почти касается брусчатки. Он счастливо улыбается, уши торчком, а крошечные прохожие смотрят на его короткие лапки и добродушно смеются."
+  }
+ },
+ "largo": {
+  "_title": "largo — длинный",
+  "_sound": "лАрго",
+  "_best": 1,
+  "_key": [
+   "ларёк",
+   "шланг",
+   "лайка"
+  ],
+  "_assoc": [
+   "уличный ларёк с полосатым навесом тянется вдоль дороги до самого горизонта, а продавец разъезжает за прилавком на роликах",
+   "мужчина поливает один цветочный горшок из садового шланга, а шланг тянется через весь сад, улицу и холмы до самого горизонта",
+   "упряжка ездовых лаек такая длинная, что тянется по снежной равнине до самого горизонта"
+  ],
+  "_why": [
+   "largo начинается как слово «ларёк»; очень длинный ларёк",
+   "«шЛАНГ» → LARGo: то же «ла» и «г», «н» почти как «р»",
+   "«ЛАЙКа» → LARGo: тот же склад «ла-й-ка / лар-го»: ударное «ла», потом мягкий звук и «к» почти как «г»"
+  ],
+  "1.1": "A street kiosk with a striped awning and a counter stretches along a road in an absurdly long line all the way to the horizon, getting smaller with distance. Behind its endless counter a male seller in an apron rolls along on roller skates to serve customers. Sunny street, strong perspective, the kiosk never ends.",
+  "1.2": "Exactly three street kiosks with striped awnings and counters stretch side by side along a road in absurdly long parallel lines all the way to the horizon, getting smaller with distance. Behind each endless counter a male seller in an apron rolls along on roller skates to serve customers. Sunny street, strong perspective.",
+  "1.3": "Seen from a plane high above, a gigantic street kiosk with a striped awning stretches across a whole country in an absurdly long line, over mountains, rivers and forests, all the way to the horizon. Far below, a tiny male seller on roller skates rolls along its endless counter, and tiny people wave from tiny towns.",
+  "2.1": "In a sunny garden, a man waters a single small flower pot with a green garden hose, and the hose is absurdly long: it stretches behind him across the whole garden, over the fence, along the street and over green hills all the way to the horizon, where a tiny faucet stands. Strong perspective, comic patience.",
+  "2.2": "In a sunny garden, a man waters a single small flower pot with exactly three green garden hoses at once, and all three hoses are absurdly long: they stretch behind him side by side across the whole garden, over the fence, along the street and over green hills all the way to the horizon. Strong perspective.",
+  "2.3": "A gigantic green garden hose as thick as a tower winds through a whole city, along streets, over bridges and around buildings, absurdly long, stretching all the way to the horizon. At its end a man waters a single small flower pot, and tiny passers-by climb over the hose in amazement.",
+  "3.1": "A man rides a wooden dog sled across a snowy plain, pulled by an absurdly long team of fluffy grey-and-white northern sled dogs: the dogs run in pairs in a line that stretches all the way to the horizon, the first ones tiny in the distance. Frosty sunny day, strong perspective.",
+  "3.2": "Exactly three wooden dog sleds race side by side across a snowy plain, each pulled by an absurdly long team of fluffy grey-and-white northern sled dogs running in pairs, the three lines of dogs stretching all the way to the horizon. A man rides each sled. Frosty sunny day, strong perspective.",
+  "3.3": "Seen from a plane high above, an absurdly long team of fluffy grey-and-white northern sled dogs running in pairs stretches across a whole snowy country, over frozen rivers and hills, to the horizon, pulling a single wooden sled with a man. Tiny villages along the way watch in amazement.",
+  "_ru": {
+   "1.1": "Уличный ларёк с полосатым навесом тянется вдоль дороги до самого горизонта, а продавец разъезжает за бесконечным прилавком на роликах.",
+   "1.2": "Три уличных ларька с полосатыми навесами и прилавками тянутся рядом вдоль дороги нелепо длинными параллельными линиями до самого горизонта, уменьшаясь вдали. За каждым бесконечным прилавком продавец в фартуке разъезжает на роликах, обслуживая покупателей. Солнечная улица, сильная перспектива.",
+   "1.3": "Вид с самолёта: гигантский уличный ларёк с полосатым навесом тянется нелепо длинной линией через всю страну, через горы, реки и леса, до самого горизонта. Далеко внизу крошечный продавец на роликах катится вдоль бесконечного прилавка, а крошечные люди машут из крошечных городков.",
+   "2.1": "В солнечном саду мужчина поливает один маленький цветочный горшок из зелёного садового шланга, а шланг нелепо длинный: он тянется за ним через весь сад, через забор, вдоль улицы и по зелёным холмам до самого горизонта, где стоит крошечный кран. Сильная перспектива, комическое терпение.",
+   "2.2": "В солнечном саду мужчина поливает один маленький цветочный горшок сразу из трёх зелёных садовых шлангов, и все три нелепо длинные: они тянутся за ним рядом через весь сад, через забор, вдоль улицы и по зелёным холмам до самого горизонта. Сильная перспектива.",
+   "2.3": "Гигантский зелёный садовый шланг толщиной с башню вьётся через весь город, вдоль улиц, через мосты и вокруг домов, нелепо длинный, до самого горизонта. На его конце мужчина поливает один маленький цветочный горшок, а крошечные прохожие изумлённо перелезают через шланг.",
+   "3.1": "Мужчина едет на деревянных нартах по снежной равнине, а тянет их нелепо длинная упряжка пушистых серо-белых северных ездовых лаек: собаки бегут парами в линию, которая тянется до самого горизонта, и первые еле видны вдали. Морозный солнечный день, сильная перспектива.",
+   "3.2": "Три деревянные нарты мчатся рядом по снежной равнине, и каждую тянет нелепо длинная упряжка пушистых серо-белых северных ездовых лаек, бегущих парами, а три линии собак тянутся до самого горизонта. На каждых нартах едет мужчина. Морозный солнечный день, сильная перспектива.",
+   "3.3": "Вид с самолёта: нелепо длинная упряжка пушистых серо-белых северных ездовых лаек, бегущих парами, тянется через всю снежную страну, через замёрзшие реки и холмы, до самого горизонта и тянет одни деревянные нарты с мужчиной. Крошечные деревни по пути изумлённо смотрят."
+  }
+ },
+ "interesante": {
+  "_title": "interesante — интересный",
+  "_sound": "интересАнте",
+  "_best": 1,
+  "_key": [
+   "интересный",
+   "Санта",
+   "телескоп"
+  ],
+  "_assoc": [
+   "мужчина читает книгу, не замечая ничего вокруг, а из её страниц вылезают динозавр, пиратский корабль и ракета",
+   "Санта-Клаус в кресле, затаив дыхание, разглядывает снежный шар, в котором живёт крошечный зимний городок",
+   "мужчина на крыше так увлечённо смотрит в телескоп, что не замечает, как кот утаскивает его бутерброд"
+  ],
+  "_why": [
+   "interesante это наше «интересный», слова родственные",
+   "«САНТа» → intereSANTe: то же ударное «сант»",
+   "«ТЕЛЕСкоп» → inTERESante: «телес» почти как «терес», «л» вместо «р»"
+  ],
+  "1.1": "A man sits in an armchair and reads an open book with total fascination, eyes wide, leaning into it. From the pages of the book a small roaring dinosaur, a pirate ship on a wave and a rocket with a fiery trail burst out into the room above his head. Cozy evening room with a lamp.",
+  "1.2": "A man sits in an armchair and reads exactly three open books at once with total fascination, eyes wide, leaning into them. From the pages a small roaring dinosaur, a pirate ship on a wave and a rocket with a fiery trail burst out into the room above his head, one from each book. Cozy evening room with a lamp.",
+  "1.3": "In a city square stands a gigantic open book as big as a house, and a man sits in an armchair in front of it, reading with total fascination. From its pages a roaring dinosaur, a pirate ship on a wave and a rocket with a fiery trail, all gigantic, burst out into the sky. Tiny passers-by stare up in amazement.",
+  "2.1": "Santa Claus in his red suit with white fur trim, a wide black belt, round glasses and a red cap sits in an armchair and stares with total fascination into a big snow globe in his hands: inside it a tiny living winter town moves, tiny people skate on a pond, a tiny train runs and snow swirls. His tea is forgotten.",
+  "2.2": "Santa Claus in his red suit with white fur trim, a wide black belt, round glasses and a red cap sits in an armchair and stares with total fascination at exactly three big snow globes on the table: inside each a different tiny living winter town moves, with skaters, tiny trains and swirling snow. His tea is forgotten.",
+  "2.3": "A gigantic Santa Claus as tall as a tower, in his red suit with white fur trim, a wide black belt, round glasses and a red cap, sits on a snowy hill and stares with total fascination at a real snowy town at his feet, holding his breath, his eyes wide. Tiny townspeople skate and wave up at him.",
+  "3.1": "At night on a rooftop, a man bends over a big brass telescope on a tripod and looks into it with total fascination, mouth open, not noticing anything around him: a cat behind his back quietly drags away his sandwich, and his tea has gone cold. Starry sky, a bright ringed planet above.",
+  "3.2": "At night on a rooftop, a man bends over exactly three big brass telescopes on tripods and looks into them by turns with total fascination, mouth open, not noticing anything around him: a cat behind his back quietly drags away his sandwich. Starry sky, a bright ringed planet above.",
+  "3.3": "A gigantic brass telescope as tall as a tower stands in a city square at night, pointed at the starry sky, and a man has climbed up to its eyepiece and looks into it with total fascination, mouth open. Tiny passers-by gather around below and stare up in amazement, a bright ringed planet glows above.",
+  "_ru": {
+   "1.1": "Мужчина читает книгу, не замечая ничего вокруг, а из её страниц вылезают динозавр, пиратский корабль и ракета.",
+   "1.2": "Мужчина сидит в кресле и с полным увлечением читает сразу три раскрытые книги, широко раскрыв глаза и склонившись к ним. Из страниц в комнату над его головой вырываются маленький рычащий динозавр, пиратский корабль на волне и ракета с огненным хвостом, из каждой книги своё. Уютная вечерняя комната с лампой.",
+   "1.3": "На городской площади стоит гигантская раскрытая книга размером с дом, а мужчина сидит перед ней в кресле и читает с полным увлечением. Из её страниц в небо вырываются гигантские рычащий динозавр, пиратский корабль на волне и ракета с огненным хвостом. Крошечные прохожие изумлённо смотрят вверх.",
+   "2.1": "Санта-Клаус в красном костюме с белой меховой опушкой, широком чёрном ремне, круглых очках и красном колпаке сидит в кресле и с полным увлечением разглядывает большой снежный шар в руках: внутри движется крошечный живой зимний городок, крошечные люди катаются на коньках по пруду, едет крошечный поезд, кружится снег. Чай забыт.",
+   "2.2": "Санта-Клаус в красном костюме с белой меховой опушкой, широком чёрном ремне, круглых очках и красном колпаке сидит в кресле и с полным увлечением разглядывает три больших снежных шара на столе: в каждом движется свой крошечный живой зимний городок с конькобежцами, крошечными поездами и кружащимся снегом. Чай забыт.",
+   "2.3": "Гигантский Санта-Клаус ростом с башню, в красном костюме с белой меховой опушкой, широком чёрном ремне, круглых очках и красном колпаке, сидит на снежном холме и, затаив дыхание, с полным увлечением разглядывает настоящий заснеженный городок у своих ног. Крошечные горожане катаются на коньках и машут ему.",
+   "3.1": "Ночью на крыше мужчина склонился к большому латунному телескопу на треноге и смотрит в него с полным увлечением, открыв рот и ничего вокруг не замечая: кот у него за спиной потихоньку утаскивает его бутерброд, а чай давно остыл. Звёздное небо, вверху яркая планета с кольцами.",
+   "3.2": "Ночью на крыше мужчина склонился к трём большим латунным телескопам на треногах и по очереди смотрит в них с полным увлечением, открыв рот и ничего вокруг не замечая: кот у него за спиной потихоньку утаскивает его бутерброд. Звёздное небо, вверху яркая планета с кольцами.",
+   "3.3": "Ночью на городской площади стоит гигантский латунный телескоп высотой с башню, нацеленный в звёздное небо, а мужчина забрался к его окуляру и смотрит в него с полным увлечением, открыв рот. Крошечные прохожие собираются внизу и изумлённо смотрят вверх, над ними сияет яркая планета с кольцами."
+  }
+ },
+ "aburrido": {
+  "_title": "aburrido — скучный",
+  "_sound": "абуррИдо",
+  "_best": 1,
+  "_key": [
+   "буррито",
+   "обрыв",
+   "обои"
+  ],
+  "_assoc": [
+   "буррито с лицом сидит в очереди на стуле, подпёр щёку рукой и зевает во весь рот",
+   "мужчина сидит на краю обрыва над пустым серым морем, где совсем ничего не происходит, и зевает во весь рот",
+   "мужчина в пустой комнате пересчитывает пальцем точки на скучных серых обоях и зевает"
+  ],
+  "_why": [
+   "aburrido на слух это «а буррито»; а буррито скучает",
+   "«оБРЫВ» → aBURRIdo: «обры» звучит почти как «абурри», ударение на «ры / рри»",
+   "«ОБОИ» → ABurrIdo: безударное «о» звучит как «а», выходит «абои», почти «абу(рр)и»"
+  ],
+  "1.1": "A living burrito, a rolled tortilla wrap with filling visible at the top, with a cartoon face, thin arms and legs, sits on a chair in a dull waiting room, rests its cheek on its hand and yawns hugely with half-closed eyes. A wall clock without numbers hangs above it, a fly circles lazily. Grey boring room.",
+  "1.2": "Exactly three living burritos, rolled tortilla wraps with filling visible at the top, with cartoon faces, thin arms and legs, sit in a row on chairs in a dull waiting room, rest their cheeks on their hands and yawn hugely with half-closed eyes. A wall clock without numbers hangs above them, a fly circles lazily. Grey boring room.",
+  "1.3": "A gigantic living burrito as big as a house, a rolled tortilla wrap with filling visible at the top, with a cartoon face, thin arms and legs, sits on a bench in a grey city square, rests its cheek on its hand and yawns hugely. Tiny passers-by around it start yawning too. A big clock without numbers on a tower above.",
+  "2.1": "A man sits on the very edge of a steep cliff, his legs dangling over it, high above a calm empty grey sea where nothing at all happens. He props his cheek on his hand and yawns hugely, a seagull beside him has fallen asleep. Grey overcast sky, dull and boring.",
+  "2.2": "Exactly three men sit in a row on the very edge of a steep cliff, their legs dangling over it, high above a calm empty grey sea where nothing at all happens. They prop their cheeks on their hands and yawn hugely, seagulls beside them have fallen asleep. Grey overcast sky, dull and boring.",
+  "2.3": "A gigantic steep cliff as tall as a mountain rises above a calm empty grey sea where nothing at all happens, and on its very edge sits a man with his legs dangling, propping his cheek on his hand and yawning hugely. Tiny seagulls below have fallen asleep in the air. Grey overcast sky, dull and boring.",
+  "3.1": "A man sits alone on a stool in an empty room in front of a wall covered with plain grey wallpaper with endless identical tiny dots. He counts the dots with one finger and yawns hugely, propping his cheek on his other hand. Dull grey light, nothing else in the room, utter boredom.",
+  "3.2": "A man sits alone on a stool in an empty room surrounded by exactly three walls covered with plain grey wallpaper with endless identical tiny dots. He counts the dots on all three walls with one finger and yawns hugely, propping his cheek on his other hand. Dull grey light, utter boredom.",
+  "3.3": "A gigantic wall as tall as a tower, covered with plain grey wallpaper with endless identical tiny dots, stands in a grey city square, and a man sits on a stool in front of it, counting the dots with one finger and yawning hugely. Tiny passers-by around him yawn too. Dull grey light, utter boredom.",
+  "_ru": {
+   "1.1": "Буррито с лицом сидит в очереди на стуле, подпёр щёку рукой и зевает во весь рот, над ним еле ползут часы.",
+   "1.2": "Три живых буррито, свёрнутые лепёшки с начинкой, видной сверху, с мультяшными лицами, тонкими ручками и ножками, сидят в ряд на стульях в унылой приёмной, подпирают щёки руками и зевают во весь рот, полузакрыв глаза. Над ними висят настенные часы без цифр, лениво кружит муха. Серая скучная комната.",
+   "1.3": "Гигантский живой буррито размером с дом, свёрнутая лепёшка с начинкой, видной сверху, с мультяшным лицом, тонкими ручками и ножками, сидит на скамейке посреди серой городской площади, подпирает щёку рукой и зевает во весь рот. Крошечные прохожие вокруг тоже начинают зевать. Над ними на башне большие часы без цифр.",
+   "2.1": "Мужчина сидит на самом краю крутого обрыва, свесив ноги, высоко над спокойным пустым серым морем, где совсем ничего не происходит. Он подпирает щёку рукой и зевает во весь рот, а чайка рядом с ним уснула. Серое пасмурное небо, уныло и скучно.",
+   "2.2": "Трое мужчин сидят в ряд на самом краю крутого обрыва, свесив ноги, высоко над спокойным пустым серым морем, где совсем ничего не происходит. Они подпирают щёки руками и зевают во весь рот, а чайки рядом с ними уснули. Серое пасмурное небо, уныло и скучно.",
+   "2.3": "Над спокойным пустым серым морем, где совсем ничего не происходит, возвышается гигантский крутой обрыв высотой с гору, а на самом его краю сидит мужчина, свесив ноги, подпирает щёку рукой и зевает во весь рот. Крошечные чайки внизу уснули прямо в воздухе. Серое пасмурное небо, уныло и скучно.",
+   "3.1": "Мужчина сидит один на табуретке в пустой комнате перед стеной, оклеенной простыми серыми обоями с бесконечными одинаковыми мелкими точками. Он пересчитывает точки пальцем и зевает во весь рот, подперев щёку другой рукой. Тусклый серый свет, в комнате больше ничего нет, полная скука.",
+   "3.2": "Мужчина сидит один на табуретке в пустой комнате, окружённый тремя стенами, оклеенными простыми серыми обоями с бесконечными одинаковыми мелкими точками. Он пересчитывает точки на всех трёх стенах пальцем и зевает во весь рот, подперев щёку другой рукой. Тусклый серый свет, полная скука.",
+   "3.3": "На серой городской площади стоит гигантская стена высотой с башню, оклеенная простыми серыми обоями с бесконечными одинаковыми мелкими точками, а мужчина сидит перед ней на табуретке, пересчитывает точки пальцем и зевает во весь рот. Крошечные прохожие вокруг тоже зевают. Тусклый серый свет, полная скука."
+  }
  }
 }
