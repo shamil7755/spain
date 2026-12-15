@@ -722,5 +722,245 @@
    "3.2": "По быстрой реке в глубоком каньоне из красных скал вереницей, как плоты, плывут шесть больших мягких кресел разных цветов, и в каждом сидит турист в спасательном жилете и держится за подлокотники, кроме бабушки в последнем кресле, которая спокойно вяжет. Летят брызги, с обеих сторон высоко поднимаются красные стены каньона.",
    "3.3": "Мягкое красное кресло-великан величиной с корабль плывёт по широкой реке через огромный каньон из красных скал и несёт на сиденье и подлокотниках целую толпу крошечных туристов в спасательных жилетах. Оно ударяется о стены каньона, поднимая огромные волны брызг, а туристы ликуют."
   }
+ },
+ "la plaza": {
+  "_title": "la plaza — площадь",
+  "_sound": "плАса",
+  "_best": 1,
+  "_key": [
+   "пляска",
+   "пластилин",
+   "колбаса"
+  ],
+  "_assoc": [
+   "городская площадь пустилась в пляс: дома танцуют вприсядку, фонтан подпрыгивает",
+   "вся городская площадь вылеплена из пластилина, огромная рука лепит ещё один дом",
+   "посреди площади вместо памятника на постаменте стоит огромная колбаса"
+  ],
+  "_why": [
+   "plaza читается «пласа», начало как у слова «пляска»",
+   "«ПЛАСтилин» → ПЛАСа: то же начало «плас-»",
+   "«колбАСА» → плАСА: рифма «-аса» с тем же ударным «а»"
+  ],
+  "1.1": "A town square has burst into a wild dance: the old houses standing around the square have cartoon faces and legs and dance a squatting folk dance, the fountain in the center jumps up and down, splashing water, and a woman in a wide colorful skirt whirls on the cobblestones in the middle. Bright festive day, flags and ribbons.",
+  "1.2": "A town square bursts into a wild dance: exactly six old houses around it with cartoon faces and legs dance a squatting folk dance in a ring, exactly two fountains jump up and down splashing water, and exactly three women in wide colorful skirts whirl on the cobblestones. Flags and ribbons flutter. Bright festive day.",
+  "1.3": "A gigantic town square as big as a whole valley bursts into a wild dance: houses as tall as skyscrapers with cartoon faces and legs dance a squatting folk dance around it, shaking the ground, a fountain as big as a lake jumps up to the clouds, and a giant woman in a colorful skirt as wide as a circus tent whirls in the center.",
+  "2.1": "A whole town square is molded from bright plasticine: colorful houses with crooked windows, a fountain with blue plasticine water, round cobblestones and little people, all covered with visible fingerprints. A giant hand reaches down from the sky and presses one more plasticine house into place at the edge of the square. Sunny day.",
+  "2.2": "Exactly four town squares molded from bright plasticine lie side by side on a big table, each in its own colors: red, yellow, green and blue, with plasticine houses, fountains and little people covered in fingerprints. Exactly two giant hands mold a fifth square from a fresh lump of plasticine.",
+  "2.3": "A gigantic town square as big as a whole city is molded from bright plasticine: houses as tall as towers, a fountain as big as a lake and cobblestones as big as cars, all covered with fingerprints as big as fields. Real tiny people walk across it, and a hand as big as a cloud smooths one of the plasticine roofs.",
+  "3.1": "In the middle of an old cobbled town square, instead of a monument, a giant smoked sausage stands upright on a tall stone pedestal, glossy and tied with string at the top. Townspeople lay flowers at its foot and take photos, and a cat sits on the pedestal licking its lips. Sunny day, old houses around.",
+  "3.2": "Around an old cobbled town square stand exactly five giant smoked sausages on tall stone pedestals like monuments, each one different: a thick red one, a thin curved one, a pale speckled one, a dark dry one and a sausage ring. Exactly seven cats sit on the pedestals licking their lips, and tourists take photos.",
+  "3.3": "A gigantic smoked sausage as tall as a skyscraper stands upright on a pedestal as big as a house in the middle of a huge town square like a monument, its top hidden in the clouds. Tiny townspeople dance around its foot, and a cat as big as a bus sits beside it, staring up and licking its lips.",
+  "_ru": {
+   "1.1": "Городская площадь пустилась в пляс: дома вокруг неё танцуют вприсядку, фонтан подпрыгивает, а в центре кружится женщина в пышной юбке.",
+   "1.2": "Городская площадь пустилась в пляс: шесть старых домов вокруг неё с лицами и ногами хороводом танцуют вприсядку, два фонтана подпрыгивают и брызгаются, а три женщины в пышных пёстрых юбках кружатся на брусчатке. Развеваются флаги и ленты. Яркий праздничный день.",
+   "1.3": "Площадь-великан величиной с целую долину пустилась в пляс: вокруг неё вприсядку танцуют дома высотой с небоскрёб, с лицами и ногами, так что дрожит земля, фонтан величиной с озеро подпрыгивает до облаков, а в центре кружится женщина-великан в пёстрой юбке шириной с цирковой шатёр.",
+   "2.1": "Вся городская площадь вылеплена из яркого пластилина: разноцветные дома с кривыми окошками, фонтан с синей пластилиновой водой, круглая брусчатка и человечки, и всё покрыто отпечатками пальцев. С неба опускается огромная рука и прилепляет на краю площади ещё один пластилиновый дом. Солнечный день.",
+   "2.2": "На большом столе рядом лежат четыре городские площади из яркого пластилина, каждая своего цвета: красная, жёлтая, зелёная и синяя, с пластилиновыми домами, фонтанами и человечками в отпечатках пальцев. Две огромные руки лепят пятую площадь из свежего комка пластилина.",
+   "2.3": "Городская площадь-великан величиной с целый город вылеплена из яркого пластилина: дома высотой с башню, фонтан величиной с озеро и брусчатка размером с автомобиль, и всё в отпечатках пальцев величиной с поле. По ней ходят настоящие крошечные люди, а рука величиной с облако разглаживает одну из пластилиновых крыш.",
+   "3.1": "Посреди старинной мощёной площади вместо памятника на высоком каменном постаменте стоит огромная копчёная колбаса, блестящая и перевязанная сверху бечёвкой. Горожане несут к её подножию цветы и фотографируются, а на постаменте сидит кот и облизывается. Солнечный день, вокруг старинные дома.",
+   "3.2": "Вокруг старинной мощёной площади, как памятники, стоят на высоких каменных постаментах пять огромных копчёных колбас, и все разные: толстая красная, тонкая изогнутая, светлая в крапинку, тёмная сухая и колбаса кольцом. На постаментах сидят семь котов и облизываются, а туристы фотографируют.",
+   "3.3": "Копчёная колбаса-великан высотой с небоскрёб стоит, как памятник, на постаменте величиной с дом посреди огромной площади, и её верхушка скрывается в облаках. Крошечные горожане пляшут у её подножия, а рядом сидит кот размером с автобус, смотрит вверх и облизывается."
+  }
+ },
+ "la cafetería": {
+  "_title": "la cafetería — кафе",
+  "_sound": "кафетерИя",
+  "_best": 1,
+  "_key": [
+   "кафетерий",
+   "катер",
+   "кофемолка"
+  ],
+  "_assoc": [
+   "целое кафе устроилось внутри гигантской кофейной чашки",
+   "кафе на палубе мчащегося катера: гости пьют кофе, держась за шляпы",
+   "живая кофемолка работает официанткой и сыплет кофе прямо в чашки гостям"
+  ],
+  "_why": [
+   "cafetería это наш «кафетерий», слова родственные",
+   "«КАТЕР» → КАфеТЕРия: те же «ка… тер», только без «фе» в середине",
+   "«КОФЕмолка» (говорим «кафе-») → КАФЕтерия: то же начало «кафе-»"
+  ],
+  "1.1": "A whole little cafe is set up inside one gigantic white coffee cup standing on a saucer in a city street: inside the cup there are small round tables with guests, and a woman owner in an apron pours coffee from a coffee pot. Steam rises above the cup like a roof. A giant spoon leans against the cup like a ladder.",
+  "1.2": "In a city street stand exactly three gigantic white coffee cups on saucers in a row, and inside each one there is a whole little cafe: small round tables with guests and a woman owner in an apron pouring coffee from a coffee pot. Steam rises above every cup like a roof, and exactly three giant spoons lean against them like ladders.",
+  "1.3": "A gigantic white coffee cup as big as a stadium stands on a saucer as big as a town square, and inside it there is a whole cafe for a thousand guests: rows of round tables and a giant woman owner pouring coffee from a coffee pot as big as a tower. Steam rises above it like a cloud, and a spoon as tall as a crane leans against the rim.",
+  "2.1": "A white motorboat races across the sea, and on its deck there is a small cafe: round tables with checkered tablecloths, where guests in sunhats drink coffee, holding on to their hats and cups as the boat leaps over the waves. A waitress in an apron pours coffee from a coffee pot while spray flies around. Sunny day.",
+  "2.2": "Exactly four white motorboats race side by side across the sea, and on the deck of each there is a small cafe with round tables, where guests drink coffee holding on to their cups. Waitresses lean from boat to boat to pour coffee, and a stream of coffee arcs between two boats. Spray flies, sunny day.",
+  "2.3": "A gigantic white motorboat as big as an ocean liner races across the sea, and its whole deck is one huge cafe with hundreds of round tables, where tiny guests drink coffee and hold on to their hats as the boat leaps over waves as high as houses. A wave of coffee splashes over the side. Sunny day.",
+  "3.1": "In a cozy cafe a living old-fashioned wooden coffee grinder with a brass crank on top and a cartoon face works as a waiter: it walks between the round tables on little legs, turns its own crank with a thin arm, and pours freshly ground coffee straight from its little drawer into the cups of the guests. The guests smile in surprise.",
+  "3.2": "In a busy cafe exactly five living old-fashioned wooden coffee grinders with brass cranks and cartoon faces work as waiters: they hurry between the tables on little legs, all turning their cranks at once, and pour ground coffee into the cups of exactly twelve guests. A cloud of coffee dust hangs in the air.",
+  "3.3": "A gigantic living wooden coffee grinder as tall as a tower, with a cartoon face, walks through a city square full of cafe tables like a waiter, turning a brass crank as big as a ship wheel on its top, and pours a waterfall of ground coffee into the cups of hundreds of tiny guests.",
+  "_ru": {
+   "1.1": "Целое кафе устроилось внутри гигантской кофейной чашки: там столики с посетителями и хозяйка с кофейником, а над чашкой поднимается пар.",
+   "1.2": "На городской улице в ряд стоят три гигантские белые кофейные чашки на блюдцах, и в каждой устроено целое маленькое кафе: круглые столики с гостями и хозяйка в фартуке, которая наливает кофе из кофейника. Над каждой чашкой, как крыша, поднимается пар, а к ним, как лестницы, прислонены три огромные ложки.",
+   "1.3": "Белая кофейная чашка-великан величиной со стадион стоит на блюдце размером с городскую площадь, а внутри неё целое кафе на тысячу гостей: ряды круглых столиков и хозяйка-великанша, которая наливает кофе из кофейника высотой с башню. Над чашкой, как облако, поднимается пар, а к краю прислонена ложка высотой с подъёмный кран.",
+   "2.1": "По морю мчится белый катер, а на его палубе устроено маленькое кафе: круглые столики с клетчатыми скатертями, за которыми гости в летних шляпах пьют кофе, придерживая шляпы и чашки, пока катер подпрыгивает на волнах. Официантка в фартуке наливает кофе из кофейника, вокруг летят брызги. Солнечный день.",
+   "2.2": "Четыре белых катера мчатся бок о бок по морю, и на палубе каждого устроено маленькое кафе с круглыми столиками, где гости пьют кофе, вцепившись в чашки. Официантки перегибаются с катера на катер, чтобы налить кофе, и между двумя катерами дугой летит струя кофе. Летят брызги, солнечный день.",
+   "2.3": "Белый катер-великан величиной с океанский лайнер мчится по морю, и вся его палуба — одно огромное кафе с сотнями круглых столиков, где крошечные гости пьют кофе и держатся за шляпы, пока катер перепрыгивает волны высотой с дом. Через борт выплёскивается волна кофе. Солнечный день.",
+   "3.1": "В уютном кафе живая старинная деревянная кофемолка с медной ручкой наверху и лицом работает официанткой: ходит между круглыми столиками на маленьких ножках, сама крутит свою ручку тонкой рукой и сыплет свежемолотый кофе из своего ящичка прямо в чашки гостей. Гости удивлённо улыбаются.",
+   "3.2": "В оживлённом кафе официантами работают пять живых старинных деревянных кофемолок с медными ручками и лицами: они снуют между столиками на маленьких ножках, разом крутят свои ручки и сыплют молотый кофе в чашки двенадцати гостей. В воздухе висит облако кофейной пыли.",
+   "3.3": "Живая деревянная кофемолка-великан высотой с башню, с лицом, ходит, как официантка, по городской площади, заставленной столиками кафе, крутит у себя наверху медную ручку размером с корабельный штурвал и сыплет водопад молотого кофе в чашки сотен крошечных гостей."
+  }
+ },
+ "la farmacia": {
+  "_title": "la farmacia — аптека",
+  "_sound": "фармАсья",
+  "_best": 1,
+  "_key": [
+   "фармацевт",
+   "фараон",
+   "ромашка"
+  ],
+  "_assoc": [
+   "аптека в виде огромной красно-белой капсулы, у входа фармацевт с пузырьком",
+   "египетский фараон в белом халате работает за аптечным прилавком",
+   "живая ромашка в белом халатике работает в аптеке и выдаёт лекарства"
+  ],
+  "_why": [
+   "farmacia и «фармацевт» родственные слова",
+   "«ФАРАон» → ФАР(м)Асья: то же начало «фар-а»",
+   "«роМАШка» → фарМАСья: ударное «ма» и похожее «ш / сь»; к тому же ромашку продают в аптеке"
+  ],
+  "1.1": "A small pharmacy building shaped like one giant red-and-white pill capsule lying on its side, with a glass door and a glowing green cross above the entrance. A woman pharmacist in a white coat stands in the doorway and holds up a small medicine bottle, smiling kindly. Shelves with jars are visible through the window. Quiet street.",
+  "1.2": "A small pharmacy building shaped like one giant red-and-white pill capsule lying on its side has a glowing green cross above its glass door. Exactly five women pharmacists in white coats stand in a row on its steps, each holding up a medicine bottle, and exactly seven customers wait in a queue along the quiet street.",
+  "1.3": "A gigantic pharmacy building shaped like a red-and-white pill capsule as big as a ship lies on its side across a whole city block, with a glowing green cross as big as a house above its glass doors. A giant woman pharmacist in a white coat stands in the doorway holding up a medicine bottle as big as a water tower, and tiny people queue below.",
+  "2.1": "Inside an old pharmacy with wooden shelves full of jars and a glowing green cross on the wall, an Egyptian pharaoh in a striped royal headdress, a golden collar and a white pharmacist coat stands behind the counter and hands a small medicine bottle to a surprised customer, while brass scales beside him weigh a powder. Warm lamp light.",
+  "2.2": "In a pharmacy built inside a stone pyramid, exactly three Egyptian pharaohs in striped royal headdresses and white pharmacist coats work behind a long counter: one weighs powders on brass scales, one mixes ointment in a jar, and one hands out medicine bottles to exactly six customers waiting in a queue. Torches light the jars on the shelves.",
+  "2.3": "A gigantic Egyptian pharaoh as tall as a pyramid, in a striped royal headdress, a golden collar and a white pharmacist coat, stands in the desert behind a pharmacy counter as long as a street and hands out medicine bottles as big as barrels to a long queue of tiny travelers. A glowing green cross shines on the pyramid behind him.",
+  "3.1": "In a bright pharmacy with white shelves full of boxes and jars, a big living chamomile flower with a smiling yellow center for a face, white petals and green leaves for arms stands behind the counter in a tiny white coat and hands a customer a box of herbal tea and a medicine bottle. A green cross glows on the wall.",
+  "3.2": "In a bright pharmacy exactly six living chamomile flowers with smiling yellow faces, in tiny white coats, stand behind the counter in a row: they weigh herbs, pack tea into boxes and hand out medicine bottles to exactly eight customers in a queue. A green cross glows on the wall.",
+  "3.3": "A gigantic living chamomile flower as tall as a tower, with a smiling yellow face and white petals as big as boats, wears a white coat and stands behind a pharmacy counter in a town square, handing out boxes of herbal tea as big as cars to tiny townspeople with its huge green leaves. A green cross glows above it.",
+  "_ru": {
+   "1.1": "Аптека построена в виде гигантской красно-белой капсулы с зелёным крестом над дверью, а у входа женщина-фармацевт в белом халате держит пузырёк.",
+   "1.2": "Маленькая аптека в виде одной огромной красно-белой капсулы, лежащей на боку, со светящимся зелёным крестом над стеклянной дверью. На её ступеньках в ряд стоят пять женщин-фармацевтов в белых халатах, и каждая держит пузырёк с лекарством, а вдоль тихой улицы в очереди ждут семь покупателей.",
+   "1.3": "Аптека-великан в виде красно-белой капсулы величиной с корабль лежит на боку поперёк целого городского квартала, а над её стеклянными дверями светится зелёный крест величиной с дом. В дверях стоит фармацевт-великанша в белом халате и держит пузырёк величиной с водонапорную башню, а внизу стоят в очереди крошечные люди.",
+   "2.1": "В старинной аптеке с деревянными полками, уставленными банками, и светящимся зелёным крестом на стене египетский фараон в полосатом царском платке, золотом ожерелье и белом аптекарском халате стоит за прилавком и протягивает удивлённому покупателю пузырёк с лекарством, а рядом на медных весах взвешивается порошок. Тёплый свет лампы.",
+   "2.2": "В аптеке внутри каменной пирамиды за длинным прилавком работают три египетских фараона в полосатых царских платках и белых аптекарских халатах: один взвешивает порошки на медных весах, второй смешивает мазь в баночке, а третий выдаёт пузырьки с лекарствами шести покупателям в очереди. Факелы освещают банки на полках.",
+   "2.3": "Египетский фараон-великан ростом с пирамиду, в полосатом царском платке, золотом ожерелье и белом аптекарском халате, стоит в пустыне за аптечным прилавком длиной с улицу и раздаёт пузырьки с лекарствами величиной с бочку длинной очереди крошечных путников. На пирамиде позади него светится зелёный крест.",
+   "3.1": "В светлой аптеке с белыми полками, полными коробочек и баночек, за прилавком стоит большая живая ромашка: жёлтая серединка — улыбающееся лицо, белые лепестки, зелёные листья вместо рук, а на ней крошечный белый халат. Она протягивает покупателю пачку травяного чая и пузырёк с лекарством. На стене светится зелёный крест.",
+   "3.2": "В светлой аптеке за прилавком в ряд стоят шесть живых ромашек с улыбающимися жёлтыми лицами, в крошечных белых халатах: они взвешивают травы, фасуют чай в коробочки и выдают пузырьки с лекарствами восьми покупателям в очереди. На стене светится зелёный крест.",
+   "3.3": "Живая ромашка-великан высотой с башню, с улыбающимся жёлтым лицом и белыми лепестками величиной с лодку, в белом халате стоит за аптечным прилавком на городской площади и огромными зелёными листьями раздаёт крошечным горожанам коробки травяного чая размером с автомобиль. Над ней светится зелёный крест."
+  }
+ },
+ "la tienda": {
+  "_title": "la tienda — магазин",
+  "_sound": "тьЕнда",
+  "_best": 1,
+  "_key": [
+   "тень",
+   "тент",
+   "сиеста"
+  ],
+  "_assoc": [
+   "в магазине теней продавщица примеряет покупателю чёрную тень с вешалки",
+   "целый магазин с полками и прилавком устроен под полосатым тентом посреди снежного поля",
+   "в полдень продавец спит за прилавком, а покупатели сами оставляют монетки"
+  ],
+  "_why": [
+   "tienda читается «тьенда», начало звучит как «тень»",
+   "«ТЕНТ» → ТЬЕНДа: те же звуки «т-е-н-т / т-е-н-д»; кстати, tienda по-испански ещё и «палатка»",
+   "«сиЕСТА» → тьЕНДА: тот же переход «и-е» и ударение на «е»"
+  ],
+  "1.1": "A strange little shop where shadows are sold: flat black human shadows hang on clothes hangers along the wall like dresses. A saleswoman takes one shadow off a hanger and holds it up against a customer who has no shadow of his own on the floor, checking the size. A counter with a cash register, warm lamp light.",
+  "1.2": "In a strange little shop exactly ten flat black human shadows hang on clothes hangers along the wall like dresses. Exactly three saleswomen hold shadows up against three customers who have no shadows of their own on the floor, checking the sizes, and a fourth customer admires his new shadow in a mirror. Warm lamp light.",
+  "1.3": "A gigantic shop of shadows as big as a stadium: endless rows of hangers with flat black human shadows stretch into the distance, and the shadows of whole houses, trees and ships hang from cranes. A tiny saleswoman holds up the huge shadow of a skyscraper against a customer, checking the size.",
+  "2.1": "In the middle of a snowy field stands a striped canvas tent, and inside it is a whole little shop: shelves with bread, jars and mittens, a counter with scales and a cheerful shopkeeper in a knitted hat. A skier has stopped at the open flap of the tent to buy hot tea and mittens. Blue sky.",
+  "2.2": "Across a snowy field stands a row of exactly five striped canvas tents of different colors, and each one is a little shop: one sells bread, one mittens, one hot tea, one skis and one sledges. Exactly four skiers go from tent to tent shopping, and a shopkeeper waves from each open flap. Blue sky.",
+  "2.3": "A gigantic striped canvas tent as big as a mountain stands in a snowy valley, and under it there is a whole shopping town: rows of shops, counters, shelves and crowds of tiny shoppers with bags. Its canvas flaps like a sail in the wind, and skiers glide in through its open entrance as wide as a road.",
+  "3.1": "On a hot sunny street with white houses, at noon, a small grocery shop stands open, but its plump shopkeeper sleeps sweetly in a chair behind the counter with a straw hat over his face. Customers tiptoe in, take bread and fruit themselves and quietly leave coins on the counter, and a cat sleeps on the scales.",
+  "3.2": "On a hot sunny street at noon exactly five small shops stand in a row with open doors, and in each one the shopkeeper sleeps sweetly behind the counter with a straw hat over his face: the baker, the greengrocer, the florist, the hatter and the toy seller. Exactly three customers serve themselves and leave coins on the counters.",
+  "3.3": "A gigantic shopkeeper as big as a house sleeps at noon behind the counter of a shop as big as a palace, with a straw hat as big as a roof over his face, snoring so loudly that the shelves tremble. Tiny customers climb over the counter, take goods themselves and leave a heap of coins. The sun blazes.",
+  "_ru": {
+   "1.1": "Магазин теней: продавщица снимает с вешалки чёрную тень и прикладывает её к покупателю, у которого своей тени нет.",
+   "1.2": "В странном маленьком магазине вдоль стены на вешалках, как платья, висят десять плоских чёрных теней. Три продавщицы прикладывают тени к трём покупателям, у которых на полу нет своей тени, и проверяют размер, а четвёртый покупатель любуется в зеркале своей новой тенью. Тёплый свет лампы.",
+   "1.3": "Магазин теней величиной со стадион: бесконечные ряды вешалок с плоскими чёрными тенями людей уходят вдаль, а на подъёмных кранах висят тени целых домов, деревьев и кораблей. Крошечная продавщица прикладывает к покупателю огромную тень небоскрёба, проверяя размер.",
+   "2.1": "Посреди заснеженного поля стоит полосатый тент, а под ним целый маленький магазин: полки с хлебом, банками и варежками, прилавок с весами и весёлый продавец в вязаной шапке. Лыжник остановился у откинутого полога, чтобы купить горячий чай и варежки. Голубое небо.",
+   "2.2": "Через заснеженное поле в ряд стоят пять полосатых тентов разных цветов, и под каждым маленький магазин: в одном продают хлеб, в другом варежки, в третьем горячий чай, в четвёртом лыжи, в пятом санки. Четыре лыжника ходят за покупками от тента к тенту, и из-под каждого полога машет продавец.",
+   "2.3": "Полосатый тент-великан величиной с гору стоит в заснеженной долине, а под ним целый торговый городок: ряды магазинчиков, прилавки, полки и толпы крошечных покупателей с сумками. Его полотно хлопает на ветру, как парус, а лыжники въезжают внутрь через вход шириной с дорогу.",
+   "3.1": "На жаркой солнечной улице с белыми домами в полдень открыт маленький продуктовый магазин, но его толстый продавец сладко спит на стуле за прилавком, накрыв лицо соломенной шляпой. Покупатели на цыпочках заходят, сами берут хлеб и фрукты и тихо оставляют монетки на прилавке, а на весах спит кот.",
+   "3.2": "На жаркой солнечной улице в полдень в ряд стоят пять маленьких магазинов с открытыми дверями, и в каждом за прилавком сладко спит продавец, накрыв лицо соломенной шляпой: булочник, зеленщик, цветочник, шляпник и продавец игрушек. Три покупателя сами себя обслуживают и оставляют монетки на прилавках.",
+   "3.3": "Продавец-великан величиной с дом в полдень спит за прилавком магазина размером с дворец, накрыв лицо соломенной шляпой величиной с крышу, и храпит так, что дрожат полки. Крошечные покупатели перелезают через прилавок, сами берут товары и оставляют горку монет. Палит солнце."
+  }
+ },
+ "la universidad": {
+  "_title": "la universidad — университет",
+  "_sound": "унибэрсидАд",
+  "_best": 1,
+  "_key": [
+   "университет",
+   "персидский кот",
+   "Синдбад"
+  ],
+  "_assoc": [
+   "старинное здание университета вместо крыши накрыто огромной шапочкой выпускника",
+   "пушистый персидский кот в мантии получает диплом на ступенях университета",
+   "Синдбад-мореход с горой книг поднимается по ступеням университета"
+  ],
+  "_why": [
+   "universidad это наш «университет», только v читается как «б»",
+   "«ПЕРСИДский» → униБЕРСИДад: те же звуки «перс-ид / берс-ид»",
+   "«СинДБАД» → униберСИДАД: тот же ударный конец «-бад / -дад»"
+  ],
+  "1.1": "A grand old university building with white columns and wide stairs wears, instead of a roof, a gigantic black square graduation cap with a golden tassel hanging down over the facade. A woman rector in an academic gown stands on the steps and welcomes a crowd of students with books. Sunny campus, green lawns.",
+  "1.2": "A grand old university building with white columns wears, instead of a roof, exactly three gigantic black square graduation caps stacked one on top of another, with three golden tassels hanging over the facade. On the wide stairs a woman rector in an academic gown welcomes exactly twenty students with books. Sunny campus, green lawns.",
+  "1.3": "A gigantic old university building with white columns as tall as skyscrapers rises above a whole city and wears, instead of a roof, a black square graduation cap as big as a cloud, its golden tassel hanging down like a waterfall. A giant woman rector in an academic gown welcomes a sea of tiny students on the endless stairs.",
+  "2.1": "On the wide stairs of a grand old university building with white columns, a fluffy white Persian cat with a flat face and round orange eyes, wearing a black graduation cap and gown, proudly receives a rolled diploma tied with a red ribbon from a woman rector in an academic gown, while students on the steps applaud. Sunny campus.",
+  "2.2": "On the wide stairs of a grand old university building exactly seven fluffy Persian cats of different colors, with flat faces, in black graduation caps and gowns, stand in a row and receive rolled diplomas from a woman rector, while exactly two of them toss their caps into the air. Students applaud. Sunny campus.",
+  "2.3": "A gigantic fluffy white Persian cat as big as a house, with a flat face and round orange eyes, lies on the roof of a grand old university building like on a cushion, wearing a black graduation cap as big as a gazebo, and holds a rolled diploma as long as a bus in its paws. Tiny students on the lawn applaud.",
+  "3.1": "Sinbad the sailor in a white turban, a red sash and wide trousers, with a curved sword at his belt, climbs the wide stairs of a grand old university building with white columns, carrying a tall stack of books in both arms. His wooden sailing ship is moored at the river bank behind him, and students on the steps stare in surprise.",
+  "3.2": "Exactly five wooden sailing ships are moored at the river bank in front of a grand old university building, and Sinbad the sailor in a white turban and a red sash leads exactly twelve sailors in turbans up the wide stairs, all carrying chests full of books. A woman rector in an academic gown welcomes them in surprise.",
+  "3.3": "A gigantic Sinbad the sailor as tall as a tower, in a white turban and a red sash, steps out of a wooden sailing ship as big as a palace onto the river bank and sits down on the wide stairs of a grand old university building, opening a book as big as a door. Tiny students and professors gather around him in amazement.",
+  "_ru": {
+   "1.1": "Старинное здание университета с колоннами накрыто вместо крыши гигантской квадратной шапочкой выпускника с кисточкой, на ступенях стоит женщина-ректор в мантии.",
+   "1.2": "Старинное здание университета с белыми колоннами вместо крыши накрыто тремя гигантскими квадратными шапочками выпускника, поставленными одна на другую, и над фасадом свисают три золотые кисточки. На широких ступенях женщина-ректор в мантии встречает двадцать студентов с книгами. Солнечный кампус, зелёные лужайки.",
+   "1.3": "Старинное здание университета-великана с белыми колоннами высотой с небоскрёб возвышается над целым городом и вместо крыши накрыто квадратной шапочкой выпускника величиной с облако, а её золотая кисточка свисает, как водопад. Ректор-великанша в мантии встречает на бесконечных ступенях море крошечных студентов.",
+   "2.1": "На широких ступенях старинного университета с белыми колоннами пушистый белый персидский кот с приплюснутой мордой и круглыми оранжевыми глазами, в чёрной шапочке и мантии выпускника, гордо получает свёрнутый диплом с красной лентой из рук женщины-ректора в мантии, а студенты на ступенях аплодируют. Солнечный кампус.",
+   "2.2": "На широких ступенях старинного университета в ряд стоят семь пушистых персидских котов разных окрасов с приплюснутыми мордами, в чёрных шапочках и мантиях выпускников, и получают свёрнутые дипломы от женщины-ректора, а двое из них подбрасывают шапочки в воздух. Студенты аплодируют. Солнечный кампус.",
+   "2.3": "Пушистый белый персидский кот-великан величиной с дом, с приплюснутой мордой и круглыми оранжевыми глазами, разлёгся на крыше старинного университета, как на подушке, в чёрной шапочке выпускника размером с беседку и держит в лапах свёрнутый диплом длиной с автобус. Крошечные студенты на лужайке аплодируют.",
+   "3.1": "Синдбад-мореход в белом тюрбане, красном кушаке и широких шароварах, с кривой саблей на поясе, поднимается по широким ступеням старинного университета с белыми колоннами, держа в обеих руках высокую стопку книг. Позади у речного берега стоит на якоре его деревянный парусник, а студенты на ступенях удивлённо смотрят.",
+   "3.2": "У речного берега перед старинным университетом стоят на якоре пять деревянных парусников, и Синдбад-мореход в белом тюрбане и красном кушаке ведёт вверх по широким ступеням двенадцать моряков в тюрбанах, и все несут сундуки, полные книг. Женщина-ректор в мантии удивлённо их встречает.",
+   "3.3": "Синдбад-мореход-великан ростом с башню, в белом тюрбане и красном кушаке, сходит с деревянного парусника величиной с дворец на речной берег, садится на широкие ступени старинного университета и открывает книгу размером с дверь. Вокруг в изумлении собираются крошечные студенты и профессора."
+  }
+ },
+ "la estación": {
+  "_title": "la estación — вокзал",
+  "_sound": "эстасьОн",
+  "_best": 1,
+  "_key": [
+   "станция",
+   "аттракцион",
+   "стая"
+  ],
+  "_assoc": [
+   "паровоз с лицом стоит в очереди к кассе вокзала и покупает билет",
+   "вокзал превратился в аттракцион: поезда с пассажирами делают мёртвые петли над перронами",
+   "стая воробьёв с крошечными чемоданчиками ждёт поезд на перроне"
+  ],
+  "_why": [
+   "estación и русская «станция» родственные слова",
+   "«аттракЦИОН» → эстаСЬОН: тот же ударный конец «-цион / -сьон»",
+   "«СТАя» → эСТАсьон: то же «ста» в начале"
+  ],
+  "1.1": "Inside a railway station hall with a high glass roof and a big clock without numbers, a living steam locomotive with a cartoon face stands politely in a queue at the ticket window like a passenger and buys a ticket, holding out a coin with a thin metal arm. A woman cashier behind the glass hands it a ticket. Passengers with suitcases stare.",
+  "1.2": "Inside a railway station hall with a high glass roof and a big clock without numbers, exactly four living steam locomotives with cartoon faces stand politely in a queue at the ticket window like passengers, each holding out a coin with a thin metal arm and puffing steam impatiently. A woman cashier behind the glass hands the first one a ticket. Passengers with suitcases stare.",
+  "1.3": "Inside a gigantic railway station hall as big as a stadium, with a glass roof as high as the clouds, a living steam locomotive as big as a house with a cartoon face stands at a ticket window as big as a gate and holds out a coin as big as a wheel. A giant woman cashier hands it a ticket as big as a door. Tiny passengers stare.",
+  "2.1": "A railway station has turned into an amusement park ride: above the platforms the rails rise into a roller coaster with loops and steep drops, and a train full of passengers with suitcases races through a loop upside down, everyone screaming with joy, hats flying. The stationmaster in a cap waves a flag on the platform.",
+  "2.2": "A railway station has turned into an amusement park ride: exactly three roller coaster tracks with loops rise above the platforms, and on each one a train full of passengers with suitcases races upside down through a loop. Exactly five passengers on the platform queue with tickets for the next ride, and the stationmaster in a cap waves a flag.",
+  "2.3": "A gigantic railway station as big as a city has turned into an amusement park ride: its rails rise into a roller coaster loop as tall as a mountain, and a train as long as a river races through it upside down, full of tiny passengers screaming with joy, their suitcases flying. Clouds drift through the loop.",
+  "3.1": "On a railway station platform a flock of sparrows waits for the train like passengers: they sit in a neat row on a long bench, each with a tiny suitcase, one checks the big station clock without numbers, and as the train arrives they all fly in through its open windows. A conductor in a cap watches in surprise.",
+  "3.2": "On a railway station platform exactly three flocks of birds, sparrows, starlings and finches, wait for their trains like passengers: they sit in rows on long benches with tiny suitcases, and one late sparrow runs along the platform dragging its suitcase as the doors close. A conductor in a cap blows a whistle.",
+  "3.3": "A gigantic flock of thousands of sparrows, each with a tiny suitcase, fills a huge railway station like a dark cloud: they cover the platforms, the benches and the glass roof, and pour into a train as long as a river through all its open windows. A few human passengers stand squeezed in a corner, amazed.",
+  "_ru": {
+   "1.1": "Паровоз с лицом терпеливо стоит в очереди к окошку кассы на вокзале и покупает себе билет у кассирши.",
+   "1.2": "В зале вокзала с высокой стеклянной крышей и большими часами без цифр четыре живых паровоза с лицами вежливо стоят в очереди к окошку кассы, как пассажиры, каждый протягивает монетку тонкой металлической рукой и нетерпеливо пыхтит паром. Кассирша за стеклом протягивает билет первому. Пассажиры с чемоданами глазеют.",
+   "1.3": "В зале вокзала-великана величиной со стадион, со стеклянной крышей высотой до облаков, живой паровоз величиной с дом и с лицом стоит у окошка кассы размером с ворота и протягивает монету величиной с колесо. Кассирша-великанша подаёт ему билет размером с дверь. Крошечные пассажиры глазеют.",
+   "2.1": "Вокзал превратился в аттракцион: над перронами рельсы взмывают американскими горками с мёртвыми петлями и крутыми спусками, и поезд, полный пассажиров с чемоданами, проносится по петле вверх ногами, все визжат от восторга, слетают шляпы. Начальник станции в фуражке машет флажком на перроне.",
+   "2.2": "Вокзал превратился в аттракцион: над перронами поднимаются три трассы американских горок с мёртвыми петлями, и на каждой поезд, полный пассажиров с чемоданами, проносится по петле вверх ногами. Пятеро пассажиров на перроне стоят в очереди с билетами на следующий заезд, а начальник станции в фуражке машет флажком.",
+   "2.3": "Вокзал-великан величиной с город превратился в аттракцион: его рельсы взмывают мёртвой петлёй высотой с гору, и по ней вверх ногами проносится поезд длиной с реку, полный крошечных пассажиров, которые визжат от восторга, а их чемоданы разлетаются. Сквозь петлю плывут облака.",
+   "3.1": "На перроне вокзала стая воробьёв ждёт поезд, как пассажиры: они ровным рядом сидят на длинной скамейке, у каждого крошечный чемоданчик, один поглядывает на большие вокзальные часы без цифр, а когда подходит поезд, все разом влетают в его открытые окна. Проводник в фуражке удивлённо смотрит.",
+   "3.2": "На перроне вокзала три стаи птиц — воробьи, скворцы и зяблики — ждут свои поезда, как пассажиры: сидят рядами на длинных скамейках с крошечными чемоданчиками, а один опоздавший воробей бежит по перрону, волоча свой чемодан, пока закрываются двери. Проводник в фуражке свистит в свисток.",
+   "3.3": "Гигантская стая из тысяч воробьёв, у каждого крошечный чемоданчик, заполнила огромный вокзал, как тёмная туча: они облепили перроны, скамейки и стеклянную крышу и влетают в поезд длиной с реку через все его открытые окна. Несколько пассажиров-людей изумлённо жмутся в углу."
+  }
  }
 }
