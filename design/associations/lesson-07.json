@@ -402,5 +402,245 @@
    "3.2": "Три молодые женщины, лучшие подруги, в соломенных шляпах работают бок о бок на одной длинной грядке, у каждой деревянная мотыга с плоским железным лезвием, так что сорняки рубят сразу три мотыги, и все три болтают, смеются и подмигивают зрителю. На столбиках забора вверх дном висят три глиняных горшка.",
    "3.3": "Две молодые женщины, лучшие подруги, вместе держат черенок мотыги-великана длиной с мост, с лезвием размером с ворота сарая, и одним ударом рубят сорняки на целом поле. Они смеются, и одна из них подмигивает зрителю. С поля взлетают крошечные вороны."
   }
+ },
+ "la pulsera": {
+  "_title": "la pulsera — браслет",
+  "_sound": "пульсЭра",
+  "_best": 1,
+  "_key": [
+   "пульс",
+   "пульт",
+   "пузырь"
+  ],
+  "_assoc": [
+   "на женском запястье золотой браслет подпрыгивает в такт сердцу, а по нему бежит светящаяся линия пульса",
+   "в ювелирном магазине вместо браслетов лежат пульты от телевизора, согнутые в кольцо, и покупательница примеряет один на запястье",
+   "девушка пускает мыльные пузыри, а они облепляют её запястье переливающимся браслетом"
+  ],
+  "_why": [
+   "pulsera начинается со слова «пульс», и это родня: браслет носят там, где щупают пульс",
+   "«ПУЛЬт» → ПУЛЬсэра: «пульт» отличается от «пульс» одной буквой",
+   "«пуЗЫРь» → пульСЭРа: то же «пу» в начале и похожий ударный слог «зыр / сэр»"
+  ],
+  "1.1": "Close-up of a woman's graceful forearm and wrist lying horizontally across the middle of the picture, with a wide golden bracelet in the very center. A glowing red heartbeat line with sharp peaks runs along the bracelet all the way around, and the bracelet itself visibly jumps and pulses in time with it, small motion lines around. Her hand at the right is relaxed and flat, palm facing down, with five slender separate fingers slightly apart. A small red heart glows above the wrist. Dark soft background.",
+  "1.2": "Close-up of exactly three graceful female forearms lying side by side, each wrist wearing a wide golden bracelet. A glowing red heartbeat line with sharp peaks runs around each bracelet, and all three bracelets jump and pulse in time together, small motion lines around them. Exactly three relaxed hands lie palm down. Soft warm light.",
+  "1.3": "A gigantic glowing red heartbeat line with sharp peaks stretches across the whole night sky above a city like a lightning bolt, and in its middle hangs a gigantic golden bracelet as big as a stadium that jumps with every beat. Tiny women on the rooftops look up in amazement and feel the pulse on their own wrists.",
+  "2.1": "In an elegant jewelry shop, on black velvet stands under a glass counter, instead of bracelets lie black TV remote controls bent into neat rings, with rows of colorful round buttons. A woman customer has put one on her wrist like a bracelet and admires it in the light, while a smiling woman shop assistant claps her hands. Soft spotlights.",
+  "2.2": "In an elegant jewelry shop, exactly three women customers stand at a glass counter, and each has put on her wrist, like a bracelet, a black TV remote control bent into a neat ring, with rows of colorful round buttons. Exactly three more bent remotes lie on black velvet stands under the glass. The women admire their wrists in the light.",
+  "2.3": "In a city square stands a gigantic white display hand, like the ones in jewelry shops, as tall as a house, and on its wrist hangs, like a bracelet, a black TV remote control as big as a bus bent into a ring, its colorful round buttons as big as wheels. Tiny women at its base look up in amazement.",
+  "3.1": "A young woman in a summer dress sits on a garden bench and blows soap bubbles through a round wand. The shimmering rainbow bubbles do not fly away: they gather around her wrist in a neat row and form a glistening bracelet of bubbles. She lifts her hand and admires it, a few more bubbles float around. Sunny garden.",
+  "3.2": "Exactly three young women in summer dresses sit on a garden bench in a row and blow soap bubbles through round wands, and around each wrist the shimmering rainbow bubbles gather in a neat row and form a glistening bracelet of bubbles. All three lift their hands at the same moment and admire their bubble bracelets. Sunny garden.",
+  "3.3": "A tiny young woman stands in a city square with her arm raised, and around her wrist floats a gigantic bracelet of shimmering rainbow soap bubbles, each bubble as big as a hot air balloon, rising high above the rooftops in a glistening ring. Tiny women on the balconies look up in amazement.",
+  "_ru": {
+   "1.1": "На женском запястье золотой браслет подпрыгивает в такт сердцу, а по нему бежит светящаяся линия пульса.",
+   "1.2": "Крупным планом три изящные женские руки лежат рядом, на каждом запястье широкий золотой браслет. По каждому браслету бежит светящаяся красная линия пульса с острыми пиками, и все три браслета вместе подпрыгивают в такт, вокруг них маленькие чёрточки движения. Три расслабленные ладони лежат вниз. Мягкий тёплый свет.",
+   "1.3": "Гигантская светящаяся красная линия пульса с острыми пиками протянулась, как молния, через всё ночное небо над городом, а посередине висит золотой браслет-великан размером со стадион и подпрыгивает с каждым ударом. Крошечные женщины на крышах изумлённо смотрят вверх и щупают пульс на своих запястьях.",
+   "2.1": "В элегантном ювелирном магазине на чёрных бархатных подставках под стеклом витрины вместо браслетов лежат чёрные пульты от телевизора, аккуратно согнутые в кольцо, с рядами разноцветных круглых кнопок. Покупательница надела один на запястье, как браслет, и любуется им на свету, а улыбающаяся продавщица хлопает в ладоши. Мягкая подсветка.",
+   "2.2": "В элегантном ювелирном магазине у стеклянной витрины стоят три покупательницы, и каждая надела на запястье, как браслет, чёрный пульт от телевизора, аккуратно согнутый в кольцо, с рядами разноцветных круглых кнопок. Под стеклом на чёрных бархатных подставках лежат ещё три согнутых пульта. Женщины любуются своими запястьями на свету.",
+   "2.3": "На городской площади стоит гигантская белая витринная рука, как в ювелирных магазинах, высотой с дом, и на её запястье, как браслет, висит чёрный пульт от телевизора размером с автобус, согнутый в кольцо, а его разноцветные круглые кнопки величиной с колесо. Крошечные женщины у подножия изумлённо смотрят вверх.",
+   "3.1": "Молодая женщина в летнем платье сидит на садовой скамейке и пускает мыльные пузыри через круглую рамку. Переливающиеся радужные пузыри не улетают: они собираются вокруг её запястья ровным рядом и складываются в блестящий браслет из пузырей. Она поднимает руку и любуется им, вокруг летают ещё несколько пузырей. Солнечный сад.",
+   "3.2": "Три молодые женщины в летних платьях сидят в ряд на садовой скамейке и пускают мыльные пузыри через круглые рамки, и вокруг каждого запястья переливающиеся радужные пузыри собираются ровным рядом в блестящий браслет. Все три в один миг поднимают руки и любуются браслетами из пузырей. Солнечный сад.",
+   "3.3": "Крошечная молодая женщина стоит на городской площади с поднятой рукой, а вокруг её запястья парит гигантский браслет из переливающихся радужных мыльных пузырей, каждый пузырь величиной с воздушный шар, и блестящее кольцо поднимается высоко над крышами. Крошечные женщины на балконах изумлённо смотрят вверх."
+  }
+ },
+ "la cadena": {
+  "_title": "la cadena — цепочка",
+  "_sound": "кадЭна",
+  "_best": 1,
+  "_key": [
+   "кадет",
+   "гадалка",
+   "мурена"
+  ],
+  "_assoc": [
+   "девушка-кадет в мундире и фуражке стоит по стойке смирно, обмотанная с ног до головы длинной золотой цепью",
+   "гадалка с хрустальным шаром выложила на столе золотую цепочку и гадает по ней звено за звеном",
+   "мурена выглядывает из норы в коралловом рифе, а на шее у неё толстая золотая цепь"
+  ],
+  "_why": [
+   "cadena начинается как слово «кадет»; цепь на кадете: цепочка, цепь",
+   "«гаДАлка» → каДЭна: г и к почти одинаковы, ударение на втором слоге «да / дэ»",
+   "«муРЕНА» → каДЭНА: рифма «-эна» с ударением на «е»"
+  ],
+  "1.1": "A young woman cadet in a dark military school uniform with shiny buttons and a peaked cap stands at attention, wrapped from shoulders to boots in one very long thick golden chain, wound around her many times like a garland around a tree. The chain links are large and clearly visible. Parade ground, she keeps a serious face.",
+  "1.2": "Exactly three young women cadets in dark military school uniforms with shiny buttons and peaked caps stand at attention in a row on a parade ground, and each one is wrapped from shoulders to boots in one very long thick golden chain, wound around her many times like a garland around a tree. All three keep serious faces.",
+  "1.3": "A gigantic young woman cadet as tall as a tower, in a dark military school uniform and a peaked cap, stands at attention on a parade ground, wrapped from shoulders to boots in a golden chain whose links are as big as cars. Tiny women cadets march past her feet in a column and salute.",
+  "2.1": "In a dim little room lit by candles, a mysterious woman fortune teller in a dark purple velvet cloak with silver stars sits at a round table with a glowing crystal ball. On the tablecloth in front of her lies a long golden chain laid out in a spiral, and she slowly reads it link by link with her finger, as if predicting the future. A woman client holds her breath.",
+  "2.2": "In a dim little room lit by candles, exactly three mysterious women fortune tellers in dark purple velvet cloaks with silver stars sit side by side at a long table, each with a glowing crystal ball. In front of each lies a long golden chain laid out in a spiral, and all three read their chains link by link with their fingers. A woman client holds her breath.",
+  "2.3": "A gigantic mysterious woman fortune teller as tall as a tower, in a dark purple velvet cloak with silver stars, sits on a hill beside a glowing crystal ball as big as a house and reads, link by link, a golden chain as long as a river laid out in a spiral across the fields, its links as big as cars. Tiny women below hold their breath.",
+  "3.1": "Underwater near a bright coral reef, a long spotted moray eel peeks out of a dark hole with its toothy mouth wide open, and around its neck hangs a heavy shining golden chain with big links. A woman scuba diver in a mask floats nearby and stares at the chain in surprise. Small striped fish swim around.",
+  "3.2": "Underwater near a bright coral reef, exactly three long spotted moray eels peek out of exactly three dark holes in a row with their toothy mouths wide open, and each wears a heavy shining golden chain around its neck. A woman scuba diver in a mask floats nearby and counts the chains in surprise.",
+  "3.3": "A gigantic spotted moray eel as long as a train coils around a whole sunken ship on the sea floor, its toothy mouth as big as a garage, and around its neck hangs a golden chain whose links are as big as cars. A tiny woman scuba diver with a flashlight hangs in the water before it in amazement. Tiny fish scatter.",
+  "_ru": {
+   "1.1": "Девушка-кадет в мундире и фуражке стоит по стойке смирно, обмотанная с ног до головы длинной золотой цепью, как ёлка гирляндой.",
+   "1.2": "Три девушки-кадета в тёмных мундирах с блестящими пуговицами и фуражках стоят в ряд по стойке смирно на плацу, и каждая обмотана от плеч до сапог одной очень длинной толстой золотой цепью, много раз, как ёлка гирляндой. Все три сохраняют серьёзные лица.",
+   "1.3": "Девушка-кадет-великанша высотой с башню, в тёмном мундире и фуражке, стоит по стойке смирно на плацу, обмотанная от плеч до сапог золотой цепью, звенья которой величиной с автомобиль. Мимо её ног колонной маршируют крошечные девушки-кадеты и отдают честь.",
+   "2.1": "В полутёмной комнатке, освещённой свечами, таинственная гадалка в тёмно-фиолетовом бархатном плаще с серебряными звёздами сидит за круглым столом со светящимся хрустальным шаром. Перед ней на скатерти спиралью выложена длинная золотая цепочка, и она медленно читает её пальцем звено за звеном, будто предсказывает будущее. Женщина-клиентка затаила дыхание.",
+   "2.2": "В полутёмной комнатке, освещённой свечами, три таинственные гадалки в тёмно-фиолетовых бархатных плащах с серебряными звёздами сидят рядом за длинным столом, у каждой светящийся хрустальный шар. Перед каждой спиралью выложена длинная золотая цепочка, и все три читают свои цепочки пальцем звено за звеном. Женщина-клиентка затаила дыхание.",
+   "2.3": "Гадалка-великанша высотой с башню, в тёмно-фиолетовом бархатном плаще с серебряными звёздами, сидит на холме рядом со светящимся хрустальным шаром величиной с дом и звено за звеном читает золотую цепь длиной с реку, выложенную спиралью по полям, а звенья у неё величиной с автомобиль. Крошечные женщины внизу затаили дыхание.",
+   "3.1": "Под водой у яркого кораллового рифа длинная пятнистая мурена выглядывает из тёмной норы, широко раскрыв зубастую пасть, а на шее у неё висит тяжёлая блестящая золотая цепь с крупными звеньями. Рядом парит женщина-аквалангистка в маске и удивлённо смотрит на цепь. Вокруг плавают маленькие полосатые рыбки.",
+   "3.2": "Под водой у яркого кораллового рифа из трёх тёмных нор в ряд выглядывают три длинные пятнистые мурены с широко раскрытыми зубастыми пастями, и на шее у каждой тяжёлая блестящая золотая цепь. Рядом парит женщина-аквалангистка в маске и удивлённо пересчитывает цепи.",
+   "3.3": "Пятнистая мурена-великан длиной с поезд обвилась вокруг целого затонувшего корабля на морском дне, её зубастая пасть величиной с гараж, а на шее висит золотая цепь со звеньями величиной с автомобиль. Перед ней в воде замерла крошечная женщина-аквалангистка с фонариком. Крошечные рыбки бросаются врассыпную."
+  }
+ },
+ "la calle": {
+  "_title": "la calle — улица",
+  "_sound": "кАйе",
+  "_best": 1,
+  "_key": [
+   "каяк",
+   "гайка",
+   "чайка"
+  ],
+  "_assoc": [
+   "женщина в спасательном жилете гребёт на каяке прямо по сухой городской улице, между машинами и светофорами",
+   "целая улица вымощена блестящими стальными гайками вместо брусчатки, и женщина на каблуках осторожно идёт по ней",
+   "большая чайка с сумкой в клюве важно шагает посреди городской улицы, как пешеход"
+  ],
+  "_why": [
+   "двойная ll читается как «й»: calle звучит «кайе», начало как у слова «каяк»",
+   "«ГАЙка» → КАЙе: г и к почти одинаковы, то же ударное «ай»",
+   "«чАЙка» → кАЙе: то же ударное «ай»"
+  ],
+  "1.1": "A woman in a life jacket and a helmet paddles a bright orange kayak right along a dry asphalt city street, between cars and past a traffic light, as if it were a river. Houses with balconies stand on both sides, street lamps line the road, pedestrians on the sidewalk stare in amazement. Sunny day.",
+  "1.2": "Exactly three women in life jackets and helmets paddle exactly three bright orange kayaks one after another along a dry asphalt city street, between cars and past a traffic light, as if it were a river. Houses with balconies stand on both sides, street lamps line the road, women pedestrians on the sidewalk stare in amazement. Sunny day.",
+  "1.3": "A gigantic bright orange kayak as long as a whole block fills a dry city street from sidewalk to sidewalk, and a gigantic woman in a life jacket paddles it along the asphalt with a huge oar, between houses with balconies. Tiny women on the balconies stare in amazement, tiny cars scatter out of its way.",
+  "2.1": "A whole long city street between old houses with balconies is paved from end to end with thousands of shiny steel hex nuts instead of cobblestones. A woman in an elegant dress and high heels walks carefully along it, her heels catching in the round holes of the nuts, and she holds her arms out for balance. Street lamps, sunny morning.",
+  "2.2": "A long city street between old houses is paved from end to end with thousands of shiny steel hex nuts instead of cobblestones. Exactly three women in high heels walk along it in a row, their heels catching in the holes of the nuts, and on top of exactly three street lamps along the street sit huge hex nuts instead of lamps. Sunny morning.",
+  "2.3": "A gigantic shiny steel hex nut as big as a house rolls like a wheel down the middle of a long city street, between old houses with balconies, past a traffic light that only reaches its middle. Tiny women jump onto the sidewalks, tiny women on the balconies stare in amazement, tiny cars hide in side streets.",
+  "3.1": "A big white seagull with a yellow beak walks importantly down the middle of a city street like a pedestrian, carrying a shopping bag in its beak, past shop windows, street lamps and parked cars. A woman on the sidewalk steps aside in surprise and lets it pass. Houses with balconies on both sides, sunny morning.",
+  "3.2": "Exactly three big white seagulls with yellow beaks walk importantly in a row down the middle of a city street like pedestrians, each carrying a shopping bag in its beak, past shop windows and street lamps. Exactly three women on the sidewalk step aside in surprise and let them pass. Houses with balconies on both sides.",
+  "3.3": "A gigantic white seagull with a yellow beak, as tall as a building, walks importantly down the middle of a long city street, carefully stepping over cars, its head at the level of the rooftops and a shopping bag as big as a truck in its beak. Tiny women on the balconies and sidewalks stare in amazement.",
+  "_ru": {
+   "1.1": "Женщина в спасательном жилете гребёт на каяке прямо по сухой городской улице, между машинами и светофорами.",
+   "1.2": "Три женщины в спасательных жилетах и шлемах одна за другой гребут на трёх ярко-оранжевых каяках прямо по сухой асфальтовой городской улице, между машинами и мимо светофора, будто это река. По обеим сторонам дома с балконами, вдоль дороги фонари, женщины на тротуаре изумлённо смотрят. Солнечный день.",
+   "1.3": "Ярко-оранжевый каяк-великан длиной в целый квартал заполнил сухую городскую улицу от тротуара до тротуара, и женщина-великанша в спасательном жилете гребёт огромным веслом по асфальту между домами с балконами. Крошечные женщины на балконах изумлённо смотрят, крошечные машины разбегаются с дороги.",
+   "2.1": "Целая длинная городская улица между старыми домами с балконами от начала до конца вымощена тысячами блестящих стальных гаек вместо брусчатки. Женщина в элегантном платье и на высоких каблуках осторожно идёт по ней, каблуки застревают в круглых дырочках гаек, и она раскинула руки для равновесия. Фонари, солнечное утро.",
+   "2.2": "Длинная городская улица между старыми домами от начала до конца вымощена тысячами блестящих стальных гаек вместо брусчатки. По ней в ряд идут три женщины на высоких каблуках, каблуки застревают в дырочках гаек, а на трёх фонарях вдоль улицы вместо ламп сидят огромные гайки. Солнечное утро.",
+   "2.3": "Блестящая стальная гайка-великан величиной с дом катится, как колесо, посреди длинной городской улицы, между старыми домами с балконами, мимо светофора, который достаёт ей только до середины. Крошечные женщины отпрыгивают на тротуары, крошечные женщины на балконах изумлённо смотрят, крошечные машины прячутся в переулках.",
+   "3.1": "Большая белая чайка с жёлтым клювом важно шагает посреди городской улицы, как пешеход, неся в клюве хозяйственную сумку, мимо витрин, фонарей и припаркованных машин. Женщина на тротуаре удивлённо отступает в сторону и пропускает её. По обеим сторонам дома с балконами, солнечное утро.",
+   "3.2": "Три большие белые чайки с жёлтыми клювами важно шагают в ряд посреди городской улицы, как пешеходы, и каждая несёт в клюве хозяйственную сумку, мимо витрин и фонарей. Три женщины на тротуаре удивлённо отступают в сторону и пропускают их. По обеим сторонам дома с балконами.",
+   "3.3": "Белая чайка-великанша с жёлтым клювом, высотой с дом, важно шагает посреди длинной городской улицы, осторожно переступая через машины, голова у неё на уровне крыш, а в клюве хозяйственная сумка величиной с грузовик. Крошечные женщины на балконах и тротуарах изумлённо смотрят."
+  }
+ },
+ "el piso": {
+  "_title": "el piso — квартира",
+  "_sound": "пИсо",
+  "_best": 1,
+  "_key": [
+   "Пизанская башня",
+   "пирсинг",
+   "бизнесмен"
+  ],
+  "_assoc": [
+   "мужчина живёт в квартире внутри падающей Пизанской башни: пол наклонён, мебель съезжает, а он ловит чашку чая",
+   "парень с пирсингом показывает свою квартиру, где всё тоже проколото серебряными колечками: подушки, абажур, холодильник",
+   "бизнесмен в костюме несёт за спиной, как рюкзак, целую маленькую квартиру"
+  ],
+  "_why": [
+   "piso звучит почти как «Пиза»; квартира в Пизанской башне; слово значит ещё и «этаж»",
+   "«ПИРсинг» → ПИсо: то же ударное начало «пи», а следом «с»",
+   "«БИЗнесмен» → ПИСо: б и п, з и с звучат почти одинаково, ударение на первом слоге"
+  ],
+  "1.1": "A cutaway view of an apartment inside the famous leaning white marble tower with arched galleries: the floor is steeply tilted, a sofa, a table and a floor lamp slide toward the lower wall, and a man in slippers tries to keep his balance while catching a sliding cup of tea. Blue sky outside the tilted window.",
+  "1.2": "A cutaway view of the famous leaning white marble tower with arched galleries, showing exactly three apartments on three floors, one above another. In each, the floor is steeply tilted, a sofa and a floor lamp slide toward the lower wall, and a man in slippers tries to keep his balance while catching a sliding cup of tea. Blue sky.",
+  "1.3": "A gigantic leaning white marble tower with arched galleries, taller than the clouds, leans over a whole city, and through its huge tilted window an apartment is visible where a sofa as big as a bus slides toward the lower wall and a giant man in slippers catches a cup of tea as big as a pool. Tiny men in the streets below stare up.",
+  "2.1": "A young man with many small silver rings in his eyebrows, nose, lips and ears stands in the doorway of his small apartment with his arms spread wide, proudly showing it off: everything inside is pierced with the same small silver rings too, the sofa cushions, the lampshade, the fridge door, the leaves of a potted plant and even the doormat.",
+  "2.2": "A young man with exactly three small silver rings in each eyebrow and exactly three in each ear proudly shows off his small apartment, where every object is pierced with exactly three silver rings too: the sofa cushions, the lampshade, the fridge door and the doormat. Exactly three young men, his friends, also covered in rings, stand behind him and applaud.",
+  "2.3": "A gigantic silver piercing ring as big as a Ferris wheel is pierced right through the corner of a tall apartment building, like a ring through an ear, and shines in the sun. A tiny young man with rings in his eyebrows waves proudly from the balcony of his apartment right next to it. Tiny men in the street stare up.",
+  "3.1": "A businessman in a dark suit and tie walks briskly down a busy street and carries on his back, like a hiking backpack, a whole small apartment: a cutaway box with wallpapered walls, a window with a flowerpot, a little bed, a floor lamp, a small fridge and a rug. He checks his wristwatch and hurries on. Men passing by stare.",
+  "3.2": "Exactly three businessmen in dark suits and ties walk briskly in a row down a busy street, and each carries on his back, like a hiking backpack, a whole small apartment: a cutaway box with wallpapered walls, a window, a little bed and a floor lamp. All three check their wristwatches at the same moment.",
+  "3.3": "A gigantic businessman as tall as a skyscraper, in a dark suit and tie, strides through a city and carries on his back, like a hiking backpack, a whole apartment building with lit windows and balconies. He checks his wristwatch, which is as big as a roundabout. Tiny men wave from the balconies of their apartments.",
+  "_ru": {
+   "1.1": "Мужчина живёт в квартире внутри падающей Пизанской башни: пол наклонён, диван и стол съезжают к стене, а он ловит чашку чая.",
+   "1.2": "Разрез знаменитой падающей белой мраморной башни с арочными галереями, в ней видны три квартиры на трёх этажах, одна над другой. В каждой пол круто наклонён, диван и торшер съезжают к нижней стене, а мужчина в тапочках пытается удержать равновесие и ловит съезжающую чашку чая. Голубое небо.",
+   "1.3": "Падающая белая мраморная башня-великан с арочными галереями, выше облаков, наклонилась над целым городом, и в её огромном наклонном окне видна квартира, где диван размером с автобус съезжает к нижней стене, а великан в тапочках ловит чашку чая величиной с бассейн. Крошечные мужчины на улицах внизу смотрят вверх.",
+   "2.1": "Молодой парень с множеством маленьких серебряных колечек в бровях, носу, губах и ушах стоит в дверях своей маленькой квартиры, широко раскинув руки, и гордо её показывает. Всё внутри тоже проколото такими же серебряными колечками: диванные подушки, абажур, дверца холодильника, листья комнатного растения и даже коврик у двери.",
+   "2.2": "Молодой парень, у которого в каждой брови по три серебряных колечка и в каждом ухе тоже по три, гордо показывает свою маленькую квартиру, где каждая вещь тоже проколота тремя серебряными колечками: диванные подушки, абажур, дверца холодильника и коврик у двери. За ним стоят и аплодируют три его друга, тоже все в колечках.",
+   "2.3": "Серебряное колечко пирсинга величиной с колесо обозрения проколото прямо сквозь угол высокого многоквартирного дома, как колечко сквозь ухо, и блестит на солнце. Крошечный парень с колечками в бровях гордо машет с балкона своей квартиры прямо рядом с ним. Крошечные мужчины на улице смотрят вверх.",
+   "3.1": "Бизнесмен в тёмном костюме и галстуке быстро шагает по оживлённой улице и несёт за спиной, как походный рюкзак, целую маленькую квартиру: коробку в разрезе с обоями на стенах, окном с цветочным горшком, кроваткой, торшером, маленьким холодильником и ковриком. Он смотрит на наручные часы и спешит дальше. Прохожие мужчины оглядываются.",
+   "3.2": "Три бизнесмена в тёмных костюмах и галстуках быстро шагают в ряд по оживлённой улице, и каждый несёт за спиной, как походный рюкзак, целую маленькую квартиру: коробку в разрезе с обоями на стенах, окном, кроваткой и торшером. Все три в один миг смотрят на наручные часы.",
+   "3.3": "Бизнесмен-великан высотой с небоскрёб, в тёмном костюме и галстуке, шагает через город и несёт за спиной, как походный рюкзак, целый многоквартирный дом со светящимися окнами и балконами. Он смотрит на наручные часы величиной с круговую развязку. Крошечные мужчины машут с балконов своих квартир."
+  }
+ },
+ "el coche": {
+  "_title": "el coche — машина",
+  "_sound": "кОче",
+  "_best": 1,
+  "_key": [
+   "кочки",
+   "кошка",
+   "кочерга"
+  ],
+  "_assoc": [
+   "маленькая машина скачет по болотным кочкам, как лягушка, водитель подлетает на сиденье, шляпа слетела",
+   "полосатая кошка сидит за рулём маленькой красной машины и ведёт её по улице, а мужчина-пассажир вцепился в дверь",
+   "мужчина зацепил бампер застрявшей машины длинной железной кочергой и вытаскивает её из канавы"
+  ],
+  "_why": [
+   "coche читается «коче», начало как у слова «кочка»",
+   "«КОШка» → КОЧе: то же ударное «ко», а ш и ч звучат похоже",
+   "«КОЧЕрга» → КОЧЕ: то же начало «коче»"
+  ],
+  "1.1": "A small red car leaps like a frog through the air from one grassy hummock to the next across a green swamp, all four wheels high above the water. Brown mud and water drops splash up from the hummock it has just pushed off. The male driver bounces up from his seat, his hat flies off, his eyes are wide. Frogs on the hummocks watch in surprise. Reeds and puddles around, a curved dotted trail in the air marks the jump.",
+  "1.2": "Exactly three small red cars leap like frogs one after another through the air from hummock to hummock across a green swamp, all their wheels high above the water. Brown mud splashes up behind them. Exactly three male drivers bounce up from their seats, their hats fly off, their eyes are wide. Frogs on the hummocks watch in surprise.",
+  "1.3": "A gigantic red car as big as a house leaps like a frog high through the air over a huge green swamp, from one hummock as big as a hill to the next, and fountains of brown mud splash up behind it. The male driver bounces up from his seat, his hat flies off. Tiny frogs on the hummocks stare in amazement.",
+  "2.1": "A big fluffy tabby cat sits behind the steering wheel of a small red car, front paws on the wheel, and confidently drives it down a city street, its ears and whiskers blown back by the wind from the open window. A man in the passenger seat grips the door handle in fright, his eyes wide. Traffic lights and houses.",
+  "2.2": "Exactly three big fluffy tabby cats sit behind the steering wheels of exactly three small red cars and drive them side by side down a wide city street, front paws on the wheels, ears blown back by the wind. In each car a man in the passenger seat grips the door handle in fright. Traffic lights and houses.",
+  "2.3": "A gigantic fluffy tabby cat as big as a house lies in the middle of a city street and plays with a small red car like a toy mouse, gently batting it with one huge paw so that it spins. The tiny man driver holds on to the steering wheel with wide eyes. Tiny men on the sidewalks stare in amazement.",
+  "3.1": "A small red car is stuck in a muddy ditch beside a country road. A man in a warm sweater has hooked its bumper with the curved end of a long black iron fireplace poker with a ring handle and pulls the car out with all his strength, bracing his feet on the road, his face red with effort. Fields and a fence behind.",
+  "3.2": "Exactly three small red cars are stuck in a row in a muddy ditch beside a country road. Exactly three men in warm sweaters have hooked their bumpers with the curved ends of exactly three long black iron fireplace pokers and pull all three cars out at the same moment, bracing their feet, faces red with effort.",
+  "3.3": "A gigantic black iron fireplace poker as long as a bridge, with a ring handle as big as a gate, has hooked a small red car by its bumper and lifts it high into the air over a muddy field. A tiny man at the bottom holds the handle with both hands. Tiny cows in the field stare in amazement.",
+  "_ru": {
+   "1.1": "Маленькая машина скачет по болотным кочкам, как лягушка, водитель подлетает на сиденье, шляпа слетела.",
+   "1.2": "Три маленькие красные машины одна за другой скачут по воздуху, как лягушки, с кочки на кочку через зелёное болото, все колёса высоко над водой. За ними брызжет бурая грязь. Три водителя подлетают на сиденьях, шляпы слетают, глаза круглые. Лягушки на кочках удивлённо смотрят.",
+   "1.3": "Красная машина-великан размером с дом скачет высоко по воздуху, как лягушка, над огромным зелёным болотом, с одной кочки величиной с холм на другую, и за ней взлетают фонтаны бурой грязи. Водитель подлетает на сиденье, шляпа слетает. Крошечные лягушки на кочках изумлённо смотрят.",
+   "2.1": "Большая пушистая полосатая кошка сидит за рулём маленькой красной машины, положив передние лапы на руль, и уверенно ведёт её по городской улице, уши и усы у неё отбросило ветром из открытого окна. Мужчина на пассажирском сиденье в испуге вцепился в ручку двери, глаза круглые. Светофоры и дома.",
+   "2.2": "Три большие пушистые полосатые кошки сидят за рулём трёх маленьких красных машин и ведут их рядом по широкой городской улице, положив передние лапы на руль, уши отброшены ветром. В каждой машине мужчина на пассажирском сиденье в испуге вцепился в ручку двери. Светофоры и дома.",
+   "2.3": "Пушистая полосатая кошка-великанша величиной с дом лежит посреди городской улицы и играет с маленькой красной машиной, как с игрушечной мышкой: легонько бьёт её огромной лапой, и та крутится. Крошечный водитель вцепился в руль, глаза круглые. Крошечные мужчины на тротуарах изумлённо смотрят.",
+   "3.1": "Маленькая красная машина застряла в грязной канаве у просёлочной дороги. Мужчина в тёплом свитере зацепил её бампер загнутым концом длинной чёрной железной кочерги с кольцом на ручке и изо всех сил вытаскивает машину, упираясь ногами в дорогу, лицо покраснело от натуги. Сзади поля и забор.",
+   "3.2": "Три маленькие красные машины застряли в ряд в грязной канаве у просёлочной дороги. Трое мужчин в тёплых свитерах зацепили их бамперы загнутыми концами трёх длинных чёрных железных кочерёг и в один миг вытаскивают все три машины, упираясь ногами, лица покраснели от натуги.",
+   "3.3": "Железная кочерга-великан длиной с мост, с кольцом на ручке величиной с ворота, зацепила маленькую красную машину за бампер и подняла её высоко в воздух над грязным полем. Крошечный мужчина внизу держит ручку обеими руками. Крошечные коровы в поле изумлённо смотрят."
+  }
+ },
+ "el pan": {
+  "_title": "el pan — хлеб",
+  "_sound": "пан",
+  "_best": 1,
+  "_key": [
+   "панда",
+   "панама",
+   "тюльпан"
+  ],
+  "_assoc": [
+   "панда сидит на траве и вместо бамбука с аппетитом грызёт длинный батон хлеба",
+   "мужчина в белом костюме снимает панаму, а она до краёв полна свежего хлеба",
+   "садовник выращивает тюльпаны, у которых вместо цветков выросли румяные булочки"
+  ],
+  "_why": [
+   "pan звучит как начало слова «панда»; панда ест хлеб; родня в русском: «панировка»",
+   "«ПАНама» → ПАН: то же начало «пан»",
+   "«тюльПАН» → ПАН: тот же ударный слог «пан»"
+  ],
+  "1.1": "A chubby black-and-white panda sits on the grass and, instead of bamboo, happily gnaws a long crusty loaf of bread, holding it with both paws like a bamboo stalk. Around it lies a heap of round loaves, buns and rolls. Bread crumbs on its belly. Bamboo forest in the background, the panda is blissful.",
+  "1.2": "Exactly three chubby black-and-white pandas sit in a row on the grass and, instead of bamboo, happily gnaw exactly three long crusty loaves of bread, holding them with both paws like bamboo stalks. Around them lies a heap of round loaves, buns and rolls, crumbs on their bellies. Bamboo forest in the background.",
+  "1.3": "A gigantic chubby panda as big as a hill sits in a bamboo forest and, instead of bamboo, happily gnaws a crusty loaf of bread as long as a train, holding it with both paws. A mountain of loaves and buns as big as houses lies around it. Tiny men in aprons carry up more loaves.",
+  "2.1": "On a sunny seaside promenade, a smiling man in a light summer suit has taken off his white panama hat with a black band in greeting, and the hat turns out to be full to the brim with fresh bread: a round loaf, a baguette and golden buns sticking out of it. Pigeons gather at his feet hoping for crumbs.",
+  "2.2": "On a sunny seaside promenade, exactly three smiling men in light summer suits stand in a row and take off their white panama hats with black bands at the same moment, and each hat is full to the brim with fresh bread: exactly three golden buns stick out of every hat. Pigeons gather at their feet hoping for crumbs.",
+  "2.3": "A gigantic white panama hat with a black band, as big as a house, lies upside down on a seaside promenade, full to the brim with a mountain of fresh bread: round loaves as big as cars, baguettes as long as boats and golden buns. Tiny men climb ladders up its brim and carry loaves away. Pigeons circle above.",
+  "3.1": "In a spring garden, a proud man gardener in an apron and a straw hat stands by his flowerbed of red tulips, but on some green tulip stems, instead of flowers, small golden bread rolls have grown, shaped like tulip cups. He picks one, bites into it and smiles with pleasure. A watering can stands nearby.",
+  "3.2": "In a spring garden, exactly three men gardeners in aprons and straw hats stand by a flowerbed of red tulips, where on exactly three rows of green tulip stems small golden bread rolls shaped like tulip cups have grown instead of flowers. Each gardener picks one bread tulip and bites into it at the same moment.",
+  "3.3": "A gigantic red tulip as tall as a tower grows in the middle of a green field, and in its huge open cup lies a whole round loaf of bread as big as a house, warm and steaming. Tiny men with ladders climb up its green stem and cut slices of bread with saws. Tiny birds circle around.",
+  "_ru": {
+   "1.1": "Панда сидит на траве и вместо бамбука с аппетитом грызёт длинный батон хлеба, вокруг гора булок и караваев.",
+   "1.2": "Три пухлые чёрно-белые панды сидят в ряд на траве и вместо бамбука с аппетитом грызут три длинных хрустящих батона, держа их обеими лапами, как стебли бамбука. Вокруг гора круглых караваев, булок и рогаликов, на животах крошки. На заднем плане бамбуковый лес.",
+   "1.3": "Пухлая панда-великан величиной с холм сидит в бамбуковом лесу и вместо бамбука с аппетитом грызёт хрустящий батон длиной с поезд, держа его обеими лапами. Вокруг лежит гора караваев и булок величиной с дом. Крошечные мужчины в фартуках подносят ещё хлеб.",
+   "2.1": "На солнечной набережной улыбающийся мужчина в светлом летнем костюме снял в знак приветствия белую панаму с чёрной лентой, а она оказалась до краёв полна свежего хлеба: из неё торчат круглый каравай, багет и румяные булочки. У его ног собираются голуби в надежде на крошки.",
+   "2.2": "На солнечной набережной три улыбающихся мужчины в светлых летних костюмах стоят в ряд и в один миг снимают белые панамы с чёрными лентами, а каждая панама до краёв полна свежего хлеба: из каждой торчат по три румяные булочки. У их ног собираются голуби в надежде на крошки.",
+   "2.3": "Белая панама-великан с чёрной лентой, величиной с дом, лежит вверх дном на набережной, до краёв полная горой свежего хлеба: караваи величиной с автомобиль, багеты длиной с лодку и румяные булочки. Крошечные мужчины взбираются по лестницам на её поля и уносят хлеб. Над ней кружат голуби.",
+   "3.1": "В весеннем саду гордый садовник в фартуке и соломенной шляпе стоит у клумбы с красными тюльпанами, но на некоторых зелёных стеблях вместо цветов выросли маленькие румяные булочки в форме тюльпанов. Он срывает одну, откусывает и довольно улыбается. Рядом стоит лейка.",
+   "3.2": "В весеннем саду три садовника в фартуках и соломенных шляпах стоят у клумбы с красными тюльпанами, где на трёх рядах зелёных стеблей вместо цветов выросли маленькие румяные булочки в форме тюльпанов. Каждый садовник срывает по хлебному тюльпану, и все три в один миг откусывают.",
+   "3.3": "Красный тюльпан-великан высотой с башню растёт посреди зелёного поля, а в его огромной раскрытой чашечке лежит целый круглый каравай величиной с дом, тёплый и дымящийся. Крошечные мужчины с лестницами карабкаются по зелёному стеблю и пилят хлеб на ломти. Вокруг кружат крошечные птички."
+  }
  }
 }
