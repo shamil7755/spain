@@ -1,0 +1,246 @@
+{
+ "_comment": "Урок 9: 3 ассоциации x 3 уровня силы на каждое слово. Номер: ассоциация.уровень (1 обычный, 2 усиленный, 3 максимальный). В блоке слова: номер -> сцена на английском, _ru -> то же по-русски, _key -> ключ, _assoc -> название ассоциации, _why -> созвучие, _best -> самая удачная ассоциация. Файл собирает python tools/assoc.py build из tools/assoc/, руками его не править. Картинки: python tools/gen_images.py --test этот_файл.",
+ "_title": "Урок 9: 9 вариантов на слово (3 ассоциации × 3 уровня силы)",
+ "_sheet": "Промпты - урок 09.md",
+ "_style": "Vivid cartoon illustration in the style of a modern animated film, expressive exaggerated characters, bold clean shapes, rich saturated colors, cinematic lighting, one clear focal point, main subject centered. Landscape image, aspect ratio 4:3. No text, no letters, no numbers, no captions, no speech bubbles, no watermark.",
+ "la memoria": {
+  "_title": "la memoria — память",
+  "_sound": "мемОрья",
+  "_best": 1,
+  "_key": [
+   "карта памяти, «мемуары»",
+   "мимоза",
+   "мелодия"
+  ],
+  "_assoc": [
+   "женщина приподняла крышку собственной головы и вставляет туда карту памяти, а внутри головы видны полочки с фотографиями",
+   "ранней весной женщина зарылась носом в букет жёлтой мимозы и вспоминает, как девочкой дарила мимозу маме",
+   "женщина заводит старинную бабушкину музыкальную шкатулку, и мелодия уносит её в воспоминания детства"
+  ],
+  "_why": [
+   "memoria родня словам «мемуары» и «мемориал», а память можно вставить, как карту в телефон",
+   "«миМОза» → меМОрья: то же «м…мо» с тем же ударным «о»",
+   "«меЛОдия» → меМОрья: то же начало «ме», ударное «о» во втором слоге и тот же конец «-ия»"
+  ],
+  "1.1": "A smiling woman has lifted the top of her own head like the lid of a box and inserts a small blue memory card into a slot inside it. Inside her open head neat little shelves with tiny framed photographs and folders are visible. Soft light, plain background, the head with the lid and the card are in the center.",
+  "1.2": "A smiling woman has lifted the top of her own head like the lid of a box and pushes exactly three small blue memory cards into exactly three slots inside it, one after another. Inside her open head neat little shelves crammed with tiny framed photographs, folders and albums are visible. Soft light, plain background, the head with the lid and the cards in the center.",
+  "1.3": "A gigantic smiling woman as tall as a tower sits in a city square with the top of her head lifted like the lid of a huge box, and she pushes a blue memory card as big as a door into a slot inside it. In her open head, shelves with framed pictures as big as windows are visible. Tiny women below stare up in amazement.",
+  "2.1": "On a chilly day in early spring, a young woman at a street flower stall buries her nose in a big fluffy bunch of yellow mimosa with tiny round pom-pom blossoms and closes her eyes. Above her head a soft dreamy cloud shows her memory: herself as a little girl handing a sprig of the same yellow mimosa to her smiling mother.",
+  "2.2": "On a chilly day in early spring, a young woman at a street flower stall holds exactly three fluffy bunches of yellow mimosa to her face and closes her eyes. Above her head exactly three dreamy clouds show three memories: herself as a little girl with mimosa for her mother, as a schoolgirl with mimosa for her grandmother, and as a young mother receiving mimosa from her little daughter.",
+  "2.3": "A gigantic sprig of yellow mimosa as tall as a tree, with fluffy round blossoms as big as balloons, stands in a city square on a chilly day in early spring and fills the air with its sweet scent. Tiny women stop around it, close their eyes and sniff the air, and above each of them floats a small dreamy cloud with a childhood memory.",
+  "3.1": "In a cozy attic, a young woman opens the antique wooden music box of her grandmother, with a carved lid, and winds it up. A gentle melody pours out as floating music notes, and the notes swirl into a dreamy cloud above her head that shows her memory: herself as a little girl listening to the same melody on the lap of her grandmother.",
+  "3.2": "In a cozy attic, a young woman has wound up exactly three antique wooden music boxes with carved lids standing in a row. Three gentle melodies pour out as floating music notes, and above her head the notes swirl into exactly three dreamy clouds with three memories: herself as a little girl on the lap of her grandmother, as a schoolgirl riding her first bicycle, and as a teenager picking flowers in a summer meadow.",
+  "3.3": "A gigantic antique wooden music box as big as a house, with a carved lid wide open, stands in a town square and plays a gentle melody: huge music notes float out of it over the roofs. Tiny women in the streets stop and listen with dreamy smiles, remembering their childhood, each with a small dreamy cloud above her head.",
+  "_ru": {
+   "1.1": "Женщина приподняла крышку собственной головы и вставляет туда карту памяти, внутри головы видны полочки с фотографиями.",
+   "1.2": "Улыбающаяся женщина приподняла верх собственной головы, как крышку коробки, и вставляет внутрь одну за другой три маленькие синие карты памяти в три разъёма. Внутри открытой головы видны аккуратные полочки, плотно заставленные крошечными фотографиями в рамках, папками и альбомами. Мягкий свет, однотонный фон, голова с крышкой и карты в центре.",
+   "1.3": "Улыбающаяся женщина-великанша ростом с башню сидит на городской площади, приподняв верх головы, как крышку огромной коробки, и вставляет в разъём внутри синюю карту памяти величиной с дверь. В открытой голове видны полки с картинками в рамках величиной с окно. Крошечные женщины внизу в изумлении смотрят вверх.",
+   "2.1": "Прохладным днём ранней весной молодая женщина у уличного цветочного лотка зарылась носом в большой пушистый букет жёлтой мимозы с крошечными круглыми цветками-помпонами и закрыла глаза. Над её головой мягкое мечтательное облачко показывает воспоминание: она сама маленькой девочкой дарит веточку такой же жёлтой мимозы улыбающейся маме.",
+   "2.2": "Прохладным днём ранней весной молодая женщина у уличного цветочного лотка прижимает к лицу три пушистых букета жёлтой мимозы и закрывает глаза. Над её головой три мечтательных облачка показывают три воспоминания: она маленькой девочкой с мимозой для мамы, школьницей с мимозой для бабушки и молодой мамой, которой мимозу дарит маленькая дочка.",
+   "2.3": "Гигантская веточка жёлтой мимозы высотой с дерево, с пушистыми круглыми цветками величиной с воздушный шар, стоит на городской площади прохладным днём ранней весной и наполняет воздух сладким ароматом. Крошечные женщины останавливаются вокруг неё, закрывают глаза и вдыхают запах, а над каждой из них плывёт маленькое мечтательное облачко с воспоминанием детства.",
+   "3.1": "На уютном чердаке молодая женщина открывает старинную деревянную музыкальную шкатулку своей бабушки с резной крышкой и заводит её. Из шкатулки льётся нежная мелодия, ноты плывут по воздуху и складываются над её головой в мечтательное облачко с воспоминанием: она сама маленькой девочкой слушает ту же мелодию на коленях у бабушки.",
+   "3.2": "На уютном чердаке молодая женщина завела три старинные деревянные музыкальные шкатулки с резными крышками, стоящие в ряд. Из них льются три нежные мелодии, ноты плывут по воздуху и складываются над её головой в три мечтательных облачка с воспоминаниями: она маленькой девочкой на коленях у бабушки, школьницей на первом велосипеде и девушкой, собирающей цветы на летнем лугу.",
+   "3.3": "Гигантская старинная деревянная музыкальная шкатулка величиной с дом, с распахнутой резной крышкой, стоит на городской площади и играет нежную мелодию: огромные ноты плывут из неё над крышами. Крошечные женщины на улицах останавливаются и слушают с мечтательными улыбками, вспоминая детство, и над каждой плывёт маленькое мечтательное облачко."
+  }
+ },
+ "la maleta": {
+  "_title": "la maleta — чемодан",
+  "_sound": "малЕта",
+  "_best": 1,
+  "_key": [
+   "«мала»",
+   "малина",
+   "ракета"
+  ],
+  "_assoc": [
+   "женщина прыгает на крошечном чемодане, пытаясь его закрыть, а из него лезет гора одежды, ласты и надувной круг",
+   "в аэропорту женщина открывает чемодан, а он вместо одежды до краёв набит спелой малиной",
+   "женщина верхом на чемодане, превратившемся в ракету, взлетает над крышами города"
+  ],
+  "_why": [
+   "maleta начинается как «мала»: чемодан ей мал",
+   "«МАЛИна» → МАЛЕта: то же начало «мал», ударный второй слог и «а» на конце",
+   "«раКЕта» → маЛЕта: тот же ритм и тот же конец «-Ета»"
+  ],
+  "1.1": "A young woman with a long ponytail jumps with both feet on the lid of a tiny suitcase the size of a shoebox, her two sneakers covering the whole lid, trying to close it. A huge mountain of clothes, a pair of flippers, a straw hat and an inflatable swim ring, many times bigger than the suitcase, bulges out of it on all sides. Bedroom with an open wardrobe, she is desperate.",
+  "1.2": "Exactly three young women with long ponytails jump with both feet on the lids of exactly three tiny suitcases the size of shoeboxes, trying to close them. Out of each suitcase a huge mountain of clothes, flippers, straw hats and inflatable swim rings, many times bigger than the suitcase, bulges out on all sides. Bedroom, three desperate faces.",
+  "1.3": "A tiny young woman with a long ponytail jumps with both feet on the lid of a tiny suitcase the size of a shoebox, while a gigantic mountain of clothes, flippers, straw hats and inflatable swim rings as high as a hill bulges out of it, covering a whole town square. The swim rings are as big as trucks. She is desperate.",
+  "2.1": "In a bright airport hall, a young woman kneels at the check-in counter and opens her suitcase, but instead of clothes it is filled to the brim with ripe red raspberries, and the berries roll out across the shiny floor. She happily eats a whole handful, while a surprised woman behind the counter peers over in amazement.",
+  "2.2": "In a bright airport hall, a young woman pushes a luggage cart loaded with exactly three open suitcases, each filled to the brim with ripe red raspberries. Berries spill over the edges and roll across the shiny floor, and she happily eats them by the handful while other women travelers stare in surprise.",
+  "2.3": "A gigantic open suitcase as big as a house stands in a green meadow, filled to the brim with ripe red raspberries that rise above it like a red hill and roll down its sides. Tiny women with baskets climb up its walls on ladders, pick the berries and eat them with delight.",
+  "3.1": "A young woman in a travel hat and a long scarf sits astride her big suitcase, which has turned into a rocket: it has a pointed red nose cone and fins, and a fiery jet blasts from its back. Gripping the telescopic handle like a steering stick, she soars over the roofs of a town, her scarf flapping behind her.",
+  "3.2": "Exactly three big suitcases that have turned into rockets, with pointed red nose cones, fins and fiery jets blasting from their backs, fly in a row over the roofs of a town. On each sits a young woman in a travel hat and a long scarf, gripping the telescopic handle like a steering stick, her scarf flapping.",
+  "3.3": "A gigantic suitcase as tall as a tower, turned into a rocket with a pointed red nose cone and fins, stands on a launch pad in a wide field, and fire and smoke burst from beneath it before takeoff. Tiny women with handbags and hats climb a long ladder up to its open lid, ready for the trip.",
+  "_ru": {
+   "1.1": "Женщина прыгает на крошечном чемодане, пытаясь его закрыть, а из него лезет гора одежды, ласты и надувной круг.",
+   "1.2": "Три молодые женщины с длинными хвостиками прыгают обеими ногами на крышках трёх крошечных чемоданов размером с обувную коробку, пытаясь их закрыть. Из каждого чемодана во все стороны лезет огромная гора одежды, ласты, соломенные шляпы и надувные круги, во много раз больше самого чемодана. Спальня, три отчаянных лица.",
+   "1.3": "Крошечная молодая женщина с длинным хвостиком прыгает обеими ногами на крышке крошечного чемодана размером с обувную коробку, а из него лезет гигантская гора одежды, ластов, соломенных шляп и надувных кругов высотой с холм и заваливает всю городскую площадь. Надувные круги величиной с грузовик. Женщина в отчаянии.",
+   "2.1": "В светлом зале аэропорта молодая женщина опустилась на колени у стойки регистрации и открыла свой чемодан, а он вместо одежды до краёв набит спелой красной малиной, и ягоды раскатываются по блестящему полу. Она с удовольствием съедает целую горсть, а удивлённая сотрудница за стойкой изумлённо выглядывает из-за неё.",
+   "2.2": "В светлом зале аэропорта молодая женщина катит багажную тележку с тремя открытыми чемоданами, и каждый до краёв набит спелой красной малиной. Ягоды сыплются через края и раскатываются по блестящему полу, а она с удовольствием ест их горстями, пока другие путешественницы удивлённо смотрят на неё.",
+   "2.3": "Гигантский открытый чемодан величиной с дом стоит на зелёном лугу, до краёв набитый спелой красной малиной, которая возвышается над ним красным холмом и скатывается по его бокам. Крошечные женщины с корзинками взбираются по его стенкам на лестницах, собирают ягоды и с наслаждением их едят.",
+   "3.1": "Молодая женщина в дорожной шляпке и длинном шарфе сидит верхом на своём большом чемодане, который превратился в ракету: у него красный острый нос и стабилизаторы, а сзади бьёт огненная струя. Держась за выдвижную ручку, как за штурвал, она взмывает над крышами города, и шарф развевается у неё за спиной.",
+   "3.2": "Три больших чемодана, превратившихся в ракеты, с красными острыми носами, стабилизаторами и огненными струями сзади, летят в ряд над крышами города. На каждом сидит молодая женщина в дорожной шляпке и длинном шарфе, держится за выдвижную ручку, как за штурвал, и шарф у неё развевается.",
+   "3.3": "Гигантский чемодан высотой с башню, превратившийся в ракету с красным острым носом и стабилизаторами, стоит на стартовой площадке посреди широкого поля, и из-под него перед взлётом вырываются огонь и дым. Крошечные женщины с сумочками и в шляпках поднимаются по длинной лестнице к его открытой крышке, готовые к путешествию."
+  }
+ },
+ "la biología": {
+  "_title": "la biología — биология",
+  "_sound": "бьолохИа",
+  "_best": 1,
+  "_key": [
+   "биология",
+   "блохи",
+   "белуха"
+  ],
+  "_assoc": [
+   "женщина-биолог в халате смотрит в микроскоп, на плече у неё лягушка, вокруг порхают бабочки, на столе крутится спираль ДНК",
+   "женщина-биолог с гордостью смотрит, как её дрессированные блохи дают цирковое представление на лабораторном столе",
+   "женщина-биолог в гидрокостюме измеряет рулеткой белого кита-белуху в бассейне океанариума"
+  ],
+  "_why": [
+   "biología это наша «биология», только g перед i читается как «х»: «бьолохиа»",
+   "«БЛОХИ» → бьоЛОХИа: почти целиком сидят внутри слова, с тем же ударным «и»",
+   "«БеЛуХа» → БьоЛоХиа: тот же каркас «б-л-х»; белуху часто зовут и «белугой», а это почти «биология» на письме"
+  ],
+  "1.1": "A woman biologist in a white lab coat looks into a microscope with one eye. A green frog sits on her shoulder, colorful butterflies flutter around her head, a potted plant with big leaves and a spinning model of a DNA double helix stand on the laboratory table. Bright room, curious friendly mood.",
+  "1.2": "Exactly three women biologists in white lab coats sit in a row, each looking into her own microscope with one eye. A green frog sits on the shoulder of each, colorful butterflies flutter around their heads, and potted plants with big leaves and exactly three spinning models of a DNA double helix stand on the long laboratory table. Bright room.",
+  "1.3": "A gigantic woman biologist in a white lab coat, as tall as a tower, looks with one eye into a microscope as big as a lighthouse standing in a botanical garden. A green frog as big as a car sits on her shoulder, and butterflies as big as kites flutter around her head. Tiny women below look up in wonder.",
+  "2.1": "In a bright laboratory, a woman biologist in a white lab coat proudly watches her trained fleas perform a little flea circus on her table. The cartoon fleas are drawn large, with long jumping legs: one walks a thread like a tightrope walker, one jumps through a tiny hoop, one pulls a little cart. She takes notes, delighted.",
+  "2.2": "In a bright laboratory, exactly three women biologists in white lab coats sit around a long table and proudly watch their trained fleas perform a little flea circus. The cartoon fleas are drawn large, with long jumping legs: they walk tightropes made of thread, jump through tiny hoops and pull little carts. The women take notes, delighted.",
+  "2.3": "A gigantic cartoon flea as big as a house, with long powerful jumping legs and a friendly face, leaps high over a town square in a huge arc. Tiny women biologists in white lab coats run after it with notebooks and a long measuring tape, trying to measure its jump.",
+  "3.1": "In the big research pool of an oceanarium, a woman marine biologist in a wetsuit stands waist-deep beside a smiling snow-white beluga whale with a round bulging forehead and measures its length with a long yellow measuring tape. The beluga cheerfully squirts a jet of water at her notebook, and she laughs.",
+  "3.2": "In the big research pool of an oceanarium, exactly three smiling snow-white beluga whales with round bulging foreheads line up side by side, and a woman marine biologist in a wetsuit stands waist-deep among them, measuring each one with a long yellow measuring tape. All three belugas squirt jets of water at her notebook.",
+  "3.3": "A gigantic smiling snow-white beluga whale as big as an island, with a round bulging forehead, floats in a research pool as big as a lake. Tiny women marine biologists in wetsuits row around it in small boats and stretch a yellow measuring tape as long as a road along its back, while the beluga blows a fountain of water into the sky.",
+  "_ru": {
+   "1.1": "Женщина-биолог в халате смотрит в микроскоп, на плече у неё сидит лягушка, вокруг порхают бабочки, а на столе крутится спираль ДНК.",
+   "1.2": "Три женщины-биолога в белых халатах сидят в ряд, и каждая смотрит одним глазом в свой микроскоп. На плече у каждой сидит зелёная лягушка, вокруг голов порхают разноцветные бабочки, а на длинном лабораторном столе стоят растения в горшках с большими листьями и три вращающиеся модели двойной спирали ДНК. Светлая комната.",
+   "1.3": "Женщина-биолог-великанша в белом халате, ростом с башню, смотрит одним глазом в микроскоп величиной с маяк, стоящий посреди ботанического сада. На её плече сидит зелёная лягушка величиной с автомобиль, а вокруг головы порхают бабочки величиной с воздушного змея. Крошечные женщины внизу с удивлением смотрят вверх.",
+   "2.1": "В светлой лаборатории женщина-биолог в белом халате с гордостью смотрит, как её дрессированные блохи дают на столе маленькое цирковое представление. Мультяшные блохи нарисованы крупно, с длинными прыгучими лапками: одна идёт по нитке, как канатоходец, другая прыгает через крошечный обруч, третья тянет маленькую тележку. Она с восторгом делает записи.",
+   "2.2": "В светлой лаборатории три женщины-биолога в белых халатах сидят вокруг длинного стола и с гордостью смотрят, как их дрессированные блохи дают маленькое цирковое представление. Мультяшные блохи нарисованы крупно, с длинными прыгучими лапками: они ходят по канатам из ниток, прыгают через крошечные обручи и тянут маленькие тележки. Женщины с восторгом делают записи.",
+   "2.3": "Гигантская мультяшная блоха величиной с дом, с длинными мощными прыгучими лапками и добродушной мордочкой, огромной дугой перепрыгивает через городскую площадь. Крошечные женщины-биологи в белых халатах бегут за ней с блокнотами и длинной рулеткой, пытаясь измерить её прыжок.",
+   "3.1": "В большом исследовательском бассейне океанариума женщина — морской биолог в гидрокостюме стоит по пояс в воде рядом с улыбающимся белоснежным китом-белухой с круглым выпуклым лбом и измеряет его длину длинной жёлтой рулеткой. Белуха весело брызгает струёй воды на её блокнот, и женщина смеётся.",
+   "3.2": "В большом исследовательском бассейне океанариума три улыбающихся белоснежных кита-белухи с круглыми выпуклыми лбами выстроились бок о бок, а женщина — морской биолог в гидрокостюме стоит между ними по пояс в воде и измеряет каждого длинной жёлтой рулеткой. Все три белухи брызгают струями воды на её блокнот.",
+   "3.3": "Гигантский улыбающийся белоснежный кит-белуха величиной с остров, с круглым выпуклым лбом, плавает в исследовательском бассейне величиной с озеро. Крошечные женщины — морские биологи в гидрокостюмах плавают вокруг него на маленьких лодках и растягивают вдоль его спины жёлтую рулетку длиной с дорогу, а белуха выпускает в небо фонтан воды."
+  }
+ },
+ "la situación": {
+  "_title": "la situación — ситуация",
+  "_sound": "ситуасьОн",
+  "_best": 1,
+  "_key": [
+   "ситуация",
+   "сито",
+   "сифон"
+  ],
+  "_assoc": [
+   "женщина сидит на ветке и сама её пилит, а внизу уже раскрыли пасти три крокодила",
+   "женщина носит воду ситом к засыхающей клумбе, и вся вода выливается по дороге: вот так ситуация",
+   "за чайным столом женщина нажимает рычаг старинного сифона, и газировка бьёт во все стороны"
+  ],
+  "_why": [
+   "situación это наша «ситуация», слова родственные; ударение на последний слог",
+   "«СИТо» → СИТуасьон: то же начало «сит»",
+   "«СИфОН» → СИтуасьОН: то же начало «си» и тот же ударный конец «-он»"
+  ],
+  "1.1": "A woman sits on a tree branch high above a river and saws through the very branch she is sitting on, between herself and the trunk, without noticing the danger. Below, exactly three crocodiles wait in the water with wide open jaws. The branch is already cracking. Sunny jungle river, comic tension.",
+  "1.2": "Exactly three women sit on exactly three branches of one tall tree high above a jungle river, and each saws through the very branch she is sitting on, between herself and the trunk, without noticing the danger. Below, a whole row of crocodiles waits in the water with wide open jaws. All three branches are already cracking. Comic tension.",
+  "1.3": "On a gigantic tree as tall as a skyscraper above a wide jungle river, a woman sits on a branch as long as a bridge and saws through it with a huge saw, between herself and the trunk, not noticing the danger. Below, crocodiles as big as ships wait with open jaws. Tiny women on the riverbank cover their eyes.",
+  "2.1": "On a hot summer day, a woman runs from an old wooden village well to her wilting flowerbed carrying water in a big kitchen sieve. The water pours out through all its holes in dozens of thin streams, soaking her skirt and shoes, and when she reaches the drooping flowers the sieve is already empty. She stares into it in dismay.",
+  "2.2": "On a hot summer day, exactly three women run one after another from an old wooden village well to a wilting flowerbed, each carrying water in a big kitchen sieve. The water pours out through all the holes in thin streams, soaking their skirts and shoes, and all three sieves are empty when they reach the drooping flowers. They stare in dismay.",
+  "2.3": "A gigantic kitchen sieve as big as a town square lies on a dry hill. Tiny women climb ladders to its rim and pour bucket after bucket of water into it, but the water rushes straight through its thousands of holes and runs down the hill in streams. The sieve stays empty, and the women stare in dismay.",
+  "3.1": "At an elegant tea table in a garden, a woman in a summer dress presses the lever of an old-fashioned glass soda siphon bottle with a shiny metal top, but it goes wild: a powerful jet of fizzy water sprays in every direction, soaking her hairdo, the lace tablecloth and the cookies. Her two friends hide under the table. She cannot stop it.",
+  "3.2": "At an elegant tea table in a garden, exactly three old-fashioned glass soda siphon bottles with shiny metal tops have gone wild at once: three powerful jets of fizzy water spray in every direction, soaking the lace tablecloth, the cookies and the hairdos of exactly three women in summer dresses, who try in vain to catch the bottles.",
+  "3.3": "A gigantic old-fashioned glass soda siphon bottle with a shiny metal top, as tall as a tower, stands in a town square, and its lever has jammed: a powerful jet of fizzy water shoots over the roofs like a giant fountain and floods the streets with bubbly foam. Tiny women run for shelter under shop awnings, soaked to the skin.",
+  "_ru": {
+   "1.1": "Женщина сидит на ветке и сама её пилит, а внизу под деревом уже раскрыли пасти три крокодила: вот так ситуация.",
+   "1.2": "Три женщины сидят на трёх ветках одного высокого дерева высоко над рекой в джунглях, и каждая пилит ту самую ветку, на которой сидит, между собой и стволом, не замечая опасности. Внизу в воде ждёт целый ряд крокодилов с широко раскрытыми пастями. Все три ветки уже трещат. Комичное напряжение.",
+   "1.3": "На гигантском дереве высотой с небоскрёб над широкой рекой в джунглях женщина сидит на ветке длиной с мост и пилит её огромной пилой между собой и стволом, не замечая опасности. Внизу ждут крокодилы величиной с корабль с раскрытыми пастями. Крошечные женщины на берегу закрывают глаза руками.",
+   "2.1": "Жарким летним днём женщина бежит от старого деревянного деревенского колодца к своей увядающей клумбе и несёт воду в большом кухонном сите. Вода выливается через все дырочки десятками тонких струек, мочит ей юбку и туфли, и когда она добегает до поникших цветов, сито уже пустое. Она в смятении заглядывает в него.",
+   "2.2": "Жарким летним днём три женщины бегут друг за другом от старого деревянного деревенского колодца к увядающей клумбе, и каждая несёт воду в большом кухонном сите. Вода выливается через все дырочки тонкими струйками, мочит им юбки и туфли, и когда они добегают до поникших цветов, все три сита пустые. Женщины в смятении смотрят на них.",
+   "2.3": "Гигантское кухонное сито величиной с городскую площадь лежит на сухом холме. Крошечные женщины забираются по лестницам на его край и выливают в него ведро за ведром, но вода тут же проливается через тысячи дырочек и ручьями стекает с холма. Сито остаётся пустым, и женщины смотрят на это в смятении.",
+   "3.1": "За нарядным чайным столом в саду женщина в летнем платье нажимает на рычаг старинного стеклянного сифона с блестящей металлической головкой, но он выходит из-под контроля: мощная струя газировки бьёт во все стороны, заливая её причёску, кружевную скатерть и печенье. Две её подруги прячутся под стол. Остановить сифон она не может.",
+   "3.2": "За нарядным чайным столом в саду три старинных стеклянных сифона с блестящими металлическими головками разом вышли из-под контроля: три мощные струи газировки бьют во все стороны, заливая кружевную скатерть, печенье и причёски трёх женщин в летних платьях, которые тщетно пытаются поймать сифоны.",
+   "3.3": "Гигантский старинный стеклянный сифон с блестящей металлической головкой, высотой с башню, стоит на городской площади, и его рычаг заело: мощная струя газировки бьёт над крышами, как огромный фонтан, и заливает улицы пузырящейся пеной. Крошечные женщины, промокшие до нитки, бегут прятаться под навесы магазинов."
+  }
+ },
+ "el niño": {
+  "_title": "el niño — ребенок",
+  "_sound": "нИньо",
+  "_best": 1,
+  "_key": [
+   "ниндзя",
+   "нянька",
+   "нюня"
+  ],
+  "_assoc": [
+   "малыш в подгузнике и чёрной маске ниндзя, с соской во рту, крадётся на цыпочках к банке с печеньем",
+   "бородатый здоровяк в фартуке с оборками и кружевном чепце, как настоящая нянька, гоняется с ложкой каши за хохочущим мальчишкой",
+   "маленький нюня ревёт в песочнице, и слёзы бьют из глаз фонтанами, превращая песочницу в пруд"
+  ],
+  "_why": [
+   "ñ читается как «нь»: niño звучит «ниньо», начало как у слова «ниндзя»",
+   "«НЯНЬка» → НИНЬо: те же «н…нь» в начале",
+   "«НЮНя» → НИНЬо: те же «н…нь» и те же два коротких слога"
+  ],
+  "1.1": "A toddler boy in a diaper, wearing a black ninja mask and a black headband, with a pacifier in his mouth and a toy wooden sword on his back, sneaks on tiptoe across the kitchen floor toward a jar of cookies on the table. His eyes are sly and focused. A few plain single-colored toy blocks with smooth blank sides lie on the floor. Night kitchen, moonlight from the window.",
+  "1.2": "Exactly three toddler boys in diapers, wearing black ninja masks and black headbands, with pacifiers in their mouths, sneak on tiptoe one after another across the kitchen floor toward a jar of cookies on the table. Their eyes are sly and focused. A few plain single-colored toy blocks with smooth blank sides lie on the floor. Night kitchen, moonlight from the window.",
+  "1.3": "A gigantic toddler boy in a diaper, a black ninja mask and a black headband, as tall as a house, with a pacifier in his mouth, sneaks on tiptoe through a sleeping town at night toward a jar of cookies as big as a tower standing on a hill. Tiny men in pajamas peek out of their windows in surprise. Moonlight.",
+  "2.1": "In a bright nursery full of toys, a big burly bearded man dressed as an old-fashioned nanny, in a frilly white apron and a white lace bonnet, chases a giggling little boy with a spoonful of porridge. The boy runs away laughing and waving a toy airplane over his head. The man looks tired but very kind.",
+  "2.2": "In a bright nursery full of toys, a big burly bearded man dressed as an old-fashioned nanny, in a frilly white apron and a white lace bonnet, holds out a spoonful of porridge, while exactly three giggling little boys run away from him in three different directions: one under the table, one onto the windowsill, one into a toy tent. He looks tired but kind.",
+  "2.3": "A gigantic burly bearded man dressed as an old-fashioned nanny, in a frilly white apron and a white lace bonnet, as tall as a tower, sits in a town square, and crowds of tiny boys play on him as on a playground: they slide down his arms, swing on his apron strings and ride on his shoulders. Tiny men watch in amazement.",
+  "3.1": "In a sunny playground, a crybaby little boy sits in a sandbox and wails with his mouth wide open: two big streams of tears gush from his eyes in high arcs like garden fountains, and the sandbox has already turned into a pond with toy boats floating in it. His dad stands beside him with his mouth open.",
+  "3.2": "In a sunny playground, exactly three crybaby little boys sit side by side in a sandbox and wail with their mouths wide open: streams of tears gush from their eyes in high arcs like garden fountains, and the sandbox has turned into a pond with toy boats floating in it. Exactly three dads stand around with their mouths open.",
+  "3.3": "A gigantic crybaby little boy as big as a house sits in a town square and wails with his mouth wide open: two rivers of tears gush from his eyes in high arcs and flow along the streets. Tiny men row boats through the flooded streets and hold out toys and lollipops to comfort him.",
+  "_ru": {
+   "1.1": "Малыш в подгузнике и чёрной маске ниндзя, с соской во рту, крадётся на цыпочках к банке с печеньем.",
+   "1.2": "Три малыша в подгузниках, в чёрных масках ниндзя и чёрных повязках, с сосками во рту, друг за другом крадутся на цыпочках по кухонному полу к банке с печеньем на столе. Глаза у них хитрые и сосредоточенные. На полу лежат несколько однотонных игрушечных кубиков с гладкими пустыми гранями. Ночная кухня, лунный свет из окна.",
+   "1.3": "Малыш-великан в подгузнике, чёрной маске ниндзя и чёрной повязке, ростом с дом, с соской во рту, крадётся на цыпочках ночью через спящий город к банке с печеньем величиной с башню, стоящей на холме. Крошечные мужчины в пижамах удивлённо выглядывают из окон. Лунный свет.",
+   "2.1": "В светлой детской, полной игрушек, крупный бородатый здоровяк, одетый как старомодная нянька, в белом фартуке с оборками и белом кружевном чепце, гоняется с ложкой каши за хохочущим маленьким мальчиком. Мальчик со смехом убегает, размахивая над головой игрушечным самолётиком. Мужчина выглядит усталым, но очень добрым.",
+   "2.2": "В светлой детской, полной игрушек, крупный бородатый здоровяк, одетый как старомодная нянька, в белом фартуке с оборками и белом кружевном чепце, протягивает ложку каши, а три хохочущих маленьких мальчика разбегаются от него в разные стороны: один под стол, другой на подоконник, третий в игрушечную палатку. Он выглядит усталым, но добрым.",
+   "2.3": "Бородатый здоровяк-великан, одетый как старомодная нянька, в белом фартуке с оборками и белом кружевном чепце, ростом с башню, сидит на городской площади, а толпы крошечных мальчишек играют на нём, как на детской площадке: съезжают с его рук, качаются на завязках фартука и катаются у него на плечах. Крошечные мужчины смотрят на это в изумлении.",
+   "3.1": "На солнечной детской площадке маленький нюня сидит в песочнице и ревёт, широко раскрыв рот: из глаз высокими дугами бьют две толстые струи слёз, как садовые фонтанчики, и песочница уже превратилась в пруд, где плавают игрушечные кораблики. Папа стоит рядом с открытым ртом.",
+   "3.2": "На солнечной детской площадке три маленьких нюни сидят рядышком в песочнице и ревут, широко раскрыв рты: из глаз высокими дугами бьют струи слёз, как садовые фонтанчики, и песочница превратилась в пруд с игрушечными корабликами. Вокруг стоят трое пап с открытыми ртами.",
+   "3.3": "Маленький нюня-великан величиной с дом сидит на городской площади и ревёт, широко раскрыв рот: из глаз высокими дугами бьют две реки слёз и текут по улицам. Крошечные мужчины плывут на лодках по затопленным улицам и протягивают ему игрушки и леденцы, чтобы утешить."
+  }
+ },
+ "el dinero": {
+  "_title": "el dinero — деньги",
+  "_sound": "динЭро",
+  "_best": 1,
+  "_key": [
+   "динозавр",
+   "миллионер",
+   "Буратино"
+  ],
+  "_assoc": [
+   "зелёный динозавр в цилиндре развалился на горе монет и купюр и пересчитывает их крошечными лапками",
+   "весёлый миллионер в белом костюме оклеивает стены своего дворца купюрами вместо обоев",
+   "деревянный мальчик с длинным носом лунной ночью закапывает монетки в поле и мечтает о денежном деревце"
+  ],
+  "_why": [
+   "dinero начинается как слово «динозавр»",
+   "«миллиоНЕР» → диНЭРо: то же ударное «нэр»",
+   "«бураТИНо» → ДИНэро: «тин» почти как «дин», а Буратино закапывал деньги на Поле чудес"
+  ],
+  "1.1": "A big green dinosaur in a black top hat and a monocle lounges on top of a huge mountain of gold coins and green banknotes, counting a fan of banknotes with its tiny front paws and grinning greedily. More banknotes fall from above like rain. Bank vault with an open round steel door.",
+  "1.2": "Exactly three big green dinosaurs in black top hats and monocles lounge side by side on top of a huge mountain of gold coins and green banknotes, each counting a fan of banknotes with its tiny front paws and grinning greedily. More banknotes fall from above like rain. Bank vault with an open round steel door.",
+  "1.3": "A gigantic green dinosaur in a black top hat and a monocle, as tall as a skyscraper, lounges on a mountain of gold coins and green banknotes as high as a hill in the middle of a city, counting banknotes as big as sails with its tiny front paws. Tiny men in suits run around its feet, picking up fallen coins.",
+  "2.1": "In a luxurious hall with a crystal chandelier and marble columns, a cheerful millionaire in a white suit with a thick gold chain is wallpapering the walls with plain green banknotes instead of wallpaper. He brushes glue onto a banknote and slaps it on the wall, and one wall is already completely covered. A butler in a tailcoat holds the bucket of glue.",
+  "2.2": "In a luxurious hall with a crystal chandelier and marble columns, exactly three cheerful millionaires in white suits with thick gold chains wallpaper the walls with plain green banknotes instead of wallpaper, brushing glue onto the banknotes and slapping them on the walls. Exactly three butlers in tailcoats hold buckets of glue and stacks of fresh banknotes.",
+  "2.3": "A gigantic cheerful millionaire in a white suit with a thick gold chain, as tall as a skyscraper, wallpapers a whole skyscraper with plain green banknotes as big as carpets, brushing on glue with a brush as big as a tree. Banknotes flutter down onto the streets, and tiny men below catch them with nets and hats.",
+  "3.1": "On a moonlit night in an empty field, a wooden puppet boy with a very long pointed nose, a red-and-white striped cap with a tassel and a bright orange jacket buries a few shiny coins in a little hole, pats the earth and waters it from a clay jug. Above his head a dreamy cloud shows a little tree with banknotes instead of leaves.",
+  "3.2": "On a moonlit night in an empty field, a wooden puppet boy with a very long pointed nose, a red-and-white striped cap with a tassel and a bright orange jacket has buried shiny coins in exactly three little holes in a row and waters each one from a clay jug. Above his head exactly three dreamy clouds show three little trees with banknotes instead of leaves.",
+  "3.3": "A gigantic wooden puppet boy with a very long pointed nose, a red-and-white striped cap with a tassel and a bright orange jacket, as tall as a tower, kneels in a moonlit field and buries a whole cartload of shiny coins in a hole as big as a pond. Tiny men peek at him from behind a fence, whispering in amazement.",
+  "_ru": {
+   "1.1": "Зелёный динозавр в цилиндре развалился на горе монет и купюр и пересчитывает их крошечными лапками.",
+   "1.2": "Три больших зелёных динозавра в чёрных цилиндрах и с моноклями развалились рядышком на огромной горе золотых монет и зелёных купюр, и каждый пересчитывает веер купюр крошечными передними лапками и жадно ухмыляется. Сверху, как дождь, падают всё новые купюры. Банковское хранилище с открытой круглой стальной дверью.",
+   "1.3": "Зелёный динозавр-великан в чёрном цилиндре и с моноклем, ростом с небоскрёб, развалился посреди города на горе золотых монет и зелёных купюр высотой с холм и пересчитывает крошечными передними лапками купюры величиной с парус. Крошечные мужчины в костюмах бегают вокруг его лап и подбирают упавшие монеты.",
+   "2.1": "В роскошном зале с хрустальной люстрой и мраморными колоннами весёлый миллионер в белом костюме с толстой золотой цепью оклеивает стены вместо обоев зелёными купюрами. Он мажет купюру клеем и шлёпает её на стену, и одна стена уже обклеена целиком. Дворецкий во фраке держит ведро с клеем.",
+   "2.2": "В роскошном зале с хрустальной люстрой и мраморными колоннами трое весёлых миллионеров в белых костюмах с толстыми золотыми цепями оклеивают стены вместо обоев зелёными купюрами: мажут их клеем и шлёпают на стены. Трое дворецких во фраках держат вёдра с клеем и пачки новеньких купюр.",
+   "2.3": "Весёлый миллионер-великан в белом костюме с толстой золотой цепью, ростом с небоскрёб, оклеивает целый небоскрёб зелёными купюрами величиной с ковёр, намазывая клей кистью величиной с дерево. Купюры слетают на улицы, и крошечные мужчины внизу ловят их сачками и шляпами.",
+   "3.1": "Лунной ночью в пустом поле деревянный мальчик-кукла с очень длинным острым носом, в красно-белом полосатом колпачке с кисточкой и ярко-оранжевой курточке закапывает в ямку несколько блестящих монеток, прихлопывает землю и поливает её из глиняного кувшина. Над его головой мечтательное облачко показывает деревце, на котором вместо листьев растут купюры.",
+   "3.2": "Лунной ночью в пустом поле деревянный мальчик-кукла с очень длинным острым носом, в красно-белом полосатом колпачке с кисточкой и ярко-оранжевой курточке закопал блестящие монетки в три ямки в ряд и поливает каждую из глиняного кувшина. Над его головой три мечтательных облачка показывают три деревца, на которых вместо листьев растут купюры.",
+   "3.3": "Деревянный мальчик-кукла-великан с очень длинным острым носом, в красно-белом полосатом колпачке с кисточкой и ярко-оранжевой курточке, ростом с башню, стоит на коленях посреди лунного поля и закапывает целый воз блестящих монет в яму величиной с пруд. Крошечные мужчины подглядывают за ним из-за забора и изумлённо перешёптываются."
+  }
+ }
+}
