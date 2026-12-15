@@ -482,5 +482,245 @@
    "3.2": "Ночью на снежной равнине тундры трое мужчин в тёплых парках и меховых шапках сидят в трёх красных бархатных креслах из кинотеатра прямо в снегу, с большими вёдрами попкорна и в киношных очках, и смотрят вверх с открытыми ртами: по всему звёздному небу, как гигантский фильм, танцует зелёно-фиолетовое северное сияние. Волшебная ночь.",
    "3.3": "Гигантские волны зелёно-фиолетового северного сияния заполняют всё ночное небо от горизонта до горизонта, как самый большой киноэкран на свете, а далеко внизу, на снежной равнине, в бесконечных рядах красных кресел сидят крошечные мужчины в парках с попкорном и смотрят вверх с открытыми ртами. Волшебная ночь."
   }
+ },
+ "el documento": {
+  "_title": "el documento — документ",
+  "_sound": "докумЕнто",
+  "_best": 1,
+  "_key": [
+   "документ",
+   "инструмент",
+   "монумент"
+  ],
+  "_assoc": [
+   "чиновник в нарукавниках с размаху ставит гигантскую печать на документ размером с простыню, усыпанный лентами и сургучом",
+   "серьёзный чиновник чинит порванный документ инструментами из ящика: молотком, отвёрткой и гаечным ключом",
+   "посреди площади стоит гранитный монумент в виде документа с сургучной печатью, и чиновники возлагают к нему папки"
+  ],
+  "_why": [
+   "documento это наш «документ», слова родственные",
+   "«инструМЕНТ» → докуМЕНТо: та же концовка «умент»",
+   "«моНУМЕНТ» → доКУМЕНТо: та же концовка «умент»"
+  ],
+  "1.1": "A male clerk in sleeve protectors and glasses stands on his desk and with a mighty swing slams a gigantic rubber stamp onto an official paper document as large as a bedsheet, covered with grey wavy lines, ribbons and red wax seals. Ink splashes around, a stack of folders shakes. Old-fashioned office.",
+  "1.2": "Exactly three male clerks in sleeve protectors and glasses stand on their desks in a row and with a mighty swing slam three gigantic rubber stamps onto one official paper document as large as a bedsheet, covered with grey wavy lines, ribbons and red wax seals. Ink splashes around, stacks of folders shake. Old-fashioned office.",
+  "1.3": "A gigantic official paper document covering a whole city square, with grey wavy lines, ribbons and huge red wax seals, lies on the pavement, and a tiny male clerk in sleeve protectors and glasses stands in its middle and slams a rubber stamp onto it with all his might. Tiny men in suits stand along its edges and stare.",
+  "2.1": "A serious male clerk in sleeve protectors and glasses repairs a torn official paper document with red wax seals using a big red toolbox: he hammers a nail into it, tightens a screw with a screwdriver and holds a wrench in his teeth. Pliers, a saw and a drill lie on his desk among stacks of folders. Old-fashioned office, comic mood.",
+  "2.2": "Exactly three serious male clerks in sleeve protectors and glasses repair one torn official paper document with red wax seals using three big red toolboxes: one hammers a nail into it, one tightens a screw with a screwdriver, one squeezes it with pliers. Tools lie everywhere among stacks of folders. Old-fashioned office, comic mood.",
+  "2.3": "A gigantic open red toolbox, as tall as a building, stands in a city square, with a hammer, a screwdriver and pliers sticking out of it, each taller than a lamppost. In front of it a tiny male clerk in sleeve protectors repairs a torn official document with red wax seals using a tiny hammer. Tiny men in suits watch.",
+  "3.1": "In the middle of a city square stands a huge grey granite monument on a tall pedestal: a stone official document with carved wavy lines, stone ribbons and a big red wax seal. Male clerks in sleeve protectors and glasses stand before it with bowed heads and solemnly lay stacks of paper folders at its base. Cloudy day, solemn mood.",
+  "3.2": "In the middle of a city square stand exactly three huge grey granite monuments in a row on tall pedestals, each a stone official document with carved wavy lines, stone ribbons and a big red wax seal. Male clerks in sleeve protectors and glasses stand before them with bowed heads and solemnly lay stacks of paper folders at their bases. Solemn mood.",
+  "3.3": "A gigantic grey granite monument as tall as a skyscraper towers over a city: a stone official document with carved wavy lines, stone ribbons and an enormous red wax seal, its top far above the rooftops. Tiny male clerks in sleeve protectors stand at its foot with bowed heads and lay tiny paper folders on the steps. Solemn mood.",
+  "_ru": {
+   "1.1": "Чиновник в нарукавниках с размаху ставит гигантскую печать на документ размером с простыню, усыпанный лентами и сургучом.",
+   "1.2": "Трое чиновников в нарукавниках и очках стоят в ряд на своих столах и с размаху опускают три гигантские печати на один официальный документ размером с простыню, покрытый серыми волнистыми линиями, лентами и красными сургучными печатями. Во все стороны летят брызги чернил, трясутся стопки папок. Старомодная контора.",
+   "1.3": "Гигантский официальный документ, накрывший целую городскую площадь, с серыми волнистыми линиями, лентами и огромными красными сургучными печатями лежит на мостовой, а крошечный чиновник в нарукавниках и очках стоит посередине и изо всех сил шлёпает по нему печатью. Крошечные мужчины в костюмах стоят по его краям и глазеют.",
+   "2.1": "Серьёзный чиновник в нарукавниках и очках чинит порванный официальный документ с красными сургучными печатями с помощью большого красного ящика с инструментами: забивает в него гвоздь молотком, подкручивает шуруп отвёрткой и держит в зубах гаечный ключ. На столе среди стопок папок лежат плоскогубцы, пила и дрель. Старомодная контора, комичное настроение.",
+   "2.2": "Трое серьёзных чиновников в нарукавниках и очках чинят один порванный официальный документ с красными сургучными печатями с помощью трёх больших красных ящиков с инструментами: один забивает в него гвоздь, другой подкручивает шуруп отвёрткой, третий сжимает его плоскогубцами. Повсюду среди стопок папок лежат инструменты. Старомодная контора, комичное настроение.",
+   "2.3": "Гигантский открытый красный ящик с инструментами высотой с дом стоит на городской площади, из него торчат молоток, отвёртка и плоскогубцы, каждый выше фонарного столба. Перед ним крошечный чиновник в нарукавниках чинит порванный официальный документ с красными сургучными печатями крошечным молоточком. Крошечные мужчины в костюмах наблюдают.",
+   "3.1": "Посреди городской площади на высоком постаменте стоит огромный серый гранитный монумент: каменный официальный документ с высеченными волнистыми линиями, каменными лентами и большой красной сургучной печатью. Чиновники-мужчины в нарукавниках и очках стоят перед ним, склонив головы, и торжественно возлагают к его подножию стопки бумажных папок. Пасмурный день, торжественное настроение.",
+   "3.2": "Посреди городской площади в ряд на высоких постаментах стоят три огромных серых гранитных монумента, каждый — каменный официальный документ с высеченными волнистыми линиями, каменными лентами и большой красной сургучной печатью. Чиновники-мужчины в нарукавниках и очках стоят перед ними, склонив головы, и торжественно возлагают к их подножию стопки бумажных папок. Торжественное настроение.",
+   "3.3": "Гигантский серый гранитный монумент высотой с небоскрёб возвышается над городом: каменный официальный документ с высеченными волнистыми линиями, каменными лентами и громадной красной сургучной печатью, верхушка его далеко над крышами. Крошечные чиновники-мужчины в нарукавниках стоят у его подножия, склонив головы, и кладут на ступени крошечные бумажные папки. Торжественное настроение."
+  }
+ },
+ "el director": {
+  "_title": "el director — директор",
+  "_sound": "директОр",
+  "_best": 1,
+  "_key": [
+   "директор",
+   "дырокол",
+   "конструктор"
+  ],
+  "_assoc": [
+   "важный директор в дорогом костюме восседает в гигантском кожаном кресле, а перед ним очередь крошечных дрожащих сотрудников",
+   "важный директор с серьёзнейшим лицом давит на большой дырокол, пробивая дырки в одном листке, а сотрудники ждут в очереди",
+   "важный директор сидит на ковре в кабинете и строит офисную башню из детского конструктора"
+  ],
+  "_why": [
+   "director это наш «директор», ударение на последний слог",
+   "«ДЫРОкол» → ДИРЕктор: почти то же начало «дыр/дир»",
+   "«конструКТОР» → диреКТОР: та же концовка «ктор»"
+  ],
+  "1.1": "An important plump male director in an expensive suit sits in a gigantic leather chair behind a desk as big as a ship, his fingers pressed together. In front of the desk stands a queue of tiny trembling employees with folders, each the size of his pencil holder. Huge office with a panoramic window.",
+  "1.2": "Exactly three important plump male bosses in expensive suits sit side by side in three gigantic leather chairs behind one enormous desk, their fingers pressed together. In front of the desk stands a queue of tiny trembling employees with folders. Huge office with a panoramic window.",
+  "1.3": "A gigantic important plump male boss in an expensive suit, as tall as the office tower behind him, sits in a leather chair the size of a house in the middle of a business district, his fingers pressed together. A long queue of tiny trembling employees with folders stands at his feet. Glass skyscrapers around.",
+  "2.1": "An important plump male boss in an expensive suit sits at his enormous desk and, with a proud serious face, presses down on a big shiny chrome hole punch with both hands, punching two holes in a single sheet of paper. Tiny trembling employees with folders wait in a queue in front of the desk, and paper confetti flies around. Huge office.",
+  "2.2": "An important plump male boss in an expensive suit sits at his enormous desk and, with a proud serious face, presses down on exactly three big shiny chrome hole punches at once, two with his hands and one with his chin. Tiny trembling employees with folders wait in a queue in front of the desk, and paper confetti flies around. Huge office.",
+  "2.3": "A gigantic shiny chrome hole punch as big as a house stands in a huge office, and an important plump male boss in an expensive suit stands on top of it and jumps on its lever with both feet, punching two holes in a sheet of paper as large as a carpet. Tiny trembling employees with folders watch from below. Paper confetti rains down.",
+  "3.1": "An important plump male boss in an expensive suit sits on the carpet of his huge office and, with a very serious face, builds a tall model office tower from colorful plastic toy bricks, placing one more brick on top. Tiny trembling employees with folders peek in through the door. Panoramic window, comic mood.",
+  "3.2": "Exactly three important plump male bosses in expensive suits sit on the carpet of a huge office and, with very serious faces, build three tall model office towers from colorful plastic toy bricks, competing whose tower is higher. Tiny trembling employees with folders hand them the bricks. Panoramic window, comic mood.",
+  "3.3": "A gigantic office tower built entirely of colorful plastic toy bricks, as tall as a skyscraper, rises in the middle of a business district, and an important plump male boss in an expensive suit sits on its top and proudly places one more giant brick. Tiny employees with folders stare up from the street below.",
+  "_ru": {
+   "1.1": "Важный директор в дорогом костюме восседает в гигантском кожаном кресле за столом размером с корабль, а перед ним выстроилась очередь крошечных дрожащих сотрудников.",
+   "1.2": "Трое важных толстых директоров в дорогих костюмах восседают рядом в трёх гигантских кожаных креслах за одним огромным столом, сложив пальцы домиком. Перед столом выстроилась очередь крошечных дрожащих сотрудников с папками. Огромный кабинет с панорамным окном.",
+   "1.3": "Гигантский важный толстый директор в дорогом костюме, ростом с офисную башню за его спиной, восседает в кожаном кресле размером с дом посреди делового квартала, сложив пальцы домиком. У его ног стоит длинная очередь крошечных дрожащих сотрудников с папками. Вокруг стеклянные небоскрёбы.",
+   "2.1": "Важный толстый директор в дорогом костюме сидит за огромным столом и с гордым серьёзным лицом обеими руками давит на большой блестящий хромированный дырокол, пробивая две дырки в одном-единственном листе бумаги. Перед столом в очереди ждут крошечные дрожащие сотрудники с папками, вокруг летают бумажные кружочки. Огромный кабинет.",
+   "2.2": "Важный толстый директор в дорогом костюме сидит за огромным столом и с гордым серьёзным лицом давит сразу на три больших блестящих хромированных дырокола: на два руками, а на третий подбородком. Перед столом в очереди ждут крошечные дрожащие сотрудники с папками, вокруг летают бумажные кружочки. Огромный кабинет.",
+   "2.3": "Гигантский блестящий хромированный дырокол величиной с дом стоит в огромном кабинете, а важный толстый директор в дорогом костюме забрался на него и прыгает обеими ногами на рычаг, пробивая две дырки в листе бумаги размером с ковёр. Крошечные дрожащие сотрудники с папками смотрят снизу. Сыплется дождь бумажных кружочков.",
+   "3.1": "Важный толстый директор в дорогом костюме сидит на ковре в своём огромном кабинете и с очень серьёзным лицом строит высокую офисную башню из разноцветного пластмассового конструктора, ставя наверх ещё один кубик. Крошечные дрожащие сотрудники с папками заглядывают в дверь. Панорамное окно, комичное настроение.",
+   "3.2": "Трое важных толстых директоров в дорогих костюмах сидят на ковре огромного кабинета и с очень серьёзными лицами строят три высокие офисные башни из разноцветного пластмассового конструктора, соревнуясь, чья выше. Крошечные дрожащие сотрудники с папками подают им кубики. Панорамное окно, комичное настроение.",
+   "3.3": "Гигантская офисная башня, целиком собранная из разноцветного пластмассового конструктора, высотой с небоскрёб, поднимается посреди делового квартала, а важный толстый директор в дорогом костюме сидит на её верхушке и гордо ставит ещё один огромный кубик. Крошечные сотрудники с папками смотрят вверх с улицы."
+  }
+ },
+ "el bolso": {
+  "_title": "el bolso — сумка",
+  "_sound": "бОльсо",
+  "_best": 1,
+  "_key": [
+   "«большая»",
+   "балкон",
+   "волейбол"
+  ],
+  "_assoc": [
+   "джентльмен согнулся под дамской сумкой, которая больше автомобиля: из неё торчат зонт, торшер и кот",
+   "мужчина с балкона спускает на верёвке сумку на улицу, а торговец кладёт в неё яблоки и газету",
+   "на пляже мужчины играют в волейбол сумкой вместо мяча"
+  ],
+  "_why": [
+   "bolso читается «больсо», начало как у слова «большая»",
+   "«БАЛкон» → БОЛьсо: похожее начало «бал/бол»",
+   "«ВОЛейБОЛ» → БОЛьсо: в слове есть и «вол», и «бол», а в испанском b и v звучат одинаково"
+  ],
+  "1.1": "A gentleman in a suit bends under the weight of an enormous red leather handbag with golden clasps and handles, bigger than a car, which he carries on his back. A folded umbrella, a floor lamp and a curious cat stick out of the open bag. City street, passers-by turn their heads.",
+  "1.2": "Exactly three gentlemen in suits walk in a row along a city street, each bent under the weight of an enormous red leather handbag with brass clasps and handles, which he carries on his back. Folded umbrellas, floor lamps and curious cats stick out of the open bags. Passers-by turn their heads.",
+  "1.3": "A gigantic red leather handbag with brass clasps and handles, as tall as a building, stands in the middle of a city street, and a tiny gentleman in a suit tries to lift it by one handle. A folded umbrella as long as a lamppost, a floor lamp and a curious cat stick out of the open bag. Tiny men passing by turn their heads.",
+  "2.1": "From the balcony of an old apartment building, a cheerful man in a T-shirt lowers his big brown leather bag on a long rope down to the street, where a smiling male street vendor puts apples and a newspaper into it. Men watch from other balconies with flowers. Sunny old town.",
+  "2.2": "From three balconies of an old apartment building, one above another, exactly three cheerful men in T-shirts lower their big brown leather bags on long ropes down to the street, where a smiling male street vendor puts apples and newspapers into them. Sunny old town.",
+  "2.3": "A gigantic balcony as big as a city square juts out from the top of a tall apartment building, and a cheerful man in a T-shirt lowers his brown leather bag on an endlessly long rope all the way down to the street, where a tiny male street vendor puts apples into it. Tiny men below stare up at the swaying bag.",
+  "3.1": "On a sunny beach, men in swimming trunks play volleyball over a net, but instead of a ball they hit a big brown leather handbag with a long strap, which flies high over the net, its strap waving. One player leaps up to smash it. Male spectators laugh. Sunny beach, sand flying.",
+  "3.2": "On a sunny beach, men in swimming trunks play volleyball over a net with exactly three big brown leather handbags at once instead of a ball; all three bags fly high over the net, their long straps waving, and the players leap in confusion. Male spectators laugh. Sand flying.",
+  "3.3": "On a sunny beach, a gigantic brown leather handbag as big as a house flies high over a volleyball net like a ball, its long strap swinging across the sky, and tiny men in swimming trunks leap up with raised arms to hit it. Tiny male spectators on the sand cover their heads and laugh.",
+  "_ru": {
+   "1.1": "Джентльмен согнулся под дамской сумкой, которая больше автомобиля: из неё торчат зонт, торшер и кот.",
+   "1.2": "Трое джентльменов в костюмах идут друг за другом по городской улице, и каждый согнулся под тяжестью огромной красной кожаной дамской сумки с латунными застёжками и ручками, которую несёт на спине. Из открытых сумок торчат сложенные зонты, торшеры и любопытные коты. Прохожие оборачиваются.",
+   "1.3": "Гигантская красная кожаная дамская сумка с латунными застёжками и ручками, высотой с дом, стоит посреди городской улицы, а крошечный джентльмен в костюме пытается поднять её за одну ручку. Из открытой сумки торчат сложенный зонт длиной с фонарный столб, торшер и любопытный кот. Крошечные прохожие-мужчины оборачиваются.",
+   "2.1": "С балкона старого многоквартирного дома весёлый мужчина в футболке спускает на длинной верёвке свою большую коричневую кожаную сумку прямо на улицу, где улыбающийся уличный торговец кладёт в неё яблоки и газету. С соседних балконов с цветами смотрят мужчины. Солнечный старый город.",
+   "2.2": "С трёх балконов старого многоквартирного дома, один над другим, трое весёлых мужчин в футболках спускают на длинных верёвках свои большие коричневые кожаные сумки прямо на улицу, где улыбающийся уличный торговец кладёт в них яблоки и газеты. Солнечный старый город.",
+   "2.3": "Гигантский балкон величиной с городскую площадь выдаётся с верхнего этажа высокого дома, и весёлый мужчина в футболке спускает свою коричневую кожаную сумку на бесконечно длинной верёвке до самой улицы, где крошечный уличный торговец кладёт в неё яблоки. Крошечные мужчины внизу смотрят вверх на раскачивающуюся сумку.",
+   "3.1": "На солнечном пляже мужчины в плавках играют в волейбол через сетку, но вместо мяча отбивают большую коричневую кожаную сумку на длинном ремне, которая высоко летит над сеткой, размахивая ремнём. Один игрок взмывает в прыжке, чтобы её погасить. Зрители-мужчины смеются. Солнечный пляж, летит песок.",
+   "3.2": "На солнечном пляже мужчины в плавках играют в волейбол через сетку сразу тремя большими коричневыми кожаными сумками вместо мяча: все три сумки высоко летят над сеткой, размахивая длинными ремнями, и игроки в растерянности прыгают. Зрители-мужчины смеются. Летит песок.",
+   "3.3": "На солнечном пляже гигантская коричневая кожаная сумка величиной с дом, как мяч, высоко летит над волейбольной сеткой, её длинный ремень размахивает по небу, а крошечные мужчины в плавках подпрыгивают с поднятыми руками, чтобы её отбить. Крошечные зрители-мужчины на песке прикрывают головы и смеются."
+  }
+ },
+ "los padres": {
+  "_title": "los padres — родители",
+  "_sound": "пАдрес",
+  "_best": 1,
+  "_key": [
+   "«подрос»",
+   "поднос",
+   "дрезина"
+  ],
+  "_assoc": [
+   "мама и папа с рулеткой делают отметку на дверном косяке, а сын стоит рядом на голову выше их обоих",
+   "рано утром дети несут маме с папой в постель большой поднос с завтраком",
+   "мама и папа изо всех сил качают рычаг дрезины и тянут за собой тележки с детьми: родители везут всю семью"
+  ],
+  "_why": [
+   "padres на слух похоже на «подрос»; padre значит «отец», а во множественном числе это оба родителя",
+   "«ПОДнос» → ПАДрес: похожее начало «под/пад» и «с» на конце",
+   "«ДРЕЗина» → паДРЕС: та же серединка «дрез/дрес»"
+  ],
+  "1.1": "A mother and a father stand in a hallway next to a door frame covered with pencil height marks and make a new mark high above their own heads, the father standing on tiptoe with a measuring tape. Their teenage son stands against the door frame, a whole head taller than both parents, grinning. Both parents look up at him proudly.",
+  "1.2": "A mother and a father stand in a hallway next to a door frame covered with pencil height marks; the father on tiptoe with a measuring tape makes a new mark high above his head. Exactly three teenage sons stand in a row against the door frame, each a whole head taller than both parents, grinning. The parents look up at them proudly.",
+  "1.3": "A teenage son has grown gigantic, as tall as an apartment building, and stands in the courtyard grinning, while his tiny mother and father climb a tall ladder with a measuring tape to make a pencil mark on the building wall at his height. Tiny neighbors look up in amazement.",
+  "2.1": "Early in the morning a mother and a father sit in bed, sleepy and tousled, and gasp with delight: their little son and daughter carry in a big tray with breakfast for them, with pancakes, two cups of tea, a glass of orange juice and a small flower in a vase. Sunny bedroom, warm family mood.",
+  "2.2": "Early in the morning a mother and a father sit in bed, sleepy and tousled, and gasp with delight: their children carry in exactly three big trays with breakfast for them, one after another, loaded with pancakes, cups of tea, orange juice and sandwiches. Sunny bedroom, warm family mood.",
+  "2.3": "A gigantic tray as big as a city square, loaded with a mountain of pancakes, a teapot as tall as a tower and a huge glass of orange juice, is carried through the streets by a crowd of tiny children toward a tiny mother and father who stand at the door of their house, sleepy and tousled, gasping with delight. Tiny neighbors cheer.",
+  "3.1": "A mother and a father stand on an old railway handcar and pump its seesaw lever up and down with all their might, red-faced and determined, pulling a long chain of small open carts behind them along the rails, full of their happy waving children and suitcases. Sunny countryside, comic family mood.",
+  "3.2": "Exactly three handcars race side by side on three parallel railway tracks, and on each a mother and a father pump the seesaw lever with all their might, pulling small open carts full of their happy waving children. Sunny countryside, comic family mood.",
+  "3.3": "A gigantic old railway handcar as big as a house rolls along the rails through the countryside, and a tiny mother and father hang on the ends of its huge seesaw lever, swinging up and down with all their might, pulling a long chain of carts full of tiny happy waving children. Tiny people at a crossing stare.",
+  "_ru": {
+   "1.1": "Мама и папа с рулеткой делают отметку на дверном косяке, а сын стоит рядом на голову выше их обоих: подрос.",
+   "1.2": "Мама и папа стоят в прихожей у дверного косяка, исчерченного карандашными отметками роста; папа на цыпочках с рулеткой делает новую отметку высоко над своей головой. Трое сыновей-подростков стоят в ряд у косяка, каждый на голову выше обоих родителей, и ухмыляются. Родители гордо смотрят на них снизу вверх.",
+   "1.3": "Сын-подросток вырос до гигантских размеров, ростом с многоэтажный дом, и стоит во дворе, ухмыляясь, а его крошечные мама и папа забрались с рулеткой на высокую лестницу, чтобы сделать карандашную отметку на стене дома на уровне его роста. Крошечные соседи изумлённо смотрят вверх.",
+   "2.1": "Рано утром мама и папа, сонные и взъерошенные, сидят в постели и ахают от восторга: их маленькие сын и дочка несут им большой поднос с завтраком — блинчиками, двумя чашками чая, стаканом апельсинового сока и маленьким цветком в вазочке. Солнечная спальня, тёплое семейное настроение.",
+   "2.2": "Рано утром мама и папа, сонные и взъерошенные, сидят в постели и ахают от восторга: их дети друг за другом вносят три больших подноса с завтраком для них — с блинчиками, чашками чая, апельсиновым соком и бутербродами. Солнечная спальня, тёплое семейное настроение.",
+   "2.3": "Гигантский поднос величиной с городскую площадь, нагруженный горой блинчиков, заварочным чайником высотой с башню и огромным стаканом апельсинового сока, несёт по улицам толпа крошечных детей к крошечным маме и папе, которые стоят у дверей своего дома, сонные и взъерошенные, и ахают от восторга. Крошечные соседи ликуют.",
+   "3.1": "Мама и папа стоят на старой железнодорожной дрезине и изо всех сил качают её рычаг вверх-вниз, красные и решительные, и тянут за собой по рельсам длинную цепочку маленьких открытых тележек, полных их весёлых машущих детей и чемоданов. Солнечная сельская местность, комичное семейное настроение.",
+   "3.2": "Три дрезины мчатся бок о бок по трём параллельным путям, и на каждой мама и папа изо всех сил качают рычаг, таща за собой маленькие открытые тележки, полные их весёлых машущих детей. Солнечная сельская местность, комичное семейное настроение.",
+   "3.3": "Гигантская старая железнодорожная дрезина величиной с дом катится по рельсам через поля, а крошечные мама и папа висят на концах её огромного рычага, изо всех сил качаясь вверх-вниз, и тянут за собой длинную цепочку тележек, полных крошечных весёлых машущих детей. Крошечные люди на переезде глазеют."
+  }
+ },
+ "especial": {
+  "_title": "especial — особенный",
+  "_sound": "эспесьЯль",
+  "_best": 1,
+  "_key": [
+   "«специальный»",
+   "специи",
+   "спичка"
+  ],
+  "_assoc": [
+   "в стаде одинаковых белых овец стоит одна-единственная радужная овца в золотой короне, и на неё светит прожектор",
+   "повар посыпает обычный рис щепоткой ярких специй, и блюдо становится особенным: светится всеми цветами радуги",
+   "в коробке одинаковых спичек одна-единственная горит волшебным радужным пламенем, и на неё светит прожектор"
+  ],
+  "_why": [
+   "especial родня нашему слову «специальный»: не такая, как все",
+   "«СПЕЦИи» → эСПЕСИаль: почти те же звуки «специ/спеси»; специи делают блюдо особенным",
+   "«СПИчка» → эСПЕсьяль: похожее начало «сп»"
+  ],
+  "1.1": "A flock of identical plain white sheep stands on a green meadow, and among them exactly one sheep is completely different: its wool is striped in all the colors of the rainbow, it wears a small golden crown, and a bright spotlight beam from the sky shines only on it. The white sheep look at it with admiration.",
+  "1.2": "A huge flock of hundreds of identical plain white sheep fills a whole green valley, and among them exactly one sheep is completely different: rainbow-striped wool, a small gold crown, and exactly three bright spotlight beams from the sky shine on it at once. All the white sheep turn to look at it with admiration.",
+  "1.3": "A gigantic sheep as big as a hill, with wool striped in all the colors of the rainbow and a gold crown, stands in the middle of a green valley among tiny identical white sheep, and a bright spotlight beam from the sky shines only on it. The tiny white sheep look up at it with admiration.",
+  "2.1": "In a cozy kitchen, a cook sprinkles one pinch of bright colorful spices from a little jar over an ordinary plate of plain rice, and the dish instantly becomes special: it glows and sparkles with a rainbow of colors, fragrant colored steam rises from it, and a spotlight beam falls on it. Jars and heaps of red, yellow and orange spices stand around.",
+  "2.2": "On a long kitchen table stand many identical plates of plain grey rice, and a cook sprinkles a pinch of bright colorful spices over exactly three of them: these three plates glow and sparkle with rainbow colors, colored steam rises, and spotlight beams fall only on them. Jars and heaps of red, yellow and orange spices stand around.",
+  "2.3": "A gigantic jar of bright colorful spices as tall as a tower tips over above a town square, and a rainbow cloud of red, yellow and orange spice powder pours down onto one ordinary grey house, which instantly glows and sparkles with rainbow colors under a spotlight beam among identical grey houses. Tiny townspeople stare in amazement.",
+  "3.1": "An open plain matchbox without any label lies on a dark wooden table, full of identical plain matches with brown heads and tiny cartoon faces, and only one match stands upright among them: its head is rainbow-colored, it burns with a magical rainbow flame, and a spotlight beam shines only on it. The other matches look at it in awe.",
+  "3.2": "Exactly three open plain matchboxes without labels lie on a dark wooden table, full of identical plain matches with tiny cartoon faces, and in each box only one match stands upright, burning with a magical rainbow flame under its own spotlight beam. The other matches look at them in awe.",
+  "3.3": "A gigantic match as tall as a tower stands in the middle of a dark city square at night, burning with a magical rainbow flame that lights up the whole sky, and a spotlight beam from above shines only on it. Ordinary matches lie around it, and tiny townspeople stare up at it in awe.",
+  "_ru": {
+   "1.1": "В стаде одинаковых белых овец стоит одна-единственная радужная овца в золотой короне, и на неё светит прожектор.",
+   "1.2": "Огромное стадо из сотен одинаковых белых овец заполняет целую зелёную долину, и среди них ровно одна овца совсем не такая: радужная полосатая шерсть, маленькая золотая корона, и на неё с неба светят сразу три ярких прожектора. Все белые овцы оборачиваются и смотрят на неё с восхищением.",
+   "1.3": "Гигантская овца величиной с холм, с шерстью в полоску всех цветов радуги и в золотой короне, стоит посреди зелёной долины среди крошечных одинаковых белых овец, и яркий луч прожектора с неба светит только на неё. Крошечные белые овцы смотрят на неё снизу вверх с восхищением.",
+   "2.1": "На уютной кухне повар посыпает щепоткой ярких разноцветных специй из баночки обычную тарелку простого риса, и блюдо тут же становится особенным: оно светится и искрится всеми цветами радуги, от него поднимается ароматный цветной пар, и на него падает луч прожектора. Вокруг стоят баночки и горки красных, жёлтых и оранжевых специй.",
+   "2.2": "На длинном кухонном столе стоит множество одинаковых тарелок с простым серым рисом, а повар посыпает яркими разноцветными специями ровно три из них: эти три тарелки светятся и искрятся всеми цветами радуги, над ними поднимается цветной пар, и лучи прожекторов падают только на них. Вокруг стоят баночки и горки красных, жёлтых и оранжевых специй.",
+   "2.3": "Гигантская банка ярких разноцветных специй высотой с башню опрокидывается над городской площадью, и радужное облако красного, жёлтого и оранжевого порошка сыплется на один обычный серый дом, который тут же светится и искрится всеми цветами радуги в луче прожектора среди одинаковых серых домов. Крошечные горожане изумлённо глазеют.",
+   "3.1": "На тёмном деревянном столе лежит открытый простой коробок без этикетки, полный одинаковых обычных спичек с коричневыми головками и крошечными мультяшными лицами, и только одна спичка стоит среди них во весь рост: её головка радужная, она горит волшебным радужным пламенем, и луч прожектора светит только на неё. Остальные спички смотрят на неё с благоговением.",
+   "3.2": "На тёмном деревянном столе лежат три открытых простых коробка без этикеток, полных одинаковых обычных спичек с крошечными мультяшными лицами, и в каждом коробке только одна спичка стоит во весь рост и горит волшебным радужным пламенем в луче своего прожектора. Остальные спички смотрят на них с благоговением.",
+   "3.3": "Гигантская спичка высотой с башню стоит посреди тёмной ночной городской площади и горит волшебным радужным пламенем, которое освещает всё небо, а луч прожектора сверху светит только на неё. Вокруг неё валяются обычные спички, а крошечные горожане смотрят на неё снизу вверх с благоговением."
+  }
+ },
+ "durante": {
+  "_title": "durante — в течение",
+  "_sound": "дурАнте",
+  "_best": 1,
+  "_key": [
+   "куранты",
+   "дуршлаг",
+   "дорога"
+  ],
+  "_assoc": [
+   "на циферблате башенных курантов закрашен большой отрезок времени, и вдоль него от начала до конца бежит человечек",
+   "во время долгого ливня мужчина стоит с дуршлагом на голове вместо зонта, вода льётся сквозь дырочки, а он терпеливо ждёт",
+   "мужчина с рюкзаком весь день идёт по длинной дороге, а солнце движется над ним по оранжевой дуге от горизонта до горизонта"
+  ],
+  "_why": [
+   "durante звучит в рифму со словом «куранты»: пока идут часы, всё это время",
+   "«ДУРшлаг» → ДУРанте: то же начало «дур»",
+   "«ДОРОга» → ДУРАнте: похожее начало «дора/дура»; всё время, пока длится дорога"
+  ],
+  "1.1": "A big round tower clock face without numbers, with two golden hands. A wide sector of the dial, from one hand to the other, is filled with bright orange color like a slice of pie, and a tiny man runs along the rim of this colored sector from its beginning to its end. A curved arrow follows his path. Old stone tower, blue sky.",
+  "1.2": "A big round tower clock face without numbers, with two gilded hands. A wide sector of the dial between the hands is filled with bright orange color like a slice of pie, and exactly three tiny men run one after another along the rim of this colored sector from its beginning to its end. A curved arrow follows their path. Old stone tower, blue sky.",
+  "1.3": "A gigantic round clock face without numbers, as tall as the old stone tower it hangs on, with two gilded hands. A wide sector between the hands is filled with bright orange color like a slice of pie, and a tiny man runs along its rim from beginning to end, following a curved arrow. Tiny people on the square below watch. Blue sky.",
+  "2.1": "During a long heavy downpour, a man stands on a city street with a metal kitchen colander on his head instead of an umbrella, and rainwater pours through all its holes onto him in thin streams, but he waits patiently. Above him floats a round clock face without numbers, with a wide sector between its hands filled with bright orange color.",
+  "2.2": "During a long heavy downpour, exactly three men stand in a row on a city street with metal kitchen colanders on their heads instead of umbrellas, and rainwater pours through all the holes onto them in thin streams, but they wait patiently. Above them floats a round clock face without numbers, with a wide sector between its hands filled with bright orange color.",
+  "2.3": "A gigantic metal kitchen colander as wide as a city square hangs over the square like a roof during a long heavy downpour, and rain pours through its countless holes in thousands of thin streams onto tiny people below, who wait patiently. Above it floats a round clock face without numbers, with a wide sector between its hands filled with bright orange color.",
+  "3.1": "A long winding country road stretches across green hills from one horizon to the other, and a man with a backpack and a walking stick walks along it all day long. Above the road a wide glowing orange arc spans the sky from horizon to horizon, and a small sun travels along it with him. A curved arrow follows the man. Calm countryside.",
+  "3.2": "A long winding country road stretches across green hills from one horizon to the other, and exactly three men with backpacks and walking sticks walk along it one after another all day long. Above the road a wide glowing orange arc spans the sky from horizon to horizon, and a small sun travels along it with them. Calm countryside.",
+  "3.3": "A gigantic endless winding road climbs over mountains and valleys up into the sky and runs along a wide glowing orange arc from horizon to horizon, and a tiny man with a backpack walks along it from its beginning to its end while a small sun travels with him. Tiny people at the roadside watch.",
+  "_ru": {
+   "1.1": "На циферблате башенных курантов закрашен большой отрезок времени, и вдоль него от начала до конца бежит человечек.",
+   "1.2": "Большой круглый циферблат башенных часов без цифр, с двумя позолоченными стрелками. Широкий сектор циферблата между стрелками закрашен ярко-оранжевым, как кусок пирога, и трое крошечных человечков бегут друг за другом по краю этого сектора от начала до конца. Их путь повторяет изогнутая стрелка. Старая каменная башня, голубое небо.",
+   "1.3": "Гигантский круглый циферблат без цифр, высотой со старую каменную башню, на которой он висит, с двумя позолоченными стрелками. Широкий сектор между стрелками закрашен ярко-оранжевым, как кусок пирога, и крошечный человечек бежит по его краю от начала до конца вслед за изогнутой стрелкой. Крошечные люди на площади внизу наблюдают. Голубое небо.",
+   "2.1": "Во время долгого сильного ливня мужчина стоит на городской улице с металлическим кухонным дуршлагом на голове вместо зонта, и дождевая вода тонкими струйками льётся на него через все дырочки, но он терпеливо ждёт. Над ним парит круглый циферблат без цифр, широкий сектор между стрелками закрашен ярко-оранжевым.",
+   "2.2": "Во время долгого сильного ливня трое мужчин стоят в ряд на городской улице с металлическими кухонными дуршлагами на головах вместо зонтов, и дождевая вода тонкими струйками льётся на них через все дырочки, но они терпеливо ждут. Над ними парит круглый циферблат без цифр, широкий сектор между стрелками закрашен ярко-оранжевым.",
+   "2.3": "Гигантский металлический кухонный дуршлаг шириной с городскую площадь висит над ней, как крыша, во время долгого сильного ливня, и дождь льётся через его бесчисленные дырочки тысячами тонких струек на крошечных людей внизу, которые терпеливо ждут. Над ним парит круглый циферблат без цифр, широкий сектор между стрелками закрашен ярко-оранжевым.",
+   "3.1": "Длинная извилистая просёлочная дорога тянется через зелёные холмы от одного горизонта до другого, и мужчина с рюкзаком и посохом идёт по ней весь день. Над дорогой через всё небо от горизонта до горизонта перекинута широкая светящаяся оранжевая дуга, и по ней вместе с ним путешествует маленькое солнце. За мужчиной тянется изогнутая стрелка. Спокойная сельская местность.",
+   "3.2": "Длинная извилистая просёлочная дорога тянется через зелёные холмы от одного горизонта до другого, и трое мужчин с рюкзаками и посохами весь день идут по ней друг за другом. Над дорогой через всё небо от горизонта до горизонта перекинута широкая светящаяся оранжевая дуга, и по ней вместе с ними путешествует маленькое солнце. Спокойная сельская местность.",
+   "3.3": "Гигантская бесконечная извилистая дорога взбирается через горы и долины прямо в небо и тянется по широкой светящейся оранжевой дуге от горизонта до горизонта, а крошечный мужчина с рюкзаком идёт по ней от начала до конца, и вместе с ним путешествует маленькое солнце. Крошечные люди на обочине наблюдают."
+  }
  }
 }
