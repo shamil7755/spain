@@ -1682,5 +1682,245 @@
    "3.2": "Всё на картинке по три: на сцене три музыканта в жилетках бьют маленькими металлическими палочками каждый по своему блестящему стальному музыкальному треугольнику, а над ними летят три ноты. Сверху на них светят три прожектора. Праздничный концертный зал.",
    "3.3": "Три гигантских блестящих стальных музыкальных треугольника высотой с дом висят на трёх подъёмных кранах над городской площадью, а крошечный музыкант на помосте бьёт по ним металлической палочкой длиной с шест. Над крышами плывут три огромные ноты, а толпы внизу зажимают уши и улыбаются."
   }
+ },
+ "cuatro": {
+  "_title": "cuatro — четыре",
+  "_sound": "куАтро",
+  "_best": 1,
+  "_key": [
+   "квартет",
+   "квадроцикл",
+   "квадрат"
+  ],
+  "_assoc": [
+   "на лесной поляне играет квартет из басни: мартышка, осёл, козёл и медведь",
+   "четыре квадроцикла разом перелетают через горку на гоночной трассе",
+   "курица снесла четыре квадратных яйца и сама удивляется"
+  ],
+  "_why": [
+   "cuatro и «квартет» родственные слова, а музыкантов в квартете ровно четыре",
+   "«КВАДРОцикл» → КУАТРО: «квадро / куатро» почти одно и то же, а «квадро-» и значит «четыре»",
+   "«КВАДРат» → КУАТРо: те же звуки «ква…тр», да и сторон у квадрата четыре"
+  ],
+  "1.1": "A musical quartet of exactly four animals plays on a forest glade, sitting in a row on four stools: a monkey with a violin, a donkey with a viola, a goat with a cello and a bear with a double bass. All four play with comic seriousness, completely out of tune. Sunny green forest, sheet music stands in front of them.",
+  "1.2": "Everything in the picture comes in fours: on a sunny forest glade a quartet of exactly four animals plays on exactly four stools: a monkey with a violin, a donkey with a viola, a goat with a cello and a bear with a double bass. Exactly four sheet music stands are placed in front of them, exactly four birds sit on a branch above, and exactly four mushrooms grow at their feet.",
+  "1.3": "A quartet of exactly four gigantic animals as big as houses plays on a forest glade: a monkey with a violin as big as a boat, a donkey with a viola, a goat with a cello as tall as a tower and a bear with a double bass as tall as a pine tree. They play terribly out of tune, and tiny forest animals around them cover their ears.",
+  "2.1": "On a dirt race track with high bumps, exactly four red quad bikes with fat knobby tires fly over a hill at the same moment, all four high in the air side by side, and each one clearly has exactly four big wheels. On each quad bike sits a rider in a helmet, leaning forward. Clouds of dust fly up, and spectators behind a rope fence cheer.",
+  "2.2": "Everything in the picture comes in fours: exactly four red quad bikes, each with exactly four fat wheels, race side by side along a dirt track, exactly four riders in helmets lean forward, exactly four dust trails stretch behind them, and exactly four checkered flags wave at the finish line. Exactly four spectators cheer behind a rope.",
+  "2.3": "Exactly four gigantic red quad bikes as big as houses, with wheels as tall as towers, fly over a hill on a dirt race track and throw up clouds of dust as high as mountains. Tiny riders in helmets sit on top of them like on rooftops, and crowds of tiny spectators run away from the falling dust.",
+  "3.1": "In a sunny farmyard, a plump brown hen stands proudly beside her straw nest, and in the nest lie exactly four perfectly square white eggs with sharp corners, like little boxes. The hen stares at them with round eyes in surprise, and a farmer in a straw hat leans over the fence and drops his bucket.",
+  "3.2": "In a sunny farmyard, a plump brown hen stands beside a straw nest with exactly four perfectly square white eggs with sharp corners, exactly four yellow chicks stand in a row in front of her, exactly four farmers peek over the fence in surprise, and exactly four sunflowers grow behind it.",
+  "3.3": "A gigantic brown hen as big as a barn stands proudly beside a straw nest as wide as a field, and in it lie exactly four perfectly square white eggs as big as cottages, with sharp corners. Tiny farmers climb onto the eggs with ladders and scratch their heads, and the hen clucks loudly over the village.",
+  "_ru": {
+   "1.1": "На лесной поляне играет квартет из басни: мартышка, осёл, козёл и медведь, каждый со своим инструментом.",
+   "1.2": "Всё на картинке по четыре: на солнечной лесной поляне на четырёх табуретках играет квартет из четырёх зверей: мартышка со скрипкой, осёл с альтом, козёл с виолончелью и медведь с контрабасом. Перед ними четыре пюпитра с нотами, на ветке над ними сидят четыре птички, а у их ног растут четыре гриба.",
+   "1.3": "Квартет из четырёх зверей-великанов величиной с дом играет на лесной поляне: мартышка со скрипкой размером с лодку, осёл с альтом, козёл с виолончелью высотой с башню и медведь с контрабасом высотой с сосну. Играют они ужасно фальшиво, и крошечные лесные зверюшки вокруг зажимают уши.",
+   "2.1": "На грунтовой гоночной трассе с высокими буграми четыре красных квадроцикла с толстыми рубчатыми шинами в один и тот же миг перелетают через горку и бок о бок зависают высоко в воздухе, и у каждого хорошо видны четыре больших колеса. На каждом квадроцикле сидит гонщик в шлеме, пригнувшись вперёд. Летят клубы пыли, а зрители за верёвочным ограждением ликуют.",
+   "2.2": "Всё на картинке по четыре: четыре красных квадроцикла, у каждого по четыре толстых колеса, мчатся бок о бок по грунтовой трассе, четыре гонщика в шлемах пригнулись вперёд, за ними тянутся четыре пыльных шлейфа, а на финише развеваются четыре клетчатых флага. Четверо зрителей ликуют за верёвкой.",
+   "2.3": "Четыре красных квадроцикла-великана величиной с дом, с колёсами высотой с башню, перелетают через горку на грунтовой трассе и поднимают тучи пыли высотой с гору. Крошечные гонщики в шлемах сидят на них, как на крышах, а толпы крошечных зрителей убегают от оседающей пыли.",
+   "3.1": "На солнечном птичьем дворе пухлая рыжая курица гордо стоит возле соломенного гнезда, а в гнезде лежат четыре идеально квадратных белых яйца с острыми углами, как маленькие коробочки. Курица изумлённо таращится на них круглыми глазами, а фермер в соломенной шляпе перегнулся через забор и уронил ведро.",
+   "3.2": "На солнечном птичьем дворе пухлая рыжая курица стоит возле соломенного гнезда, в котором лежат четыре идеально квадратных белых яйца с острыми углами, перед ней в ряд выстроились четыре жёлтых цыплёнка, четыре фермера изумлённо заглядывают через забор, а за забором растут четыре подсолнуха.",
+   "3.3": "Курица-великан величиной с амбар гордо стоит возле соломенного гнезда шириной с поле, а в нём лежат четыре идеально квадратных белых яйца величиной с домик, с острыми углами. Крошечные фермеры взбираются на яйца по лестницам и чешут затылки, а курица громко кудахчет над деревней."
+  }
+ },
+ "cinco": {
+  "_title": "cinco — пять",
+  "_sound": "сИнко",
+  "_best": 1,
+  "_key": [
+   "синицы",
+   "свинка",
+   "фламинго"
+  ],
+  "_assoc": [
+   "на заснеженной ветке в ряд сидят пять синиц и смотрят на кусочек сала",
+   "пять розовых свинок плещутся в старой ванне с пеной посреди сада",
+   "пять розовых фламинго на пляже отплясывают, разом вскидывая длинные ноги"
+  ],
+  "_why": [
+   "cinco читается «синко», начало как у слова «синица», а синиц ровно пять",
+   "«СВИНКа» → СИНКо: «свинка / синко», почти рифма",
+   "«фламИНГо» → сИНКо: рифма «-инго / -инко»"
+  ],
+  "1.1": "Exactly five small titmice birds with yellow breasts, black caps and white cheeks sit in a neat row on one snowy tree branch, close to each other, and all five look in the same direction at a piece of food hanging on a string. Winter garden, soft snow, the row of five birds is in the center.",
+  "1.2": "Everything in the picture comes in fives: exactly five small titmice with yellow breasts and black caps sit in a neat row on a snowy branch and look at exactly five pieces of food hanging on exactly five strings. Exactly five icicles hang under the branch, and exactly five red rowan berries lie on the snow below. Winter garden, soft light.",
+  "1.3": "Exactly five gigantic titmice as big as cars, with yellow breasts and black caps, sit in a row on a snowy branch of an enormous old tree, which bends under their weight, and all five look at a piece of food as big as a boat hanging on a thick rope. Tiny people in winter coats look up at them from the snowy garden below.",
+  "2.1": "In a sunny garden, exactly five round pink pigs with curly tails sit together in a big old tin bathtub full of white soap foam, wearing little shower caps, and happily scrub one another with long brushes. Soap bubbles float in the air, and a surprised woman farmer with a towel stands nearby with her mouth open.",
+  "2.2": "Everything in the picture comes in fives: exactly five round pink pigs with curly tails sit in exactly five old tin bathtubs full of soap foam standing in a row in a sunny garden, each pig wears a shower cap and holds a brush, and exactly five big soap bubbles float above them. Exactly five towels hang on a line nearby.",
+  "2.3": "Exactly five gigantic round pink pigs as big as houses sit in an old tin bathtub as big as a lake, full of white soap foam, and splash so happily that waves of foam fly over the rooftops of a village. Tiny villagers run between soap bubbles as big as haystacks, and a tiny woman farmer holds out a towel.",
+  "3.1": "On a sunny tropical beach, exactly five bright pink flamingos stand in a neat row on the sand and dance like a chorus line, all kicking their long thin legs high into the air at the same moment, with their wings spread wide. A small red crab on the sand applauds with its claws. Turquoise sea and palm trees behind them.",
+  "3.2": "Everything in the picture comes in fives: exactly five bright pink flamingos dance in a row on a sunny beach, kicking their long legs high at the same moment, exactly five small red crabs applaud them with their claws, exactly five palm trees sway behind them, and exactly five seashells lie on the sand.",
+  "3.3": "Exactly five gigantic bright pink flamingos as tall as towers dance in a row along a tropical beach, kicking their long legs high above the palm trees at the same moment, and the sand shakes under them. Tiny sunbathers grab their beach umbrellas and run, and tiny boats rock on the turquoise waves.",
+  "_ru": {
+   "1.1": "На заснеженной ветке в ряд сидят пять синиц с жёлтыми грудками и дружно смотрят на кусочек сала.",
+   "1.2": "Всё на картинке по пять: пять маленьких синиц с жёлтыми грудками и чёрными шапочками сидят ровным рядком на заснеженной ветке и смотрят на пять кусочков сала, висящих на пяти ниточках. Под веткой висят пять сосулек, а внизу на снегу лежат пять красных ягод рябины. Зимний сад, мягкий свет.",
+   "1.3": "Пять синиц-великанш величиной с машину, с жёлтыми грудками и чёрными шапочками, сидят в ряд на заснеженной ветке огромного старого дерева, которая гнётся под их тяжестью, и все пять смотрят на кусок сала размером с лодку, висящий на толстой верёвке. Крошечные люди в зимних пальто смотрят на них снизу из заснеженного сада.",
+   "2.1": "В солнечном саду пять круглых розовых свинок с хвостиками-крючками сидят вместе в большой старой жестяной ванне, полной белой мыльной пены, в маленьких шапочках для душа, и радостно трут друг друга длинными щётками. В воздухе летают мыльные пузыри, а изумлённая фермерша с полотенцем стоит рядом, разинув рот.",
+   "2.2": "Всё на картинке по пять: в солнечном саду в ряд стоят пять старых жестяных ванн, полных мыльной пены, и в них сидят пять круглых розовых свинок с хвостиками-крючками, каждая в шапочке для душа и со щёткой, а над ними летают пять больших мыльных пузырей. Рядом на верёвке сохнут пять полотенец.",
+   "2.3": "Пять круглых розовых свинок-великанш величиной с дом сидят в старой жестяной ванне размером с озеро, полной белой мыльной пены, и плещутся так весело, что волны пены перелетают через крыши деревни. Крошечные жители бегают между мыльными пузырями величиной со стог сена, а крошечная фермерша протягивает полотенце.",
+   "3.1": "На солнечном тропическом пляже пять ярко-розовых фламинго стоят ровным рядом на песке и танцуют, как кордебалет, все разом высоко вскидывая длинные тонкие ноги и широко раскинув крылья. Маленький красный краб на песке аплодирует клешнями. Позади бирюзовое море и пальмы.",
+   "3.2": "Всё на картинке по пять: пять ярко-розовых фламинго танцуют в ряд на солнечном пляже, разом высоко вскидывая длинные ноги, пять маленьких красных крабов аплодируют им клешнями, позади качаются пять пальм, а на песке лежат пять ракушек.",
+   "3.3": "Пять ярко-розовых фламинго-великанов высотой с башню танцуют в ряд вдоль тропического пляжа, разом вскидывая длинные ноги выше пальм, и песок под ними дрожит. Крошечные отдыхающие хватают пляжные зонтики и разбегаются, а крошечные лодочки качаются на бирюзовых волнах."
+  }
+ },
+ "seis": {
+  "_title": "seis — шесть",
+  "_sound": "сэйс",
+  "_best": 1,
+  "_key": [
+   "сейфы",
+   "гейзер",
+   "скейт"
+  ],
+  "_assoc": [
+   "шесть сейфов сложены пирамидой, а грабитель в маске чешет затылок",
+   "шесть гейзеров разом бьют из земли и подбрасывают туристов",
+   "шесть бабушек в цветастых платьях лихо несутся с рампы на скейтах"
+  ],
+  "_why": [
+   "seis звучит почти как «сейф», а сейфов ровно шесть",
+   "«гЕЙЗер» → сЕЙС: рифма «-ейз / -ейс»",
+   "«скЕЙТ» → сЕЙС: то же «с…ей…», почти рифма"
+  ],
+  "1.1": "Exactly six heavy grey steel safes with round dial locks are stacked in a pyramid: three at the bottom, two in the middle and one on top. A burglar in a black mask and a striped sweater stands in front of the pyramid, scratching his head, not knowing where to start. Dark bank vault, a beam of flashlight.",
+  "1.2": "Everything in the picture comes in sixes: exactly six heavy grey steel safes with round dial locks are stacked in a pyramid, three at the bottom, two in the middle and one on top. A burglar in a black mask scratches his head with a ring of exactly six keys in his hand, and exactly six gold coins lie on the floor of the dark vault.",
+  "1.3": "Exactly six gigantic grey steel safes as big as houses are stacked in a pyramid in an enormous dark vault, three at the bottom, two in the middle and one on top touching the ceiling, with round dial locks as big as cartwheels. A tiny burglar in a black mask stands at the bottom, scratching his head, his flashlight beam as thin as a thread.",
+  "2.1": "In a rocky volcanic valley, exactly six geysers in a row shoot tall columns of hot white water and steam high into the sky at the same moment, and on top of each column a surprised tourist in shorts bounces like a ball on a jet of water, holding on to a hat. A park ranger in a uniform stares from below.",
+  "2.2": "Everything in the picture comes in sixes: in a rocky valley exactly six geysers shoot tall columns of hot white water in a row, exactly six surprised tourists in shorts bounce on top of them, exactly six hats fly off into the air, and exactly six park rangers below hold out exactly six towels.",
+  "2.3": "Exactly six gigantic geysers as thick as towers shoot columns of hot white water and steam higher than the mountains in a volcanic valley, and the water falls back like warm rain on a tiny town at their foot. Tiny tourists in shorts run with umbrellas, and a tiny park ranger in a uniform holds his hat.",
+  "3.1": "In a sunny concrete skate park, exactly six cheerful grandmothers in flowery dresses and cardigans race down a big curved ramp on exactly six colorful skateboards, one after another, with their arms spread wide and their grey hair buns bouncing. Young skaters in helmets stand at the edge of the ramp with their mouths wide open.",
+  "3.2": "Everything in the picture comes in sixes: exactly six cheerful grandmothers in flowery dresses race down a curved ramp in a skate park on exactly six colorful skateboards, exactly six handbags swing on their arms, exactly six young skaters in helmets applaud at the top of the ramp, and exactly six flags flutter above it.",
+  "3.3": "Exactly six gigantic cheerful grandmothers as tall as towers, in flowery dresses, ride exactly six skateboards as long as buses down a huge curved ramp as big as a mountain slope, with their arms spread wide. Tiny young skaters in helmets watch from the edge with their mouths open, and the ground shakes as the wheels roll.",
+  "_ru": {
+   "1.1": "Шесть железных сейфов сложены пирамидой: три внизу, два над ними и один наверху, а перед ними чешет затылок грабитель в маске.",
+   "1.2": "Всё на картинке по шесть: шесть тяжёлых серых стальных сейфов с круглыми кодовыми замками сложены пирамидой: три внизу, два посередине и один наверху. Грабитель в чёрной маске чешет затылок, держа в руке связку из шести ключей, а на полу тёмного хранилища лежат шесть золотых монет.",
+   "1.3": "Шесть серых стальных сейфов-великанов величиной с дом сложены пирамидой в огромном тёмном хранилище: три внизу, два посередине, а верхний упирается в потолок, и круглые кодовые замки у них размером с тележное колесо. Внизу стоит крошечный грабитель в чёрной маске и чешет затылок, а луч его фонарика тонкий, как ниточка.",
+   "2.1": "В каменистой вулканической долине шесть гейзеров в ряд одновременно бьют высоко в небо столбами горячей белой воды и пара, и на верхушке каждого столба, как мячик на струе, подпрыгивает изумлённый турист в шортах, придерживая шляпу. Снизу на это смотрит смотритель парка в форме.",
+   "2.2": "Всё на картинке по шесть: в каменистой долине шесть гейзеров в ряд бьют высокими столбами горячей белой воды, на их верхушках подпрыгивают шестеро изумлённых туристов в шортах, в воздух слетают шесть шляп, а внизу шестеро смотрителей парка протягивают шесть полотенец.",
+   "2.3": "Шесть гейзеров-великанов толщиной с башню бьют в вулканической долине столбами горячей белой воды и пара выше гор, и вода тёплым дождём падает обратно на крошечный городок у их подножия. Крошечные туристы в шортах бегают под зонтиками, а крошечный смотритель парка в форме придерживает шляпу.",
+   "3.1": "В солнечном бетонном скейт-парке шесть весёлых бабушек в цветастых платьях и кофтах одна за другой несутся вниз по большой изогнутой рампе на шести разноцветных скейтах, широко раскинув руки, и у них подпрыгивают седые пучки. Молодые скейтеры в шлемах стоят на краю рампы, разинув рты.",
+   "3.2": "Всё на картинке по шесть: шесть весёлых бабушек в цветастых платьях несутся вниз по изогнутой рампе скейт-парка на шести разноцветных скейтах, на руках у них болтаются шесть сумочек, наверху рампы аплодируют шестеро молодых скейтеров в шлемах, а над рампой развеваются шесть флажков.",
+   "3.3": "Шесть весёлых бабушек-великанш высотой с башню, в цветастых платьях, несутся на шести скейтах длиной с автобус по огромной изогнутой рампе размером с горный склон, широко раскинув руки. Крошечные молодые скейтеры в шлемах смотрят с края, разинув рты, а от грохота колёс дрожит земля."
+  }
+ },
+ "siete": {
+  "_title": "siete — семь",
+  "_sound": "сьЕте",
+  "_best": 1,
+  "_key": [
+   "сеть",
+   "цветик-семицветик",
+   "светлячок"
+  ],
+  "_assoc": [
+   "рыбак вытащил сеть, а в ней семь золотых рыбок",
+   "девочка высоко держит волшебный цветок с семью разноцветными лепестками",
+   "семь светлячков кружат над палаткой и светят туристу, как лампы"
+  ],
+  "_why": [
+   "siete читается «сьете», почти как «сеть», а рыбок в сети семь",
+   "«ЦВЕТик» → СЬЕТе: «цвет / сьет» звучат похоже, а у семицветика как раз семь лепестков",
+   "«СВЕТлячок» → СЬЕТе: «свет / сьет», почти одно и то же"
+  ],
+  "1.1": "A happy fisherman in a boat lifts a wet fishing net out of the sea, and exactly seven shiny goldfish are caught in it, all clearly visible through the mesh. He points at them with his finger, counting them one by one with delight. Calm sea at dawn, the net with the seven goldfish is in the center.",
+  "1.2": "Everything in the picture comes in sevens: a happy fisherman in a boat lifts a wet fishing net out of the sea with exactly seven shiny goldfish caught in it, all clearly visible through the mesh, exactly seven seagulls circle above him, exactly seven red buoys bob on the water, and exactly seven small houses stand on the far shore. Calm sea at dawn.",
+  "1.3": "A tiny fisherman in a little boat pulls a gigantic fishing net as big as a football field out of the sea, and in it are exactly seven shiny goldfish as big as whales, all clearly visible through the mesh, their golden scales shining at dawn. The little boat tilts under the weight, and tiny seagulls fly around the giant fish.",
+  "2.1": "On a green hill on a sunny day, a little girl in a summer dress holds up high above her head a big magic flower with exactly seven petals of seven rainbow colors: red, orange, yellow, green, light blue, blue and violet. The petals glow softly and sparkle, their rainbow light falls on the grass, and the girl looks at them in delight. Blue sky.",
+  "2.2": "Everything in the picture comes in sevens: on a green hill a little girl holds up a magic flower with exactly seven petals of seven rainbow colors, exactly seven ladybugs crawl along her sleeve, exactly seven colored ribbons flutter in her hair, and exactly seven smooth pebbles lie in a row at her feet. Blue sky, soft light.",
+  "2.3": "A gigantic magic flower as tall as a tower grows on a green hill, with exactly seven petals as big as sails in the seven colors of the rainbow, and its rainbow light falls on the whole valley. A tiny girl in a summer dress stands at its stem and looks up in delight, and tiny villagers come running to look.",
+  "3.1": "On a dark summer night in a forest clearing, exactly seven big fireflies with brightly glowing green tails fly in a circle above a small tent and light it up like lamps, and a male hiker sitting at the entrance of the tent reads a paper map by their light. Dark pine trees around, a starry sky above.",
+  "3.2": "Everything in the picture comes in sevens: on a dark summer night exactly seven big glowing fireflies hover in a row above exactly seven small tents in a forest clearing, and exactly seven hikers sit at the tents and read maps by their green light. Exactly seven pine trees stand around them under a starry sky.",
+  "3.3": "Exactly seven gigantic fireflies as big as buses fly slowly over a dark sleeping town at night, and their brightly glowing green tails light up the streets and rooftops like huge lanterns. Tiny people in pajamas come out onto their balconies and look up in amazement, and a tiny night watchman drops his flashlight.",
+  "_ru": {
+   "1.1": "Рыбак вытащил из моря сеть, а в ней ровно семь золотых рыбок, и он пересчитывает их пальцем.",
+   "1.2": "Всё на картинке по семь: счастливый рыбак в лодке вытаскивает из моря мокрую сеть, а в ней хорошо видны семь блестящих золотых рыбок, над ним кружат семь чаек, на воде качаются семь красных буйков, а на дальнем берегу стоят семь маленьких домиков. Спокойное море на рассвете.",
+   "1.3": "Крошечный рыбак в лодочке вытаскивает из моря гигантскую сеть размером с футбольное поле, а в ней хорошо видны семь блестящих золотых рыбок величиной с кита, и их золотая чешуя сияет на рассвете. Лодочка кренится под тяжестью, а вокруг рыбин-великанов летают крошечные чайки.",
+   "2.1": "На зелёном холме солнечным днём маленькая девочка в летнем платье держит высоко над головой большой волшебный цветок с семью лепестками семи цветов радуги: красным, оранжевым, жёлтым, зелёным, голубым, синим и фиолетовым. Лепестки мягко светятся и искрятся, их радужный свет падает на траву, а девочка с восторгом на них смотрит. Голубое небо.",
+   "2.2": "Всё на картинке по семь: на зелёном холме маленькая девочка держит волшебный цветок с семью лепестками семи цветов радуги, по её рукаву ползут семь божьих коровок, в волосах развеваются семь разноцветных ленточек, а у её ног в ряд лежат семь гладких камешков. Голубое небо, мягкий свет.",
+   "2.3": "На зелёном холме растёт волшебный цветок-великан высотой с башню, с семью лепестками величиной с парус семи цветов радуги, и его радужный свет заливает всю долину. У его стебля стоит крошечная девочка в летнем платье и с восторгом смотрит вверх, а крошечные жители деревни сбегаются посмотреть.",
+   "3.1": "Тёмной летней ночью на лесной поляне семь больших светлячков с ярко светящимися зелёными брюшками кружат над маленькой палаткой и освещают её, как лампы, а турист, сидя у входа в палатку, читает при их свете бумажную карту. Вокруг тёмные сосны, вверху звёздное небо.",
+   "3.2": "Всё на картинке по семь: тёмной летней ночью над семью маленькими палатками на лесной поляне в ряд висят семь больших светящихся светлячков, а семеро туристов сидят у палаток и читают карты при их зелёном свете. Вокруг под звёздным небом стоят семь сосен.",
+   "3.3": "Семь светлячков-великанов величиной с автобус медленно летят ночью над тёмным спящим городом, и их ярко светящиеся зелёные брюшки освещают улицы и крыши, как огромные фонари. Крошечные люди в пижамах выходят на балконы и изумлённо смотрят вверх, а крошечный ночной сторож роняет фонарик."
+  }
+ },
+ "ocho": {
+  "_title": "ocho — восемь",
+  "_sound": "Очо",
+  "_best": 1,
+  "_key": [
+   "очки",
+   "бочка",
+   "пончик"
+  ],
+  "_assoc": [
+   "осьминог раскинул восемь щупалец, и на каждом по паре очков",
+   "восемь бочек катятся с горы по деревенской улице, а бондарь бежит следом",
+   "на ярмарке на деревянный колышек накинуто восемь пончиков, как кольца"
+  ],
+  "_why": [
+   "ocho читается «очо», почти как «очки», а пар очков восемь, по числу щупалец",
+   "«бОЧка» → Очо: то же ударное «оч»",
+   "«пОнЧик» → Очо: то же ударное «о» и «ч»"
+  ],
+  "1.1": "A cheerful purple octopus sits on the sea floor with all of its exactly eight tentacles spread out like a fan, and on the tip of each tentacle it holds up one pair of eyeglasses, eight pairs in total, all different: round, square, dark sunglasses. It tries one pair on its own eyes. Clear blue water, coral in the background.",
+  "1.2": "Everything in the picture comes in eights: a cheerful purple octopus on the sea floor spreads its exactly eight tentacles like a fan and holds up exactly eight pairs of eyeglasses, all different: round, square, dark sunglasses. Exactly eight starfish lie on the sand around it, and exactly eight bubbles rise from its mouth. Clear blue water, coral behind.",
+  "1.3": "A gigantic purple octopus as big as a ship spreads its exactly eight tentacles across the sea floor like wide roads, and on the tip of each tentacle it holds a pair of eyeglasses as big as a car, eight pairs in total: round, square and dark sunglasses. Tiny divers swim between the lenses and look through them in amazement.",
+  "2.1": "Exactly eight big wooden barrels with iron hoops roll one after another down a steep village street on a hillside, bouncing and rumbling, and a plump male barrel maker in a leather apron runs after them, waving his arms. Villagers press themselves against the walls of the houses, and a dog jumps out of the way. Sunny morning.",
+  "2.2": "Everything in the picture comes in eights: exactly eight wooden barrels with iron hoops roll down a steep village street in a line, exactly eight surprised villagers press against exactly eight doors, and exactly eight red apples tumble after the barrels from an overturned cart. A plump barrel maker in a leather apron chases them.",
+  "2.3": "Exactly eight gigantic wooden barrels as big as houses roll down a steep green hillside toward a little village, rumbling like thunder, their iron hoops shining in the sun. Tiny villagers run away in all directions, and a tiny barrel maker in a leather apron runs after the barrels, waving his arms.",
+  "3.1": "At a sunny country fair, a cheerful boy has just tossed his last doughnut like a ring onto a tall wooden peg, and now exactly eight pink frosted doughnuts with colorful sprinkles are stacked on it one above another. The stall keeper in a striped apron applauds, and visitors behind him cheer.",
+  "3.2": "Everything in the picture comes in eights: at a sunny country fair exactly eight wooden pegs stand in a row, and a cheerful boy has tossed exactly one pink frosted doughnut onto each of them, so there are exactly eight doughnuts. Exactly eight colorful flags flutter above the stall, and exactly eight visitors applaud.",
+  "3.3": "Exactly eight gigantic pink frosted doughnuts as big as merry-go-rounds are stacked one above another on a wooden peg as tall as a tower in the middle of a country fair, and their colorful sprinkles are as big as logs. A tiny boy at the foot of the peg jumps for joy, and tiny visitors climb onto the doughnuts to taste them.",
+  "_ru": {
+   "1.1": "Осьминог раскинул восемь щупалец, и на каждом надеты очки: круглые, квадратные, тёмные.",
+   "1.2": "Всё на картинке по восемь: весёлый фиолетовый осьминог на морском дне раскинул веером восемь щупалец и держит восемь пар очков, и все разные: круглые, квадратные, тёмные. Вокруг него на песке лежат восемь морских звёзд, а изо рта поднимаются восемь пузырьков. Прозрачная синяя вода, позади кораллы.",
+   "1.3": "Фиолетовый осьминог-великан величиной с корабль раскинул по морскому дну восемь щупалец, как широкие дороги, и на кончике каждого держит пару очков размером с машину, всего восемь пар: круглые, квадратные и тёмные. Между стёклами плавают крошечные водолазы и изумлённо смотрят сквозь них.",
+   "2.1": "Восемь больших деревянных бочек с железными обручами одна за другой катятся вниз по крутой деревенской улице на склоне холма, подпрыгивая и грохоча, а пухлый бондарь в кожаном фартуке бежит за ними, размахивая руками. Жители прижимаются к стенам домов, а собака отскакивает с дороги. Солнечное утро.",
+   "2.2": "Всё на картинке по восемь: восемь деревянных бочек с железными обручами катятся друг за другом по крутой деревенской улице, восемь изумлённых жителей вжимаются в восемь дверей, а из опрокинутой тележки вслед за бочками катятся восемь красных яблок. За ними гонится пухлый бондарь в кожаном фартуке.",
+   "2.3": "Восемь деревянных бочек-великанов величиной с дом катятся вниз по крутому зелёному склону к маленькой деревне, грохоча, как гром, и их железные обручи блестят на солнце. Крошечные жители разбегаются во все стороны, а крошечный бондарь в кожаном фартуке бежит за бочками, размахивая руками.",
+   "3.1": "На солнечной ярмарке весёлый мальчик только что накинул свой последний пончик, как кольцо, на высокий деревянный колышек, и теперь на нём один над другим надеты восемь розовых глазированных пончиков с разноцветной посыпкой. Хозяин палатки в полосатом фартуке аплодирует, а посетители за ним ликуют.",
+   "3.2": "Всё на картинке по восемь: на солнечной ярмарке в ряд стоят восемь деревянных колышков, и весёлый мальчик накинул на каждый по одному розовому глазированному пончику, так что пончиков ровно восемь. Над палаткой развеваются восемь разноцветных флажков, а восемь посетителей аплодируют.",
+   "3.3": "Восемь розовых глазированных пончиков-великанов величиной с карусель надеты один над другим на деревянный колышек высотой с башню посреди ярмарки, а разноцветная посыпка на них размером с бревно. Крошечный мальчик у подножия колышка прыгает от радости, а крошечные посетители забираются на пончики, чтобы их попробовать."
+  }
+ },
+ "nueve": {
+  "_title": "nueve — девять",
+  "_sound": "нуЭбэ",
+  "_best": 1,
+  "_key": [
+   "небо",
+   "неваляшка",
+   "лебедь"
+  ],
+  "_assoc": [
+   "по небу плывут девять облаков-барашков, а мальчик их пересчитывает",
+   "девять неваляшек разом кренятся набок и встают обратно",
+   "девять белых лебедей плывут по реке вереницей и тянут лодку со старушкой"
+  ],
+  "_why": [
+   "v читается как «б», и nueve звучит «нуэбэ», похоже на «небо», а облаков в небе девять",
+   "«НЕВАляшка» → НуЭВе: начало «нева- / нуэве-», ведь мягкую испанскую v слышно то как «в», то как «б»",
+   "«лЕБЕдь» → нуЭБЭ: то же «-ебе-»"
+  ],
+  "1.1": "A wide bright blue sky fills almost the whole picture, and exactly nine small fluffy white clouds shaped like little sheep float in it in three neat rows of three. At the bottom a boy lies on green grass with his arm raised, pointing a finger at the clouds and counting them. Sunny summer day.",
+  "1.2": "Everything in the picture comes in nines: exactly nine small fluffy white clouds shaped like little sheep float in a bright blue sky in three neat rows of three, exactly nine swallows fly below them, and a boy lies on the green grass among exactly nine dandelions, pointing a finger at the clouds and counting them. Sunny summer day.",
+  "1.3": "Exactly nine gigantic fluffy white clouds shaped like sheep, each as big as a mountain, float low over a summer valley in three rows of three, their curly wool almost touching the hilltops. A tiny boy lies on the grass below and points up at them, counting, and tiny houses stand in the shadows of the clouds.",
+  "2.1": "On a wooden table in a cozy toy shop, exactly nine round red-and-white roly-poly tumbler dolls with painted smiling faces stand in a row, and a little girl pushes them with her hand. All nine tilt to one side at once and swing back upright, wobbling, and the little bells inside them ring merrily. The shopkeeper smiles.",
+  "2.2": "Everything in the picture comes in nines: exactly nine round red-and-white roly-poly tumbler dolls stand on a wooden table in three neat rows of three, all tilted to the same side at once and swinging back upright, exactly nine little musical notes float above them, and exactly nine paper stars hang from the ceiling of the toy shop.",
+  "2.3": "Exactly nine gigantic round red-and-white roly-poly tumbler dolls as big as houses stand in a wide field outside a village, and all nine tilt to one side at once and swing back upright, so that the ground rocks. The bells inside them boom over the rooftops, and tiny villagers cover their ears and laugh.",
+  "3.1": "On a calm blue river in the early morning, exactly nine white swans with orange beaks swim one after another in a long neat line and pull a small wooden boat on long ribbons. In the boat an old woman in a shawl holds the ribbons like reins and smiles. Willow trees along the bank, soft mist.",
+  "3.2": "Everything in the picture comes in nines: exactly nine white swans swim on a calm river in three neat rows of three and pull a small wooden boat on exactly nine ribbons, exactly nine willow trees stand along the bank, and exactly nine little lanterns glow among them. Early morning, soft mist.",
+  "3.3": "Exactly nine gigantic white swans as big as ships swim one after another along a wide river through a town, their curved necks rising higher than the bridges and rooftops, and they pull a small wooden boat on long ribbons. Tiny people on the embankment wave at them, and little boats rock on the waves behind them.",
+  "_ru": {
+   "1.1": "По синему небу плывут девять белых облаков-барашков, а мальчик лежит на траве и пересчитывает их пальцем.",
+   "1.2": "Всё на картинке по девять: по ярко-синему небу тремя ровными рядами по три плывут девять маленьких пушистых белых облачков-барашков, под ними летят девять ласточек, а мальчик лежит на зелёной траве среди девяти одуванчиков, показывает пальцем на облака и пересчитывает их. Солнечный летний день.",
+   "1.3": "Девять пушистых белых облаков-барашков, каждое величиной с гору, низко плывут над летней долиной тремя рядами по три, и их кудрявая шерсть почти касается верхушек холмов. Внизу на траве лежит крошечный мальчик, показывает на них пальцем и считает, а крошечные домики стоят в тени облаков.",
+   "2.1": "На деревянном столе в уютном магазине игрушек в ряд стоят девять круглых красно-белых неваляшек с нарисованными улыбающимися лицами, а маленькая девочка толкает их ладошкой. Все девять разом кренятся набок и, качаясь, встают обратно, а колокольчики у них внутри весело звенят. Продавец улыбается.",
+   "2.2": "Всё на картинке по девять: на деревянном столе тремя ровными рядами по три стоят девять круглых красно-белых неваляшек, все разом накренились в одну сторону и качаются обратно, над ними плывут девять маленьких нот, а с потолка магазина игрушек свисают девять бумажных звёзд.",
+   "2.3": "Девять круглых красно-белых неваляшек-великанш величиной с дом стоят в широком поле за деревней, и все девять разом кренятся набок и встают обратно, так что качается земля. Колокольчики у них внутри гудят над крышами, а крошечные жители зажимают уши и смеются.",
+   "3.1": "Ранним утром по спокойной синей реке длинной ровной вереницей плывут друг за другом девять белых лебедей с оранжевыми клювами и тянут на длинных лентах маленькую деревянную лодку. В лодке сидит старушка в шали, держит ленты, как вожжи, и улыбается. Вдоль берега ивы, лёгкий туман.",
+   "3.2": "Всё на картинке по девять: по спокойной реке тремя ровными рядами по три плывут девять белых лебедей и тянут на девяти лентах маленькую деревянную лодку, вдоль берега стоят девять ив, а между ними светятся девять маленьких фонариков. Раннее утро, лёгкий туман.",
+   "3.3": "Девять белых лебедей-великанов величиной с корабль плывут друг за другом по широкой реке через город, их изогнутые шеи поднимаются выше мостов и крыш, а за собой они тянут на длинных лентах маленькую деревянную лодку. Крошечные люди на набережной машут им, а позади на волнах качаются лодочки."
+  }
  }
 }
