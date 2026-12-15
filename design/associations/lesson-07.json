@@ -882,5 +882,245 @@
    "3.2": "Три надменные элегантные мадам в огромных шляпах с высокими перьями и с лорнетами прогуливаются в ряд по аллее парка, каждая в роскошном бальном платье, целиком сделанном из полированного дерева, с широкими юбками из деревянных досок и деревянными веерами в руках. Их деревянные юбки стучат друг о друга. Прохожие женщины изумлённо смотрят.",
    "3.3": "Надменная мадам-великанша высотой с башню, в огромной шляпе с перьями и в бальном платье, целиком сделанном из дерева, с юбкой из деревянных досок шириной с площадь, прогуливается по городу, держа лорнет величиной с велосипед. Крошечные женщины на улицах расступаются и изумлённо смотрят."
   }
+ },
+ "la piedra": {
+  "_title": "la piedra — камень",
+  "_sound": "пьЕдра",
+  "_best": 1,
+  "_key": [
+   "пьедестал",
+   "кедр",
+   "пудра"
+  ],
+  "_assoc": [
+   "обычный серый булыжник торжественно лежит на мраморном пьедестале в музее, а посетительница любуется им",
+   "на кедре вместо шишек растут камни, и женщина трясёт ветку, собирая их в корзину",
+   "женщина пуховкой из пудреницы старательно пудрит обычный серый камень"
+  ],
+  "_why": [
+   "piedra начинается как слово «пьедестал»; камень на пьедестале",
+   "«кЕДР» → пьЕДРа: то же ударное «едр»",
+   "«ПУдра» → ПЬЕдра: рифма «-дра», ударение на первом слоге"
+  ],
+  "1.1": "An ordinary rough grey cobblestone lies solemnly on top of a tall white marble pedestal in a museum hall, crowned with a golden laurel wreath and lit by a spotlight like a precious sculpture, behind a velvet rope. A woman visitor clasps her hands and admires it with delight. Polished floor, reverent mood.",
+  "1.2": "Exactly three ordinary rough grey cobblestones lie solemnly on top of exactly three tall white marble pedestals in a row in a museum hall, each crowned with a golden laurel wreath and lit by a spotlight like a precious sculpture, behind a velvet rope. Exactly three women visitors clasp their hands and admire them with delight. Polished floor.",
+  "1.3": "A gigantic white marble pedestal as tall as a tower stands in the middle of a city square, and on top of it lies an ordinary rough grey cobblestone as big as a house, crowned with a golden laurel wreath and lit by searchlights like a precious monument. Tiny women below clasp their hands and admire it.",
+  "2.1": "In a sunny pine forest stands a big old cedar tree with thick green needles, but instead of cones, smooth grey stones of all sizes hang from its branches. A woman in a headscarf and a quilted jacket shakes a branch, and stones fall into her basket with a heavy thud. A woodpecker on the trunk stares in surprise.",
+  "2.2": "In a sunny pine forest stand exactly three big old cedar trees in a row, and on their branches, instead of cones, hang smooth grey stones. Exactly three women in headscarves shake the branches, and the stones fall with a heavy thud into exactly three baskets. Exactly three woodpeckers on the trunks stare.",
+  "2.3": "A gigantic old cedar tree as tall as a mountain rises above the forest, and from its branches, instead of cones, hang grey boulders as big as cars. One boulder has just fallen with a crash, and tiny women with baskets run aside. Tiny birds scatter from the branches.",
+  "3.1": "At a dressing table covered with jars and brushes, an elegant woman in a silk robe takes a big fluffy powder puff from a round powder compact and carefully powders an ordinary rough grey stone lying on the table, as if it were a face. A cloud of pink powder floats in the air.",
+  "3.2": "At a long dressing table, exactly three elegant women in silk robes sit in a row, and each powders an ordinary rough grey stone with a big fluffy powder puff from a round powder compact, so exactly three stones get powdered at once. Clouds of pink powder float in the air above them.",
+  "3.3": "A tiny woman on a tall ladder powders a gigantic rough grey boulder as big as a mountain with a fluffy powder puff as big as a cloud, taken from a round powder compact as wide as a lake. Clouds of pink powder drift over the valley. Tiny women below cough and laugh.",
+  "_ru": {
+   "1.1": "Обычный серый булыжник торжественно стоит на мраморном пьедестале в музее, на нём лавровый венок, а посетительница любуется им, как статуей.",
+   "1.2": "Три обычных шершавых серых булыжника торжественно лежат на трёх высоких белых мраморных пьедесталах в ряд в музейном зале, на каждом золотой лавровый венок, и каждый освещён прожектором, как драгоценная скульптура, за бархатным канатом. Три посетительницы сложили руки и восторженно любуются ими. Начищенный пол.",
+   "1.3": "Белый мраморный пьедестал-великан высотой с башню стоит посреди городской площади, а на нём лежит обычный шершавый серый булыжник величиной с дом, увенчанный золотым лавровым венком и освещённый прожекторами, как драгоценный памятник. Крошечные женщины внизу сложили руки и любуются им.",
+   "2.1": "В солнечном сосновом лесу стоит большой старый кедр с густой зелёной хвоей, но вместо шишек на его ветках висят гладкие серые камни всех размеров. Женщина в платке и стёганой куртке трясёт ветку, и камни с тяжёлым стуком падают в её корзину. Дятел на стволе удивлённо смотрит.",
+   "2.2": "В солнечном сосновом лесу в ряд стоят три больших старых кедра, и на их ветках вместо шишек висят гладкие серые камни. Три женщины в платках трясут ветки, и камни с тяжёлым стуком падают в три корзины. Три дятла на стволах изумлённо смотрят.",
+   "2.3": "Старый кедр-великан высотой с гору возвышается над лесом, а на его ветках вместо шишек висят серые валуны величиной с автомобиль. Один валун только что с грохотом упал, и крошечные женщины с корзинами разбегаются в стороны. С веток разлетаются крошечные птицы.",
+   "3.1": "За туалетным столиком, заставленным баночками и кисточками, элегантная женщина в шёлковом халате берёт большую пушистую пуховку из круглой пудреницы и старательно пудрит обычный шершавый серый камень, лежащий на столике, будто это чьё-то лицо. В воздухе висит облачко розовой пудры.",
+   "3.2": "За длинным туалетным столиком в ряд сидят три элегантные женщины в шёлковых халатах, и каждая пудрит обычный шершавый серый камень большой пушистой пуховкой из круглой пудреницы, так что пудрятся сразу три камня. Над ними висят облачка розовой пудры.",
+   "3.3": "Крошечная женщина на высокой лестнице пудрит гигантский шершавый серый валун величиной с гору пуховкой размером с облако, которую она макает в круглую пудреницу шириной с озеро. Над долиной плывут облака розовой пудры. Крошечные женщины внизу кашляют и смеются."
+  }
+ },
+ "la plata": {
+  "_title": "la plata — серебро",
+  "_sound": "плАта",
+  "_best": 1,
+  "_key": [
+   "платье",
+   "лопата",
+   "плот"
+  ],
+  "_assoc": [
+   "дама кружится в длинном платье из чистого серебра, и по подолу звенят серебряные монетки",
+   "женщина копает огород серебряной лопатой и выворачивает из земли сверкающие куски серебра",
+   "женщина плывёт по реке на плоту из сияющих серебряных слитков"
+  ],
+  "_why": [
+   "plata начинается как слово «платье»; платье из серебра; родня в русском: «платина»",
+   "«лоПАТА» → ПЛАТА: рифма «-пата / -плата» с ударением на «а»",
+   "«ПЛОТ» → ПЛАта: то же «пл-т»"
+  ],
+  "1.1": "A lady whirls in a long evening dress made entirely of pure polished silver: the metal fabric shines like a mirror, and its hem is fringed with small silver coins that fly out and ring as she spins. She wears a silver necklace and holds a silver bar. Dark ballroom, bright silver reflections.",
+  "1.2": "Exactly three ladies whirl side by side in long evening dresses made entirely of pure polished silver: the shining fabric gleams like a mirror, and the hems are fringed with small silver coins that fly out and ring as they spin. Each holds a silver bar. Dark ballroom, bright silver reflections.",
+  "1.3": "A gigantic lady as tall as a tower whirls in the middle of a city square in a long evening dress made entirely of pure polished silver that shines like a mirror, and silver coins as big as wheels fly from its hem and ring on the cobblestones. Tiny women dodge the coins and stare in amazement.",
+  "2.1": "In a sunny vegetable garden, a woman gardener in rubber boots and gardening gloves digs a bed with a shovel made entirely of shining silver and turns up sparkling lumps of pure silver from the black soil, which ring as they fall into her bucket. A woman neighbor over the fence stares in amazement.",
+  "2.2": "In a sunny vegetable garden, exactly three women gardeners in rubber boots dig side by side with exactly three shovels made entirely of shining silver and turn up sparkling lumps of pure silver from the black soil, which ring as they fall into exactly three buckets. A woman neighbor over the fence stares.",
+  "2.3": "A gigantic shovel made entirely of shining silver, as big as a construction crane, is stuck in a vegetable garden, and a tiny woman gardener in rubber boots pushes down on its handle with all her weight. Sparkling lumps of pure silver as big as cars roll out of the ground. Tiny women with buckets hurry to collect them.",
+  "3.1": "A woman in a straw hat floats down a calm river on a raft made entirely of shining silver bars tied together with rope, pushing it along with a long silver pole. The raft gleams like a mirror in the sun, and silver reflections dance on the water. Green riverbanks, herons watch.",
+  "3.2": "Exactly three women in straw hats float one after another down a calm river on exactly three rafts made entirely of shining silver bars tied together with rope, each pushing along with a long silver pole. The rafts gleam like mirrors in the sun. Green riverbanks.",
+  "3.3": "A gigantic raft made of shining silver bars, as big as a city square, floats down a wide river, gleaming so brightly that the whole valley is lit with silver light. A tiny woman steers it with a silver pole as long as a mast. Tiny women on the riverbanks shield their eyes.",
+  "_ru": {
+   "1.1": "Дама кружится в длинном платье из чистого серебра: оно блестит, как зеркало, и звенит серебряными монетами.",
+   "1.2": "Три дамы кружатся рядом в длинных вечерних платьях из чистого полированного серебра: ткань блестит, как зеркало, а по подолам звенят и разлетаются маленькие серебряные монетки. Каждая держит серебряный слиток. Тёмный бальный зал, яркие серебряные блики.",
+   "1.3": "Дама-великанша высотой с башню кружится посреди городской площади в длинном вечернем платье из чистого полированного серебра, которое блестит, как зеркало, а с подола разлетаются серебряные монеты величиной с колесо и звенят по брусчатке. Крошечные женщины уворачиваются от монет и изумлённо смотрят.",
+   "2.1": "На солнечном огороде женщина в резиновых сапогах и садовых перчатках копает грядку лопатой из сияющего серебра и выворачивает из чёрной земли сверкающие куски чистого серебра, которые со звоном падают в её ведро. Соседка из-за забора изумлённо смотрит.",
+   "2.2": "На солнечном огороде три женщины в резиновых сапогах копают рядом тремя лопатами из сияющего серебра и выворачивают из чёрной земли сверкающие куски чистого серебра, которые со звоном падают в три ведра. Соседка из-за забора изумлённо смотрит.",
+   "2.3": "Лопата-великан из сияющего серебра величиной с подъёмный кран воткнута в огород, и крошечная женщина в резиновых сапогах всем весом налегает на черенок. Из земли выкатываются сверкающие куски чистого серебра величиной с автомобиль. Крошечные женщины с вёдрами спешат их собрать.",
+   "3.1": "Женщина в соломенной шляпе плывёт по спокойной реке на плоту из сияющих серебряных слитков, связанных верёвкой, и отталкивается длинным серебряным шестом. Плот блестит на солнце, как зеркало, а по воде пляшут серебряные блики. Зелёные берега, цапли смотрят.",
+   "3.2": "Три женщины в соломенных шляпах одна за другой плывут по спокойной реке на трёх плотах из сияющих серебряных слитков, связанных верёвкой, и каждая отталкивается длинным серебряным шестом. Плоты блестят на солнце, как зеркала. Зелёные берега.",
+   "3.3": "Плот-великан из сияющих серебряных слитков размером с городскую площадь плывёт по широкой реке и сверкает так ярко, что вся долина залита серебряным светом. Крошечная женщина правит им серебряным шестом длиной с мачту. Крошечные женщины на берегах прикрывают глаза."
+  }
+ },
+ "el metal": {
+  "_title": "el metal — металл",
+  "_sound": "метАль",
+  "_best": 1,
+  "_key": [
+   "металл, металлист",
+   "метатель",
+   "мотель"
+  ],
+  "_assoc": [
+   "длинноволосый рокер-металлист в рыцарских латах играет на гитаре из цельного куска железа, летят искры",
+   "мускулистый метатель молота раскручивается и бросает тяжёлый стальной шар на тросе",
+   "у шоссе в пустыне стоит придорожный мотель, целиком построенный из блестящей стали"
+  ],
+  "_why": [
+   "metal это наш «металл», слова родственные; ударение на последний слог: «металь»",
+   "«МЕТАтель» → МЕТАль: то же «мета» с ударением на «та»",
+   "«моТЕЛЬ» → меТАЛЬ: те же согласные «м-т-ль» и ударение на последнем слоге"
+  ],
+  "1.1": "A long-haired heavy rock musician dressed in a full suit of shiny knight's plate armor plays an electric guitar forged from a solid piece of steel, shaking his hair. Bright sparks fly from the steel strings under his armored fingers. Stage with chains, gears and iron beams, dramatic light, he roars with joy.",
+  "1.2": "Exactly three long-haired heavy rock musicians dressed like knights in full suits of shiny plate armor stand in a row on a stage and play exactly three electric guitars forged from solid steel, shaking their hair. Bright sparks fly from the steel strings under their armored fingers. Chains, gears and iron beams around.",
+  "1.3": "A gigantic long-haired heavy rock musician as tall as a factory chimney, dressed like a knight in shiny plate armor, plays an electric guitar forged from solid steel as big as a bridge in the middle of a steel mill, and showers of sparks as big as fireworks fly from its strings. Tiny men in hard hats cover their ears and cheer.",
+  "2.1": "In a stadium, a muscular hammer thrower in a sports vest spins around in a throwing circle and with a mighty shout releases a heavy shining steel ball on a long steel wire with a handle. The steel ball flies far over the green field, glinting in the sun. Men in the stands gasp.",
+  "2.2": "In a stadium, exactly three muscular hammer throwers in sports vests spin around side by side in exactly three throwing circles and release exactly three heavy shining steel balls on long steel wires at the same moment. The three steel balls fly high over the green field, glinting in the sun. Men in the stands gasp.",
+  "2.3": "A gigantic muscular hammer thrower as tall as the stadium spins around and throws a shining steel ball as big as a house on a steel wire as thick as a bridge cable. The ball flies over the whole city, glinting in the sun, and its shadow passes over the rooftops. Tiny men in the streets look up in amazement.",
+  "3.1": "By a highway in a hot desert stands a small roadside motel built entirely of shiny riveted steel sheets, with steel doors in a row, a steel roof and even a steel palm tree by the entrance, all gleaming in the sun like a tin can. A traveling man with a backpack knocks on a door, and it clangs loudly.",
+  "3.2": "By a highway in a hot desert stands a long roadside motel built entirely of shiny riveted steel sheets, with exactly three steel doors in a row and exactly three steel palm trees by the entrance, all gleaming like tin cans. Exactly three traveling men with backpacks knock on the three doors, and they clang loudly.",
+  "3.3": "A gigantic roadside motel built entirely of shiny riveted steel, as tall as a skyscraper, stands by a highway in a desert, gleaming in the sun like a giant tin can, with steel doors as big as gates. Tiny men with backpacks at its entrance look up in amazement, and tiny cars stop on the road.",
+  "_ru": {
+   "1.1": "Длинноволосый рокер-металлист в рыцарских латах рубит аккорды на гитаре из цельного куска железа, летят искры.",
+   "1.2": "Трое длинноволосых рок-музыкантов, одетых, как рыцари, в сияющие латы, стоят в ряд на сцене и играют на трёх электрогитарах, выкованных из цельной стали, тряся волосами. Из-под закованных в железо пальцев со стальных струн летят яркие искры. Вокруг цепи, шестерни и железные балки.",
+   "1.3": "Рок-музыкант-великан высотой с заводскую трубу, одетый, как рыцарь, в сияющие латы, играет посреди сталелитейного завода на электрогитаре из цельной стали величиной с мост, и со струн летят снопы искр, как фейерверк. Крошечные мужчины в касках зажимают уши и ликуют.",
+   "2.1": "На стадионе мускулистый метатель молота в спортивной майке раскручивается в круге и с мощным криком отпускает тяжёлый блестящий стальной шар на длинном стальном тросе с ручкой. Стальной шар летит далеко над зелёным полем, сверкая на солнце. Мужчины на трибунах ахают.",
+   "2.2": "На стадионе трое мускулистых метателей молота в спортивных майках раскручиваются рядом в трёх кругах и в один миг отпускают три тяжёлых блестящих стальных шара на длинных стальных тросах. Три стальных шара летят высоко над зелёным полем, сверкая на солнце. Мужчины на трибунах ахают.",
+   "2.3": "Мускулистый метатель молота-великан ростом со стадион раскручивается и бросает блестящий стальной шар величиной с дом на стальном тросе толщиной с канат моста. Шар летит над всем городом, сверкая на солнце, и его тень проносится по крышам. Крошечные мужчины на улицах изумлённо смотрят вверх.",
+   "3.1": "У шоссе в жаркой пустыне стоит маленький придорожный мотель, целиком построенный из блестящих клёпаных стальных листов: стальные двери в ряд, стальная крыша и даже стальная пальма у входа, и всё сверкает на солнце, как консервная банка. Путешественник с рюкзаком стучит в дверь, и она громко лязгает.",
+   "3.2": "У шоссе в жаркой пустыне стоит длинный придорожный мотель из блестящих клёпаных стальных листов, с тремя стальными дверями в ряд и тремя стальными пальмами у входа, и всё сверкает, как консервные банки. Трое путешественников с рюкзаками стучат в три двери, и те громко лязгают.",
+   "3.3": "Придорожный мотель-великан из блестящей клёпаной стали высотой с небоскрёб стоит у шоссе в пустыне и сверкает на солнце, как огромная консервная банка, со стальными дверями величиной с ворота. Крошечные мужчины с рюкзаками у входа изумлённо смотрят вверх, а крошечные машины останавливаются на дороге."
+  }
+ },
+ "el oro": {
+  "_title": "el oro — золото",
+  "_sound": "Оро",
+  "_best": 1,
+  "_key": [
+   "орех",
+   "ворона",
+   "город"
+  ],
+  "_assoc": [
+   "белка грызёт орехи с золотой скорлупой и складывает скорлупки в сверкающую золотую кучу",
+   "серая ворона нашла на тротуаре большой золотой самородок и гордо держит его в клюве",
+   "путешественник раздвигает лианы и видит в джунглях целый город из чистого золота"
+  ],
+  "_why": [
+   "oro звучит как начало слова «орех»; золотые орехи: золото; родня в русском: «ореол»",
+   "«вОРОна» → ОРО: то же «оро»",
+   "«гОРОд» → ОРО: то же «оро» с ударением на первом «о»; а золотой город Эльдорадо и назван по-испански «позолоченный», от того же oro"
+  ],
+  "1.1": "A red squirrel with a fluffy tail sits on a tree stump and cracks a nut whose shell is made of pure shining gold. Beside it lies a glittering heap of golden nutshells and whole golden nuts, sparkling in the sun. The squirrel holds one golden nut up proudly. Green fairy-tale forest, warm golden light.",
+  "1.2": "Exactly three red squirrels with fluffy tails sit in a row on exactly three tree stumps and crack nuts whose shells are made of pure shining gold. Beside each lies a glittering heap of golden nutshells and whole golden nuts. All three hold one golden nut up proudly at the same moment. Green fairy-tale forest, warm golden light.",
+  "1.3": "A gigantic red squirrel as big as a hill sits on a tree stump as wide as a lake and cracks a golden nut as big as a house, and a whole mountain of shining golden nutshells glitters beside it in the sun. Tiny men with wheelbarrows carry away golden shells. Green fairy-tale forest.",
+  "2.1": "On a city sidewalk, a grey hooded crow with a black head and black wings has found a big shining nugget of pure gold among fallen leaves and proudly holds it in its beak, eyes glittering with greed. A passing man in a coat freezes with his mouth open, and his hat jumps up from his head in surprise. Autumn street.",
+  "2.2": "On a city sidewalk, exactly three grey hooded crows with black heads and black wings stand in a row, and each proudly holds a big shining nugget of pure gold in its beak, eyes glittering with greed. Exactly three passing men in coats freeze with their mouths open, and their hats jump up in surprise. Autumn street.",
+  "2.3": "A gigantic grey hooded crow as big as a house stands in a city square and holds in its beak a shining nugget of pure gold as big as a car, eyes glittering with greed, and golden light falls on the houses around. Tiny men in coats below freeze with their mouths open, their hats flying up.",
+  "3.1": "Deep in a green jungle, a bearded traveler with a big backpack and a walking stick pushes aside the hanging vines and freezes in amazement: before him lies a whole city made of pure shining gold, with golden houses, golden towers, golden bridges and golden stairs glowing in the sun. Morning mist drifts between the golden roofs.",
+  "3.2": "Deep in a green jungle, exactly three bearded travelers with big backpacks push aside the hanging vines side by side and freeze in amazement: before them lies a whole city made of pure shining gold, with exactly three tall golden towers, golden houses and golden bridges glowing in the sun. Morning mist drifts between the golden roofs.",
+  "3.3": "A gigantic city made of pure shining gold spreads over the jungle mountains to the horizon, its golden towers rise above the clouds, and the whole sky glows with golden light. At the edge of the jungle, tiny bearded travelers with backpacks push aside the vines, shield their eyes and stare in amazement.",
+  "_ru": {
+   "1.1": "Белка, как в сказке, грызёт орехи с золотой скорлупой и складывает скорлупки в сверкающую золотую кучу.",
+   "1.2": "Три рыжие белки с пушистыми хвостами сидят в ряд на трёх пеньках и грызут орехи со скорлупой из чистого сияющего золота. Рядом с каждой сверкает куча золотых скорлупок и целых золотых орехов. Все три в один миг гордо поднимают по золотому ореху. Зелёный сказочный лес, тёплый золотой свет.",
+   "1.3": "Рыжая белка-великанша величиной с холм сидит на пне шириной с озеро и грызёт золотой орех величиной с дом, а рядом на солнце сверкает целая гора золотых скорлупок. Крошечные мужчины увозят золотые скорлупки на тачках. Зелёный сказочный лес.",
+   "2.1": "На городском тротуаре серая ворона с чёрной головой и чёрными крыльями нашла среди опавших листьев большой сияющий самородок чистого золота и гордо держит его в клюве, глаза жадно блестят. Прохожий в пальто замер с открытым ртом, и шляпа от удивления подпрыгнула у него на голове. Осенняя улица.",
+   "2.2": "На городском тротуаре в ряд стоят три серые вороны с чёрными головами и чёрными крыльями, и каждая гордо держит в клюве большой сияющий самородок чистого золота, глаза жадно блестят. Трое прохожих в пальто замерли с открытыми ртами, и шляпы от удивления подпрыгнули у них на головах. Осенняя улица.",
+   "2.3": "Серая ворона-великанша величиной с дом стоит на городской площади и держит в клюве сияющий самородок чистого золота размером с автомобиль, глаза жадно блестят, а на окрестные дома падает золотой свет. Крошечные мужчины в пальто внизу замерли с открытыми ртами, и шляпы у них взлетают вверх.",
+   "3.1": "Глубоко в зелёных джунглях бородатый путешественник с большим рюкзаком и посохом раздвигает свисающие лианы и замирает от изумления: перед ним лежит целый город из чистого сияющего золота, и золотые дома, золотые башни, золотые мосты и золотые лестницы сверкают на солнце. Между золотыми крышами плывёт утренний туман.",
+   "3.2": "Глубоко в зелёных джунглях трое бородатых путешественников с большими рюкзаками бок о бок раздвигают свисающие лианы и замирают от изумления: перед ними лежит целый город из чистого сияющего золота с тремя высокими золотыми башнями, золотыми домами и золотыми мостами, и всё сверкает на солнце. Между золотыми крышами плывёт утренний туман.",
+   "3.3": "Гигантский город из чистого сияющего золота раскинулся по горам в джунглях до самого горизонта, его золотые башни поднимаются выше облаков, и всё небо светится золотым светом. На краю джунглей крошечные бородатые путешественники с рюкзаками раздвигают лианы, прикрывают глаза и изумлённо смотрят."
+  }
+ },
+ "el vidrio": {
+  "_title": "el vidrio — стекло",
+  "_sound": "бИдрьо",
+  "_best": 1,
+  "_key": [
+   "бидон",
+   "выдра",
+   "витраж"
+  ],
+  "_assoc": [
+   "молочник несёт бидон из прозрачного стекла, сквозь стенки видно молоко, и по стеклу бежит трещина",
+   "выдра в кожаном фартуке выдувает через трубку прозрачную стеклянную вазу",
+   "стекольщик собирает огромный разноцветный витраж из кусочков стекла"
+  ],
+  "_why": [
+   "буква v читается как «б»: vidrio звучит «бидрьо», начало как у слова «бидон»; стеклянный бидон: стекло",
+   "«ВЫДРа» → БИДРьо: то же «др» после ударного слога, и пишется похоже: VIDRio",
+   "«ВИТРаж» → VIDRio (бидрьо): почти те же звуки «в-и-т-р / б-и-д-р», а витраж и сделан из стекла"
+  ],
+  "1.1": "A male milkman in a cap and an apron carries a big milk can with a handle and a lid, made entirely of clear transparent glass, so the white milk inside is fully visible. He taps the can with his finger, a thin crack spreads across the shiny glass and he winces. Morning village street, glass highlights sparkle.",
+  "1.2": "Exactly three milkmen in caps and aprons walk in a row along a morning village street, each carrying a big milk can with a handle and a lid made entirely of clear transparent glass, so the white milk inside is fully visible. Each taps his can with a finger, and exactly three thin cracks spread across the shiny glass.",
+  "1.3": "A gigantic milk can as big as a water tower, made entirely of clear transparent glass, stands in the middle of a village, full of white milk that is fully visible through its shining walls. A tiny milkman in a cap taps it with a stick, and a long crack runs up the glass. Tiny men run away.",
+  "2.1": "In a hot glass workshop, a brown river otter with small round ears, long whiskers and a thick tail, in a leather apron, stands on a stool and, puffing out its cheeks, blows through a long iron pipe into a glowing orange blob of molten glass, which swells into a shining transparent vase. A bearded man glassblower watches in amazement. Furnace glow.",
+  "2.2": "In a hot glass workshop, exactly three brown river otters in leather aprons stand on stools in a row and, puffing out their cheeks, blow through long iron pipes into exactly three glowing blobs of molten glass, which swell into exactly three shining transparent vases. A bearded man glassblower watches in amazement. Furnace glow.",
+  "2.3": "A gigantic brown river otter as big as a house sits by a river and, puffing out its cheeks, blows through an iron pipe as long as a bridge into a glowing blob of molten glass, which swells into a shining transparent glass bubble as big as a hot air balloon. Tiny men glassblowers below stare in amazement.",
+  "3.1": "In a bright workshop, a man glazier in an apron assembles a big colorful stained glass window on a large table from hundreds of pieces of red, blue, yellow and green glass, showing a sun and flowers. He holds one blue piece up to the light, and colored spots of sunlight fall on his face.",
+  "3.2": "In a bright workshop, exactly three men glaziers in aprons stand at a long table and assemble exactly three big colorful stained glass windows from hundreds of pieces of colored glass, each showing a sun and flowers. All three hold up a piece of glass to the light at the same moment, colored spots of sunlight dance on their faces.",
+  "3.3": "A gigantic colorful stained glass window as tall as a skyscraper, made of thousands of pieces of red, blue, yellow and green glass showing a sun and flowers, stands in the middle of a city, and the sunlight shining through it paints the whole square in colored spots. Tiny men in the square look up in amazement.",
+  "_ru": {
+   "1.1": "Молочник несёт бидон из прозрачного стекла: сквозь стенки видно молоко, а от стука по бидону расходится тонкая трещина.",
+   "1.2": "Трое молочников в кепках и фартуках идут в ряд по утренней деревенской улице, и каждый несёт большой бидон с ручкой и крышкой из прозрачного стекла, так что белое молоко внутри видно целиком. Каждый стучит по своему бидону пальцем, и по блестящему стеклу расходятся три тонкие трещины.",
+   "1.3": "Бидон-великан величиной с водонапорную башню, целиком из прозрачного стекла, стоит посреди деревни, полный белого молока, которое видно сквозь блестящие стенки. Крошечный молочник в кепке стучит по нему палкой, и по стеклу вверх бежит длинная трещина. Крошечные мужчины разбегаются.",
+   "2.1": "В жаркой стеклодувной мастерской бурая речная выдра с маленькими круглыми ушами, длинными усами и толстым хвостом, в кожаном фартуке, стоит на табурете и, надув щёки, дует через длинную железную трубку в светящийся оранжевый ком расплавленного стекла, который раздувается в блестящую прозрачную вазу. Бородатый мужчина-стеклодув изумлённо смотрит. Отсвет печи.",
+   "2.2": "В жаркой стеклодувной мастерской три бурые речные выдры в кожаных фартуках стоят в ряд на табуретах и, надув щёки, дуют через длинные железные трубки в три светящихся кома расплавленного стекла, которые раздуваются в три блестящие прозрачные вазы. Бородатый мужчина-стеклодув изумлённо смотрит. Отсвет печи.",
+   "2.3": "Бурая речная выдра-великан величиной с дом сидит у реки и, надув щёки, дует через железную трубку длиной с мост в светящийся ком расплавленного стекла, который раздувается в блестящий прозрачный стеклянный шар величиной с воздушный шар. Крошечные мужчины-стеклодувы внизу изумлённо смотрят.",
+   "3.1": "В светлой мастерской мужчина-стекольщик в фартуке собирает на большом столе огромный разноцветный витраж из сотен кусочков красного, синего, жёлтого и зелёного стекла, на нём солнце и цветы. Он поднимает один синий кусочек к свету, и на его лицо падают цветные солнечные пятна.",
+   "3.2": "В светлой мастерской трое мужчин-стекольщиков в фартуках стоят у длинного стола и собирают три огромных разноцветных витража из сотен кусочков цветного стекла, на каждом солнце и цветы. Все трое в один миг поднимают к свету по кусочку стекла, и по их лицам пляшут цветные солнечные пятна.",
+   "3.3": "Разноцветный витраж-великан высотой с небоскрёб из тысяч кусочков красного, синего, жёлтого и зелёного стекла, на котором солнце и цветы, стоит посреди города, и солнечный свет сквозь него раскрашивает всю площадь цветными пятнами. Крошечные мужчины на площади изумлённо смотрят вверх."
+  }
+ },
+ "ruso": {
+  "_title": "ruso — русский",
+  "_sound": "ррУсо",
+  "_best": 1,
+  "_key": [
+   "русский",
+   "кукуруза",
+   "брусья"
+  ],
+  "_assoc": [
+   "весёлый мужик в шапке-ушанке играет на балалайке, рядом пыхтит самовар, а медведь подпевает",
+   "мужик в ушанке у самовара играет на огромном кукурузном початке, как на балалайке",
+   "бородатый мужик в шапке-ушанке и валенках делает стойку на руках на гимнастических брусьях посреди заснеженного двора"
+  ],
+  "_why": [
+   "ruso это и есть «русский», слова почти одинаковые; читается «руссо» с раскатистым «р»",
+   "«кукуРУЗа» → РУСо: то же ударное «ру», а следом «з / с»",
+   "«бРУСья» → РРУСо: внутри то же ударное «рус»"
+  ],
+  "1.1": "A cheerful bearded man in a fur hat with ear flaps and a warm coat plays a triangular balalaika and sings. Beside him a shiny brass samovar steams on a wooden table, and a friendly brown bear sits next to it and sings along, holding a cup of tea. Snowy village with birch trees, winter day.",
+  "1.2": "Exactly three cheerful bearded men in fur hats with ear flaps and warm coats sit in a row and play exactly three triangular balalaikas, singing. Beside them exactly three shiny brass samovars steam on a wooden table, and a friendly brown bear sits next to them and sings along, holding a cup of tea. Snowy village, winter day.",
+  "1.3": "A gigantic cheerful bearded man as tall as a hill, in a fur hat with ear flaps, sits in a snowy field and plays a triangular balalaika as big as a house, and beside him a brass samovar as big as a water tower steams into the sky. Tiny men in fur hats dance around his boots. Winter day.",
+  "2.1": "A cheerful bearded man in a fur hat with ear flaps and a warm coat sits by a steaming brass samovar and plays a giant bright yellow corn cob like a balalaika, strumming its rows of kernels with his fingers, and yellow kernels jump out like notes as he sings. Snowy village, winter day.",
+  "2.2": "Exactly three cheerful bearded men in fur hats with ear flaps sit in a row by a steaming brass samovar and play exactly three giant bright yellow corn cobs like balalaikas, strumming the rows of kernels, and yellow kernels jump out like notes as they sing together. Snowy village, winter day.",
+  "2.3": "A gigantic bright yellow corn cob as tall as a tower stands in a snowy village square, and a cheerful bearded man in a fur hat with ear flaps on a tall ladder strums its rows of kernels like the strings of a balalaika, while a brass samovar as big as a house steams beside it. Tiny men in fur hats dance below.",
+  "3.1": "In a snowy village yard stand wooden gymnastic parallel bars, and a strong cheerful bearded man in a fur hat with ear flaps, a warm quilted jacket and big felt boots does a perfect handstand on them, his ear flaps hanging down and his felt boots pointing at the sky. Snowflakes fall, wooden houses with carved windows around.",
+  "3.2": "In a snowy village yard stand exactly three wooden gymnastic parallel bars in a row, and on each a strong cheerful bearded man in a fur hat with ear flaps and big felt boots does a perfect handstand, so exactly three pairs of felt boots point at the sky. Snowflakes fall, wooden houses with carved windows around.",
+  "3.3": "Gigantic wooden gymnastic parallel bars as long as a bridge and as tall as a tower stand over a snowy village, and a gigantic cheerful bearded man in a fur hat with ear flaps and felt boots does a handstand on them high above the rooftops. Tiny men in fur hats below clap and cheer.",
+  "_ru": {
+   "1.1": "Весёлый мужик в шапке-ушанке играет на балалайке, рядом пыхтит самовар, а медведь подпевает.",
+   "1.2": "Трое весёлых бородатых мужчин в шапках-ушанках и тёплых пальто сидят в ряд, играют на трёх треугольных балалайках и поют. Рядом на деревянном столе пыхтят три блестящих латунных самовара, а дружелюбный бурый медведь сидит рядом, подпевает и держит чашку чая. Заснеженная деревня, зимний день.",
+   "1.3": "Весёлый бородатый великан ростом с холм, в шапке-ушанке, сидит в заснеженном поле и играет на треугольной балалайке величиной с дом, а рядом в небо пыхтит латунный самовар высотой с водонапорную башню. Вокруг его валенок пляшут крошечные мужчины в ушанках. Зимний день.",
+   "2.1": "Весёлый бородатый мужчина в шапке-ушанке и тёплом пальто сидит у пыхтящего латунного самовара и играет на огромном ярко-жёлтом кукурузном початке, как на балалайке, перебирая пальцами ряды зёрен, а жёлтые зёрна выпрыгивают, как ноты, пока он поёт. Заснеженная деревня, зимний день.",
+   "2.2": "Трое весёлых бородатых мужчин в шапках-ушанках сидят в ряд у пыхтящего латунного самовара и играют на трёх огромных ярко-жёлтых кукурузных початках, как на балалайках, перебирая ряды зёрен, а жёлтые зёрна выпрыгивают, как ноты, пока они поют хором. Заснеженная деревня, зимний день.",
+   "2.3": "Ярко-жёлтый кукурузный початок-великан высотой с башню стоит на заснеженной деревенской площади, а весёлый бородатый мужчина в шапке-ушанке на высокой лестнице перебирает ряды его зёрен, как струны балалайки, и рядом пыхтит латунный самовар величиной с дом. Внизу пляшут крошечные мужчины в ушанках.",
+   "3.1": "Посреди заснеженного деревенского двора стоят деревянные гимнастические брусья, и сильный весёлый бородатый мужик в шапке-ушанке, тёплой стёганой телогрейке и больших валенках делает на них идеальную стойку на руках: уши шапки свисают вниз, а валенки смотрят в небо. Падает снег, вокруг деревянные дома с резными наличниками.",
+   "3.2": "Посреди заснеженного деревенского двора в ряд стоят трое деревянных гимнастических брусьев, и на каждых сильный весёлый бородатый мужик в шапке-ушанке и больших валенках делает идеальную стойку на руках, так что в небо смотрят три пары валенок. Падает снег, вокруг деревянные дома с резными наличниками.",
+   "3.3": "Гигантские деревянные гимнастические брусья длиной с мост и высотой с башню стоят над заснеженной деревней, и весёлый бородатый мужик-великан в шапке-ушанке и валенках делает на них стойку на руках высоко над крышами. Крошечные мужчины в ушанках внизу хлопают и ликуют."
+  }
  }
 }
