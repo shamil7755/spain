@@ -242,5 +242,245 @@
    "3.2": "Счастливый человек в костюме летит высоко над горами, держась за нитку одного большого, идеально круглого красного шара величиной с дом. Шар поднял не только его, но и его кресло, торшер, собаку и ванну: всё это привязано к той же нитке одно под другим. Вокруг в изумлении летают птицы, авиалайнер уступает дорогу.",
    "3.3": "Один исполинский, идеально круглый красный шар величиной с гору летит высоко в небе и несёт на нитке целый городок, вырванный из земли: дома, деревья, башню и площадь на куске земли. Крошечные счастливые горожане машут на лету с крыш и балконов. Вокруг в изумлении кружат птицы, далеко внизу лежат поля и реки."
   }
+ },
+ "jugar": {
+  "_title": "jugar — играть",
+  "_sound": "хугАр",
+  "_best": 1,
+  "_key": [
+   "ягуар",
+   "хулиган",
+   "хоккеист"
+  ],
+  "_assoc": [
+   "громадный ягуар играет с клубком и игрушечной мышкой, как котёнок",
+   "грозный хулиган играет в песочнице с ведёрком и совочком",
+   "хоккеисты в полной форме прямо на льду играют в настольный хоккей"
+  ],
+  "_why": [
+   "«ягуар» → хугАр, на слух похоже",
+   "в слове ху-(ли)-ган те же «ху» и «га», и ударение тоже на «га»",
+   "«хоккеист» → хугАр: то же «х» в начале, а «ок» звучит почти как «уг»"
+  ],
+  "1.1": "A huge spotted jaguar lies on its back on the floor of a children's room and plays like a kitten: it tosses a ball of red yarn with all four paws and holds a small toy mouse by the tail in its teeth. Toy blocks and a rubber ball are scattered around. Sunny room, the big cat looks blissfully happy.",
+  "1.2": "A huge spotted jaguar lies on its back on the floor of a children's room and plays like a kitten with exactly five toys at once: it tosses a ball of red yarn with its front paws, kicks a rubber ball with its hind paws, holds a toy mouse by the tail in its teeth and bats a spinning top with its tail, a teddy bear on its belly. Sunny room, blissful happy face.",
+  "1.3": "A gigantic spotted jaguar, as big as a hill, lies on its back in a city square and plays like a kitten: it tosses a ball of red yarn as large as a house with all four paws and holds a toy mouse the size of a truck by the tail in its teeth. Yarn has wound around the towers and lampposts. Tiny citizens watch, the big cat looks blissfully happy.",
+  "2.1": "A big burly street hooligan with a plaster on his nose, a cap worn backwards and a slingshot sticking out of his back pocket sits in a children's sandbox and plays blissfully: with a tiny toy bucket and spade he builds a neat row of sand pies and a little sand castle with a flag. His tongue sticks out with delight. Sunny courtyard, pigeons watch.",
+  "2.2": "A big burly street hooligan with a plaster on his nose, a cap worn backwards and a slingshot in his back pocket sits in a children's sandbox and plays with everything at once: he has built exactly five sand castles, a toy truck in one hand, a rubber duck in the other, a pinwheel in his teeth, a toy train running around him. His whole tough gang plays beside him. Sunny courtyard.",
+  "2.3": "A gigantic burly street hooligan with a plaster on his nose and a cap worn backwards, as tall as a tower block, sits on a seashore as in a sandbox and plays blissfully: with a toy bucket as big as a house and a spade as long as a bridge he builds sand castles the size of real castles. A slingshot as tall as a crane sticks out of his back pocket. Tiny holidaymakers watch.",
+  "3.1": "Exactly two hockey players in full gear, helmets and skates sit on the ice in the middle of a rink at a small tabletop hockey game and play it with passion, twisting the little rods with tiny plastic players. Their real sticks and the puck lie abandoned on the ice. One of them shouts with joy, having scored a tiny goal. Bright ice arena, empty goals.",
+  "3.2": "Both hockey teams in full gear, helmets and skates sit on the ice in the middle of a rink around exactly three small tabletop hockey games and play them with passion, twisting the little rods, shouting and cheering. Even both goalkeepers have left their goals to play. Real sticks and the puck lie abandoned in a heap. The referees play a fourth game on the bench. Bright ice arena.",
+  "3.3": "A gigantic hockey player in full gear, helmet and skates, as tall as a tower block, kneels beside an open-air ice rink and plays with it as with a tabletop hockey game: with two fingers he moves the tiny real players across the ice and flicks the puck into the goal. He laughs with delight. Tiny fans on the stands cheer. Winter evening, floodlights.",
+  "_ru": {
+   "1.1": "Громадный пятнистый ягуар валяется на спине и играет с клубком ниток и игрушечной мышкой, как котёнок.",
+   "1.2": "Громадный пятнистый ягуар валяется на спине на полу детской и играет, как котёнок, сразу с пятью игрушками: передними лапами подбрасывает клубок красных ниток, задними пинает резиновый мяч, в зубах держит за хвост игрушечную мышку, хвостом крутит юлу, а на животе у него лежит плюшевый мишка. Морда совершенно счастливая.",
+   "1.3": "Пятнистый ягуар-великан, величиной с холм, валяется на спине на городской площади и играет, как котёнок: всеми четырьмя лапами подбрасывает клубок красных ниток размером с дом и держит в зубах за хвост игрушечную мышку величиной с грузовик. Нитки намотались на башни и фонари. Крошечные горожане смотрят, большой кот совершенно счастлив.",
+   "2.1": "Здоровенный уличный хулиган с пластырем на носу, в кепке козырьком назад и с рогаткой в заднем кармане сидит в детской песочнице и самозабвенно играет: крошечным ведёрком и совочком он лепит ровный ряд куличиков и песочный замок с флажком. От удовольствия он высунул язык. Солнечный двор, смотрят голуби.",
+   "2.2": "Здоровенный уличный хулиган с пластырем на носу, в кепке козырьком назад и с рогаткой в заднем кармане сидит в детской песочнице и играет во всё сразу: он построил пять песочных замков, в одной руке у него игрушечный грузовик, в другой резиновая уточка, в зубах вертушка, вокруг бегает игрушечный паровозик. Рядом играет вся его грозная шайка.",
+   "2.3": "Хулиган-великан с пластырем на носу и в кепке козырьком назад, ростом с многоэтажный дом, сидит на морском берегу, как в песочнице, и самозабвенно играет: ведёрком величиной с дом и совком длиной с мост он строит песочные замки размером с настоящие. Из заднего кармана торчит рогатка высотой с подъёмный кран. Крошечные отдыхающие смотрят.",
+   "3.1": "Двое хоккеистов в полной форме, в шлемах и на коньках, сидят на льду посреди площадки за маленьким настольным хоккеем и азартно играют, крутя рычажки с крошечными пластмассовыми игроками. Настоящие клюшки и шайба брошены на льду. Один кричит от радости: забил крошечный гол. Яркая ледовая арена, пустые ворота.",
+   "3.2": "Обе хоккейные команды в полной форме, в шлемах и на коньках, сидят на льду посреди площадки вокруг трёх маленьких настольных хоккеев и азартно играют: крутят рычажки, кричат и ликуют. Даже оба вратаря бросили ворота, чтобы поиграть. Настоящие клюшки и шайба свалены в кучу. Судьи на скамейке играют в четвёртый.",
+   "3.3": "Хоккеист-великан в полной форме, в шлеме и на коньках, ростом с многоэтажный дом, стоит на коленях у открытого катка и играет с ним, как с настольным хоккеем: двумя пальцами двигает по льду крошечных настоящих игроков и щелчком отправляет шайбу в ворота. Он смеётся от удовольствия, крошечные болельщики на трибунах ликуют."
+  }
+ },
+ "querer": {
+  "_title": "querer — любить, хотеть",
+  "_sound": "керЭр",
+  "_best": 1,
+  "_key": [
+   "кеды",
+   "клевер",
+   "кефир"
+  ],
+  "_assoc": [
+   "мальчик прилип к витрине и влюблённо смотрит на красные кеды",
+   "кролик тянется через забор к клеверу, вокруг головы сердечки",
+   "бутылка кефира прилипла к витрине булочной и влюблённо смотрит на румяную булочку"
+  ],
+  "_why": [
+   "«кеды» → керЭр, то же начало «ке-»",
+   "«клевер» → керЭр: те же к, е, е, р по порядку",
+   "«кефир» → керЭр: то же начало «ке-», то же «р» в конце и ударение на последнем слоге"
+  ],
+  "1.1": "A boy presses his nose and both palms against a shop window, staring with adoration at a pair of bright red canvas sneakers displayed on a pedestal under a single spotlight. His eyes are huge and shining, small red hearts float around his head, his breath fogs the glass. Evening street, the sneakers glow like a treasure.",
+  "1.2": "A boy presses his nose and both palms against a shop window, staring with adoration at a pair of bright red canvas sneakers displayed on a golden pedestal under exactly three spotlights. His eyes are huge and shining, a whole cloud of small red hearts floats around his head, his breath fogs the glass, his feet have risen off the ground with longing. Evening street, the sneakers glow like a treasure.",
+  "1.3": "A boy presses his nose and both palms against a shop window as tall as a house, staring with adoration at a pair of gigantic bright red canvas sneakers, each as big as a truck, displayed on a pedestal under spotlights. His eyes are huge and shining, red hearts as large as balloons float around his head, his breath fogs the glass. Evening street, the sneakers glow like a treasure.",
+  "2.1": "A little grey rabbit stands on tiptoe at a garden fence and stretches both paws through the pickets toward a big juicy four-leaf clover that grows just out of reach on the other side. It stares at the clover with adoration: its eyes are huge and shining, small red hearts float around its head, it sighs with longing. Sunny garden, morning dew.",
+  "2.2": "A little grey rabbit has climbed a wobbly tower of exactly five wooden crates at a high garden wall and stretches both paws over it toward a big juicy four-leaf clover growing on the other side under a glass dome. It stares at the clover with adoration: its eyes shine, a whole cloud of red hearts floats around its head, it blows the clover a kiss. Sunny garden.",
+  "2.3": "A gigantic four-leaf clover as tall as a tower grows on a hill behind a high fence, glowing in the sun like a treasure. At the fence a little grey rabbit stands on tiptoe, stretching both paws toward it and staring with adoration: its eyes are huge and shining, red hearts as large as balloons rise around its head. A whole crowd of rabbits sighs behind it.",
+  "3.1": "A living glass bottle of white kefir with a green foil cap, a cartoon face, thin arms and legs presses its face and both palms against the window of a bakery, staring with adoration at one golden crusty bun displayed on a little stand. Its eyes are huge and shining, small red hearts float around its cap, its breath fogs the glass. Morning street, the bun glows like a treasure.",
+  "3.2": "A living glass bottle of white kefir with a green foil cap and a cartoon face presses its face and both palms against the window of a bakery, staring with adoration at one golden crusty bun displayed on a golden stand under exactly three spotlights. Its eyes shine, a whole cloud of red hearts floats around it, the kefir inside it bubbles with longing, and its feet have risen off the ground.",
+  "3.3": "A gigantic living glass bottle of white kefir with a green foil cap, a cartoon face, arms and legs, as tall as a tower, kneels in a street, bends down and presses its huge face against the window of a small bakery, staring with adoration at one tiny golden crusty bun inside. Red hearts as large as balloons rise around its cap, its breath fogs the whole street. Tiny passers-by look up in amazement.",
+  "_ru": {
+   "1.1": "Мальчик прилип носом к витрине и влюблённо смотрит на красные кеды под лучом света, вокруг его головы летают сердечки.",
+   "1.2": "Мальчик прилип носом и обеими ладонями к витрине и с обожанием смотрит на красные кеды, выставленные на золотом постаменте под тремя лучами света. Глаза у него огромные и сияют, вокруг головы целое облако красных сердечек, стекло запотело от дыхания, а ноги от желания оторвались от земли. Кеды светятся, как сокровище.",
+   "1.3": "Мальчик прилип носом и обеими ладонями к витрине высотой с дом и с обожанием смотрит на пару исполинских красных кед, каждый величиной с грузовик, выставленных на постаменте под лучами света. Глаза у него огромные и сияют, вокруг головы плавают красные сердечки размером с воздушный шарик, стекло запотело от дыхания. Кеды светятся, как сокровище.",
+   "2.1": "Серый кролик стоит на цыпочках у садового забора и тянет обе лапки между штакетинами к большому сочному четырёхлистному клеверу, который растёт на той стороне, чуть дальше, чем можно достать. Он смотрит на клевер с обожанием: глаза огромные и сияют, вокруг головы красные сердечки, он вздыхает от желания. Солнечный сад, утренняя роса.",
+   "2.2": "Серый кролик взобрался на шаткую башню из пяти деревянных ящиков у высокой садовой стены и тянет через неё обе лапки к большому сочному четырёхлистному клеверу, который растёт по ту сторону под стеклянным колпаком. Он смотрит на клевер с обожанием: глаза сияют, вокруг головы целое облако красных сердечек, он шлёт клеверу воздушный поцелуй.",
+   "2.3": "Исполинский четырёхлистный клевер высотой с башню растёт на холме за высоким забором и сияет на солнце, как сокровище. У забора на цыпочках стоит серый кролик, тянет к нему обе лапки и смотрит с обожанием: глаза огромные и сияют, вокруг головы поднимаются красные сердечки размером с воздушный шарик. За ним вздыхает целая толпа кроликов.",
+   "3.1": "Живая стеклянная бутылка белого кефира с зелёной крышечкой из фольги, с лицом, ручками и ножками прилипла лицом и обеими ладошками к витрине булочной и с обожанием смотрит на румяную булочку, выставленную на подставке. Глаза у неё огромные и сияют, вокруг крышечки красные сердечки, стекло запотело от дыхания. Утренняя улица, булочка светится, как сокровище.",
+   "3.2": "Живая стеклянная бутылка белого кефира с зелёной крышечкой из фольги и с лицом прилипла лицом и обеими ладошками к витрине булочной и с обожанием смотрит на румяную булочку, выставленную на золотой подставке под тремя лучами света. Глаза сияют, вокруг целое облако красных сердечек, кефир внутри неё пузырится от желания, а ножки оторвались от земли.",
+   "3.3": "Живая бутылка кефира-великан с зелёной крышечкой из фольги, с лицом, руками и ногами, ростом с башню, стоит на коленях посреди улицы, нагнулась и прижалась огромным лицом к витрине маленькой булочной: она с обожанием смотрит на одну крошечную румяную булочку внутри. Вокруг крышечки поднимаются красные сердечки размером с воздушный шарик, от её дыхания запотела вся улица. Крошечные прохожие в изумлении смотрят вверх."
+  }
+ },
+ "pensar": {
+  "_title": "pensar — думать",
+  "_sound": "пенсАр",
+  "_best": 1,
+  "_key": [
+   "пень",
+   "пенал",
+   "пенсне"
+  ],
+  "_assoc": [
+   "старый пень сидит в позе мыслителя, из макушки идёт дымок",
+   "школьный пенал сидит на парте в позе мыслителя, из-под крышки идёт дымок",
+   "старомодный господин в большом пенсне сидит в позе мыслителя, стёкла запотели от напряжения"
+  ],
+  "_why": [
+   "«пень» → пенсАр, то же начало",
+   "«пенал» → пенсАр: те же п, е, н, а, и ударение тоже на «а»",
+   "«пенсне» → пенсАр, то же начало «пенс-»"
+  ],
+  "1.1": "An old tree stump with a wrinkled cartoon face, thick roots for legs and branch arms sits in a forest in the classic pose of a thinker: chin resting on its fist, elbow on its knee, brows deeply furrowed. A thin wisp of smoke rises from the top of its head from the effort of thinking. Quiet forest, serious mood.",
+  "1.2": "An old tree stump with a wrinkled cartoon face, thick roots for legs and branch arms sits in a forest in the classic pose of a thinker: chin resting on its fist, elbow on its knee, brows deeply furrowed. It thinks so hard that thick smoke pours from the top of its head, its bark has cracked, and exactly three gears turn above it in a thought bubble. Forest animals tiptoe past.",
+  "1.3": "A gigantic old tree stump with a wrinkled cartoon face, as big as a hill, sits above a forest in the classic pose of a thinker: chin resting on its fist, elbow on its knee, brows deeply furrowed. A column of smoke rises from the top of its head to the sky like from a volcano, from the effort of thinking. Tiny lumberjacks stand below in respectful silence.",
+  "2.1": "A living wooden school pencil case with a sliding lid, a cartoon face, thin arms and legs sits on a school desk in the classic pose of a thinker: chin resting on its fist, elbow on its knee, brows deeply furrowed. Pencils stick out from under its lid like ruffled hair, and a thin wisp of smoke rises from it from the effort of thinking. Empty classroom, serious mood.",
+  "2.2": "A living wooden school pencil case with a sliding lid and a cartoon face sits on a school desk in the pose of a thinker, chin on its fist, brows furrowed. It thinks so hard that thick smoke pours from under its lid, its pencils have snapped in two, the eraser has melted, and exactly three gears turn above it in a thought bubble. Empty classroom, serious mood.",
+  "2.3": "A gigantic living wooden school pencil case with a sliding lid and a cartoon face, as big as a school building, sits in a schoolyard in the pose of a thinker, chin on its fist, brows furrowed. Pencils as tall as pine trees stick out from under its lid, and a column of smoke rises from it to the sky. Tiny pupils and teachers watch in respectful silence.",
+  "3.1": "A thin old-fashioned gentleman with grey side whiskers, in a dark waistcoat and a bow tie, sits in an armchair in the classic pose of a thinker: chin resting on his fist, brows deeply furrowed. On his nose sits a big round pince-nez without temples, on a black cord, and its lenses have fogged up from the effort of thinking. A thin wisp of smoke rises from the top of his head. Quiet study.",
+  "3.2": "A thin old-fashioned gentleman with grey side whiskers sits in an armchair in the pose of a thinker, chin on his fist, brows furrowed. He thinks so hard that the lenses of the big round pince-nez on his nose, hanging on a black cord, have cracked and steam bursts out from under them, thick smoke pours from his head, and exactly three gears turn above him in a thought bubble.",
+  "3.3": "A gigantic thin old-fashioned gentleman with grey side whiskers, as tall as a tower, sits on a hill above a town in the pose of a thinker, chin on his fist, brows furrowed. On his nose sits a round pince-nez on a black cord with lenses as big as ponds, fogged up from the effort of thinking. Smoke rises from his head to the sky. Tiny citizens watch in silence.",
+  "_ru": {
+   "1.1": "Старый пень сидит в позе мыслителя: подпёр подбородок кулаком, нахмурился, из макушки идёт дымок.",
+   "1.2": "Старый пень с морщинистым лицом, с толстыми корнями вместо ног и ветками вместо рук сидит в лесу в позе мыслителя: подбородок на кулаке, локоть на колене, брови сдвинуты. Он думает так напряжённо, что из макушки валит густой дым, кора потрескалась, а над ним в облачке крутятся три шестерёнки. Лесные звери проходят мимо на цыпочках.",
+   "1.3": "Старый пень-великан с морщинистым лицом, величиной с холм, сидит над лесом в позе мыслителя: подбородок на кулаке, локоть на колене, брови сдвинуты. От напряжённых раздумий из его макушки в небо поднимается столб дыма, как из вулкана. Внизу в почтительном молчании стоят крошечные лесорубы.",
+   "2.1": "Живой деревянный школьный пенал с выдвижной крышкой, с лицом, ручками и ножками сидит на парте в позе мыслителя: подбородок на кулаке, локоть на колене, брови сдвинуты. Из-под крышки торчат карандаши, как взъерошенные волосы, и от напряжённых раздумий над ним поднимается тонкий дымок. Пустой класс, серьёзное настроение.",
+   "2.2": "Живой деревянный школьный пенал с выдвижной крышкой и лицом сидит на парте в позе мыслителя: подбородок на кулаке, брови сдвинуты. Он думает так напряжённо, что из-под крышки валит густой дым, карандаши переломились пополам, ластик расплавился, а над ним в облачке крутятся три шестерёнки. Пустой класс.",
+   "2.3": "Живой деревянный пенал-великан с выдвижной крышкой и лицом, величиной со здание школы, сидит на школьном дворе в позе мыслителя: подбородок на кулаке, брови сдвинуты. Из-под крышки торчат карандаши высотой с сосну, и в небо от него поднимается столб дыма. Крошечные ученики и учителя смотрят в почтительном молчании.",
+   "3.1": "Худой старомодный господин с седыми бакенбардами, в тёмном жилете и бабочке, сидит в кресле в позе мыслителя: подбородок на кулаке, брови сдвинуты. На носу у него большое круглое пенсне без дужек, на чёрном шнурке, и стёкла запотели от напряжённых раздумий. С макушки поднимается тонкий дымок. Тихий кабинет.",
+   "3.2": "Худой старомодный господин с седыми бакенбардами сидит в кресле в позе мыслителя: подбородок на кулаке, брови сдвинуты. Он думает так напряжённо, что стёкла большого круглого пенсне на чёрном шнурке треснули и из-под них бьёт пар, из головы валит густой дым, а над ним в облачке крутятся три шестерёнки.",
+   "3.3": "Худой старомодный господин-великан с седыми бакенбардами, ростом с башню, сидит на холме над городком в позе мыслителя: подбородок на кулаке, брови сдвинуты. На носу у него круглое пенсне на чёрном шнурке со стёклами величиной с пруд, запотевшими от напряжённых раздумий. Дым от его головы поднимается в небо. Крошечные горожане молча смотрят."
+  }
+ },
+ "perder": {
+  "_title": "perder — терять",
+  "_sound": "пердЭр",
+  "_best": 1,
+  "_key": [
+   "перья",
+   "перчатка",
+   "пират"
+  ],
+  "_assoc": [
+   "павлин на бегу теряет перья из хвоста, сзади он уже лысый",
+   "боксёр на утренней пробежке одну за другой теряет боксёрские перчатки",
+   "пират тащит дырявый мешок и теряет золотые монеты, за ним золотой след"
+  ],
+  "_why": [
+   "«перья» → пердЭр, то же начало «пер-»",
+   "«перчатка» → пердЭр, то же начало «пер-»",
+   "«пират» → пердЭр: те же п и р в начале и «т» на месте «д»"
+  ],
+  "1.1": "A panicked peacock runs along a road and loses the feathers of its magnificent tail one by one: they fall out and leave a long trail of bright blue and green feathers behind it, while its rear end is already almost bald. The peacock looks back over its shoulder in horror. Sunny park path, the last feathers are slipping out.",
+  "1.2": "A panicked peacock runs along a road and loses everything: the feathers of its magnificent tail fall out one by one and leave a long trail of bright blue and green feathers behind it, its rear end is completely bald, and now even the crest on its head and exactly two last tail feathers are slipping away. The peacock looks back over its shoulder in horror. Sunny country road.",
+  "1.3": "A gigantic panicked peacock, as tall as a tower, runs through a city and loses the feathers of its magnificent tail one by one: blue and green feathers as long as bridges fall onto roofs and streets and leave a trail to the horizon, while its rear end is already almost bald. The peacock looks back over its shoulder in horror. Tiny citizens pick up the feathers.",
+  "2.1": "A big boxer in red shorts and a hooded robe jogs along a morning riverside road with a bunch of red boxing gloves tied by their laces over his shoulder. The laces have come undone, and he loses the gloves one by one: a long trail of exactly five big red gloves lies on the road behind him. He looks back over his shoulder in horror. Sunny morning, empty embankment.",
+  "2.2": "A big boxer in red shorts jogs along a morning riverside road and loses everything he carries: a long trail of exactly seven big red boxing gloves lies behind him, then his towel, his skipping rope, his water flask and his golden champion's belt, and now the hooded robe is slipping off his shoulders. He looks back in horror. Passers-by pick up the gloves and call after him.",
+  "2.3": "A gigantic boxer in red shorts and a hooded robe, as tall as a tower block, jogs through a morning city and loses his boxing gloves one by one: exactly five red gloves, each as big as a house, lie on roofs and squares in a long trail behind him. He looks back over his shoulder in horror. Tiny citizens climb onto the gloves and wave to him.",
+  "3.1": "A pirate in a red bandana with a big black beard runs along a sandy beach, dragging a big sack over his shoulder, and loses his treasure: gold coins pour out through a hole in the sack and leave a long glittering trail in the sand behind him. He looks back over his shoulder in horror. Seagulls pick up the coins. Sunny shore, his ship in the bay.",
+  "3.2": "A pirate in a red bandana with a big black beard runs along a sandy beach with a torn sack and loses everything: gold coins, pearl necklaces, goblets and crowns pour out and leave a long glittering trail behind him, and now his boot, his belt and his spyglass have dropped too. He looks back in horror. Exactly three seagulls fly off with his gold. Sunny shore.",
+  "3.3": "A gigantic pirate in a red bandana with a big black beard, as tall as a lighthouse, wades through the sea with a torn sack as big as a hill and loses his treasure: gold coins as large as cartwheels pour out through the hole and form a long glittering path across the sea behind him. He looks back in horror. Tiny sailors in boats collect the gold.",
+  "_ru": {
+   "1.1": "Павлин бежит по дороге, и из его роскошного хвоста одно за другим выпадают перья: сзади он уже лысый, а за ним тянется длинный след.",
+   "1.2": "Перепуганный павлин бежит по дороге и теряет всё: перья роскошного хвоста выпадают одно за другим и тянутся за ним длинным сине-зелёным следом, сзади он уже совсем лысый, а теперь слетают даже хохолок с головы и два последних пера. Павлин в ужасе оглядывается через плечо. Солнечная просёлочная дорога.",
+   "1.3": "Перепуганный павлин-великан, ростом с башню, бежит через город и одно за другим теряет перья роскошного хвоста: сине-зелёные перья длиной с мост падают на крыши и улицы и тянутся следом до самого горизонта, а сзади он уже почти лысый. Павлин в ужасе оглядывается через плечо. Крошечные горожане подбирают перья.",
+   "2.1": "Здоровенный боксёр в красных трусах и халате с капюшоном бежит утром по набережной, а через плечо у него висит связка красных боксёрских перчаток, связанных шнурками. Шнурки развязались, и он одну за другой теряет перчатки: за ним по дороге тянется длинный след из пяти больших красных перчаток. Он в ужасе оглядывается через плечо. Солнечное утро, пустая набережная.",
+   "2.2": "Здоровенный боксёр в красных трусах бежит утром по набережной и теряет всё, что несёт: за ним тянется длинный след из семи больших красных боксёрских перчаток, дальше лежат полотенце, скакалка, фляжка с водой и золотой чемпионский пояс, а теперь с плеч сползает халат с капюшоном. Он в ужасе оглядывается. Прохожие подбирают перчатки и кричат ему вслед.",
+   "2.3": "Боксёр-великан в красных трусах и халате с капюшоном, ростом с многоэтажный дом, бежит через утренний город и одну за другой теряет боксёрские перчатки: пять красных перчаток, каждая величиной с дом, лежат на крышах и площадях длинным следом за ним. Он в ужасе оглядывается через плечо. Крошечные горожане забираются на перчатки и машут ему.",
+   "3.1": "Пират в красной бандане, с большой чёрной бородой, бежит по песчаному пляжу с большим мешком на плече и теряет своё сокровище: золотые монеты сыплются через дыру в мешке и тянутся за ним по песку длинным сверкающим следом. Он в ужасе оглядывается через плечо. Чайки подбирают монеты. Солнечный берег, в бухте стоит его корабль.",
+   "3.2": "Пират в красной бандане, с большой чёрной бородой, бежит по песчаному пляжу с рваным мешком и теряет всё: золотые монеты, жемчужные ожерелья, кубки и короны сыплются наружу и тянутся за ним длинным сверкающим следом, а теперь слетели ещё сапог, ремень и подзорная труба. Он в ужасе оглядывается. Три чайки улетают с его золотом.",
+   "3.3": "Пират-великан в красной бандане, с большой чёрной бородой, ростом с маяк, бредёт по морю с рваным мешком величиной с холм и теряет своё сокровище: золотые монеты размером с тележное колесо сыплются через дыру и ложатся за ним по морю длинной сверкающей дорожкой. Он в ужасе оглядывается. Крошечные моряки в лодках собирают золото."
+  }
+ },
+ "empezar": {
+  "_title": "empezar — начинать",
+  "_sound": "эмпесАр",
+  "_best": 1,
+  "_key": [
+   "император Цезарь",
+   "импресарио",
+   "шампанское"
+  ],
+  "_assoc": [
+   "римский император стреляет из стартового пистолета, бегуны в тогах срываются с места",
+   "импресарио бьёт в гонг и начинает представление, артисты выбегают из шатра",
+   "пробка шампанского хлопает вместо стартового пистолета, бегуны срываются с места"
+  ],
+  "_why": [
+   "в слове эм-пес-Ар слышны «император» и «Цезарь»",
+   "«импресарио» → эмпесАр: им-пре-сар, почти всё слово целиком, и ударение то же",
+   "«шампанское» → эмпесАр: внутри слова те же а, м, п, с"
+  ],
+  "1.1": "A Roman emperor in a white toga with a purple stripe and a golden laurel wreath stands on a stadium tribune and fires a starting pistol into the air with a puff of smoke. Below him exactly four runners in togas and sandals burst from the starting line. Ancient arena with columns, the emperor looks solemn.",
+  "1.2": "A Roman emperor in a white toga with a purple stripe and a golden laurel wreath stands on a stadium tribune and fires exactly two starting pistols into the air at once, with puffs of smoke. Below him a whole crowd of runners in togas and sandals, chariots with horses and even a tortoise burst from the starting line. Ancient arena with columns, the emperor looks solemn.",
+  "1.3": "A gigantic Roman emperor in a white toga with a purple stripe and a golden laurel wreath, as tall as the ancient arena itself, stands over it and fires into the air a starting pistol as big as a cannon, with a cloud of smoke. Below him hundreds of tiny runners in togas and sandals burst from the starting line. Columns tremble, the emperor looks solemn.",
+  "2.1": "A plump impresario in a striped suit and a bow tie, with a curled moustache, stands on a barrel at the entrance of a big striped show tent and strikes a brass gong with a padded stick: the show begins. At this signal jugglers, acrobats and a stilt walker burst out of the tent, and the first spectators hurry toward it. Fairground, festive morning.",
+  "2.2": "A plump impresario in a striped suit and a bow tie, with a curled moustache, stands on a barrel before a big striped show tent and strikes exactly three brass gongs at once with padded sticks in both hands and one in his teeth: the grand show begins. Jugglers, acrobats, stilt walkers, a brass band and a fire-eater burst out of the tent, and crowds rush toward it. Fireworks go off.",
+  "2.3": "A gigantic plump impresario in a striped suit and a bow tie, with a curled moustache, as tall as a tower, stands over a fairground and strikes with a padded stick as long as a mast a brass gong as big as a town square: the show begins. At this signal hundreds of tiny jugglers, acrobats and stilt walkers burst out of a striped show tent at his feet. Crowds cheer.",
+  "3.1": "At the starting line of a running track a race starter in a white jacket holds a big bottle of champagne instead of a starting pistol: the cork has just popped high into the air with a burst of sparkling spray. At this signal exactly four runners in shorts burst from the starting line. The starter looks solemn. Sunny sports ground, the race begins.",
+  "3.2": "At the starting line of a running track a race starter in a white jacket fires exactly three big bottles of champagne at once instead of a starting pistol: three corks pop high into the air with bursts of sparkling spray. At this signal a whole crowd of runners, cyclists and a man in a sack burst from the starting line. Confetti flies. Sunny sports ground, the great race begins.",
+  "3.3": "At the starting line of a running track stands a gigantic bottle of champagne as tall as a tower, and a race starter on a ladder has just released its cork: the cork as big as a barrel shoots into the sky like a rocket with a fountain of sparkling spray. At this signal hundreds of tiny runners burst from the starting line. The great race begins.",
+  "_ru": {
+   "1.1": "Римский император в лавровом венке стоит на трибуне и стреляет вверх из стартового пистолета, бегуны в тогах срываются с места.",
+   "1.2": "Римский император в белой тоге с пурпурной полосой и золотом лавровом венке стоит на трибуне и стреляет в воздух сразу из двух стартовых пистолетов, клубится дымок. Внизу со старта срывается целая толпа бегунов в тогах и сандалиях, колесницы с лошадьми и даже черепаха. Античная арена с колоннами, император торжественно серьёзен.",
+   "1.3": "Римский император-великан в белой тоге с пурпурной полосой и золотом лавровом венке, ростом с саму античную арену, стоит над ней и стреляет в воздух из стартового пистолета величиной с пушку, поднимается облако дыма. Внизу со старта срываются сотни крошечных бегунов в тогах и сандалиях. Колонны дрожат, император торжественно серьёзен.",
+   "2.1": "Толстый импресарио в полосатом костюме и бабочке, с закрученными усами, стоит на бочке у входа в большой полосатый шатёр и бьёт колотушкой в медный гонг: представление начинается. По этому сигналу из шатра выбегают жонглёры, акробаты и артист на ходулях, к шатру спешат первые зрители. Ярмарка, праздничное утро.",
+   "2.2": "Толстый импресарио в полосатом костюме и бабочке, с закрученными усами, стоит на бочке перед большим полосатым шатром и бьёт сразу в три медных гонга: колотушки у него в обеих руках и ещё одна в зубах. Начинается большое представление: из шатра выбегают жонглёры, акробаты, артисты на ходулях, духовой оркестр и глотатель огня, к шатру бегут толпы. Гремит фейерверк.",
+   "2.3": "Толстый импресарио-великан в полосатом костюме и бабочке, с закрученными усами, ростом с башню, стоит над ярмаркой и колотушкой длиной с мачту бьёт в медный гонг величиной с городскую площадь: представление начинается. По этому сигналу из полосатого шатра у его ног выбегают сотни крошечных жонглёров, акробатов и артистов на ходулях. Толпа ликует.",
+   "3.1": "На стартовой линии беговой дорожки судья-стартёр в белом пиджаке держит вместо стартового пистолета большую бутылку шампанского: пробка только что хлопнула и взлетела высоко в воздух в сверкающих брызгах. По этому сигналу четверо бегунов в трусах срываются со старта. Стартёр торжественно серьёзен. Солнечная спортивная площадка, забег начинается.",
+   "3.2": "На стартовой линии беговой дорожки судья-стартёр в белом пиджаке вместо стартового пистолета стреляет сразу из трёх больших бутылок шампанского: три пробки взлетают высоко в воздух в сверкающих брызгах. По этому сигналу со старта срывается целая толпа бегунов, велосипедистов и человек в мешке. Летит конфетти, начинается большой забег.",
+   "3.3": "На стартовой линии беговой дорожки стоит исполинская бутылка шампанского высотой с башню, и судья-стартёр на стремянке только что выпустил пробку: пробка величиной с бочку ракетой уходит в небо в фонтане сверкающих брызг. По этому сигналу со старта срываются сотни крошечных бегунов. Начинается большой забег."
+  }
+ },
+ "entender": {
+  "_title": "entender — понимать",
+  "_sound": "энтендЭр",
+  "_best": 1,
+  "_key": [
+   "антенна",
+   "тандем",
+   "инженер"
+  ],
+  "_assoc": [
+   "у мужчины из макушки растёт антенна: наконец он понимает, о чём мяукает кот",
+   "близнецы на тандеме понимают друг друга без слов: над ними одинаковые мысли",
+   "инженер у чертёжной доски глядит в запутанный чертёж, и до него наконец доходит"
+  ],
+  "_why": [
+   "«антенна» → энтендЭр, на слух похоже",
+   "«тандем» → эн-тендЭр: почти то же «тендэ», и ударение то же",
+   "«инженер» → энтендЭр: тот же ритм ин-же-нер, то же начало и тот же ударный конец «-ер»"
+  ],
+  "1.1": "A man sits on a sofa with a metal television antenna growing straight out of the top of his head. In front of him his cat stands on a chair and meows, explaining something with its paws, and visible signal waves travel from the cat to the antenna. The man nods happily with a finger raised, finally understanding his cat. Cozy living room.",
+  "1.2": "A man sits on a sofa with exactly three metal television antennas growing out of the top of his head. In front of him his cat, his parrot and his goldfish in a bowl all explain something at once, and visible signal waves travel from each of them to the antennas. The man nods happily with a finger raised, finally understanding them all. Cozy living room.",
+  "1.3": "A man sits on the roof of his house with a gigantic metal television antenna as tall as a tower growing straight out of the top of his head. All the cats of the town sit on the roofs around and meow, explaining something with their paws, and visible signal waves travel from every cat to the antenna. The man nods happily with a finger raised, understanding them all.",
+  "2.1": "Exactly two identical twin cyclists in striped jerseys ride one tandem bicycle along a country road. The front twin only raises one finger, and the back twin already nods happily: above their heads float two identical thought bubbles with the same picture of a left-turn arrow, and a small light bulb glows over the back twin. They lean into the turn together in perfect sync. Sunny day.",
+  "2.2": "Exactly four identical cyclists in striped jerseys ride one long tandem bicycle with four seats along a country road. The front one only raises an eyebrow, and all the others already nod happily: above their heads float four identical thought bubbles with the same picture of a left-turn arrow, and a light bulb glows over each of the three behind. They lean into the turn in perfect sync.",
+  "2.3": "A gigantic tandem bicycle as long as a bridge rolls through a city, ridden by exactly two gigantic identical twin cyclists in striped jerseys, as tall as tower blocks. The front twin only raises one finger, and the back twin nods happily: above them float two identical thought bubbles with the same left-turn arrow, and a light bulb as big as the moon glows over the back twin. Tiny citizens watch.",
+  "3.1": "An engineer in glasses, a white shirt with rolled-up sleeves and a tie, with a pencil behind his ear, stands at a big drawing board among heaps of crumpled paper and studies a huge blueprint covered with hopelessly tangled lines, spirals and squiggles. Suddenly he understands it: a bright light bulb glows above his head, he raises a finger and smiles happily. Design office, evening.",
+  "3.2": "An engineer in glasses, a white shirt and a tie, with a pencil behind his ear, stands in a design office wrapped from head to foot in a hopelessly tangled blueprint as long as a road, covered with spirals and squiggles. Suddenly he understands it all: exactly three bright light bulbs glow above his head, he raises a finger and laughs. His colleagues at the drawing boards shield their eyes from the light and applaud.",
+  "3.3": "A gigantic engineer in glasses, a white shirt and a tie, with a pencil behind his ear, as tall as a tower, kneels over a night town and studies a blueprint as big as a field, covered with tangled lines, spirals and squiggles. Suddenly he understands it: a light bulb as bright as the sun glows above his head and lights up the whole town, he raises a finger and smiles. Tiny citizens look up.",
+  "_ru": {
+   "1.1": "У мужчины из макушки выросла телевизионная антенна, она ловит волны от мяукающего кота, и хозяин радостно кивает: наконец он понимает, о чём тот говорит.",
+   "1.2": "Мужчина сидит на диване, а из макушки у него растут три металлические телевизионные антенны. Перед ним кот, попугай и золотая рыбка в аквариуме разом что-то объясняют, и от каждого к антеннам идут видимые волны сигнала. Мужчина радостно кивает, подняв палец: наконец он понимает их всех.",
+   "1.3": "Мужчина сидит на крыше своего дома, а из макушки у него растёт исполинская металлическая телевизионная антенна высотой с башню. Все коты городка сидят на крышах вокруг и мяукают, объясняя что-то лапами, и от каждого кота к антенне идут видимые волны сигнала. Мужчина радостно кивает, подняв палец: он понимает их всех.",
+   "2.1": "Двое одинаковых близнецов-велосипедистов в полосатых майках едут на одном тандеме по просёлочной дороге. Передний только поднял палец, а задний уже радостно кивает: над их головами два одинаковых облачка мыслей с одной и той же стрелкой поворота налево, а над задним горит лампочка. В поворот они наклоняются вместе, как один.",
+   "2.2": "Четверо одинаковых велосипедистов в полосатых майках едут по просёлочной дороге на одном длинном тандеме с четырьмя сёдлами. Передний только приподнял бровь, а остальные уже радостно кивают: над их головами четыре одинаковых облачка мыслей с одной и той же стрелкой поворота налево, и над каждым из троих задних горит лампочка. В поворот они наклоняются, как один.",
+   "2.3": "Через город катится исполинский тандем длиной с мост, а на нём едут двое одинаковых близнецов-великанов в полосатых майках, ростом с многоэтажные дома. Передний только поднял палец, а задний радостно кивает: над ними два одинаковых облачка мыслей с одной и той же стрелкой поворота налево, а над задним горит лампочка величиной с луну. Крошечные горожане смотрят.",
+   "3.1": "Инженер в очках, в белой рубашке с закатанными рукавами и галстуке, с карандашом за ухом, стоит у большой чертёжной доски среди куч скомканной бумаги и изучает огромный чертёж, покрытый безнадёжно запутанными линиями, спиралями и закорючками. Вдруг до него доходит: над головой вспыхивает яркая лампочка, он поднимает палец и счастливо улыбается. Конструкторское бюро, вечер.",
+   "3.2": "Инженер в очках, в белой рубашке и галстуке, с карандашом за ухом, стоит в конструкторском бюро, с головы до ног обмотанный безнадёжно запутанным чертежом длиной с дорогу, покрытым спиралями и закорючками. Вдруг он понимает всё разом: над головой вспыхивают три яркие лампочки, он поднимает палец и смеётся. Коллеги у чертёжных досок заслоняют глаза от света и аплодируют.",
+   "3.3": "Инженер-великан в очках, в белой рубашке и галстуке, с карандашом за ухом, ростом с башню, стоит на коленях над ночным городком и изучает чертёж размером с поле, покрытый запутанными линиями, спиралями и закорючками. Вдруг до него доходит: над головой вспыхивает лампочка, яркая, как солнце, и освещает весь городок, он поднимает палец и улыбается. Крошечные горожане смотрят вверх."
+  }
  }
 }
