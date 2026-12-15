@@ -242,5 +242,245 @@
    "3.2": "В столовой восемь больших пушистых серых шиншилл стоят вокруг обеденного стола с прямыми спинами и служат стульями: на их мягком мехе сидит вся семья и ужинает, а шиншиллы замерли и только шевелят усами от запаха еды. Тёплый свет лампы.",
    "3.3": "Пушистая серая шиншилла-великан величиной с дом сидит в парке с прямой спиной и служит стулом для целой толпы: десятки крошечных людей сидят на её мягком мехе, читают, болтают и пьют кофе, а дети скатываются по её длинному хвосту. Шиншилла улыбается. Солнечный день."
   }
+ },
+ "la estantería": {
+  "_title": "la estantería — полка",
+  "_sound": "эстантерИя",
+  "_best": 1,
+  "_key": [
+   "истерия",
+   "оранжерея",
+   "батарея"
+  ],
+  "_assoc": [
+   "книжная полка закатила истерику: визжит, топает и швыряется книгами",
+   "в старинной стеклянной оранжерее на книжных полках, как рассада, растут книги",
+   "горячая батарея отопления служит книжной полкой, книги греются между рёбрами"
+  ],
+  "_why": [
+   "estantería читается «эстантерия», на слух похоже на «истерия»",
+   "«оранжЕРЕЯ» → эстантЕРИЯ: тот же ритм и похожий конец «-ерея / -ерия»",
+   "«баТАРЕЯ» → эстанТЕРИЯ: созвучный конец «-тарея / -терия»"
+  ],
+  "1.1": "A tall living wooden bookshelf with a furious cartoon face, two thin smooth wooden arms, each in one solid piece with a small hand of five fingers, and two short legs throws a wild tantrum in a living room: it screams with its mouth wide open, stomps its feet and hurls books in all directions. A woman ducks and covers her head with her hands as books fly past her. Books lie scattered on the floor.",
+  "1.2": "In a cozy living room exactly three tall living wooden bookshelves with furious cartoon faces and thin wooden arms throw a wild tantrum at once: they scream with their mouths wide open, stomp their short legs and hurl books in all directions like a hailstorm. A woman hides behind an armchair holding a cushion over her head. Dozens of books lie scattered on the floor.",
+  "1.3": "A gigantic living wooden bookshelf as tall as a skyscraper, with a furious cartoon face and long wooden arms, throws a wild tantrum in the middle of a city: it screams so loudly that windows rattle, stomps its legs and hurls books as big as cars onto the streets. Tiny people run for cover under umbrellas.",
+  "2.1": "In an elegant old glass conservatory with a domed roof, palm trees and little orange trees in tubs, long wooden bookshelves stand in rows like garden beds, and books grow on them like seedlings: green sprouts and leaves come out of their spines, and some books bloom with flowers. A gardener in a straw hat waters the shelves from a watering can.",
+  "2.2": "In an elegant old glass conservatory with a domed roof and orange trees in tubs, exactly five tall wooden bookshelves stand in a row, and on each shelf books grow like seedlings, sprouting leaves and flowers from their spines. Exactly three gardeners in straw hats water them, and one picks a ripe book like a fruit and puts it in a basket.",
+  "2.3": "A gigantic glass conservatory with a domed roof as big as a railway station stands in a park, and inside it bookshelves as tall as towers rise in rows like garden beds, with books as big as doors growing on them and sprouting huge leaves and flowers. A tiny gardener on a tall ladder waters them from a watering can. Sunlight pours through the glass.",
+  "3.1": "In a cozy room an old cast-iron heating radiator under the window serves as a bookshelf: books are tucked between its ribs in a neat row and warm themselves, a thin steam rises from them, and a fluffy cat sleeps on top among more books. A man in a cardigan pulls out a warm book and smiles. Winter outside.",
+  "3.2": "In a cozy library exactly six old cast-iron heating radiators are mounted on the wall one above another like the shelves of a bookcase, and books are tucked between all their ribs, warming themselves as a thin steam rises. Exactly four cats sleep on them, and a librarian in glasses takes out a hot book with oven mitts. Winter outside.",
+  "3.3": "A gigantic old cast-iron heating radiator as tall as a lighthouse stands in a snowy town square and serves as a bookshelf for the whole town: books as big as doors are tucked between its warm ribs, steam rises into the frosty air, and tiny townspeople climb ladders to take a warm book and warm their hands. Snow falls around.",
+  "_ru": {
+   "1.1": "Книжная полка закатила истерику: визжит, топает ножками и швыряется книгами во все стороны, хозяйка прикрывает голову руками.",
+   "1.2": "В уютной гостиной три высокие живые деревянные книжные полки со злыми лицами и тонкими деревянными руками разом закатили истерику: визжат, широко разинув рты, топают короткими ножками и швыряют книги во все стороны, как град. Женщина прячется за креслом, прикрыв голову диванной подушкой. На полу валяются десятки книг.",
+   "1.3": "Живая деревянная книжная полка-великан высотой с небоскрёб, со злым лицом и длинными деревянными руками, закатила истерику посреди города: визжит так, что дрожат стёкла, топает ногами и швыряет на улицы книги величиной с автомобиль. Крошечные люди разбегаются и прячутся под зонтами.",
+   "2.1": "В старинной стеклянной оранжерее с куполом, пальмами и апельсиновыми деревцами в кадках рядами, как грядки, стоят длинные деревянные книжные полки, и на них, как рассада, растут книги: из корешков пробиваются зелёные ростки и листья, а некоторые книги цветут. Садовник в соломенной шляпе поливает полки из лейки.",
+   "2.2": "В старинной стеклянной оранжерее с куполом и апельсиновыми деревьями в кадках в ряд стоят пять высоких деревянных книжных полок, и на каждой, как рассада, растут книги, выпуская из корешков листья и цветы. Три садовника в соломенных шляпах поливают их, а один срывает спелую книгу, как плод, и кладёт в корзину.",
+   "2.3": "Стеклянная оранжерея-великан с куполом величиной с вокзал стоит в парке, а внутри рядами, как грядки, поднимаются книжные полки высотой с башню, и на них растут книги размером с дверь, выпуская огромные листья и цветы. Крошечный садовник на высокой лестнице поливает их из лейки. Сквозь стекло льётся солнечный свет.",
+   "3.1": "В уютной комнате старая чугунная батарея отопления под окном служит книжной полкой: между её рёбрами ровным рядом стоят книги и греются, от них поднимается лёгкий пар, а сверху среди других книг спит пушистый кот. Мужчина в кардигане вытаскивает тёплую книгу и улыбается. За окном зима.",
+   "3.2": "В уютной библиотеке на стене одна над другой, как полки книжного шкафа, висят шесть старых чугунных батарей отопления, и между всеми их рёбрами стоят книги и греются, над ними поднимается лёгкий пар. На батареях спят четыре кота, а библиотекарша в очках вынимает горячую книгу кухонными прихватками. За окном зима.",
+   "3.3": "Старая чугунная батарея-великан высотой с маяк стоит на заснеженной городской площади и служит книжной полкой для всего города: между её тёплыми рёбрами стоят книги величиной с дверь, в морозный воздух поднимается пар, а крошечные горожане забираются по лестницам за тёплой книгой и греют руки. Вокруг падает снег."
+  }
+ },
+ "la mesilla": {
+  "_title": "la mesilla — тумбочка",
+  "_sound": "месИйа",
+  "_best": 1,
+  "_key": [
+   "маленькая «меса»",
+   "медуза",
+   "мисс"
+  ],
+  "_assoc": [
+   "тумбочка у кровати месит крошечный комочек теста рядом с большим столом",
+   "маленькая медуза служит тумбочкой у кровати-ракушки на морском дне",
+   "на конкурсе красоты среди маленькой мебели корону получает тумбочка"
+  ],
+  "_why": [
+   "mesilla это mesa, «стол», с уменьшительным хвостиком -illa; читается «месийа»",
+   "тот же ключ, что у mesa: «МЕдуЗА» → МЕСА, а маленькая медуза — маленький стол",
+   "тот же ключ, что у mesa: «МИСС» → МЕСА, а «маленькая мисс» — mesilla"
+  ],
+  "1.1": "Cozy bedroom with a bed on the right. In the center foreground stands a small living wooden bedside table next to the bed: one drawer with a cartoon face on its front, four short legs, and two thin wooden arms growing out of the sides of its top. With its own two wooden hands it kneads a tiny ball of dough lying on its own top, proud and focused. Behind it on the left stands one big living wooden dining table: a flat rectangular tabletop on four plain legs, and on its top lies only a huge lump of dough. The table itself is the whole character: its cartoon face is on the front edge of the tabletop, and its two long wooden arms grow straight out of the two front corners of the tabletop and knead the dough in exactly the same pose. Exactly two faces in the whole picture, one on each table; everything else in the room is ordinary furniture.",
+  "1.2": "In a cozy bedroom with exactly four beds stand exactly four small living wooden bedside tables, one beside each bed, each with one drawer with a cartoon face and two thin wooden arms, and each kneads a tiny ball of dough on its own top. In the middle a big living wooden dining table kneads a huge lump of dough and watches them proudly like a parent.",
+  "1.3": "In the bedroom of a giant, beside a bed as big as a hill, stands a living wooden bedside table as big as a house, with a drawer with a cartoon face and two long wooden arms, kneading a ball of dough as big as a haystack on its top. Behind it a living dining table as big as a castle kneads a lump of dough as big as a mountain. Tiny people below look up.",
+  "2.1": "On the sandy sea floor stands a cozy underwater bedroom: a bed made of a big open seashell with a sponge pillow, where a sleepy striped fish lies under a blanket of seaweed. Next to the bed a small pink jellyfish serves as a bedside table, standing on its short tentacles, and on its round top lie a glowing pearl lamp, tiny glasses and a book. Behind, a big jellyfish serves as the dining table.",
+  "2.2": "On the sandy sea floor stands an underwater bedroom with exactly six seashell beds in a row, where exactly six sleepy fish lie under seaweed blankets, and beside each bed a small pink jellyfish serves as a bedside table, holding a glowing pearl lamp on its round top. Behind them a big jellyfish serves as the dining table, set with plates. Clear blue water.",
+  "2.3": "A gigantic pink jellyfish as big as a house stands on its tentacles on the sea floor and serves as a bedside table beside a seashell bed as big as a ship, where a giant sea turtle sleeps under a seaweed blanket: on the round top of the jellyfish lie a glowing pearl lamp as big as a boulder and glasses as big as wheels. Tiny fish stare.",
+  "3.1": "In a furniture store a beauty contest for little furniture is held, and the winner is a small wooden bedside table with one drawer and short legs: it stands under a spotlight wearing a tiny sparkling crown and a plain satin sash and holds a small bouquet in its little wooden hands. The previous winner, a big dining table in a crown, hugs it proudly.",
+  "3.2": "In a furniture store a beauty contest for little furniture is held: exactly seven small wooden bedside tables with drawers stand in a row under spotlights, and the winner in the middle wears exactly three tiny crowns stacked on its top and a satin sash, while the other six cry happy tears and applaud with their little wooden hands. A big dining table in a crown claps along.",
+  "3.3": "A gigantic wooden bedside table with one drawer, as big as a house, stands beside a bed as big as a ship in a city square and wins a beauty contest: it wears a sparkling crown as big as a carousel and a satin sash as long as a street and holds a bouquet as big as a tree. Tiny crowds cheer and throw flowers.",
+  "_ru": {
+   "1.1": "Рядом с большим столом, который месит тесто, стоит его малышка: тумбочка у кровати с ящичком, и она тоже месит свой крошечный комочек.",
+   "1.2": "В уютной спальне с четырьмя кроватями стоят четыре маленькие живые деревянные тумбочки, по одной у каждой кровати, у каждой ящичек с лицом и две тонкие деревянные ручки, и каждая месит на своей крышке крошечный комочек теста. Посередине большой живой деревянный обеденный стол месит огромный ком теста и гордо смотрит на них, как родитель.",
+   "1.3": "В спальне великана возле кровати величиной с холм стоит живая деревянная тумбочка величиной с дом, с ящичком-лицом и двумя длинными деревянными руками, и месит на своей крышке комок теста размером со стог сена. За ней живой обеденный стол величиной с замок месит ком теста величиной с гору. Крошечные люди внизу смотрят вверх.",
+   "2.1": "На песчаном морском дне устроена уютная подводная спальня: кровать из большой раскрытой ракушки с подушкой-губкой, где под одеялом из водорослей лежит сонная полосатая рыбка. Рядом с кроватью маленькая розовая медуза служит тумбочкой: стоит на коротких щупальцах, а на её круглом куполе лежат светящаяся лампа-жемчужина, крошечные очки и книжка. Позади большая медуза служит обеденным столом.",
+   "2.2": "На песчаном морском дне устроена подводная спальня: в ряд стоят шесть кроватей-ракушек, где под одеялами из водорослей лежат шесть сонных рыбок, а возле каждой кровати маленькая розовая медуза служит тумбочкой и держит на круглом куполе светящуюся лампу-жемчужину. За ними большая медуза служит обеденным столом, накрытым тарелками. Прозрачная синяя вода.",
+   "2.3": "Розовая медуза-великан величиной с дом стоит на щупальцах на морском дне и служит тумбочкой возле кровати-ракушки размером с корабль, где под одеялом из водорослей спит огромная морская черепаха: на круглом куполе медузы лежат светящаяся лампа-жемчужина величиной с валун и очки размером с колёса. Крошечные рыбки изумлённо смотрят.",
+   "3.1": "В мебельном магазине проходит конкурс красоты среди маленькой мебели, и побеждает маленькая деревянная тумбочка с одним ящичком и короткими ножками: она стоит под лучом прожектора в крошечной сверкающей короне и простой атласной ленте и держит в маленьких деревянных ручках букетик. Прошлая победительница, большой обеденный стол в короне, гордо её обнимает.",
+   "3.2": "В мебельном магазине проходит конкурс красоты среди маленькой мебели: под прожекторами в ряд стоят семь маленьких деревянных тумбочек с ящичками, у победительницы в центре на крышке три крошечные короны одна на другой и атласная лента, а остальные шесть плачут от счастья и аплодируют маленькими деревянными ручками. Большой обеденный стол в короне хлопает вместе с ними.",
+   "3.3": "Деревянная тумбочка-великан с одним ящичком, величиной с дом, стоит возле кровати размером с корабль посреди городской площади и побеждает в конкурсе красоты: на ней сверкающая корона размером с карусель и атласная лента длиной с улицу, а в руках букет величиной с дерево. Крошечные толпы ликуют и бросают цветы."
+  }
+ },
+ "la televisión": {
+  "_title": "la televisión — телевизор",
+  "_sound": "телебисьОн",
+  "_best": 1,
+  "_key": [
+   "телевизор",
+   "телега с бизоном",
+   "телёнок"
+  ],
+  "_assoc": [
+   "старый телевизор развалился на диване с попкорном и сам смотрит маленький телевизор",
+   "косматый бизон везёт старую телегу, а на ней семья смотрит телевизор",
+   "телёнок вылезает из экрана телевизора и облизывает зрителя"
+  ],
+  "_why": [
+   "televisión это наш «телевизор», только v читается как «б»: «телебисьон»",
+   "«ТЕЛЕга» + «БИЗОН» → ТЕЛЕ-БИСЬОН: начало от телеги, конец от бизона",
+   "«ТЕЛЁнок» → ТЕЛЕбисьон: то же начало «теле-»"
+  ],
+  "1.1": "An old retro television set with a cartoon face on its screen, small legs and two antennas on top lounges on a sofa like a person, holds a bucket of popcorn in its thin arms and watches another small television standing on a table in front of it. A remote control lies beside it. Cozy dark living room, blue glow.",
+  "1.2": "In a cozy dark living room exactly four old retro TV sets with cartoon faces on their screens, small legs and antennas sit on a sofa in a row with buckets of popcorn in their thin arms and all watch one tiny TV on the coffee table, gasping at the same moment so that popcorn flies into the air. Blue glow.",
+  "1.3": "A gigantic old retro TV set as big as a house, with a cartoon face on its screen, small legs and antennas as tall as masts, lounges on a sofa as big as a hill in a town square, holds a bucket of popcorn as big as a water tower and watches an ordinary small TV on the cobblestones in front of it. Tiny townspeople watch along.",
+  "2.1": "On a prairie road a huge shaggy brown bison with a massive hump pulls an old wooden peasant cart with big wooden wheels, and on the cart stands an old retro TV set with antennas, its screen glowing brightly. A whole family sits on hay bales on the cart and watches it with popcorn as they ride. Sunset, dusty road.",
+  "2.2": "Along a prairie road moves a caravan of exactly five old wooden peasant carts, each pulled by a huge shaggy brown bison with a massive hump, and on every cart stands an old retro TV set with antennas and a glowing screen, while a family sits on hay bales and watches it with popcorn. Sunset, clouds of dust.",
+  "2.3": "A gigantic shaggy brown bison as big as a hill pulls an old wooden peasant cart as big as a barn across the prairie, and on the cart stands an old retro TV set as big as a house, with antennas as tall as masts and a glowing screen, while a whole village sits on hay bales and watches it. The ground shakes under its hooves.",
+  "3.1": "In a cozy living room a fluffy brown-and-white calf with a little bell on its neck climbs out of the screen of an old retro TV set: its head and front legs are already out, and it happily licks the face of a man on the sofa, who drops his popcorn in shock. The screen glows blue. Evening.",
+  "3.2": "In a cozy living room exactly five old retro TV sets stand on a long cabinet, and from every screen a fluffy brown-and-white calf with a little bell climbs out at once, mooing. Exactly two calves already stand on the carpet and lick a shocked family on the sofa, and popcorn is scattered everywhere. The screens glow blue.",
+  "3.3": "A gigantic old retro TV set as big as a house stands in a town square, and out of its glowing screen climbs a fluffy brown-and-white calf as big as a barn, with a bell as big as a barrel on its neck, and licks the rooftops with its huge tongue. Tiny townspeople scatter, dropping their popcorn.",
+  "_ru": {
+   "1.1": "Старый телевизор с ножками и рожками-антеннами развалился на диване с ведёрком попкорна и сам смотрит маленький телевизор.",
+   "1.2": "В уютной тёмной гостиной на диване в ряд сидят четыре старых телевизора с лицами на экранах, ножками и антеннами, держат в тонких руках вёдра попкорна и все вместе смотрят один крошечный телевизор на журнальном столике, ахая в один момент так, что попкорн взлетает в воздух. Голубое свечение.",
+   "1.3": "Старый телевизор-великан величиной с дом, с лицом на экране, ножками и антеннами высотой с мачты, развалился на диване размером с холм посреди городской площади, держит ведро попкорна величиной с водонапорную башню и смотрит обычный маленький телевизор, стоящий на брусчатке перед ним. Крошечные горожане смотрят вместе с ним.",
+   "2.1": "По степной дороге огромный косматый бурый бизон с мощным горбом тянет старую деревянную крестьянскую телегу с большими деревянными колёсами, а на телеге стоит старый телевизор с антеннами, его экран ярко светится. Вся семья сидит на тюках сена на телеге и смотрит его с попкорном прямо на ходу. Закат, пыльная дорога.",
+   "2.2": "По степной дороге тянется караван из пяти старых деревянных крестьянских телег, каждую тянет огромный косматый бурый бизон с мощным горбом, и на каждой телеге стоит старый телевизор с антеннами и светящимся экраном, а семья сидит на тюках сена и смотрит его с попкорном. Закат, клубы пыли.",
+   "2.3": "Косматый бурый бизон-великан величиной с холм тянет по степи старую деревянную крестьянскую телегу размером с амбар, а на телеге стоит старый телевизор величиной с дом, с антеннами высотой с мачты и светящимся экраном, и целая деревня сидит на тюках сена и смотрит его. Земля дрожит под копытами бизона.",
+   "3.1": "В уютной гостиной пушистый рыже-белый телёнок с колокольчиком на шее вылезает из экрана старого телевизора: голова и передние ноги уже снаружи, и он радостно облизывает лицо мужчины на диване, который от неожиданности роняет попкорн. Экран светится голубым. Вечер.",
+   "3.2": "В уютной гостиной на длинной тумбе стоят пять старых телевизоров, и из каждого экрана разом вылезает пушистый рыже-белый телёнок с колокольчиком и мычит. Двое телят уже стоят на ковре и облизывают потрясённую семью на диване, повсюду рассыпан попкорн. Экраны светятся голубым.",
+   "3.3": "Старый телевизор-великан величиной с дом стоит на городской площади, а из его светящегося экрана вылезает пушистый рыже-белый телёнок размером с амбар, с колокольчиком величиной с бочку на шее, и облизывает крыши домов огромным языком. Крошечные горожане разбегаются, роняя попкорн."
+  }
+ },
+ "la ventana": {
+  "_title": "la ventana — окно",
+  "_sound": "бентАна",
+  "_best": 1,
+  "_key": [
+   "бант",
+   "сметана",
+   "вентилятор"
+  ],
+  "_assoc": [
+   "окно перевязано огромным красным бантом, как подарок",
+   "в окне вместо стекла густая сметана, кот вылизывает в ней дырку, чтобы выглянуть",
+   "вместо стекла в окно встроен огромный вентилятор и дует в комнату"
+  ],
+  "_why": [
+   "v читается как «б», ventana звучит «бентана», начало похоже на «бант»",
+   "«смеТАНА» → бенТАНА: одинаковый ударный конец «-тана»",
+   "«ВЕНТилятор» → VENTana: пишется так же «вент-», это родня, окно впускает ветер (а читается «бентана»)"
+  ],
+  "1.1": "A window of a cozy house is tied crosswise with a wide red ribbon and decorated with an enormous red bow, as if the window itself were a gift. A happy woman leans out of the open window above the bow and smiles. White wall, flower boxes under the window, sunny day, the bow is the brightest thing in the picture.",
+  "1.2": "A cozy house has exactly five windows, and each one is tied crosswise with a wide red ribbon and decorated with an enormous red bow, as if every window were a gift. From each window someone happy leans out above the bow: a grandmother, a father, a mother, a boy and a cat. White walls, flower boxes, sunny day.",
+  "1.3": "A gigantic window as big as a house in the wall of a white palace is tied crosswise with a red ribbon as wide as a road and decorated with a red bow as big as a hot-air balloon, as if the window were a gift. A happy woman leans out above the bow, and tiny people in the square below gaze up. Sunny day.",
+  "2.1": "In a cozy village house the window has no glass: instead, its frame is filled with a thick smooth layer of white sour cream, like a pane. A fat ginger cat sits on the windowsill and happily licks a round hole in it to look out at the sunny garden, its whiskers white with cream. An open jar of sour cream stands beside it.",
+  "2.2": "A cozy village house has exactly four windows, and in all of them, instead of glass, the frames are filled with thick white sour cream. Exactly four fat cats of different colors sit on the windowsills outside and lick round holes in the creamy panes, and through one hole a surprised grandmother peeks out. Sunny day, flower boxes.",
+  "2.3": "A gigantic window as big as a house in the wall of a tall tower is filled with thick white sour cream instead of glass, and a giant ginger cat as big as a bus sits on its windowsill and licks a round hole in it with its huge tongue, its whiskers white with cream. Tiny townspeople below hold out cups to catch the falling drops.",
+  "3.1": "In a cozy room the window has no glass: a huge electric fan with a round metal grille and spinning blades is fitted into the window frame and blows a strong wind into the room. The curtains fly straight out, papers whirl in the air, and a grandmother in an armchair grabs her knitting as the yarn flies away.",
+  "3.2": "A tall apartment building has exactly nine windows, and in each of them, instead of glass, a big electric fan with a round grille spins, blowing wind out into the street: curtains flutter outside like flags, hats fly off passers-by, and a man holds an umbrella turned inside out. Sunny windy day.",
+  "3.3": "A gigantic window as big as a house in the wall of a skyscraper has a huge electric fan with a round metal grille instead of glass, and its blades spin so hard that a hurricane wind blows across the whole town: hats, umbrellas and laundry fly through the air, trees bend, and tiny people cling to lamp posts.",
+  "_ru": {
+   "1.1": "Окно дома перевязано огромным красным бантом, как подарок, а из окна выглядывает довольная хозяйка.",
+   "1.2": "У уютного дома пять окон, и каждое перевязано крест-накрест широкой красной лентой и украшено огромным красным бантом, будто каждое окно — подарок. Из каждого окна над бантом выглядывает кто-то довольный: бабушка, папа, мама, мальчик и кот. Белые стены, ящики с цветами, солнечный день.",
+   "1.3": "Окно-великан величиной с дом в стене белого дворца перевязано крест-накрест красной лентой шириной с дорогу и украшено красным бантом размером с воздушный шар, будто окно — подарок. Над бантом выглядывает довольная женщина, а крошечные люди на площади внизу смотрят вверх. Солнечный день.",
+   "2.1": "В уютном деревенском доме в окне нет стекла: вместо него рама заполнена толстым ровным слоем белой сметаны. Толстый рыжий кот сидит на подоконнике и с удовольствием вылизывает в ней круглую дырку, чтобы выглянуть в солнечный сад, усы у него белые от сметаны. Рядом стоит открытая банка сметаны.",
+   "2.2": "У уютного деревенского дома четыре окна, и во всех вместо стекла рамы заполнены густой белой сметаной. Четыре толстых кота разной масти сидят снаружи на подоконниках и вылизывают в сметанных стёклах круглые дырки, а через одну из них выглядывает удивлённая бабушка. Солнечный день, ящики с цветами.",
+   "2.3": "Окно-великан величиной с дом в стене высокой башни вместо стекла заполнено густой белой сметаной, а рыжий кот-великан размером с автобус сидит на подоконнике и вылизывает в ней круглую дырку огромным языком, усы у него белые от сметаны. Крошечные горожане внизу подставляют чашки под падающие капли.",
+   "3.1": "В уютной комнате в окне нет стекла: в оконную раму встроен огромный электрический вентилятор с круглой металлической решёткой и крутящимися лопастями, и он дует в комнату сильным ветром. Занавески летят горизонтально, в воздухе кружатся бумаги, а бабушка в кресле хватает вязанье, пока клубок улетает.",
+   "3.2": "У высокого жилого дома девять окон, и в каждом вместо стекла крутится большой электрический вентилятор с круглой решёткой, выдувая ветер на улицу: снаружи, как флаги, развеваются занавески, с прохожих слетают шляпы, а у мужчины зонт вывернулся наизнанку. Солнечный ветреный день.",
+   "3.3": "Окно-великан величиной с дом в стене небоскрёба вместо стекла закрыто огромным электрическим вентилятором с круглой металлической решёткой, и его лопасти крутятся так сильно, что над всем городом дует ураганный ветер: шляпы, зонты и бельё летят по воздуху, деревья гнутся, а крошечные люди цепляются за фонарные столбы."
+  }
+ },
+ "la puerta": {
+  "_title": "la puerta — дверь",
+  "_sound": "пуЭрта",
+  "_best": 1,
+  "_key": [
+   "пуанты",
+   "портал",
+   "вертолёт"
+  ],
+  "_assoc": [
+   "деревянная дверь встала на розовые пуанты и кружится на носочках",
+   "обычная дверь посреди поля открывается в сияющий портал в другой мир",
+   "дверь с винтом на макушке летит над городом, а за ручку держится мужчина"
+  ],
+  "_why": [
+   "puerta читается «пуэрта», на слух похоже на «пуанты»",
+   "«ПОРТал» → ПуэРТа: те же «п-р-т»; это родня, как и «порт», «портье»",
+   "«вЕРТолёт» → пуЭРТа: та же середина «-ерт-»"
+  ],
+  "1.1": "A tall wooden door with a brass handle and a cartoon face has two thin legs in pink ballet pointe shoes with ribbons and dances gracefully on the tips of its toes, spinning in a pirouette in a ballet studio. A ballerina in a tutu stands at the barre and watches it with her mouth open. Mirrors and warm light.",
+  "1.2": "In a ballet studio exactly four tall wooden doors with brass handles and cartoon faces dance in a row on thin legs in pink pointe shoes with ribbons, all spinning in a pirouette at the same moment like a ballet troupe. Exactly three ballerinas in tutus stand at the barre with their mouths open. Mirrors reflect the dancing doors.",
+  "1.3": "A gigantic wooden door as tall as a skyscraper, with a brass handle as big as a car and a cartoon face, dances on thin legs in pink pointe shoes as big as boats in a city square, spinning in a pirouette so that the ribbons fly like banners. Tiny ballerinas in tutus watch from below with their mouths open.",
+  "2.1": "In the middle of an empty green field stands a single ordinary wooden door in its frame, with no walls around it. A man in a cap has just opened it, and behind the door, instead of the field, glows a swirling blue magic portal into another world: a tropical beach with palm trees and a turquoise sea. A warm wind blows through the doorway.",
+  "2.2": "In the middle of an empty green field stand exactly five ordinary wooden doors in their frames in a row, with no walls around them, all wide open, and behind each one glows a swirling magic portal into a different world: snowy mountains, a jungle, a desert, the ocean floor and outer space. A man in a cap stands before them scratching his head.",
+  "2.3": "In the middle of an empty plain stands a gigantic ordinary wooden door as tall as a skyscraper, with no walls around it, and it slowly swings open: behind it glows a swirling magic portal into outer space full of stars and planets, and a strong wind pulls the clouds into it. Tiny people at the threshold hold on to their hats.",
+  "3.1": "A tall wooden door with a brass handle flies over a sunny city like a helicopter: a big helicopter rotor spins on its top edge and two landing skids stick out under its bottom edge. A man in a suit hangs on to the brass handle with both hands, his legs dangling in the air, and people on a rooftop point up in amazement.",
+  "3.2": "Exactly six wooden doors of different colors fly in formation over a sunny city like a squadron of helicopters: each has a big rotor spinning on its top edge and landing skids under its bottom edge. A passenger hangs on to the handle of each door, and one door is landing on a rooftop, where a surprised man reaches for its handle.",
+  "3.3": "A gigantic wooden door as big as a skyscraper flies over a city like a helicopter, with a rotor as wide as a stadium spinning on its top edge and landing skids as long as trains under its bottom. Its brass handle is as big as a bus, and a whole crowd of tiny people hangs on to it. The wind from the rotor bends the trees.",
+  "_ru": {
+   "1.1": "Деревянная дверь встала на розовые балетные пуанты и кружится на носочках, удивлённая балерина смотрит на неё.",
+   "1.2": "В балетном классе четыре высокие деревянные двери с латунными ручками и лицами танцуют в ряд на тонких ножках в розовых пуантах с лентами и все разом кружатся в пируэте, как балетная труппа. Три балерины в пачках стоят у станка с открытыми ртами. В зеркалах отражаются танцующие двери.",
+   "1.3": "Деревянная дверь-великан высотой с небоскрёб, с латунной ручкой величиной с автомобиль и лицом, танцует на городской площади на тонких ножках в розовых пуантах размером с лодку и кружится в пируэте так, что ленты развеваются, как знамёна. Крошечные балерины в пачках смотрят снизу с открытыми ртами.",
+   "2.1": "Посреди пустого зелёного поля стоит одна-единственная обычная деревянная дверь в раме, без всяких стен вокруг. Мужчина в кепке только что открыл её, а за дверью вместо поля сияет кружащийся синий волшебный портал в другой мир: тропический пляж с пальмами и бирюзовым морем. Из проёма дует тёплый ветер.",
+   "2.2": "Посреди пустого зелёного поля в ряд стоят пять обычных деревянных дверей в рамах, без всяких стен вокруг, все распахнуты, и за каждой сияет кружащийся волшебный портал в свой мир: снежные горы, джунгли, пустыня, морское дно и открытый космос. Мужчина в кепке стоит перед ними и чешет затылок.",
+   "2.3": "Посреди пустой равнины стоит обычная деревянная дверь-великан высотой с небоскрёб, без всяких стен вокруг, и медленно распахивается: за ней сияет кружащийся волшебный портал в открытый космос, полный звёзд и планет, и сильный ветер затягивает в него облака. Крошечные люди у порога придерживают шляпы.",
+   "3.1": "Высокая деревянная дверь с латунной ручкой летит над солнечным городом, как вертолёт: на её верхнем краю крутится большой винт, а снизу торчат две посадочные лыжи. Мужчина в костюме обеими руками держится за латунную ручку, ноги болтаются в воздухе, а люди на крыше изумлённо показывают вверх.",
+   "3.2": "Шесть деревянных дверей разных цветов летят строем над солнечным городом, как эскадрилья вертолётов: у каждой на верхнем краю крутится большой винт, а снизу торчат посадочные лыжи. За ручку каждой двери держится пассажир, а одна дверь садится на крышу, где удивлённый мужчина тянется к её ручке.",
+   "3.3": "Деревянная дверь-великан величиной с небоскрёб летит над городом, как вертолёт: на её верхнем краю крутится винт размером со стадион, а снизу торчат посадочные лыжи длиной с поезд. Её латунная ручка величиной с автобус, и за неё держится целая толпа крошечных людей. Ветер от винта гнёт деревья."
+  }
+ },
+ "el dormitorio": {
+  "_title": "el dormitorio — спальня",
+  "_sound": "дормитОрьо",
+  "_best": 1,
+  "_key": [
+   "«дремлет»",
+   "метеорит",
+   "шторм"
+  ],
+  "_assoc": [
+   "в спальне дремлют все: мужчина в колпаке, подушки, тапочки, будильник и даже луна",
+   "метеорит пробил крышу, улёгся в кровать под одеяло и сладко спит",
+   "в спальне бушует настоящий морской шторм, а хозяин спокойно спит в кровати"
+  ],
+  "_why": [
+   "dormitorio происходит от dormir, «спать», а это родня русскому «дремать»",
+   "дорМИТОРио → «МЕТЕОРит»: в середине похожие звуки «м-т-р», «митори / метеори»",
+   "«ШТОРМ» → ДОРМиторио: рифма «шторм / дорм»"
+  ],
+  "1.1": "A bedroom where everything is asleep: a man in a nightcap snores in his bed, and around him the pillows, the slippers on the rug, the alarm clock on the bedside table and the lamp all have closed eyes and sleep peacefully too. Even the crescent moon in the window sleeps in a nightcap. Soft blue night light.",
+  "1.2": "In a bedroom where everything is asleep, exactly three men in nightcaps snore in three beds in a row, and around them the pillows, exactly six slippers on the rug, the alarm clocks and the lamps all have closed eyes and sleep too. Exactly three crescent moons in nightcaps sleep in the window. Soft blue night light.",
+  "1.3": "A gigantic bedroom as big as a stadium where everything is asleep: a giant man in a nightcap snores in a bed as big as a ship, and around him pillows as big as clouds, slippers as big as boats and a lamp as tall as a lighthouse all have closed eyes and sleep. A huge crescent moon in a nightcap sleeps in the window. Tiny people peek in through the door.",
+  "2.1": "In a cozy bedroom at night a glowing hot meteorite with a sleepy cartoon face has crashed through the roof and now lies in the bed under a blanket, its head on the pillow, sleeping sweetly as thin smoke rises from it. Above the bed a round hole in the ceiling shows the starry sky with a fading fiery trail. The owner in a bathrobe stands in the doorway with a candle, stunned.",
+  "2.2": "In a big bedroom at night exactly five glowing hot meteorites with sleepy cartoon faces have crashed through the roof, and each now lies in its own bed under a blanket, sleeping sweetly as thin smoke rises. Five round holes in the ceiling show the starry sky with fiery trails. The owner in a bathrobe counts them from the doorway, holding a candle.",
+  "2.3": "A gigantic glowing hot meteorite as big as a house, with a sleepy cartoon face, has crashed through the roof of a mansion and lies in a bed as big as a barn under a blanket as big as a sail, sleeping sweetly as smoke rises. Above it a huge hole in the roof shows the starry sky with a long fiery trail. Tiny neighbors in bathrobes gather around in awe.",
+  "3.1": "In a cozy bedroom a real sea storm rages: foaming waves roll across the floor and rock the bed like a boat, slippers float away like little boats, the curtains billow like sails, and lightning flashes outside the window. Yet a man in the bed sleeps peacefully under his blanket with a calm smile, hugging his pillow. Night.",
+  "3.2": "In a big bedroom a real sea storm rages: foaming waves roll across the floor, and exactly four beds rock on them like boats, each with a person sleeping peacefully under a blanket. Exactly seven slippers and two pillows float away on the waves, the curtains billow like sails, and lightning flashes in the window. Night.",
+  "3.3": "A cozy bedroom shown like an open box, with a bed, a lamp and a rug, rides up a gigantic storm wave as tall as a skyscraper in the middle of the ocean: lightning splits the black sky and spray flies everywhere, yet a man in the bed sleeps peacefully under his blanket with a calm smile. Tiny ships nearby toss on the waves.",
+  "_ru": {
+   "1.1": "В спальне дремлют все: мужчина в колпаке храпит в кровати, рядом спят подушки, тапочки, будильник и даже луна в окне.",
+   "1.2": "В спальне, где спят все, трое мужчин в ночных колпаках храпят на трёх кроватях в ряд, а вокруг них подушки, шесть тапочек на коврике, будильники и лампы тоже закрыли глаза и сладко спят. В окне спят три полумесяца в ночных колпаках. Мягкий синий ночной свет.",
+   "1.3": "Спальня-великан величиной со стадион, где спят все: мужчина-великан в ночном колпаке храпит на кровати размером с корабль, а вокруг подушки величиной с облака, тапочки размером с лодки и лампа высотой с маяк закрыли глаза и спят. В окне спит огромный полумесяц в ночном колпаке. Крошечные люди изумлённо заглядывают в дверь.",
+   "2.1": "В уютной спальне ночью раскалённый светящийся метеорит с сонным лицом пробил крышу и теперь лежит в кровати под одеялом, положив голову на подушку, и сладко спит, а от него поднимается тонкий дымок. Над кроватью в потолке круглая дыра, сквозь неё видно звёздное небо с гаснущим огненным следом. Хозяин в халате застыл в дверях со свечой.",
+   "2.2": "В большой спальне ночью пять раскалённых светящихся метеоритов с сонными лицами пробили крышу, и каждый теперь лежит в своей кровати под одеялом и сладко спит, а от них поднимается тонкий дымок. Пять круглых дыр в потолке показывают звёздное небо с огненными следами. Хозяин в халате со свечой пересчитывает их из дверей.",
+   "2.3": "Раскалённый светящийся метеорит-великан величиной с дом, с сонным лицом, пробил крышу особняка и лежит в кровати размером с амбар под одеялом величиной с парус, сладко спит, а от него поднимается дым. Над ним в крыше огромная дыра, сквозь неё видно звёздное небо с длинным огненным следом. Крошечные соседи в халатах в изумлении собираются вокруг.",
+   "3.1": "В уютной спальне бушует настоящий морской шторм: пенные волны катятся по полу и качают кровать, как лодку, тапочки уплывают, как маленькие кораблики, занавески надуваются, как паруса, а за окном сверкают молнии. А мужчина в кровати спокойно спит под одеялом с безмятежной улыбкой, обнимая подушку. Ночь.",
+   "3.2": "В большой спальне бушует настоящий морской шторм: по полу катятся пенные волны, и на них, как лодки, качаются четыре кровати, на каждой под одеялом спокойно спит человек. По волнам уплывают семь тапочек и две подушки, занавески надуваются, как паруса, а в окне сверкают молнии. Ночь.",
+   "3.3": "Уютная спальня, показанная как открытая коробка, с кроватью, лампой и ковриком, взлетает посреди океана на гребень гигантской штормовой волны высотой с небоскрёб: молнии раскалывают чёрное небо, во все стороны летят брызги, а мужчина в кровати спокойно спит под одеялом с безмятежной улыбкой. Рядом на волнах швыряет крошечные корабли."
+  }
  }
 }
