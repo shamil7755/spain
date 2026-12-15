@@ -482,5 +482,165 @@
    "3.2": "На оживлённой ресторанной кухне у весёлой поварихи в белой поварской куртке восемь очень длинных косичек, которые двигаются, как руки, и каждая занята делом: мешают кастрюли, переворачивают блины, взбивают яйца, солят суп, моют тарелки и подают блюда в окно раздачи, а руками она режет морковку. Другие повара смотрят в изумлении.",
    "3.3": "Весёлая повариха-великан ростом с башню, в белой поварской куртке, стоит на кухне величиной со стадион, а её две косички длиной с реку извиваются через всю кухню: одна мешает кастрюлю размером с бассейн половником длиной с лодку, другая переворачивает блин величиной с ковёр. Между ними бегают крошечные повара."
   }
+ },
+ "camarero": {
+  "_title": "camarero — официант",
+  "_sound": "камарЕро",
+  "_best": 1,
+  "_key": [
+   "камера",
+   "канарейка",
+   "хамелеон"
+  ],
+  "_assoc": [
+   "официант торжественно снимает крышку с подноса, а под ней вместо блюда старая кинокамера",
+   "жёлтая канарейка в бабочке работает официантом и поёт, разнося подносы",
+   "хамелеон-официант меняет цвет под каждое блюдо, которое несёт"
+  ],
+  "_why": [
+   "camarero читается «камареро», начало как у слова «камера»",
+   "«КАНАРЕйка» → КАМАРЕро: «ка-на-ре / ка-ма-ре», разница в одной букве",
+   "«ХАМЕЛЕОн» → КАМАРЕРо: тот же ритм «ха-ме-ле / ка-ма-ре»"
+  ],
+  "1.1": "A male waiter in a black vest and a bow tie stands at a restaurant table and solemnly lifts a shiny silver dome from a tray. Under it, instead of a dish, lies an old movie camera with two film reels. A hungry guest with a fork and a knife in his hands stares at it in bewilderment. Elegant restaurant.",
+  "1.2": "A male waiter in a black vest and a bow tie stands at a long restaurant table and solemnly lifts exactly five shiny silver domes from five trays one after another, and under every dome, instead of a dish, lies an old movie camera with two film reels. A row of hungry guests with forks and knives stares in bewilderment. Elegant restaurant.",
+  "1.3": "A gigantic male waiter in a black vest and a bow tie, as tall as a tower, stands over a tiny restaurant table and lifts a silver dome as big as a planetarium dome, and under it, instead of a dish, lies an old movie camera as big as a house with film reels like mill wheels. A tiny hungry guest with a fork stares up in shock.",
+  "2.1": "In an elegant restaurant a bright yellow canary the size of a person, in a black vest and a bow tie, walks between the tables on thin legs and carries a big silver tray with plates of spaghetti and glasses of juice on one wing, singing happily as it serves. Little music notes float around it, and the guests smile.",
+  "2.2": "In an elegant restaurant a bright yellow canary the size of a person, in a black vest and a bow tie, serves the whole hall at once: it carries exactly five silver trays, one on each wing, one on its head, one on its back and one balanced on its tail, and sings so loudly that the glasses ring. Amazed guests applaud.",
+  "2.3": "A gigantic bright yellow canary as big as a house, in a black vest and a bow tie, stands among the tiny tables of a street cafe in a town square and carries a silver tray as big as a roof covered with tiny plates and cups, singing so loudly that the shutters of the houses fly open. Tiny guests look up in awe.",
+  "3.1": "In an elegant restaurant a big green chameleon waiter in a black vest and a bow tie walks on its hind legs with a curled tail and carries a tray with a big bowl of bright red raspberries, and it has turned raspberry red from head to tail to match them. Its eyes swivel in different directions. A guest stares in surprise.",
+  "3.2": "In an elegant restaurant a big chameleon waiter in a black vest and a bow tie carries exactly five trays at once, with raspberries, blueberries, oranges, kiwis and plums, and its body has turned into five colored stripes to match every dish. Its eyes swivel in all directions to watch every table. Guests point at it in delight.",
+  "3.3": "A gigantic chameleon waiter as big as a house, in a black vest and a bow tie, walks through a town square between tiny cafe tables carrying a tray as big as a roof piled with a mountain of bright red raspberries, and its whole enormous body has turned raspberry red to match. Its huge eyes swivel. Tiny guests gape.",
+  "_ru": {
+   "1.1": "Официант в бабочке торжественно снимает с подноса блестящую крышку, а под ней вместо блюда лежит старая кинокамера.",
+   "1.2": "Официант в чёрном жилете и бабочке стоит у длинного ресторанного стола и торжественно снимает одну за другой пять блестящих серебряных крышек с пяти подносов, и под каждой вместо блюда лежит старая кинокамера с двумя бобинами плёнки. Ряд голодных гостей с вилками и ножами смотрит в недоумении. Элегантный ресторан.",
+   "1.3": "Официант-великан в чёрном жилете и бабочке, ростом с башню, стоит над крошечным ресторанным столиком и поднимает серебряную крышку величиной с купол планетария, а под ней вместо блюда лежит старая кинокамера величиной с дом с бобинами, как мельничные колёса. Крошечный голодный гость с вилкой в шоке смотрит вверх.",
+   "2.1": "В элегантном ресторане ярко-жёлтая канарейка ростом с человека, в чёрном жилете и бабочке, ходит на тонких ножках между столиками и несёт на одном крыле большой серебряный поднос с тарелками спагетти и стаканами сока, весело распевая на ходу. Вокруг неё парят маленькие ноты, гости улыбаются.",
+   "2.2": "В элегантном ресторане ярко-жёлтая канарейка ростом с человека, в чёрном жилете и бабочке, обслуживает сразу весь зал: несёт пять серебряных подносов, по одному на каждом крыле, на голове, на спине и на хвосте, и поёт так громко, что звенят бокалы. Изумлённые гости аплодируют.",
+   "2.3": "Ярко-жёлтая канарейка-великан величиной с дом, в чёрном жилете и бабочке, стоит среди крошечных столиков уличного кафе на городской площади и несёт серебряный поднос величиной с крышу, уставленный крошечными тарелками и чашками, и поёт так громко, что в домах распахиваются ставни. Крошечные гости смотрят вверх с благоговением.",
+   "3.1": "В элегантном ресторане большой зелёный хамелеон-официант в чёрном жилете и бабочке идёт на задних лапах, закрутив хвост, и несёт поднос с большой миской ярко-красной малины, а сам от головы до хвоста стал малиновым под цвет ягод. Его глаза вращаются в разные стороны. Гость смотрит в удивлении.",
+   "3.2": "В элегантном ресторане большой хамелеон-официант в чёрном жилете и бабочке несёт сразу пять подносов: с малиной, черникой, апельсинами, киви и сливами, а его тело стало полосатым из пяти цветов под каждое блюдо. Глаза вращаются во все стороны, чтобы следить за каждым столиком. Гости в восторге показывают на него.",
+   "3.3": "Хамелеон-официант величиной с дом, в чёрном жилете и бабочке, идёт по городской площади между крошечными столиками кафе и несёт поднос величиной с крышу с горой ярко-красной малины, а всё его огромное тело стало малиновым ей под цвет. Его огромные глаза вращаются. Крошечные гости разинули рты."
+  }
+ },
+ "dependiente": {
+  "_title": "dependiente — продавец",
+  "_sound": "депендьЕнте",
+  "_best": 1,
+  "_key": [
+   "пингвин",
+   "индейка",
+   "тюлень"
+  ],
+  "_assoc": [
+   "пингвин в фартуке за прилавком взвешивает рыбу и протягивает покупательнице пакет",
+   "индейка в фартуке за прилавком насыпает покупателям крупу и тайком её клюёт",
+   "тюлень в фартуке продаёт зонты и радуется дождю"
+  ],
+  "_why": [
+   "dependiente читается «депендьенте», середина похожа на «пингвин»",
+   "«инДЕЙка» → депенДЬЕНте: то же ударное «-ндей / -ндьен»",
+   "«тюЛЕНЬ» → депенДЬЕНте: рифма «-лень / -дьен» на ударном слоге"
+  ],
+  "1.1": "A penguin in a shop apron stands behind the counter of a small grocery store, weighs a fresh fish on old-fashioned scales with one flipper and holds out a paper bag to a lady customer with the other. Shelves with jars and boxes without labels behind it, a cash register on the counter. Friendly helpful mood.",
+  "1.2": "A penguin in a shop apron stands behind the counter of a small grocery store and serves exactly five customers at once: with one flipper it weighs a fish on old-fashioned scales, with the other it hands out paper bags, and on its head it balances exactly three more fish. A long queue of ladies with baskets waits patiently.",
+  "1.3": "A gigantic penguin as tall as a tower, in a shop apron as big as a sail, stands behind the counter of a grocery store as big as a hangar and weighs a fish as big as a submarine on scales as big as a house, handing a paper bag as big as a tent to a tiny lady customer.",
+  "2.1": "Behind the counter of a small grocery shop a big turkey with a red wattle and a fanned tail, wearing a shop apron, scoops grain from a big burlap sack into a paper bag with its wing and hands it to a lady customer, while secretly pecking a few grains from the scoop. Shelves with jars behind it, friendly mood.",
+  "2.2": "Behind the counter of a small grocery shop a big turkey with a red wattle and a fanned tail, wearing a shop apron, serves a whole queue at once: it fills exactly six paper bags with grain, hands two of them out with its wings, and pecks so busily that grain flies like a fountain. Customers laugh and hold out their baskets.",
+  "2.3": "A gigantic turkey as big as a house, with a red wattle and a fanned tail as wide as a city gate, wearing a shop apron, stands behind the counter of a market square stall and pours grain from a sack as big as a barn into the tiny paper bags of a long queue of tiny customers.",
+  "3.1": "Behind the counter of a small umbrella shop a plump grey seal in a striped shop apron, with long whiskers, sells umbrellas: with one flipper it opens a colorful umbrella to show a lady customer, with the other it takes her coins. Rain pours outside the shop window, and the seal looks delighted by the weather.",
+  "3.2": "Behind the counter of a small umbrella shop a plump grey seal in a striped shop apron opens exactly seven colorful umbrellas at once for a whole queue of wet customers: it holds two in its flippers, balances four on its nose and one on its tail. Rain pours outside the shop window.",
+  "3.3": "A gigantic plump grey seal as big as a house, in a striped shop apron, lies behind the counter of an umbrella stall in a rainy town square and opens an umbrella as big as a roof over a long queue of tiny wet customers, selling them tiny umbrellas from a box as big as a truck.",
+  "_ru": {
+   "1.1": "Пингвин в фартуке стоит за прилавком магазина, взвешивает рыбу на весах и протягивает покупательнице пакет.",
+   "1.2": "Пингвин в фартуке продавца стоит за прилавком маленького продуктового магазина и обслуживает сразу пять покупательниц: одним крылом взвешивает рыбу на старинных весах, другим раздаёт бумажные пакеты, а на голове удерживает ещё три рыбы. Длинная очередь дам с корзинками терпеливо ждёт.",
+   "1.3": "Пингвин-великан ростом с башню, в фартуке продавца размером с парус, стоит за прилавком продуктового магазина величиной с ангар и взвешивает рыбу размером с подводную лодку на весах величиной с дом, протягивая бумажный пакет величиной с палатку крошечной покупательнице.",
+   "2.1": "За прилавком маленького продуктового магазина большая индейка с красной бородкой и распущенным веером хвостом, в фартуке продавца, крылом насыпает крупу из большого мешка в бумажный пакет и протягивает его покупательнице, тайком склёвывая несколько зёрнышек с совка. Позади полки с банками, дружелюбная атмосфера.",
+   "2.2": "За прилавком маленького продуктового магазина большая индейка с красной бородкой и веером хвоста, в фартуке продавца, обслуживает сразу целую очередь: насыпает крупу в шесть бумажных пакетов, двумя крыльями протягивает их покупателям и клюёт так усердно, что зерно разлетается фонтаном. Покупатели смеются и подставляют корзинки.",
+   "2.3": "Индейка-великан величиной с дом, с красной бородкой и веером хвоста шириной с городские ворота, в фартуке продавца, стоит за прилавком палатки на рыночной площади и сыплет крупу из мешка величиной с амбар в крошечные бумажные пакеты длинной очереди крошечных покупателей.",
+   "3.1": "За прилавком маленького магазина зонтов пухлый серый тюлень в полосатом фартуке продавца, с длинными усами, продаёт зонты: одним ластом раскрывает перед покупательницей разноцветный зонт, другим принимает у неё монеты. За окном магазина льёт дождь, и тюлень в восторге от погоды.",
+   "3.2": "За прилавком маленького магазина зонтов пухлый серый тюлень в полосатом фартуке продавца раскрывает сразу семь разноцветных зонтов для целой очереди промокших покупателей: два держит в ластах, четыре балансирует на носу и один на хвосте. За окном магазина льёт дождь.",
+   "3.3": "Пухлый серый тюлень-великан величиной с дом, в полосатом фартуке продавца, лежит за прилавком палатки с зонтами на дождливой городской площади и раскрывает зонт величиной с крышу над длинной очередью крошечных промокших покупателей, продавая им крошечные зонтики из коробки величиной с грузовик."
+  }
+ },
+ "periodista": {
+  "_title": "periodista — журналист",
+  "_sound": "перьодИста",
+  "_best": 1,
+  "_key": [
+   "парашютист",
+   "Пьеро",
+   "пиранья"
+  ],
+  "_assoc": [
+   "журналист с микрофоном спускается на парашюте к балкону короля",
+   "печальный Пьеро в белом балахоне с микрофоном и блокнотом берёт интервью у прохожего",
+   "пиранья с микрофоном выпрыгивает из реки и берёт интервью у лодочника"
+  ],
+  "_why": [
+   "periodista читается «перьодиста», на слух похоже на «парашютист»",
+   "«ПЬЕРО» → ПЕРЬОдиста: те же звуки «пьеро / перьо» в начале",
+   "«ПИРАнья» → ПЕРЬОдиста: похожее начало «пира- / перьо-»"
+  ],
+  "1.1": "A male journalist in a vest with many pockets, with a photo camera hanging on his neck, descends on an open parachute straight toward a palace balcony and stretches a microphone toward a surprised king in a crown. A notebook flies out of his pocket. Bright sky, palace towers, comic boldness.",
+  "1.2": "A male journalist in a vest with many pockets descends on exactly three open parachutes at once straight toward a palace balcony and stretches exactly four microphones toward a surprised king in a crown, two in his hands and two taped to his boots, while three cameras flash on his neck. Notebooks fly out of his pockets.",
+  "1.3": "A gigantic male journalist as tall as a tower, in a vest with many pockets, descends on a parachute as big as a cloud over a tiny palace and stretches a microphone as big as a lamppost toward a tiny surprised king on the balcony. A photo camera as big as a bus hangs on his neck. Bright sky.",
+  "2.1": "In a busy city square sad Pierrot with a white painted face and a black teardrop on his cheek, in a loose white costume with long sleeves, big black buttons and a ruffled collar, holds out a microphone to a surprised passer-by for an interview and writes in a notebook, a photo camera hanging on his neck. Bright day.",
+  "2.2": "In a busy city square sad Pierrot with a white painted face and a black teardrop, in a loose white costume with long sleeves and big black buttons, interviews a whole crowd at once: exactly four microphones stick out of his long sleeves toward four passers-by, and he scribbles in exactly two notebooks while three cameras flash around his neck.",
+  "2.3": "A gigantic sad Pierrot as tall as a tower, with a white painted face, a black teardrop and a loose white costume with big black buttons, bends over a tiny city square and holds out a microphone as big as a lamppost to a tiny surprised passer-by, writing in a notebook as big as a door. Tiny people stare up.",
+  "3.1": "On a quiet river a piranha with a mouth full of sharp teeth leaps out of the water right beside a small boat, holding a microphone in one fin and a tiny notebook in the other, a photo camera on its neck, and asks a startled boatman in a straw hat a question. The boatman nearly drops his oar.",
+  "3.2": "On a quiet river exactly six piranhas with sharp teeth leap out of the water all around a small boat at once, each holding out a microphone to a startled boatman in a straw hat, their cameras flashing, all asking questions at the same time. The boatman covers his ears, his oar floats away.",
+  "3.3": "A gigantic piranha as big as a ship, with teeth as big as doors, rises out of a wide river beside a tiny boat and holds out a microphone as big as a lamppost in its fin to a tiny startled boatman in a straw hat, a photo camera as big as a car hanging on its neck. Huge waves rock the boat.",
+  "_ru": {
+   "1.1": "Журналист с микрофоном и фотоаппаратом на шее спускается на парашюте прямо к балкону короля и тянет к нему микрофон.",
+   "1.2": "Журналист в жилете с множеством карманов спускается сразу на трёх раскрытых парашютах прямо к балкону дворца и тянет к удивлённому королю в короне четыре микрофона: два в руках и два примотаны к ботинкам, а на шее у него вспыхивают три фотоаппарата. Из карманов вылетают блокноты.",
+   "1.3": "Журналист-великан ростом с башню, в жилете с множеством карманов, спускается на парашюте величиной с облако над крошечным дворцом и тянет микрофон величиной с фонарный столб к крошечному удивлённому королю на балконе. На шее у него висит фотоаппарат величиной с автобус. Ясное небо.",
+   "2.1": "На оживлённой городской площади печальный Пьеро с выбеленным лицом и чёрной слезой на щеке, в широком белом балахоне с длинными рукавами, большими чёрными пуговицами и гофрированным воротником, протягивает микрофон удивлённому прохожему, берёт у него интервью и пишет в блокнот, а на шее у него висит фотоаппарат. Ясный день.",
+   "2.2": "На оживлённой городской площади печальный Пьеро с выбеленным лицом и чёрной слезой, в широком белом балахоне с длинными рукавами и большими чёрными пуговицами, берёт интервью сразу у целой толпы: из длинных рукавов к четырём прохожим тянутся четыре микрофона, он строчит сразу в двух блокнотах, а на шее вспыхивают три фотоаппарата.",
+   "2.3": "Печальный Пьеро-великан ростом с башню, с выбеленным лицом, чёрной слезой и в широком белом балахоне с большими чёрными пуговицами, склонился над крошечной городской площадью и протягивает микрофон величиной с фонарный столб крошечному удивлённому прохожему, записывая в блокнот размером с дверь. Крошечные люди смотрят вверх.",
+   "3.1": "На тихой реке пиранья с пастью, полной острых зубов, выпрыгивает из воды у самой лодки, держа в одном плавнике микрофон, а в другом крошечный блокнот, с фотоаппаратом на шее, и задаёт вопрос перепуганному лодочнику в соломенной шляпе. Лодочник чуть не роняет весло.",
+   "3.2": "На тихой реке вокруг маленькой лодки разом выпрыгивают из воды шесть зубастых пираний, каждая тянет микрофон к перепуганному лодочнику в соломенной шляпе, их фотоаппараты вспыхивают, и все задают вопросы одновременно. Лодочник зажимает уши, его весло уплывает.",
+   "3.3": "Пиранья-великан величиной с корабль, с зубами размером с дверь, поднимается из широкой реки рядом с крошечной лодкой и протягивает в плавнике микрофон величиной с фонарный столб крошечному перепуганному лодочнику в соломенной шляпе, а на шее у неё висит фотоаппарат величиной с автомобиль. Огромные волны качают лодку."
+  }
+ },
+ "maestro": {
+  "_title": "maestro — учитель",
+  "_sound": "маЭстро",
+  "_best": 1,
+  "_key": [
+   "маэстро",
+   "монстр",
+   "метро"
+  ],
+  "_assoc": [
+   "дирижёр во фраке учит первоклассников, размахивая палочкой вместо указки",
+   "добрый мохнатый монстр ведёт урок у доски для маленьких монстриков",
+   "учитель ведёт урок прямо в вагоне метро, ученики держатся за поручни"
+  ],
+  "_why": [
+   "maestro это наше «маэстро», но по-испански так зовут обычного школьного учителя",
+   "«МОНСТР» → МАЭСТРо: те же звуки «м… стр»",
+   "«мЕТРО» → маЭсТРО: то же «м» в начале и «-тро» на конце"
+  ],
+  "1.1": "An orchestra conductor in a black tailcoat with wild flowing hair stands at a school blackboard and teaches a class of small first-grade children, waving his conductor's baton like a pointer at simple chalk drawings of a sun, a cat and a tree. The children sit at their desks and raise their hands. Bright classroom.",
+  "1.2": "An orchestra conductor in a black tailcoat with wild flowing hair stands at a school blackboard and teaches a class of exactly twenty first-grade children, conducting them like an orchestra with his baton: all twenty raise their hands at the same moment, and with his other hand he points at chalk drawings of a sun, a cat and a tree. Bright classroom.",
+  "1.3": "A gigantic orchestra conductor as tall as a tower, in a black tailcoat with wild flowing hair, stands in a school yard and teaches a whole school at once, waving a baton as long as a flagpole at a blackboard that covers the entire wall of the school building, with chalk drawings of a sun, a cat and a tree. Tiny children at desks raise their hands.",
+  "2.1": "In a cozy classroom a big friendly furry orange monster with small curved horns, big round eyes, glasses and a tie stands at the blackboard and teaches a class of little furry monsters of different colors sitting at small desks. It draws a simple chalk sun on the board, and the little monsters raise their paws eagerly.",
+  "2.2": "In a cozy classroom a big friendly furry orange monster with small curved horns, glasses and a tie teaches with exactly four arms at once: it draws on exactly two blackboards, holds a book and pats a little monster on the head, while a class of exactly twelve little furry monsters of different colors raise all their paws. Chalk dust flies.",
+  "2.3": "A gigantic friendly furry orange monster as tall as a mountain, with small curved horns, glasses and a tie, stands in a green valley and teaches thousands of tiny furry monsters sitting at desks on the hillsides, drawing a chalk sun on a sheer cliff face as on a blackboard. The tiny monsters raise their paws.",
+  "3.1": "In a moving metro car a male teacher in glasses and a tie gives a lesson: a small green blackboard hangs between the doors, schoolchildren sit on the seats with notebooks on their knees and hold the handrails, and he draws a chalk tree on the board while the train sways. Tunnel lights flash past the windows.",
+  "3.2": "In a moving metro train a male teacher in glasses and a tie teaches exactly three classes at once in three cars, running through the connecting doors from car to car with chalk in both hands, while in every car the pupils hold the handrails and write in their notebooks, and every car has its own small blackboard. Tunnel lights flash.",
+  "3.3": "A gigantic male teacher in glasses and a tie, as tall as a tower, kneels beside an elevated metro line in the city and gives a lesson to a whole passing metro train: he draws a chalk sun on a blackboard as big as a building, and tiny pupils press against every car window and take notes.",
+  "_ru": {
+   "1.1": "Дирижёр во фраке и с растрёпанной гривой стоит у школьной доски и учит первоклассников, размахивая дирижёрской палочкой вместо указки.",
+   "1.2": "Дирижёр во фраке с растрёпанной гривой стоит у школьной доски и учит класс из двадцати первоклассников, управляя ими палочкой, как оркестром: все двадцать в один и тот же миг поднимают руки, а другой рукой он показывает на нарисованные мелом солнце, кота и дерево. Светлый класс.",
+   "1.3": "Дирижёр-великан ростом с башню, во фраке и с растрёпанной гривой, стоит на школьном дворе и учит сразу всю школу, размахивая палочкой длиной с флагшток перед доской во всю стену школьного здания, на которой мелом нарисованы солнце, кот и дерево. Крошечные дети за партами поднимают руки.",
+   "2.1": "В уютном классе большой добрый мохнатый оранжевый монстр с маленькими загнутыми рожками, большими круглыми глазами, в очках и галстуке стоит у доски и учит класс маленьких мохнатых монстриков разных цветов, которые сидят за маленькими партами. Он рисует мелом на доске простое солнце, а монстрики старательно тянут лапки.",
+   "2.2": "В уютном классе большой добрый мохнатый оранжевый монстр с маленькими загнутыми рожками, в очках и галстуке, учит сразу четырьмя руками: рисует на двух досках, держит книгу и гладит по голове маленького монстрика, а класс из двенадцати мохнатых монстриков разных цветов тянет вверх все лапки. Летит меловая пыль.",
+   "2.3": "Добрый мохнатый оранжевый монстр-великан ростом с гору, с маленькими загнутыми рожками, в очках и галстуке, стоит в зелёной долине и учит тысячи крошечных мохнатых монстриков, сидящих за партами на склонах холмов, рисуя мелом солнце на отвесной скале, как на доске. Крошечные монстрики тянут лапки.",
+   "3.1": "В едущем вагоне метро учитель в очках и галстуке ведёт урок: между дверями висит маленькая зелёная доска, школьники сидят на сиденьях с тетрадками на коленях и держатся за поручни, а он рисует мелом на доске дерево, пока поезд покачивается. За окнами мелькают огни тоннеля.",
+   "3.2": "В едущем поезде метро учитель в очках и галстуке ведёт уроки сразу у трёх классов в трёх вагонах и с мелом в обеих руках бегает через межвагонные двери из вагона в вагон, а в каждом вагоне ученики держатся за поручни и пишут в тетрадях, и в каждом вагоне своя маленькая доска. Мелькают огни тоннеля.",
+   "3.3": "Учитель-великан в очках и галстуке, ростом с башню, опустился на колено у надземной линии метро в городе и ведёт урок для целого проезжающего поезда: рисует мелом солнце на доске величиной со здание, а крошечные ученики прильнули ко всем окнам вагонов и записывают."
+  }
  }
 }
