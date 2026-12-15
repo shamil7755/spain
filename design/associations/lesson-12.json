@@ -482,5 +482,245 @@
    "3.2": "На заснеженной ветке за морозным окном сидят в ряд три пухлых воробья в крошечных вязаных шерстяных свитерах с узором из снежинок и гордо распушились. Старик за окном, который эти свитера связал, улыбается и показывает на спицах ещё один крошечный свитер. Падают снежинки.",
    "3.3": "Гигантский пухлый воробей размером с дом сидит на заснеженной крыше деревенского дома в гигантском вязаном шерстяном свитере с узором из снежинок и гордо распушился. Старик со спицами стоит во дворе внизу и любуется своей работой, а крошечные соседи изумлённо глазеют."
   }
+ },
+ "el abrigo": {
+  "_title": "el abrigo — пальто",
+  "_sound": "абрИго",
+  "_best": 1,
+  "_key": [
+   "«а брюки?»",
+   "обруч",
+   "обрызгать"
+  ],
+  "_assoc": [
+   "солидный мужчина стоит на зимней улице в длинном тёплом пальто, шляпе и шарфе, но без брюк: в трусах в горошек и носках",
+   "солидный мужчина в длинном тёмном пальто, шляпе и шарфе крутит на заснеженной улице яркий обруч прямо поверх пальто",
+   "велосипедист влетает в огромную лужу и обрызгивает с головы до ног мужчину в новеньком светлом пальто"
+  ],
+  "_why": [
+   "abrigo на слух похоже на «а брюки?»: пальто надел, а брюки забыл",
+   "«ОБРуч» → ABRigo: безударное «о» звучит как «а», и начало «абр» то же",
+   "«ОБРЫЗгать» → ABRIgo: похожее начало «абры/абри»"
+  ],
+  "1.1": "A respectable man stands on a snowy winter street in a long warm dark overcoat, a hat and a scarf, with a briefcase in his hand, but he has forgotten his trousers: below the coat his bare legs, polka-dot boxer shorts and socks with shoes are visible. He has not noticed it yet. A lady nearby points at his legs in surprise.",
+  "1.2": "Exactly three respectable men stand in a row on a snowy winter street in long warm dark overcoats, hats and scarves, with briefcases in their hands, but all three have forgotten their trousers: below the coats their bare legs, polka-dot boxer shorts and socks with shoes are visible. They have not noticed it yet. A lady nearby points at their legs in surprise.",
+  "1.3": "A gigantic respectable man as tall as a tower, in a long warm dark overcoat, a hat and a scarf, stands among snowy city buildings with a briefcase, but he has forgotten his trousers: below the coat his bare legs, polka-dot boxer shorts and socks with shoes are visible. Tiny passers-by point at his legs in surprise.",
+  "2.1": "On a snowy winter street, a respectable man in a long warm dark overcoat, a hat and a scarf spins a big bright hula hoop around his waist right over the coat, the hoop whirling and the coat flaps swinging. He laughs, his briefcase stands in the snow. Passers-by stop and stare. The overcoat and the hoop are the center of the picture.",
+  "2.2": "On a snowy winter street, a respectable man in a long warm dark overcoat, a hat and a scarf spins exactly three big bright hula hoops at once around his waist right over the coat, the hoops whirling and the coat flaps swinging. He laughs, his briefcase stands in the snow. Passers-by stop and stare.",
+  "2.3": "In a snowy city square, a respectable man in a long warm dark overcoat, a hat and a scarf spins a gigantic bright hula hoop as wide as the whole square around his waist right over the coat. The hoop whirls past the lamp posts, and tiny passers-by jump over it and stare in amazement.",
+  "3.1": "A man in a brand-new long light beige overcoat stands proudly at the edge of the sidewalk, and a passing cyclist rides through a huge puddle and splashes him from head to toe with a fountain of muddy water. The man freezes in shock, his arms spread, the new coat dripping. Rainy city street.",
+  "3.2": "Exactly three men in brand-new long light beige overcoats stand proudly in a row at the edge of the sidewalk, and a passing cyclist rides through a huge puddle and splashes all three from head to toe with a fountain of muddy water. They freeze in shock, arms spread, the new coats dripping. Rainy city street.",
+  "3.3": "A cyclist rides through a gigantic puddle on a city street, and a gigantic wave of muddy splashes as tall as a tower rises over a man in a brand-new long light beige overcoat standing on the sidewalk. He freezes in shock, arms spread. Tiny passers-by under umbrellas stare in amazement.",
+  "_ru": {
+   "1.1": "Солидный мужчина стоит на зимней улице в длинном тёплом пальто, шляпе и шарфе, но без брюк: в трусах в горошек и носках.",
+   "1.2": "Трое солидных мужчин стоят в ряд на зимней улице в длинных тёплых тёмных пальто, шляпах и шарфах, с портфелями в руках, но все трое забыли надеть брюки: из-под пальто видны голые ноги, трусы в горошек и носки с ботинками. Они этого ещё не заметили. Дама рядом удивлённо показывает на их ноги.",
+   "1.3": "Гигантский солидный мужчина ростом с башню, в длинном тёплом тёмном пальто, шляпе и шарфе, стоит с портфелем среди заснеженных городских домов, но забыл надеть брюки: из-под пальто видны голые ноги, трусы в горошек и носки с ботинками. Крошечные прохожие удивлённо показывают на его ноги.",
+   "2.1": "На заснеженной зимней улице солидный мужчина в длинном тёплом тёмном пальто, шляпе и шарфе крутит на талии прямо поверх пальто большой яркий обруч: обруч вертится, полы пальто разлетаются. Он смеётся, его портфель стоит в снегу. Прохожие останавливаются и глазеют. Пальто и обруч в центре картинки.",
+   "2.2": "На заснеженной зимней улице солидный мужчина в длинном тёплом тёмном пальто, шляпе и шарфе крутит на талии прямо поверх пальто сразу три больших ярких обруча: обручи вертятся, полы пальто разлетаются. Он смеётся, его портфель стоит в снегу. Прохожие останавливаются и глазеют.",
+   "2.3": "На заснеженной городской площади солидный мужчина в длинном тёплом тёмном пальто, шляпе и шарфе крутит на талии прямо поверх пальто гигантский яркий обруч шириной во всю площадь. Обруч проносится мимо фонарей, а крошечные прохожие перепрыгивают через него и изумлённо глазеют.",
+   "3.1": "Мужчина в новеньком длинном светло-бежевом пальто гордо стоит у края тротуара, а проезжающий велосипедист влетает в огромную лужу и обрызгивает его с головы до ног фонтаном грязной воды. Мужчина застыл в шоке, раскинув руки, с нового пальто капает. Дождливая городская улица.",
+   "3.2": "Трое мужчин в новеньких длинных светло-бежевых пальто гордо стоят в ряд у края тротуара, а проезжающий велосипедист влетает в огромную лужу и обрызгивает всех троих с головы до ног фонтаном грязной воды. Они застыли в шоке, раскинув руки, с новых пальто капает. Дождливая городская улица.",
+   "3.3": "Велосипедист влетает в гигантскую лужу на городской улице, и над мужчиной в новеньком длинном светло-бежевом пальто, стоящим на тротуаре, поднимается гигантская волна грязных брызг высотой с башню. Он застыл в шоке, раскинув руки. Крошечные прохожие под зонтами изумлённо глазеют."
+  }
+ },
+ "los pantalones": {
+  "_title": "los pantalones — брюки, штаны",
+  "_sound": "панталОнес",
+  "_best": 1,
+  "_key": [
+   "панталоны",
+   "палатка",
+   "баллон"
+  ],
+  "_assoc": [
+   "мужчина идёт в невероятно широких полосатых штанах на подтяжках, и во второй штанине рядом с его ногой шагает его собака",
+   "двое мужчин утром выползают в лесном лагере из палатки, сшитой из гигантских полосатых брюк: две штанины служат входами",
+   "мужчина подключает к своим широченным полосатым брюкам шланг красного газового баллона, брюки надуваются, и он взлетает"
+  ],
+  "_why": [
+   "pantalones это наши «панталоны», слова родственные",
+   "«ПАЛАТка» → PANTALones: почти те же звуки «п-а-л-а-т» и «п-а-н-т-а-л»",
+   "«балЛОН» → pantaLONes: то же ударное «лон»"
+  ],
+  "1.1": "A cheerful man walks along a street in absurdly wide striped trousers held up by suspenders, so wide that his dog walks inside the second trouser leg next to his own leg, its head peeking out at the waist. Each trouser leg is as wide as a barrel. Sunny street, the huge trousers fill the picture.",
+  "1.2": "Exactly three cheerful men walk in a row along a street in absurdly wide striped trousers held up by suspenders, so wide that each of them has his dog walking inside the second trouser leg next to his own leg, its head peeking out at the waist. Sunny street, the huge trousers fill the picture.",
+  "1.3": "A cheerful man walks along a city street in gigantic striped trousers held up by suspenders, each trouser leg as wide as a house, and inside the second trouser leg a whole pack of dogs trots along next to his leg, their heads peeking out at the waist. Tiny passers-by step aside and stare in amazement.",
+  "2.1": "At a forest campsite, two men crawl out in the morning from a tent made of a pair of gigantic striped trousers: the two wide trouser legs form two tunnel entrances, the waist with suspenders is stretched over poles. A campfire smokes nearby, pine trees around. The trouser tent is the center of the picture.",
+  "2.2": "At a forest campsite stand exactly three tents made of pairs of gigantic striped trousers: in each, the two wide trouser legs form two tunnel entrances and the waist with suspenders is stretched over poles. Men crawl out of the trouser legs in the morning and stretch. A campfire smokes nearby, pine trees around.",
+  "2.3": "In a mountain valley stands a gigantic tent as big as a house made of a pair of striped trousers: the two trouser legs form two tunnel entrances, the waist with suspenders is stretched over tall poles. A whole group of male climbers crawls out of it in the morning, and tiny marmots on the rocks stare in amazement.",
+  "3.1": "In a sunny park, a cheerful man connects the hose of a big red gas cylinder to his absurdly wide striped trousers, and they inflate so much that he slowly floats up into the air, holding his hat. The red cylinder stands on the grass hissing, passers-by look up in surprise.",
+  "3.2": "In a sunny park, exactly three cheerful men connect the hoses of three big red gas cylinders to their absurdly wide striped trousers, and they inflate so much that all three slowly float up into the air, holding their hats. The red cylinders stand on the grass hissing, passers-by look up in surprise.",
+  "3.3": "A gigantic red gas cylinder as tall as a tower stands in a city square and inflates through a long hose the absurdly wide striped trousers of a cheerful man, who floats high above the rooftops holding his hat. Tiny passers-by look up and point in amazement.",
+  "_ru": {
+   "1.1": "Мужчина идёт в невероятно широких полосатых штанах на подтяжках, и во второй штанине рядом с его ногой шагает его собака.",
+   "1.2": "Трое весёлых мужчин идут в ряд по улице в невероятно широких полосатых штанах на подтяжках, таких широких, что у каждого во второй штанине рядом с его ногой шагает его собака, а её голова выглядывает у пояса. Солнечная улица, огромные штаны занимают всю картинку.",
+   "1.3": "Весёлый мужчина идёт по городской улице в гигантских полосатых штанах на подтяжках, каждая штанина шириной с дом, и во второй штанине рядом с его ногой трусит целая стая собак, а их головы выглядывают у пояса. Крошечные прохожие расступаются и изумлённо глазеют.",
+   "2.1": "В лесном лагере утром двое мужчин выползают из палатки, сделанной из гигантских полосатых брюк: две широкие штанины служат двумя входами-туннелями, а пояс с подтяжками натянут на шесты. Рядом дымится костёр, вокруг сосны. Палатка из брюк в центре картинки.",
+   "2.2": "В лесном лагере стоят три палатки из гигантских полосатых брюк: у каждой две широкие штанины служат двумя входами-туннелями, а пояс с подтяжками натянут на шесты. Утром из штанин выползают мужчины и потягиваются. Рядом дымится костёр, вокруг сосны.",
+   "2.3": "В горной долине стоит гигантская палатка размером с дом из полосатых брюк: две штанины служат двумя входами-туннелями, пояс с подтяжками натянут на высокие шесты. Утром из неё выползает целая группа альпинистов-мужчин, а крошечные сурки на скалах изумлённо глазеют.",
+   "3.1": "В солнечном парке весёлый мужчина подсоединяет шланг большого красного газового баллона к своим нелепо широким полосатым брюкам, и они надуваются так, что он медленно взлетает в воздух, придерживая шляпу. Красный баллон шипит на траве, прохожие удивлённо смотрят вверх.",
+   "3.2": "В солнечном парке трое весёлых мужчин подсоединяют шланги трёх больших красных газовых баллонов к своим нелепо широким полосатым брюкам, и брюки надуваются так, что все трое медленно взлетают в воздух, придерживая шляпы. Красные баллоны шипят на траве, прохожие удивлённо смотрят вверх.",
+   "3.3": "Гигантский красный газовый баллон высотой с башню стоит на городской площади и через длинный шланг надувает нелепо широкие полосатые брюки весёлого мужчины, который парит высоко над крышами, придерживая шляпу. Крошечные прохожие смотрят вверх и изумлённо показывают пальцами."
+  }
+ },
+ "los zapatos": {
+  "_title": "los zapatos — туфли",
+  "_sound": "сапАтос",
+  "_best": 1,
+  "_key": [
+   "сапоги",
+   "шпагат",
+   "спасатель"
+  ],
+  "_assoc": [
+   "кот в сапогах снял свои высокие сапоги и восхищённо примеряет пару блестящих лакированных туфель",
+   "мужчина на сцене сел на идеальный шпагат, и на его ногах, смотрящих в разные стороны, блестят новенькие лакированные туфли",
+   "мускулистый спасатель бежит по пляжу к воде со спасательным кругом, а на ногах у него блестящие лакированные туфли, которые вязнут в песке"
+  ],
+  "_why": [
+   "zapatos начинается как слово «сапоги»",
+   "«шПАгАТ» → zaPATos: похожие звуки «шпа…ат» и «сапат»",
+   "«СПАСАТель» → ZAPATos: почти те же звуки «спа-сат» и «са-пат»"
+  ],
+  "1.1": "A fairy-tale cat in a hat with a feather and a cape sits on a stool in a shoe shop. His tall leather boots stand aside on the floor, and he admiringly tries on a pair of shiny black patent leather shoes with laces, lifting one foot to look at it. A shoemaker holds a shoehorn. Shelves with shoe boxes.",
+  "1.2": "Exactly three fairy-tale cats in hats with feathers and capes sit in a row on stools in a shoe shop. Their tall leather boots stand aside on the floor, and they admiringly try on pairs of shiny black patent leather shoes with laces, each lifting one foot to look at it. A shoemaker holds a shoehorn. Shelves with shoe boxes.",
+  "1.3": "A fairy-tale cat in a hat with a feather and a cape stands in a town square and admiringly climbs into a gigantic shiny black patent leather shoe with laces, as big as a house, while his tall leather boots stand aside. A tiny shoemaker with a shoehorn and tiny passers-by stare in amazement.",
+  "2.1": "On a stage under a spotlight, a man in a plain tracksuit does perfect splits on the floor, his legs stretched in opposite directions, and on his feet shine a pair of brand-new black patent leather shoes with laces, pointing left and right. He smiles proudly with his arms spread. The shiny shoes are clearly visible.",
+  "2.2": "On a stage under spotlights, exactly three men in plain tracksuits do perfect splits side by side, their legs stretched in opposite directions, and on their feet shine brand-new black patent leather shoes with laces, pointing left and right. They smile proudly with their arms spread. The shiny shoes are clearly visible.",
+  "2.3": "A gigantic man in a plain tracksuit, as tall as a tower, does perfect splits across a whole city square, one leg reaching one end of the square and the other leg the opposite end, with gigantic black patent leather shoes shining on his feet. Tiny passers-by walk around the shoes and stare in amazement.",
+  "3.1": "On a sunny sea beach, a muscular male lifeguard in red swimming shorts runs across the hot sand toward the water with a red-and-white lifebuoy, and on his feet he wears brand-new shiny black patent leather shoes with laces that sink into the sand. Holidaymakers under umbrellas stare at his shoes in surprise.",
+  "3.2": "On a sunny sea beach, exactly three muscular male lifeguards in red swimming shorts run side by side across the hot sand toward the water with red-and-white lifebuoys, and all of them wear brand-new shiny black patent leather shoes with laces that sink into the sand. Holidaymakers under umbrellas stare at their shoes in surprise.",
+  "3.3": "A gigantic muscular male lifeguard in red swimming shorts, as tall as a tower, strides across a sunny beach into the sea with a red-and-white lifebuoy as big as a house, wearing gigantic shiny black patent leather shoes that leave deep footprints in the sand. Tiny holidaymakers under umbrellas stare up in amazement.",
+  "_ru": {
+   "1.1": "Кот в сапогах снял свои высокие сапоги и восхищённо примеряет пару блестящих лакированных туфель.",
+   "1.2": "Три сказочных кота в шляпах с пером и плащах сидят в ряд на табуретах в обувном магазине. Их высокие кожаные сапоги стоят в сторонке на полу, а коты восхищённо примеряют блестящие чёрные лакированные туфли со шнурками, приподнимая ногу, чтобы полюбоваться. Сапожник держит рожок для обуви. Полки с обувными коробками.",
+   "1.3": "Сказочный кот в шляпе с пером и плаще стоит на городской площади и восхищённо забирается в гигантскую блестящую чёрную лакированную туфлю со шнурками размером с дом, а его высокие кожаные сапоги стоят в сторонке. Крошечный сапожник с рожком для обуви и крошечные прохожие изумлённо глазеют.",
+   "2.1": "На сцене в луче прожектора мужчина в простой спортивной форме сел на идеальный шпагат, ноги вытянуты в разные стороны, и на ногах у него блестят новенькие чёрные лакированные туфли со шнурками, носками влево и вправо. Он гордо улыбается, раскинув руки. Блестящие туфли хорошо видны.",
+   "2.2": "На сцене в лучах прожекторов трое мужчин в простой спортивной форме рядом сели на идеальный шпагат, ноги вытянуты в разные стороны, и на ногах у них блестят новенькие чёрные лакированные туфли со шнурками, носками влево и вправо. Они гордо улыбаются, раскинув руки. Блестящие туфли хорошо видны.",
+   "2.3": "Гигантский мужчина в простой спортивной форме ростом с башню сел на идеальный шпагат через всю городскую площадь: одна нога достаёт до одного края площади, другая до противоположного, и на ногах сверкают гигантские чёрные лакированные туфли. Крошечные прохожие обходят туфли и изумлённо глазеют.",
+   "3.1": "На солнечном морском пляже мускулистый спасатель в красных плавательных шортах бежит по горячему песку к воде с красно-белым спасательным кругом, а на ногах у него новенькие блестящие чёрные лакированные туфли со шнурками, которые вязнут в песке. Отдыхающие под зонтиками удивлённо смотрят на его туфли.",
+   "3.2": "На солнечном морском пляже трое мускулистых спасателей в красных плавательных шортах бегут рядом по горячему песку к воде с красно-белыми спасательными кругами, и на всех новенькие блестящие чёрные лакированные туфли со шнурками, которые вязнут в песке. Отдыхающие под зонтиками удивлённо смотрят на их туфли.",
+   "3.3": "Гигантский мускулистый спасатель в красных плавательных шортах ростом с башню шагает по солнечному пляжу в море с красно-белым спасательным кругом размером с дом, а на ногах у него гигантские блестящие чёрные лакированные туфли, оставляющие в песке глубокие следы. Крошечные отдыхающие под зонтиками изумлённо смотрят вверх."
+  }
+ },
+ "grande": {
+  "_title": "grande — большой",
+  "_sound": "грАндэ",
+  "_best": 1,
+  "_key": [
+   "«грандиозный»",
+   "ландыш",
+   "гранёный стакан"
+  ],
+  "_assoc": [
+   "грандиозный слон стоит посреди города: он выше небоскрёбов, а люди и машины внизу размером с муравьёв",
+   "на лесной поляне среди обычных крошечных ландышей вырос огромный ландыш ростом с человека, и турист нюхает его цветок",
+   "в столовой мужчина пьёт через длинную соломинку компот из огромного гранёного стакана ростом с него самого"
+  ],
+  "_why": [
+   "grande родня слову «грандиозный»",
+   "«лАНДыш» → grANDe: то же ударное «анд»",
+   "«ГРАНёный» → GRANde: то же начало «гран»"
+  ],
+  "1.1": "A colossal elephant stands in the middle of a modern city, towering high above the skyscrapers, its head in the clouds. Tiny cars drive between its legs like toys, tiny people look up from the streets, a small airplane flies around its ear. Bright daylight, the enormous size is the whole point.",
+  "1.2": "Exactly three colossal elephants stand side by side in the middle of a modern city, towering high above the skyscrapers, their heads in the clouds. Tiny cars drive between their legs like toys, tiny people look up from the streets, small airplanes fly around their ears. Bright daylight, the enormous size is the whole point.",
+  "1.3": "An unimaginably colossal elephant stands with its feet among whole cities, its back above the clouds and its head among the stars of outer space. Mountains look like pebbles beside its feet, tiny airplanes circle around its legs like midges, and tiny people in the cities look up in amazement. The enormous size is the whole point.",
+  "2.1": "In a sunny forest clearing, a huge lily of the valley as tall as a man grows among ordinary small ones, its huge white bell-shaped flowers hanging in a row. A surprised hiker stands next to it and smells one of the flowers. Fresh green leaves, sunbeams through the trees.",
+  "2.2": "In a sunny forest clearing, exactly three huge lilies of the valley as tall as men grow side by side among ordinary small ones, their huge white bell-shaped flowers hanging in rows. Surprised hikers stand next to them and smell the flowers. Fresh green leaves, sunbeams through the trees.",
+  "2.3": "A gigantic lily of the valley as tall as a tower grows in the middle of a forest, rising above the treetops, its white bell-shaped flowers as big as houses hanging from the curved stem. Tiny hikers with backpacks stand at its foot and stare up in amazement, tiny birds fly between the flowers.",
+  "3.1": "In an old canteen, a man sits at a table in front of a huge faceted drinking glass as tall as he is, full of red berry compote, and drinks from it through a very long straw, his eyes wide. Ordinary small faceted glasses stand around for comparison. The huge faceted glass is the center of the picture.",
+  "3.2": "In an old canteen, a man sits at a table in front of exactly three huge faceted drinking glasses as tall as he is, full of red berry compote, and drinks from all three at once through three very long straws, his eyes wide. Ordinary small faceted glasses stand around for comparison.",
+  "3.3": "A gigantic faceted drinking glass as tall as a tower, full of red berry compote, stands in a city square, its faceted sides sparkling in the sun. A very long straw reaches from it to the roof of a nearby building, where a man sits and drinks. Tiny passers-by around it stare up in amazement.",
+  "_ru": {
+   "1.1": "Грандиозный слон стоит посреди города: он выше небоскрёбов, а люди и машины внизу размером с муравьёв.",
+   "1.2": "Три колоссальных слона стоят рядом посреди современного города, возвышаясь над небоскрёбами, головы в облаках. Между их ногами, как игрушки, едут крошечные машины, крошечные люди смотрят вверх с улиц, вокруг их ушей летают маленькие самолёты. Яркий день, вся суть в огромном размере.",
+   "1.3": "Невообразимо колоссальный слон стоит ногами среди целых городов, спина выше облаков, а голова среди звёзд открытого космоса. Горы рядом с его ногами кажутся камешками, вокруг его ног, как мошки, кружат крошечные самолёты, а крошечные люди в городах изумлённо смотрят вверх. Вся суть в огромном размере.",
+   "2.1": "На солнечной лесной поляне среди обычных маленьких ландышей растёт огромный ландыш ростом с человека, его огромные белые цветки-колокольчики висят рядком. Удивлённый турист стоит рядом и нюхает один из цветков. Свежие зелёные листья, сквозь деревья падают солнечные лучи.",
+   "2.2": "На солнечной лесной поляне среди обычных маленьких ландышей рядом растут три огромных ландыша ростом с человека, их огромные белые цветки-колокольчики висят рядками. Удивлённые туристы стоят рядом и нюхают цветки. Свежие зелёные листья, сквозь деревья падают солнечные лучи.",
+   "2.3": "Гигантский ландыш высотой с башню растёт посреди леса и возвышается над верхушками деревьев, его белые цветки-колокольчики размером с дом свисают с изогнутого стебля. Крошечные туристы с рюкзаками стоят у его подножия и изумлённо смотрят вверх, между цветками летают крошечные птицы.",
+   "3.1": "В старой столовой мужчина сидит за столом перед огромным гранёным стаканом ростом с него самого, полным красного ягодного компота, и пьёт из него через очень длинную соломинку, вытаращив глаза. Вокруг для сравнения стоят обычные маленькие гранёные стаканы. Огромный гранёный стакан в центре картинки.",
+   "3.2": "В старой столовой мужчина сидит за столом перед тремя огромными гранёными стаканами ростом с него самого, полными красного ягодного компота, и пьёт сразу из всех трёх через три очень длинные соломинки, вытаращив глаза. Вокруг для сравнения стоят обычные маленькие гранёные стаканы.",
+   "3.3": "Гигантский гранёный стакан высотой с башню, полный красного ягодного компота, стоит на городской площади, его грани сверкают на солнце. От него тянется очень длинная соломинка к крыше соседнего дома, где сидит и пьёт мужчина. Крошечные прохожие вокруг изумлённо смотрят вверх."
+  }
+ },
+ "pequeño": {
+  "_title": "pequeño — маленький",
+  "_sound": "пекЕньо",
+  "_best": 1,
+  "_key": [
+   "пекинес",
+   "печенье",
+   "пешка"
+  ],
+  "_assoc": [
+   "крошечный пекинес стоит на кончике пальца хозяина и важно лает, он не больше монеты на ладони",
+   "на большой тарелке перед мужчиной лежит одно печенье не больше крошки, и он недоверчиво щурится на него",
+   "среди больших живых шахматных фигур гордо стоит крошечная пешка не больше пуговицы, и фигуры удивлённо её разглядывают"
+  ],
+  "_why": [
+   "pequeño читается «пекеньо», начало как у слова «пекинес»",
+   "«ПЕЧЕНЬе» → PEQUEÑo: почти то же «печень/пекень»",
+   "«ПЕшКа» → PEQueño: то же «пе» в начале и «к» следом"
+  ],
+  "1.1": "Extreme close-up of a man's hand: a tiny fluffy Pekingese dog with a flat face stands on the tip of his index finger and barks importantly. The whole dog is no bigger than his fingernail. A coin lies on his open palm just below the finger, and that coin is twice as wide as the whole dog. The man's huge face fills the blurred background, he smiles at the dog tenderly. Warm light.",
+  "1.2": "Extreme close-up of a male hand: exactly three tiny fluffy Pekingese dogs with flat faces stand on the tips of three of his fingers and bark importantly. Each dog is no bigger than his fingernail. A coin lies on his open palm, and that coin is twice as wide as any of the dogs. The man smiles at them tenderly in the blurred background. Warm light.",
+  "1.3": "Extreme close-up of a male fingertip: on it stands a fluffy Pekingese dog no bigger than a grain of rice, barking importantly. A whole crowd of huge curious people bends over the hand and squints at the barely visible dog in amazement, one of them holding a coin that looks enormous beside it. Warm light.",
+  "2.1": "At a kitchen table, on a big white plate in front of a man lies a single tiny round cookie no bigger than a crumb. The man leans very close to the plate and squints at the cookie in disbelief, holding a teaspoon. Warm light, the tiny cookie on the huge plate is the center of the picture.",
+  "2.2": "At a kitchen table, on a big white plate in front of a man lie exactly three tiny round cookies, each no bigger than a crumb. The man leans very close to the plate and squints at them in disbelief, holding a teaspoon. Warm light, the three tiny cookies on the huge plate are the center of the picture.",
+  "2.3": "On a huge white plate as wide as a table lies a single round cookie no bigger than a grain of sand, and a whole crowd of huge curious people bends over the plate, squinting at the barely visible cookie in amazement. One of them points at it with a fingertip that looks gigantic beside it. Warm light.",
+  "3.1": "On a big wooden chessboard stand ordinary large living chess pieces with cartoon faces, and among them proudly stands one tiny pawn no bigger than a button. The big pieces bend down and look at it in surprise. The tiny pawn is the center of the picture, warm light, a dark blurred background.",
+  "3.2": "On a big wooden chessboard stand ordinary large living chess pieces with cartoon faces, and among them proudly stand exactly three tiny pawns, each no bigger than a button. The big pieces bend down and look at them in surprise. The three tiny pawns are the center of the picture, warm light.",
+  "3.3": "On a huge wooden chessboard stand gigantic living chess pieces with cartoon faces, as tall as towers, and in the middle of one square stands a pawn no bigger than a grain of sand. The gigantic pieces bend low over it and squint in amazement, trying to see it. Warm light.",
+  "_ru": {
+   "1.1": "Крошечный пекинес стоит на кончике пальца хозяина и важно лает, он не больше монеты на ладони.",
+   "1.2": "Крупный план мужской руки: на кончиках трёх его пальцев стоят три крошечных пушистых пекинеса с приплюснутыми мордочками и важно лают. Каждый не больше его ногтя. На раскрытой ладони лежит монета, и она вдвое шире любого из пёсиков. На размытом фоне мужчина нежно им улыбается. Тёплый свет.",
+   "1.3": "Крупный план кончика мужского пальца: на нём стоит пушистый пекинес, не больше рисового зёрнышка, и важно лает. Над рукой склонилась целая толпа огромных любопытных людей и изумлённо щурится на едва заметного пёсика, а один из них держит монету, которая рядом с ним кажется огромной. Тёплый свет.",
+   "2.1": "За кухонным столом перед мужчиной на большой белой тарелке лежит одно-единственное крошечное круглое печенье, не больше крошки. Мужчина низко наклонился к тарелке и недоверчиво щурится на печенье, держа чайную ложечку. Тёплый свет, крошечное печенье на огромной тарелке в центре картинки.",
+   "2.2": "За кухонным столом перед мужчиной на большой белой тарелке лежат три крошечных круглых печенья, каждое не больше крошки. Мужчина низко наклонился к тарелке и недоверчиво на них щурится, держа чайную ложечку. Тёплый свет, три крошечных печенья на огромной тарелке в центре картинки.",
+   "2.3": "На огромной белой тарелке шириной со стол лежит одно круглое печенье, не больше песчинки, а над тарелкой склонилась целая толпа огромных любопытных людей и изумлённо щурится на едва заметное печенье. Один из них показывает на него кончиком пальца, который рядом с ним кажется гигантским. Тёплый свет.",
+   "3.1": "На большой деревянной шахматной доске стоят обычные крупные живые шахматные фигуры с мультяшными лицами, а среди них гордо стоит одна крошечная пешка, не больше пуговицы. Большие фигуры наклонились и удивлённо её разглядывают. Крошечная пешка в центре картинки, тёплый свет, тёмный размытый фон.",
+   "3.2": "На большой деревянной шахматной доске стоят обычные крупные живые шахматные фигуры с мультяшными лицами, а среди них гордо стоят три крошечные пешки, каждая не больше пуговицы. Большие фигуры наклонились и удивлённо их разглядывают. Три крошечные пешки в центре картинки, тёплый свет.",
+   "3.3": "На огромной деревянной шахматной доске стоят гигантские живые шахматные фигуры с мультяшными лицами высотой с башню, а посреди одной клетки стоит пешка, не больше песчинки. Гигантские фигуры низко склонились над ней и изумлённо щурятся, пытаясь её разглядеть. Тёплый свет."
+  }
+ },
+ "caro": {
+  "_title": "caro — дорогой",
+  "_sound": "кАро",
+  "_best": 1,
+  "_key": [
+   "карета",
+   "карман",
+   "карп"
+  ],
+  "_assoc": [
+   "в витрине сверкает золотая карета в бриллиантах, а покупатель с пустым кошельком видит ценник и падает в обморок",
+   "перед витриной с одной-единственной клубникой и огромным ценником мужчина выворачивает пустые карманы",
+   "великолепный карп кои плавает в хрустальном аквариуме на бархатном пьедестале рядом с огромным ценником, а покупатель разинул рот"
+  ],
+  "_why": [
+   "caro звучит как начало слова «карета»",
+   "«КАРман» → CARo: то же ударное начало «кар»",
+   "«КАРп» → CARo: то же ударное начало «кар»"
+  ],
+  "1.1": "In a luxury showroom stands a magnificent golden carriage studded with diamonds, on a pedestal behind a velvet rope. Beside it a price display shows a huge stack of gold coin symbols. A male customer holding an open empty wallet faints at the sight of the price, falling backward with his eyes rolled up. A smug salesman in white gloves.",
+  "1.2": "In a luxury showroom stand exactly three magnificent gilded carriages studded with diamonds, on pedestals behind a velvet rope. Beside them price displays show huge stacks of coin symbols. Exactly three male customers holding open empty wallets faint at the sight of the prices, falling backward with their eyes rolled up. A smug salesman in white gloves.",
+  "1.3": "In a city square stands a gigantic gilded carriage studded with diamonds, as big as a house, on a pedestal behind a velvet rope, and beside it a price display shows a stack of coin symbols as tall as a tower. A male customer with an open empty wallet faints at the sight of it, and tiny passers-by stare in amazement.",
+  "2.1": "In front of a luxury shop window, where a single strawberry lies on a velvet pillow under a glass dome next to a price tag covered with a long row of coin symbols, a man turns both pockets inside out: they are completely empty, only a button and a crumb fall out. He looks at them sadly.",
+  "2.2": "In front of a luxury shop window, where a single strawberry lies on a velvet pillow under a glass dome next to a price tag covered with a long row of coin symbols, exactly three men in a row turn their pockets inside out: all are completely empty, only buttons and crumbs fall out. They look at them sadly.",
+  "2.3": "In a city square in front of a luxury shop window with a single strawberry on a velvet pillow and a price tag covered with coin symbols, a man turns out a gigantic empty pocket as big as a house that hangs down to the ground. Tiny passers-by peek inside it and find nothing but a single button.",
+  "3.1": "In a luxury boutique, a magnificent big koi carp with bright red, white and black patches swims alone in a crystal aquarium on a velvet pedestal, under a spotlight, next to a price tag covered with a long row of coin symbols. A customer bends toward the aquarium with his mouth wide open in shock.",
+  "3.2": "In a luxury boutique, exactly three magnificent big koi carps with bright red, white and black patches swim in three crystal aquariums on velvet pedestals, under spotlights, each next to a price tag covered with a long row of coin symbols. A customer stands before them with his mouth wide open in shock.",
+  "3.3": "A gigantic koi carp with bright red, white and black patches, as big as a house, swims in a gigantic crystal aquarium on a velvet pedestal in a city square, next to a price tag with a row of coin symbols as long as the whole square. Tiny passers-by stare at it with their mouths open in shock.",
+  "_ru": {
+   "1.1": "В витрине сверкает золотая карета в бриллиантах, а покупатель с пустым кошельком увидел ценник в виде горы монет и падает в обморок.",
+   "1.2": "В роскошном салоне стоят на пьедесталах за бархатным канатом три великолепные позолоченные кареты, усыпанные бриллиантами. Рядом ценники показывают огромные стопки значков-монет. Трое покупателей-мужчин с раскрытыми пустыми кошельками при виде цен падают в обморок навзничь, закатив глаза. Самодовольный продавец в белых перчатках.",
+   "1.3": "На городской площади на пьедестале за бархатным канатом стоит гигантская позолоченная карета размером с дом, усыпанная бриллиантами, а рядом ценник показывает стопку значков-монет высотой с башню. Покупатель-мужчина с раскрытым пустым кошельком при виде неё падает в обморок, а крошечные прохожие изумлённо глазеют.",
+   "2.1": "Перед витриной роскошного магазина, где на бархатной подушечке под стеклянным колпаком лежит одна-единственная клубника, а рядом ценник с длинным рядом значков-монет, мужчина выворачивает оба кармана: они совершенно пусты, выпадают только пуговица и крошка. Он грустно на них смотрит.",
+   "2.2": "Перед витриной роскошного магазина, где на бархатной подушечке под стеклянным колпаком лежит одна-единственная клубника, а рядом ценник с длинным рядом значков-монет, трое мужчин в ряд выворачивают карманы: все совершенно пусты, выпадают только пуговицы и крошки. Они грустно на них смотрят.",
+   "2.3": "На городской площади перед витриной роскошного магазина, где на бархатной подушечке лежит одна клубника, а рядом ценник со значками-монетами, мужчина выворачивает гигантский пустой карман размером с дом, который свисает до самой земли. Крошечные прохожие заглядывают внутрь и не находят ничего, кроме одной пуговицы.",
+   "3.1": "В роскошном бутике великолепный большой карп кои с яркими красными, белыми и чёрными пятнами одиноко плавает в хрустальном аквариуме на бархатном пьедестале под лучом прожектора, рядом ценник с длинным рядом значков-монет. Покупатель склонился к аквариуму, разинув рот от шока.",
+   "3.2": "В роскошном бутике три великолепных больших карпа кои с яркими красными, белыми и чёрными пятнами плавают в трёх хрустальных аквариумах на бархатных пьедесталах под лучами прожекторов, и у каждого ценник с длинным рядом значков-монет. Покупатель стоит перед ними, разинув рот от шока.",
+   "3.3": "Гигантский карп кои с яркими красными, белыми и чёрными пятнами размером с дом плавает в гигантском хрустальном аквариуме на бархатном пьедестале посреди городской площади, рядом ценник с рядом значков-монет длиной во всю площадь. Крошечные прохожие глазеют на него, разинув рты от шока."
+  }
  }
 }
