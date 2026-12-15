@@ -1522,5 +1522,205 @@
    "3.2": "Длинный ряд из десяти старушек в платочках на скамейке у подъезда машет на прощание платками размером с простыню так, что от ветра гнутся деревья. Молодой человек с чемоданом уходит и машет в ответ обеими руками. Жильцы на всех балконах над подъездом машут полотенцами, собаки и коты машут лапами.",
    "3.3": "Перед подъездом исполинской многоэтажки стоит громадная скамейка, а на ней сидят старушки-великанши в платочках, ростом с дом, и машут на прощание платками размером с паруса. Порывы ветра поднимают в воздух машины и бельё. Крошечный человек с чемоданом уходит к горизонту и машет в ответ, тысячи жильцов машут с балконов, слёзы льются водопадами."
   }
+ },
+ "¡Hasta la vista!": {
+  "_title": "¡Hasta la vista! — До встречи!",
+  "_sound": "Аста ла бИста",
+  "_best": 1,
+  "_key": [
+   "киборг из фильма",
+   "ласты",
+   "остановка"
+  ],
+  "_assoc": [
+   "киборг уезжает на мотоцикле и показывает большой палец",
+   "ныряльщик машет ластой из воды",
+   "остановка машет вслед трамваю"
+  ],
+  "_why": [
+   "фразу знают все по фильму про этого киборга",
+   "«ласта» без первой буквы → Аста",
+   "«остановка» произносится «аста-новка» → Аста"
+  ],
+  "1.1": "A muscular cyborg in a black leather jacket and dark sunglasses, with metal showing on half of his face and a glowing red eye, rides away on a big motorcycle toward the sunset and looks back over his shoulder, raising a thumbs-up in farewell. A boy standing on the road waves after him. Desert highway, warm evening light.",
+  "1.2": "A muscular cyborg in a black leather jacket and dark sunglasses, half of his face bare metal with a glowing red eye, rides away on a roaring motorcycle toward a huge sunset, rearing the bike up on its back wheel, and raises both thumbs up in farewell without holding the handlebars. A boy on the road waves after him with both arms. Desert highway, long shadows, dust.",
+  "1.3": "A gigantic cyborg in a black leather jacket, with a glowing red eye and metal showing through half of his face, rides a motorcycle as big as a locomotive straight into a colossal blazing sunset, the highway cracking under its wheels. He looks back and raises a thumbs-up as large as a tower. A tiny boy waves from the road, tumbleweeds and road signs whirl in the fiery dust storm.",
+  "2.1": "A cheerful diver in a wetsuit and a mask dives headfirst from a small boat: only his legs in big yellow flippers stick up out of the sea, and one flipper waves goodbye, while his hand rises from the water with a thumbs-up. His friend in the boat waves back, smiling. Calm turquoise sea, sunny day, a seagull watches from the bow.",
+  "2.2": "A diver plunges into the sea from a boat, and his enormous yellow flippers, each as big as a door, stick up out of the water and wave goodbye so hard that they splash the whole boat. A hand with a thumbs-up rises between them. His friends in the boat, soaked and laughing, wave back with towels. Dolphins leap around, waving their fins too.",
+  "2.3": "A gigantic diver dives into the ocean: only his colossal yellow flippers, taller than a lighthouse, tower above the sea and wave goodbye, raising waves that rock a whole fleet of ships. Between them a hand as big as an island gives a thumbs-up. Thousands of tiny sailors on the decks wave back with their caps, whales slap their tails in farewell, spray fills the sky.",
+  "3.1": "A living glass tram stop shelter with a bench, a cartoon face and thin arms waves goodbye to a small red tram that is just pulling away along the rails. The tram, also with a cheerful face, waves back with its pantograph and winks. The rails make a small loop around the square, so the tram will be back in a minute. Sunny city street.",
+  "3.2": "A living tram stop shelter with a cartoon face waves goodbye with both arms and a big handkerchief to a red tram rolling away, and all the waiting passengers on its bench wave too. The tram waves back with its pantograph and exactly two mirrors, blowing a kiss of sparks. The rails make a loop around the square, so they will meet again very soon.",
+  "3.3": "A gigantic living tram stop shelter as tall as a railway station stands in a city square and waves goodbye with huge glass arms to an enormous red tram that thunders away along rails circling the whole city. The tram waves its pantograph, showering sparks like fireworks. Thousands of tiny passengers and pigeons wave from roofs and windows, bells ring, both giants grin, sure to meet again.",
+  "_ru": {
+   "1.1": "Киборг в кожаной куртке, с красным глазом, уезжает на мотоцикле в закат и показывает большой палец, мальчик машет ему вслед.",
+   "1.2": "Мускулистый киборг в кожаной куртке и тёмных очках, пол-лица из голого металла с красным глазом, уносится на ревущем мотоцикле в огромный закат: поднял мотоцикл на заднее колесо, бросил руль и показывает на прощание сразу два больших пальца. Мальчик на дороге машет вслед обеими руками.",
+   "1.3": "Киборг-великан в кожаной куртке, с красным глазом и металлом на пол-лица, мчится на мотоцикле размером с паровоз прямо в исполинский пылающий закат, шоссе трескается под колёсами. Он оглядывается и показывает большой палец величиной с башню. Крошечный мальчик машет с дороги, в огненной пыльной буре кружат дорожные знаки.",
+   "2.1": "Весёлый ныряльщик в гидрокостюме и маске ныряет с лодки вниз головой: из моря торчат только ноги в больших жёлтых ластах, одна ласта машет на прощание, а из воды поднимается рука с большим пальцем вверх. Друг в лодке с улыбкой машет в ответ: скоро увидимся.",
+   "2.2": "Ныряльщик уходит под воду, а его громадные жёлтые ласты, каждая с дверь, торчат из моря и машут на прощание так, что окатывают всю лодку. Между ними поднимается рука с большим пальцем вверх. Друзья в лодке, мокрые и хохочущие, машут в ответ полотенцами, вокруг прыгают дельфины и тоже машут плавниками.",
+   "2.3": "Ныряльщик-великан ныряет в океан: над морем высятся только исполинские жёлтые ласты выше маяка и машут на прощание, поднимая волны, на которых качается целый флот. Между ними рука размером с остров показывает большой палец. Тысячи крошечных моряков машут с палуб фуражками, киты хлопают хвостами, небо в брызгах.",
+   "3.1": "Живая стеклянная трамвайная остановка со скамейкой, лицом и тонкими ручками машет на прощание красному трамвайчику, который только что тронулся. Трамвай с весёлым лицом машет в ответ токоприёмником и подмигивает. Рельсы делают петлю вокруг площади: через минуту он вернётся, до встречи.",
+   "3.2": "Живая трамвайная остановка машет вслед уезжающему красному трамваю обеими руками и большим платком, и все пассажиры на её скамейке тоже машут. Трамвай машет в ответ токоприёмником и двумя зеркалами и шлёт воздушный поцелуй из искр. Рельсы идут петлёй вокруг площади: они очень скоро встретятся снова.",
+   "3.3": "Живая остановка-великан высотой с вокзал стоит на городской площади и машет громадными стеклянными руками вслед исполинскому красному трамваю, который с грохотом уезжает по рельсам вокруг всего города. Трамвай машет токоприёмником и сыплет искрами, как фейерверком. Тысячи пассажиров и голубей машут с крыш, оба великана улыбаются: ещё встретимся."
+  }
+ },
+ "Gracias": {
+  "_title": "Gracias — Спасибо",
+  "_sound": "грАсьяс",
+  "_best": 1,
+  "_key": [
+   "грация",
+   "грязь",
+   "грамота"
+  ],
+  "_assoc": [
+   "балерина грациозно кланяется и благодарит зал",
+   "свинья благодарит фермера за грязь",
+   "лев вручает мышке благодарственную грамоту"
+  ],
+  "_why": [
+   "«грация» и gracias родственные слова",
+   "«грязь» произносится «грясь» → грАсь-яс",
+   "«грамота» → грА-сьяс, то же ударное начало"
+  ],
+  "1.1": "A graceful ballerina in a white tutu makes a deep elegant curtsy on a theater stage, one hand on her heart, thanking the audience. Bouquets of flowers fly toward her from the dark hall and pile up at her feet. A bright spotlight shines on her, her face glows with gratitude.",
+  "1.2": "A graceful ballerina in a white tutu sinks into the deepest curtsy on a theater stage, both hands on her heart, her forehead almost touching the floor, thanking the audience. Bouquets rain down from the dark hall so thickly that she stands knee-deep in flowers, and one bouquet lands on her head like a crown. Bright spotlight, tears of gratitude sparkle on her cheeks.",
+  "1.3": "On the stage of a colossal theater a gigantic graceful ballerina in a white tutu bows in thanks so deeply that her tutu sweeps over the orchestra pit. An avalanche of millions of bouquets pours from every balcony and buries the stage like a blooming mountain, petals whirl like a blizzard, the chandelier sways from the applause. She presses both hands to her heart, glowing with gratitude.",
+  "2.1": "A happy pink pig sitting up to its belly in a big brown mud puddle thanks a farmer in a straw hat: it holds out a bouquet of daisies with one hoof and presses the other to its heart, bowing its head with a blissful smile. The farmer stands with an empty bucket from which the last mud drips. Sunny farmyard.",
+  "2.2": "A huge blissful pig wallowing in a mud pond thanks a farmer for a whole dump truck of fresh mud: it hugs the farmer with muddy hooves, plants a grateful kiss on his cheek and hands him a giant bouquet, while exactly six piglets bow in a row with hooves on their hearts. Mud drips from the farmer's straw hat, he smiles helplessly.",
+  "2.3": "A gigantic pig as large as a barn lies in a lake of mud that has flooded the whole farm and thanks a tiny farmer on a tractor: it bows so low that a tidal wave of mud rolls over fences and haystacks, and showers him with thousands of flowers from its hooves. Hundreds of muddy piglets cheer and bow, the farmer is up to his chin in mud.",
+  "3.1": "A big lion with a bandaged paw stands on his hind legs and thanks a tiny mouse: with a deep bow, one paw on his heart, he presents her with a large honorary certificate decorated with a gold seal, a laurel wreath and a red ribbon, much bigger than the mouse herself. A torn hunter's net lies nearby. Sunny savanna, the mouse blushes.",
+  "3.2": "A grateful lion kneels before a tiny mouse standing on a tree stump and hands her an honorary certificate as large as a door, with a gold seal the size of a plate and long red ribbons, while exactly five more lions behind him bow to the ground with paws on their hearts and hold bouquets. A torn net hangs on a bush. The mouse covers her face shyly.",
+  "3.3": "A gigantic lion bows to a tiny mouse on a rock and unrolls before her an honorary certificate as large as a football field, with a gold seal like a rising sun and ribbons streaming across the whole savanna. Thousands of animals, elephants, giraffes and zebras, bow in endless rows and throw flowers. The ground shakes, birds carry garlands, the mouse faints with embarrassment.",
+  "_ru": {
+   "1.1": "Балерина в белой пачке делает глубокий реверанс и благодарит зал, а к её ногам летят букеты.",
+   "1.2": "Грациозная балерина в белой пачке опустилась в глубочайшем реверансе, обе руки на сердце, лоб почти касается сцены: она благодарит зал. Букеты сыплются из темноты так густо, что она стоит в цветах по колено, а один букет упал ей на голову, как корона. На щеках блестят слёзы благодарности.",
+   "1.3": "На сцене исполинского театра балерина-великанша в белой пачке кланяется в благодарность так низко, что пачка метёт по оркестровой яме. Со всех балконов сходит лавина из миллионов букетов и заваливает сцену цветущей горой, лепестки кружат метелью, люстра качается от оваций. Она прижала обе руки к сердцу и светится от благодарности.",
+   "2.1": "Счастливая розовая свинья сидит по брюхо в большой грязной луже и благодарит фермера в соломенной шляпе: одним копытом протягивает букет ромашек, другое прижала к сердцу и блаженно склонила голову. Фермер стоит с пустым ведром, из которого капает последняя грязь.",
+   "2.2": "Огромная блаженная свинья в пруду грязи благодарит фермера за целый самосвал свежей грязи: обнимает его грязными копытами, благодарно целует в щёку и вручает гигантский букет, а шестеро поросят в ряд кланяются, прижав копытца к сердцу. С соломенной шляпы фермера капает грязь, он беспомощно улыбается.",
+   "2.3": "Свинья-великанша размером с амбар лежит в озере грязи, затопившем всю ферму, и благодарит крошечного фермера на тракторе: кланяется так низко, что волна грязи перекатывается через заборы и стога, и осыпает его тысячами цветов. Сотни чумазых поросят ликуют и кланяются, фермер в грязи по подбородок.",
+   "3.1": "Большой лев с перевязанной лапой стоит на задних лапах и благодарит крошечную мышку: с глубоким поклоном, прижав лапу к сердцу, вручает ей почётную грамоту с золотой печатью, лавровым венком и красной лентой, куда больше самой мышки. Рядом лежит порванная охотничья сеть, мышка краснеет.",
+   "3.2": "Благодарный лев стоит на коленях перед крошечной мышкой на пеньке и протягивает ей почётную грамоту размером с дверь, с золотой печатью с тарелку и длинными красными лентами, а ещё пятеро львов позади кланяются до земли, прижав лапы к сердцу, и держат букеты. На кусте висит порванная сеть, мышка застенчиво закрыла мордочку.",
+   "3.3": "Лев-великан кланяется крошечной мышке на камне и раскатывает перед ней почётную грамоту размером с футбольное поле, с золотой печатью, как восходящее солнце, и лентами через всю саванну. Тысячи зверей, слоны, жирафы и зебры, кланяются бесконечными рядами и бросают цветы. Дрожит земля, птицы несут гирлянды, мышка от смущения падает в обморок."
+  }
+ },
+ "Por favor": {
+  "_title": "Por favor — Пожалуйста",
+  "_sound": "пор фабОр",
+  "_best": 1,
+  "_key": [
+   "пар и фарфор",
+   "перфоратор",
+   "портфель"
+  ],
+  "_assoc": [
+   "джентльмен на коленях просит чаю с фарфоровой чашкой",
+   "сосед с перфоратором умоляет разрешить сверлить",
+   "набитый портфель умоляет не класть больше книг"
+  ],
+  "_why": [
+   "«пар, фарфор» → пор фабОр",
+   "«перфоратор» → пор фа-бОр, те же звуки п-р-ф-р",
+   "«портфель» → пор-ф-абОр"
+  ],
+  "1.1": "A gentleman in a tailcoat kneels on the floor with huge pleading puppy eyes and holds out an empty delicate porcelain teacup with both hands, begging for tea. Above him a stern lady holds a big porcelain teapot with thick white steam pouring from its spout. Elegant living room, the man looks touchingly hopeful.",
+  "1.2": "A gentleman in a tailcoat crawls on his knees across the carpet with enormous tearful puppy eyes, holding out exactly three empty porcelain teacups at once, one in each hand and one balanced on his head, begging for tea. Above him a stern lady holds a huge porcelain teapot wrapped in thick clouds of white steam. Elegant living room, he looks desperately hopeful.",
+  "1.3": "A tiny gentleman in a tailcoat kneels with huge pleading eyes at the foot of a colossal porcelain teapot as tall as a tower, held by a giant stern lady whose head is lost in the clouds. Steam from the spout rolls across the hall like a thunderstorm. He lifts an empty porcelain cup as big as a bathtub, begging with his whole body, tears streaming.",
+  "2.1": "At night a man in pajamas and slippers kneels on a staircase landing in front of his neighbor's door, hugging a big heavy hammer drill to his chest, and begs with huge pleading puppy eyes and clasped hands. In the doorway a stern old woman in a nightgown and hair curlers folds her arms and frowns. Moonlight falls through the stairwell window.",
+  "2.2": "At night a man in pajamas crawls on his knees after a stern old woman in hair curlers, holding up an enormous hammer drill as long as himself like a baby, his eyes huge and tearful, begging with his whole body. He offers her a cake, flowers and earplugs on a tray. Neighbors in nightcaps peek from every door of the stairwell, shaking their heads.",
+  "2.3": "A tiny man in pajamas kneels in a courtyard at night, hugging a gigantic hammer drill as tall as the apartment block, its bit pointing at the stars, and begs with clasped hands and waterfalls of tears. Hundreds of stern neighbors in nightcaps and hair curlers look down from every lit window and balcony with folded arms. Cakes and flowers lie in heaps at the entrance. Huge moon.",
+  "3.1": "A bulging brown leather school briefcase with a cartoon face, thin arms and legs kneels on the floor with clasped hands and huge pleading puppy eyes, begging a schoolboy who holds one more thick book above its open top. Books already stick out of it on all sides, its seams are stretched. Children's room with a desk, the boy hesitates.",
+  "3.2": "A hugely overstuffed leather school briefcase with a cartoon face, swollen like a barrel, with books, a globe and gym shoes bursting from its seams, crawls on its knees with clasped hands and tears in its eyes, begging a schoolboy who drags a tower of exactly ten more textbooks toward it. Its buckles pop off like bullets. Hallway, morning, the boy looks guilty.",
+  "3.3": "A gigantic leather school briefcase as large as a house kneels in a schoolyard, swollen to bursting with thousands of books that pour out of it like lava, and begs with clasped hands and fountains of tears. In front of it a tiny schoolboy drives a dump truck full of more textbooks. Its seams crack like thunder, buckles fly over the roofs, pupils flee.",
+  "_ru": {
+   "1.1": "Джентльмен стоит на коленях с умоляющими глазами и протягивает пустую фарфоровую чашку к чайнику, из которого валит пар.",
+   "1.2": "Джентльмен во фраке ползёт на коленях по ковру с огромными слезящимися щенячьими глазами и протягивает сразу три пустые фарфоровые чашки: по одной в руках и одну на голове. Он умоляет дать чаю, а над ним строгая дама держит громадный фарфоровый чайник в густых клубах белого пара.",
+   "1.3": "Крошечный джентльмен во фраке стоит на коленях с огромными умоляющими глазами у подножия фарфорового чайника высотой с башню, который держит строгая дама-великанша с головой в облаках. Пар из носика катится по залу, как гроза. Он поднимает пустую фарфоровую чашку размером с ванну и молит всем телом, слёзы текут ручьём.",
+   "2.1": "Ночью мужчина в пижаме и тапках стоит на коленях на лестничной площадке перед дверью соседки, прижимает к груди большой тяжёлый перфоратор и умоляет: огромные щенячьи глаза, руки сложены. В дверях строгая старушка в ночной рубашке и бигуди скрестила руки и хмурится, в окно подъезда светит луна.",
+   "2.2": "Ночью мужчина в пижаме ползёт на коленях за строгой старушкой в бигуди и держит на руках, как младенца, громадный перфоратор с себя ростом: глаза огромные и мокрые, он умоляет всем телом. На подносе он протягивает ей торт, цветы и беруши. Изо всех дверей подъезда выглядывают соседи в ночных колпаках и качают головами.",
+   "2.3": "Крошечный мужчина в пижаме стоит ночью на коленях во дворе и обнимает перфоратор-великан высотой с многоэтажку, бур смотрит в звёзды: он умоляет, сложив руки, слёзы льются водопадами. Сотни строгих соседей в колпаках и бигуди смотрят на него из всех горящих окон и с балконов, скрестив руки. У подъезда горы тортов и цветов.",
+   "3.1": "Раздутый коричневый кожаный школьный портфель с лицом, ручками и ножками стоит на коленях, сложил руки и смотрит огромными щенячьими глазами: умоляет школьника, который занёс над ним ещё одну толстую книгу. Книги и так торчат из него во все стороны, швы натянуты, мальчик колеблется.",
+   "3.2": "Чудовищно набитый кожаный школьный портфель, раздутый, как бочка, с книгами, глобусом и кедами, лезущими из швов, ползёт на коленях со сложенными руками и слезами на глазах: умоляет школьника, который тащит к нему башню ещё из десяти учебников. Пряжки отстреливают, как пули, мальчик смотрит виновато.",
+   "3.3": "Кожаный школьный портфель-великан размером с дом стоит на коленях в школьном дворе, раздутый до треска тысячами книг, которые лезут из него, как лава, и умоляет, сложив руки, слёзы бьют фонтанами. Перед ним крошечный школьник за рулём самосвала с новыми учебниками. Швы трещат, как гром, пряжки летят через крыши, ученики разбегаются."
+  }
+ },
+ "De nada": {
+  "_title": "De nada — Не за что",
+  "_sound": "дэ нАда",
+  "_best": 1,
+  "_key": [
+   "«да не надо!»",
+   "Канада",
+   "серенада"
+  ],
+  "_assoc": [
+   "пожарный отмахивается от подарков за спасённого кота",
+   "вежливый канадский полицейский отмахивается от благодарностей",
+   "певец серенады скромно кланяется в ответ на «спасибо»"
+  ],
+  "_why": [
+   "«да не надо» → дэ нАда",
+   "«Канада» → дэ нАда, рифма",
+   "«серенада» кончается на «-нАда»"
+  ],
+  "1.1": "A firefighter in a helmet has just rescued a fluffy cat from a tree. The grateful old lady, holding the cat under one arm, pushes a giant cake and a bouquet of flowers toward him, while he smiles shyly and waves both hands in front of his chest, refusing the gifts. Sunny garden with a ladder by the tree.",
+  "1.2": "A firefighter in a helmet has rescued a fluffy cat from a tree. The grateful old lady, the cat under her arm, pushes at him a cake as tall as herself, a huge bouquet, a basket of pies and a knitted sweater all at once, while he blushes, backs away up the ladder and waves both hands in front of his chest, refusing everything. Sunny garden, he smiles shyly.",
+  "1.3": "A firefighter in a helmet, red with embarrassment, backs away waving both hands in refusal as a tiny grateful old lady with a cat under her arm pushes toward him an avalanche of gifts as high as a house: giant cakes, mountains of flowers, pies, jars and sweaters roll at him like a wave. The ladder bends under the gifts, the fire truck is buried to its roof.",
+  "2.1": "A cheerful mounted policeman in a red jacket and a wide-brimmed brown hat has just carried an old lady across a big puddle. She thanks him and holds out a jar of maple syrup, and he smiles modestly, shakes his head and waves his raised palm: no thanks needed. Red maple leaves fall around them, snowy mountains and pine trees behind.",
+  "2.2": "A mounted policeman in a red jacket and a wide-brimmed hat carries exactly five old ladies at once across a wide puddle, two on his shoulders, two under his arms and one on his hat. They shower him with kisses, pies and jars of maple syrup in gratitude, and he blushes, shakes his head and laughs modestly. Red maple leaves swirl, snowy mountains behind.",
+  "2.3": "A gigantic smiling policeman in a red jacket and a wide-brimmed hat as big as a stadium wades across a wide river, carrying a whole town on his shoulders: houses, a church and crowds of tiny grateful people who throw flowers and wave. He modestly waves his free hand as if it were nothing at all. A blizzard of red maple leaves whirls around the snowy mountains.",
+  "3.1": "At night a singer in a wide hat and a cloak stands under a balcony with a mandolin, having just finished his serenade. The lady on the balcony throws him a rose and presses her hands to her heart in thanks, and he bows gallantly, hat in hand, waving the other hand modestly as if it were nothing. Moonlit old street, musical notes fade in the air.",
+  "3.2": "Under a moonlit balcony a singer with a mandolin has just finished a serenade together with a whole orchestra of exactly eight cats playing violins and trumpets. The delighted lady on the balcony showers them with roses, kisses and thanks, and the singer and all the cats bow at once, each waving a modest paw or hand: it was nothing. Notes float like fireflies.",
+  "3.3": "A gigantic singer in a wide hat stands knee-deep among the roofs of a moonlit town with a mandolin as big as a ship, his serenade just finished. From every balcony and roof thousands of tiny grateful townspeople throw roses that rise around him like a red tide. He bows low, sweeping his hat over the chimneys, and waves his huge hand modestly: no thanks needed. Notes glitter like stars.",
+  "_ru": {
+   "1.1": "Пожарный снял с дерева кота, хозяйка суёт ему в благодарность огромный торт и цветы, а он смущённо отмахивается обеими руками.",
+   "1.2": "Пожарный в каске снял с дерева пушистого кота. Благодарная старушка с котом под мышкой суёт ему разом торт с себя ростом, огромный букет, корзину пирожков и вязаный свитер, а он краснеет, пятится вверх по лестнице и машет обеими руками перед грудью: да не надо!",
+   "1.3": "Пожарный в каске, красный от смущения, пятится и машет обеими руками, а крошечная благодарная старушка с котом под мышкой толкает на него лавину подарков высотой с дом: гигантские торты, горы цветов, пирожки, банки и свитера катятся на него волной. Лестница гнётся под подарками, пожарную машину засыпало по крышу.",
+   "2.1": "Весёлый конный полицейский в красном мундире и коричневой широкополой шляпе только что перенёс старушку через большую лужу. Она благодарит и протягивает банку кленового сиропа, а он скромно улыбается, качает головой и машет ладонью: не за что. Вокруг падают красные кленовые листья, позади снежные горы и ели.",
+   "2.2": "Полицейский в красном мундире и широкополой шляпе переносит через широкую лужу сразу пять старушек: две на плечах, две под мышками и одна на шляпе. Они в благодарность осыпают его поцелуями, пирожками и банками кленового сиропа, а он краснеет, качает головой и скромно смеётся. Кружат красные кленовые листья.",
+   "2.3": "Улыбающийся полицейский-великан в красном мундире и шляпе размером со стадион переходит вброд широкую реку и несёт на плечах целый городок: дома, церковь и толпы крошечных благодарных людей, которые бросают цветы и машут. Он скромно отмахивается свободной рукой: сущие пустяки. Над снежными горами метель из красных кленовых листьев.",
+   "3.1": "Ночью певец в широкой шляпе и плаще стоит под балконом с мандолиной: серенада только что допета. Дама на балконе бросает ему розу и прижимает руки к сердцу в благодарность, а он галантно кланяется со шляпой в руке и скромно отмахивается другой рукой: не за что. В воздухе тают ноты.",
+   "3.2": "Под лунным балконом певец с мандолиной только что закончил серенаду вместе с целым оркестром из восьми котов со скрипками и трубами. Дама в восторге осыпает их с балкона розами, поцелуями и благодарностями, а певец и все коты разом кланяются и скромно машут рукой или лапой: пустяки. Ноты плывут, как светлячки.",
+   "3.3": "Певец-великан в широкой шляпе стоит по колено среди крыш лунного города с мандолиной размером с корабль, серенада только что допета. Со всех балконов и крыш тысячи благодарных горожан бросают розы, и они поднимаются вокруг него красным приливом. Он низко кланяется, метёт шляпой по трубам и скромно машет громадной рукой: не за что."
+  }
+ },
+ "¿Cómo te llamas?": {
+  "_title": "¿Cómo te llamas? — Как тебя зовут?",
+  "_sound": "кОмо тэ йАмас",
+  "_best": 1,
+  "_key": [
+   "комод и лама",
+   "гном и яма",
+   "комета и «я — мэр»"
+  ],
+  "_assoc": [
+   "лама знакомится с комодом",
+   "гном знакомится с человеком в яме",
+   "комета знакомится с мэром"
+  ],
+  "_why": [
+   "cómo → «комод», llamas → «лама»",
+   "«гном, о!» → кОмо, «яма» → йАмас",
+   "«комета» → кОмо, «я — мэр» → йАмас"
+  ],
+  "1.1": "A friendly llama stands on its hind legs and holds out a hoof for a handshake to a living wooden chest of drawers with a cartoon face, small arms and legs. A big question mark floats above the llama's head. The chest of drawers has a blank empty name badge pinned to its front. Party room with balloons, both look curious.",
+  "1.2": "A friendly llama standing on its hind legs shakes the small wooden hand of a living chest of drawers with a cartoon face so eagerly that its drawers slide in and out, and leans close with wide curious eyes. Exactly three big question marks float above the llama's head. A large blank name badge is pinned to the front of the chest. Party room with balloons and confetti.",
+  "1.3": "A gigantic friendly llama bends down over a tiny living chest of drawers at a party and shakes its whole body by the hand, lifting it off the floor, while a storm of huge question marks whirls above the llama's head like a tornado. The chest's drawers fly open, its enormous blank name badge flutters like a flag. Balloons burst, confetti swirls, guests duck under the tables.",
+  "2.1": "A garden gnome with a white beard and a red pointed hat kneels at the edge of a deep pit and reaches a hand down for a handshake to a man standing at the bottom, a big question mark floating above the gnome's head. The man in the pit, with a blank empty name badge on his chest, stretches his hand up. Green meadow, both look curious.",
+  "2.2": "A garden gnome in a red pointed hat hangs head down into a deep pit, held by the legs by exactly two other gnomes, and shakes hands with a man at the bottom, exactly three question marks bouncing above the gnome's head. The man wears a huge blank name badge covering his whole chest. A rope ladder, a lantern, curious rabbits peek over the edge.",
+  "2.3": "A gigantic garden gnome with a beard like a waterfall and a red pointed hat as tall as a tower leans over a pit as wide as a crater and lowers a finger for a handshake to a tiny man at the bottom. A cloud of enormous question marks spins above the gnome's head, his voice sends rocks tumbling. The man holds up a blank name badge as big as a door.",
+  "3.1": "A small friendly comet with a cartoon face, small arms and a sparkling tail hovers in front of a town hall balcony and holds out a hand for a handshake to a pompous chubby mayor in a top hat, with a sash and a gold chain of office. A big question mark floats above the comet's head, a blank name badge is pinned to the mayor's chest. Evening square.",
+  "3.2": "A bright comet with a cartoon face and a long fiery tail has swooped down to a town hall balcony and shakes the hand of a pompous chubby mayor in a top hat so hard that his gold chain of office jingles, exactly three question marks orbiting the comet's head. The mayor proudly taps a huge blank name badge on his chest. Sparks shower the square, townspeople gape.",
+  "3.3": "A gigantic comet with a curious cartoon face fills the night sky above a town, its blazing tail stretching to the horizon, and lowers one enormous finger to shake hands with a tiny pompous mayor in a top hat on the town hall balcony. Question marks as big as towers revolve around its head. The mayor lifts a blank name badge like a shield, roofs glow, citizens faint.",
+  "_ru": {
+   "1.1": "Лама знакомится с живым комодом: протягивает копыто, над её головой знак вопроса, а у комода на груди пустая табличка для имени.",
+   "1.2": "Приветливая лама на задних ногах так усердно трясёт деревянную ручку живого комода, что у того ездят ящики, и с любопытством заглядывает ему в лицо. Над головой ламы три больших знака вопроса, на груди у комода приколота крупная пустая табличка для имени. Вокруг шары и конфетти.",
+   "1.3": "Лама-великан на празднике нагнулась над крошечным живым комодом и трясёт его за руку всем телом, оторвав от пола, а над её головой смерчем крутится буря огромных знаков вопроса. У комода вылетают ящики, громадная пустая табличка для имени хлопает, как флаг. Лопаются шары, гости ныряют под столы.",
+   "2.1": "Садовый гном с белой бородой и в красном колпаке стоит на коленях на краю глубокой ямы и тянет руку вниз, чтобы поздороваться с человеком на дне, над головой гнома большой знак вопроса. Человек в яме с пустой табличкой для имени на груди тянет руку навстречу.",
+   "2.2": "Садовый гном в красном колпаке свесился в глубокую яму вниз головой, двое других гномов держат его за ноги, и жмёт руку человеку на дне, над головой гнома прыгают три знака вопроса. У человека огромная пустая табличка для имени во всю грудь. Рядом верёвочная лестница и фонарь, через край заглядывают любопытные кролики.",
+   "2.3": "Гном-великан с бородой, как водопад, и в красном колпаке высотой с башню навис над ямой шириной с кратер и опускает палец, чтобы поздороваться с крошечным человеком на дне. Над головой гнома крутится туча громадных знаков вопроса, от его голоса сыплются камни. Человек поднимает пустую табличку для имени размером с дверь.",
+   "3.1": "Маленькая приветливая комета с лицом, ручками и искрящимся хвостом зависла перед балконом ратуши и протягивает руку важному толстому мэру в цилиндре, с лентой и золотой цепью. Над головой кометы большой знак вопроса, на груди у мэра приколота пустая табличка для имени.",
+   "3.2": "Яркая комета с лицом и длинным огненным хвостом спикировала к балкону ратуши и трясёт руку важному толстому мэру в цилиндре так, что звенит его золотая цепь, вокруг головы кометы кружат три знака вопроса. Мэр гордо стучит пальцем по огромной пустой табличке для имени на груди. На площадь сыплются искры, горожане разинули рты.",
+   "3.3": "Комета-великан с любопытным лицом заняла всё ночное небо над городком, пылающий хвост тянется до горизонта, и она опускает один громадный палец, чтобы поздороваться с крошечным важным мэром в цилиндре на балконе ратуши. Вокруг её головы вращаются знаки вопроса размером с башни. Мэр поднял пустую табличку для имени, как щит, светятся крыши, горожане падают в обморок."
+  }
  }
 }
