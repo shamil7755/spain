@@ -962,5 +962,245 @@
    "3.2": "На перроне вокзала три стаи птиц — воробьи, скворцы и зяблики — ждут свои поезда, как пассажиры: сидят рядами на длинных скамейках с крошечными чемоданчиками, а один опоздавший воробей бежит по перрону, волоча свой чемодан, пока закрываются двери. Проводник в фуражке свистит в свисток.",
    "3.3": "Гигантская стая из тысяч воробьёв, у каждого крошечный чемоданчик, заполнила огромный вокзал, как тёмная туча: они облепили перроны, скамейки и стеклянную крышу и влетают в поезд длиной с реку через все его открытые окна. Несколько пассажиров-людей изумлённо жмутся в углу."
   }
+ },
+ "la gasolinera": {
+  "_title": "la gasolinera — заправка",
+  "_sound": "гасолинЭра",
+  "_best": 1,
+  "_key": [
+   "газолин",
+   "газонокосилка",
+   "пещера"
+  ],
+  "_assoc": [
+   "машинка на заправке пьёт бензин через соломинку, как коктейль",
+   "к заправке вместо машин выстроилась очередь газонокосилок с садовниками",
+   "заправка спряталась в глубокой пещере, машины въезжают к колонкам с включёнными фарами"
+  ],
+  "_why": [
+   "gasolinera от слова gasolina, «бензин», а в русском есть похожее «газолин»",
+   "«ГАЗОнокосилка» → ГАСОлинера: то же начало «газо- / гасо-»; к тому же газонокосилки ездят на бензине",
+   "«пеЩЕРА» → гасолиНЕРА: рифма на ударное «-Ера»"
+  ],
+  "1.1": "A low close-up view at a roadside gas station: a small cheerful car with a cartoon face on its front stands right next to a fuel pump. One single red-and-white striped drinking straw makes one gentle arc from the top of the pump on the left into the car's smiling mouth on the right, the whole straw visible from end to end. The car sips fuel through it like a cocktail, its headlight eyes closed with pleasure. A woman attendant in a cap and overalls wipes its windshield with a cloth. Above them the top edge of the picture shows only the plain flat underside of the canopy roof with long ceiling lamps. The pump is plain red and white with one round orange drop symbol on top. Sunny day.",
+  "1.2": "At a roadside gas station exactly five small cheerful cars with cartoon faces stand in a row at exactly five fuel pumps, and each one sips fuel through its own red-and-white striped straw like a cocktail, eyes closed with pleasure. Exactly two women attendants in caps and overalls wipe their windshields with cloths. Sunny day.",
+  "1.3": "A gigantic cheerful car as big as a house with a cartoon face stands at a gas station and sips fuel like a cocktail through a red-and-white striped straw as thick as a pipe from a fuel pump as tall as a tower. A tiny woman attendant on a tall ladder wipes its windshield, which is as big as a shop window.",
+  "2.1": "At a roadside gas station, instead of cars, a queue of red riding lawn mowers waits at the fuel pump, each one driven by a gardener in a straw hat. A woman attendant in a cap fills the tiny tank of the first mower, and behind the queue stretches a green lawn mowed into neat stripes, with a trail of cut grass leading to the station.",
+  "2.2": "At a roadside gas station exactly six riding lawn mowers of different colors queue at the fuel pumps, driven by gardeners in straw hats who chat while they wait. Exactly two women attendants fill their little tanks, and behind every mower a neat stripe of freshly cut grass leads across the lawn to the station. Sunny day.",
+  "2.3": "A gigantic riding lawn mower as big as a house, driven by a giant gardener in a straw hat, has stopped at a tiny roadside gas station. The attendant has climbed onto its wheel and fills its tank with a fuel hose stretched to its limit, and behind it a freshly mowed stripe as wide as a highway runs across the fields to the horizon.",
+  "3.1": "Deep inside a dark cave with hanging stalactites, a small gas station glows with bright lamps: red fuel pumps, a canopy and a little shop with a lit window. Cars with their headlights on drive in one by one through the rocky cave entrance and queue at the pumps, while drops of water fall from the stalactites onto their roofs.",
+  "3.2": "Inside a huge cave with stalactites and stalagmites stand exactly four glowing gas stations in a row, each with red fuel pumps and a lit canopy. Exactly eight cars with their headlights on wind between the stalagmites and queue at the pumps, the attendants wave lanterns, and water drips from the dark stone vaults.",
+  "3.3": "A gigantic cave as big as a whole mountain swallows a highway: inside it, under stalactites as tall as towers, a gas station with hundreds of fuel pumps glows like a city at night. Long rows of tiny cars with their headlights on drive in through a cave entrance as wide as a valley.",
+  "_ru": {
+   "1.1": "Маленький автомобиль на заправке пьёт бензин через длинную соломинку от колонки, как коктейль, а заправщица в кепке протирает ему стекло.",
+   "1.2": "На придорожной заправке в ряд стоят пять весёлых машинок с лицами у пяти колонок, и каждая, зажмурившись от удовольствия, пьёт бензин через свою красно-белую полосатую соломинку, как коктейль. Две заправщицы в кепках и комбинезонах протирают им стёкла тряпками. Солнечный день.",
+   "1.3": "Весёлая машина-великан величиной с дом, с лицом, стоит на заправке и, как коктейль, тянет бензин через красно-белую соломинку толщиной с трубу из колонки высотой с башню. Крошечная заправщица на высокой лестнице протирает ей лобовое стекло размером с витрину.",
+   "2.1": "На придорожной заправке вместо машин к колонке выстроилась очередь красных газонокосилок, и каждой правит садовник в соломенной шляпе. Заправщица в кепке заливает бензин в крошечный бак первой косилки, а за очередью тянется зелёный газон, подстриженный ровными полосами, и к заправке ведёт дорожка скошенной травы.",
+   "2.2": "На придорожной заправке у колонок в очереди стоят шесть газонокосилок разных цветов, ими правят садовники в соломенных шляпах и болтают, пока ждут. Две заправщицы заливают им бензин в маленькие баки, а за каждой косилкой через газон к заправке тянется ровная полоса свежескошенной травы. Солнечный день.",
+   "2.3": "Газонокосилка-великан величиной с дом, которой правит садовник-великан в соломенной шляпе, остановилась у крошечной придорожной заправки. Заправщица забралась на её колесо и заливает бак шлангом, натянутым до предела, а позади через поля до самого горизонта тянется свежескошенная полоса шириной с шоссе.",
+   "3.1": "В глубине тёмной пещеры со свисающими сталактитами светится яркими лампами маленькая заправка: красные колонки, навес и магазинчик с освещённым окном. Машины с включёнными фарами одна за другой въезжают через каменный вход в пещеру и выстраиваются в очередь к колонкам, а со сталактитов им на крыши капает вода.",
+   "3.2": "В огромной пещере со сталактитами и сталагмитами в ряд светятся четыре заправки, у каждой красные колонки и освещённый навес. Восемь машин с включёнными фарами петляют между сталагмитами и выстраиваются в очереди к колонкам, заправщики машут фонарями, а с тёмных каменных сводов капает вода.",
+   "3.3": "Пещера-великан величиной с целую гору проглатывает шоссе: внутри, под сталактитами высотой с башню, сияет, как ночной город, заправка с сотнями колонок. Длинные вереницы крошечных машин с включёнными фарами въезжают в неё через вход шириной с долину."
+  }
+ },
+ "la catedral": {
+  "_title": "la catedral — собор",
+  "_sound": "катедрАл",
+  "_best": 1,
+  "_key": [
+   "кот",
+   "коралл",
+   "каток"
+  ],
+  "_assoc": [
+   "гигантский рыжий кот обнял собор и точит когти о шпиль",
+   "на морском дне стоит готический собор, целиком выросший из розовых кораллов",
+   "готический собор встал на гигантские коньки и скользит по городскому катку"
+  ],
+  "_why": [
+   "catedral это «кафедральный собор», а начало «кат-» звучит как «кот»",
+   "«КОРАЛЛ» → КатедРАЛ: начало на «к» и ударный конец «-рал»",
+   "«КАТок» → КАТедрал: то же начало «кат-»"
+  ],
+  "1.1": "A gigantic ginger cat, bigger than a building, hugs a gothic cathedral with tall spires, pointed arches and a round rose window with all four paws and sharpens its claws on the highest spire as if it were a scratching post. Tiny townspeople on the square below look up in amazement. Evening sky, the cat purrs happily.",
+  "1.2": "Exactly four gigantic ginger cats, each bigger than a house, hug a gothic cathedral with tall spires and a round rose window from all four sides and sharpen their claws on its four highest spires as if they were scratching posts. Tiny townspeople on the square below look up in amazement. Evening sky, the cats purr happily.",
+  "1.3": "A gigantic ginger cat as big as a mountain lies around a whole old town and hugs its gothic cathedral like a toy, sharpening its claws on the highest spire, while its fluffy tail curls around the town walls. Clouds float past its whiskers, and tiny townspeople on the square look up in amazement.",
+  "2.1": "On the bright sunlit seabed stands a gothic cathedral grown entirely from pink and orange coral: its tall spires are branching corals, its round rose window is a lacy sea fan, and colorful fish swim in and out through its pointed arches. A diver in a mask floats in front of it and stares in amazement.",
+  "2.2": "On the bright seabed stand exactly three gothic cathedrals grown from coral, one pink, one orange and one purple, each with tall branching spires and a round rose window made of a lacy sea fan. Exactly ten striped fish swim through their pointed arches, and exactly two divers swim from one cathedral to another in amazement.",
+  "2.3": "A gigantic gothic cathedral grown from pink coral rises from the bottom of the sea as tall as a mountain, and its branching coral spires stick out of the water like islands. Seagulls sit on the spires, whole schools of fish swim through its rose window as big as a stadium, and tiny divers float around it.",
+  "3.1": "On a frozen city square in winter, a gothic cathedral with tall spires stands on a pair of gigantic ice skates and glides gracefully across a huge ice rink, leaning into a smooth turn and leaving long scratches on the ice. Skaters in scarves and knitted hats dodge out of its way and laugh, and garlands of lights glow around the rink.",
+  "3.2": "On a huge frozen ice rink in winter, exactly three gothic cathedrals with tall spires glide one after another on gigantic ice skates, making a wide graceful circle around the rink. Exactly twelve skaters in scarves and knitted hats hold hands and skate behind them in a long chain, and garlands of lights glow above.",
+  "3.3": "A gigantic gothic cathedral as tall as a mountain glides on ice skates as long as ships across a frozen sea that has turned into an endless ice rink. Its spires pierce the clouds, its skates cut deep tracks in the ice, and thousands of tiny skaters chase after it, waving their scarves.",
+  "_ru": {
+   "1.1": "Гигантский рыжий кот обнял готический собор всеми лапами и точит когти о его шпиль, как о когтеточку.",
+   "1.2": "Четыре гигантских рыжих кота, каждый больше дома, обнимают готический собор с высокими шпилями и круглым окном-розой со всех четырёх сторон и точат когти о четыре самых высоких шпиля, как о когтеточки. Крошечные горожане на площади внизу изумлённо смотрят вверх. Вечернее небо, коты довольно мурлычут.",
+   "1.3": "Рыжий кот-великан величиной с гору улёгся вокруг целого старинного города, обнимает его готический собор, как игрушку, и точит когти о самый высокий шпиль, а его пушистый хвост обвивает городские стены. Мимо его усов плывут облака, а крошечные горожане на площади изумлённо смотрят вверх.",
+   "2.1": "На светлом, пронизанном солнцем морском дне стоит готический собор, целиком выросший из розовых и оранжевых кораллов: его высокие шпили — ветвистые кораллы, круглое окно-роза — кружевной морской веер, а сквозь стрельчатые арки вплывают и выплывают пёстрые рыбы. Перед ним парит аквалангист в маске и изумлённо смотрит.",
+   "2.2": "На светлом морском дне стоят три готических собора, выросших из кораллов: розовый, оранжевый и фиолетовый, у каждого высокие ветвистые шпили и круглое окно-роза из кружевного морского веера. Сквозь их стрельчатые арки проплывают десять полосатых рыб, а два аквалангиста в изумлении плывут от собора к собору.",
+   "2.3": "Готический собор-великан из розового коралла поднимается со дна моря высотой с гору, и его ветвистые коралловые шпили торчат из воды, как острова. На шпилях сидят чайки, сквозь окно-розу величиной со стадион проплывают целые косяки рыб, а вокруг парят крошечные аквалангисты.",
+   "3.1": "Зимой на замёрзшей городской площади готический собор с высокими шпилями встал на пару гигантских коньков и плавно скользит по огромному катку, заходя в поворот и оставляя на льду длинные царапины. Катающиеся в шарфах и вязаных шапках со смехом уворачиваются, а вокруг катка светятся гирлянды.",
+   "3.2": "На огромном зимнем катке три готических собора с высокими шпилями друг за другом скользят на гигантских коньках, описывая широкий плавный круг. За ними длинной цепочкой, держась за руки, катятся двенадцать человек в шарфах и вязаных шапках, а сверху светятся гирлянды.",
+   "3.3": "Готический собор-великан высотой с гору скользит на коньках длиной с корабль по замёрзшему морю, превратившемуся в бесконечный каток. Его шпили пронзают облака, коньки прорезают во льду глубокие колеи, а за ним гонятся тысячи крошечных конькобежцев и машут шарфами."
+  }
+ },
+ "el hotel": {
+  "_title": "el hotel — отель",
+  "_sound": "отЭль",
+  "_best": 1,
+  "_key": [
+   "отель",
+   "метель",
+   "модель"
+  ],
+  "_assoc": [
+   "мальчик-носильщик несёт к отелю башню из чемоданов выше крыши",
+   "прямо в холле отеля метёт метель: сугробы на стойке, гость приехал на лыжах",
+   "через холл отеля проложен подиум, по нему шагает модель с чемоданом"
+  ],
+  "_why": [
+   "hotel это наш «отель», только h не читается: «отэль»",
+   "«меТЕЛЬ» → оТЭЛЬ: рифма на ударное «-тэль»",
+   "«мОДЕЛЬ» → ОТЭЛЬ: почти одно и то же, «о-дэль / о-тэль», и ударение на «э»"
+  ],
+  "1.1": "An elegant three-storey hotel building, fully visible from the ground to its roof, with rows of windows, a revolving door, a red carpet and one single row of exactly five big golden stars above the entrance. In the foreground a small bellboy in a red uniform and a round cap carries a wobbling tower of suitcases that rises clearly above the hotel roof into the sky. A guest in a hat follows him. Sunny street.",
+  "1.2": "An elegant grand inn with rows of windows, a revolving door and a row of exactly five big golden stars above the entrance. In front of it exactly three small bellboys in red uniforms and round caps march in a line, each carrying a wobbling tower of suitcases that rises high above the roof. Exactly two guests in hats follow them. Sunny street.",
+  "1.3": "A small bellboy in a red uniform and a round cap carries a wobbling tower of suitcases so tall that it rises far above an elegant grand inn with five golden stars and disappears into the clouds, where birds sit on the top suitcases. A whole crowd of guests follows him, staring up with open mouths. Sunny street.",
+  "2.1": "A fierce blizzard is raging right inside the lobby of an elegant grand inn: snow swirls in whirlwinds under the ceiling, snowdrifts cover the reception desk and the red armchairs, and icicles hang from the room keys on the wall. The receptionist in a knitted hat and scarf hands a key to a guest who has just arrived on skis with a suitcase.",
+  "2.2": "A fierce blizzard sweeps through an elegant grand inn with five golden stars above the entrance, and snow is falling inside all of its rooms: in exactly six lit windows exactly six guests in scarves shovel snow out onto the street. Exactly three skiers with suitcases push through deep drifts to the revolving door, and the wind whirls snowflakes around them.",
+  "2.3": "A gigantic blizzard as wide as the whole sky swirls over a snowy valley like a white whirlwind, and in its center an elegant grand inn is buried in snow up to the roof, so that only its row of golden stars sticks out. Snowflakes as big as plates fly around, and tiny guests dig a tunnel to the entrance.",
+  "3.1": "In the lobby of an elegant grand inn, a long glossy catwalk runs from the revolving door straight to the reception desk, and a tall fashion model in a glamorous evening gown and big sunglasses strides along it with a confident step, pulling a suitcase on wheels. Photographers on both sides take pictures with bright flashes, and the receptionist waits with a room key.",
+  "3.2": "In the lobby of an elegant grand inn, exactly six fashion models in glamorous gowns of different colors stride one after another along a long glossy catwalk to the reception desk, each pulling a suitcase that matches her gown. Exactly four photographers take pictures with bright flashes, and the receptionist hands out exactly six room keys.",
+  "3.3": "A gigantic fashion model as tall as a skyscraper, in a glamorous evening gown and sunglasses, strides along a catwalk as long as a whole street toward an elegant grand inn, pulling a suitcase as big as a bus. The inn reaches only up to her knees, tiny guests watch from its windows, and photographers flash from the rooftops.",
+  "_ru": {
+   "1.1": "У входа в отель с пятью звёздами над дверью мальчик-носильщик в красной форме несёт башню из чемоданов выше самого здания.",
+   "1.2": "Перед элегантным отелем с рядами окон, вращающейся дверью и пятью большими золотыми звёздами над входом гуськом шагают три мальчика-носильщика в красной форме и круглых шапочках, и каждый несёт шаткую башню из чемоданов, которая поднимается высоко над крышей. За ними идут двое гостей в шляпах. Солнечная улица.",
+   "1.3": "Маленький мальчик-носильщик в красной форме и круглой шапочке несёт шаткую башню из чемоданов такой высоты, что она поднимается далеко над элегантным отелем с пятью золотыми звёздами и уходит в облака, где на верхних чемоданах сидят птицы. За ним идёт целая толпа гостей и, разинув рты, смотрит вверх. Солнечная улица.",
+   "2.1": "Прямо в холле элегантного отеля бушует метель: под потолком кружатся снежные вихри, сугробы засыпали стойку администратора и красные кресла, а с ключей от номеров на стене свисают сосульки. Администратор в вязаной шапке и шарфе протягивает ключ гостю, который только что приехал на лыжах с чемоданом.",
+   "2.2": "Сильная метель метёт сквозь элегантный отель с пятью золотыми звёздами над входом, и снег идёт во всех его номерах: в шести освещённых окнах шестеро гостей в шарфах выгребают снег лопатами на улицу. Трое лыжников с чемоданами пробиваются через глубокие сугробы к вращающейся двери, а ветер кружит вокруг них снежинки.",
+   "2.3": "Метель-великан шириной во всё небо закручивается белым вихрем над заснеженной долиной, а в её центре элегантный отель засыпан снегом по самую крышу, и наружу торчит только ряд золотых звёзд. Вокруг летят снежинки величиной с тарелку, а крошечные гости роют туннель ко входу.",
+   "3.1": "В холле элегантного отеля от вращающейся двери прямо к стойке администратора проложен длинный блестящий подиум, и по нему уверенной походкой шагает высокая модель в роскошном вечернем платье и больших тёмных очках, катя за собой чемодан на колёсиках. По обе стороны фотографы снимают с яркими вспышками, а администратор ждёт её с ключом от номера.",
+   "3.2": "В холле элегантного отеля шесть моделей в роскошных платьях разных цветов друг за другом шагают по длинному блестящему подиуму к стойке администратора, и каждая катит чемодан в цвет своего платья. Четыре фотографа снимают с яркими вспышками, а администратор раздаёт шесть ключей от номеров.",
+   "3.3": "Модель-великанша ростом с небоскрёб, в роскошном вечернем платье и тёмных очках, шагает к элегантному отелю по подиуму длиной с целую улицу, катя чемодан величиной с автобус. Отель достаёт ей только до колен, крошечные гости смотрят из его окон, а с крыш сверкают вспышки фотографов."
+  }
+ },
+ "el teatro": {
+  "_title": "el teatro — театр",
+  "_sound": "теАтро",
+  "_best": 1,
+  "_key": [
+   "театр",
+   "Клеопатра",
+   "ведро"
+  ],
+  "_assoc": [
+   "на сцене раскланивается актёр, а в зале хлопают живые маски",
+   "египетская царица Клеопатра возлежит на золотом троне на сцене театра",
+   "в старом жестяном ведре устроен крошечный настоящий театр"
+  ],
+  "_why": [
+   "teatro это наш «театр», ударение на «а»: «театро»",
+   "«клеоПАТРА» → теАТРО: рифма на ударное «-Атра / -Атро»",
+   "«вЕДРО» → тЕаТРО: похожий конец «-едро / -еатро»"
+  ],
+  "1.1": "A theater stage with a heavy red velvet curtain and golden decorations. A male actor in a costume with a ruffled collar takes a deep bow in the spotlight. Instead of people, the seats of the hall are filled with living theater masks, some laughing and some crying, and all of them applaud with little hands. Festive atmosphere.",
+  "1.2": "A theater stage with a heavy red velvet curtain and golden decorations, where exactly three actors in costumes with ruffled collars take a deep bow together in the spotlight. Instead of people, the hall is filled with exactly twenty living theater masks, ten laughing and ten crying, and all of them applaud with little hands. Festive atmosphere.",
+  "1.3": "A gigantic theater hall as big as a stadium, with a red velvet curtain as tall as a cliff, is filled with thousands of living theater masks, laughing and crying, that applaud with little hands so loudly that the golden balconies shake. A tiny actor in a ruffled collar bows on the vast stage in a single beam of light.",
+  "2.1": "On a theater stage under a heavy red velvet curtain with golden tassels, Cleopatra, the queen of ancient Egypt, with a black bob haircut, a golden cobra headband and a white dress, reclines on a golden throne in the spotlight, while two servants fan her with big palm leaves. The audience in the red velvet seats watches holding its breath.",
+  "2.2": "On a theater stage under a heavy red velvet curtain, exactly eight servants carry Cleopatra, the queen of ancient Egypt with a black bob haircut and a golden cobra headband, on a golden palanquin, and exactly four dancers in white scatter rose petals before her. Exactly two spotlights follow her from the balcony, and the full hall watches in silence.",
+  "2.3": "A gigantic Cleopatra as tall as a tower, the queen of ancient Egypt with a black bob haircut and a golden cobra headband, sits on a golden throne on the stage of a theater as big as a stadium, and her head reaches the painted ceiling. A red velvet curtain as tall as a cliff frames her, and thousands of tiny spectators look up.",
+  "3.1": "In a garden on the grass stands an old tin bucket, and inside it is a tiny real theater: a red velvet curtain hangs across its rim, rows of tiny red seats are full of finger-sized spectators, and a tiny actor in a ruffled collar bows in a spotlight on a little stage. A surprised gardener bends over the bucket to watch.",
+  "3.2": "On a garden bench stand exactly five old tin buckets in a row, and inside each one there is a tiny real theater with its own red velvet curtain across the rim, tiny seats full of finger-sized spectators and a little stage where tiny actors perform. Exactly three surprised children kneel by the bench and look from bucket to bucket.",
+  "3.3": "A gigantic old tin bucket as big as a stadium stands in a meadow, and inside it is a whole grand theater with a red velvet curtain as tall as a house, golden balconies and thousands of seats full of spectators. People with tickets climb a long ladder over its rim, and its metal handle arches above them like a bridge.",
+  "_ru": {
+   "1.1": "На сцене театра под красным занавесом раскланивается актёр, а в зале вместо зрителей сидят и хлопают маски: весёлые и грустные.",
+   "1.2": "На сцене театра с тяжёлым красным бархатным занавесом и золотыми украшениями трое актёров в костюмах с гофрированными воротниками вместе низко кланяются в луче прожектора. Вместо людей в зале сидят двадцать живых театральных масок, десять весёлых и десять грустных, и все хлопают маленькими ладошками. Праздничная атмосфера.",
+   "1.3": "Зал театра-великана величиной со стадион, с красным бархатным занавесом высотой с утёс, заполнен тысячами живых театральных масок, весёлых и грустных, которые хлопают маленькими ладошками так громко, что дрожат золотые балконы. На огромной сцене в единственном луче света кланяется крошечный актёр в гофрированном воротнике.",
+   "2.1": "На сцене театра под тяжёлым красным бархатным занавесом с золотыми кистями в луче прожектора возлежит на золотом троне Клеопатра, царица Древнего Египта, с чёрным каре, в золотом обруче с коброй и белом платье, а двое слуг обмахивают её большими пальмовыми листьями. Зрители в красных бархатных креслах смотрят затаив дыхание.",
+   "2.2": "На сцене театра под тяжёлым красным бархатным занавесом восемь слуг несут на золотых носилках Клеопатру, царицу Древнего Египта, с чёрным каре и в золотом обруче с коброй, а четыре танцовщицы в белом рассыпают перед ней лепестки роз. С балкона её ведут два прожектора, и полный зал смотрит в тишине.",
+   "2.3": "Клеопатра-великанша ростом с башню, царица Древнего Египта, с чёрным каре и в золотом обруче с коброй, сидит на золотом троне на сцене театра величиной со стадион, и её голова достаёт до расписного потолка. Её обрамляет красный бархатный занавес высотой с утёс, а тысячи крошечных зрителей смотрят вверх.",
+   "3.1": "В саду на траве стоит старое жестяное ведро, а в нём крошечный настоящий театр: через край перекинут красный бархатный занавес, ряды крошечных красных кресел заполнены зрителями ростом с палец, а на маленькой сцене в луче прожектора раскланивается крошечный актёр в гофрированном воротнике. Удивлённый садовник наклонился над ведром и смотрит.",
+   "3.2": "На садовой скамейке в ряд стоят пять старых жестяных вёдер, и в каждом свой крошечный настоящий театр: красный бархатный занавес через край, крошечные кресла, полные зрителей ростом с палец, и маленькая сцена, где играют крошечные актёры. Трое удивлённых детей стоят на коленях у скамейки и заглядывают из ведра в ведро.",
+   "3.3": "Старое жестяное ведро-великан величиной со стадион стоит на лугу, а внутри него целый большой театр с красным бархатным занавесом высотой с дом, золотыми балконами и тысячами кресел, полных зрителей. Люди с билетами взбираются через край по длинной лестнице, а металлическая ручка ведра выгибается над ними, как мост."
+  }
+ },
+ "el ayuntamiento": {
+  "_title": "el ayuntamiento — мэрия",
+  "_sound": "аюнтамьЕнто",
+  "_best": 1,
+  "_key": [
+   "«а юнга»",
+   "янтарь",
+   "фундамент"
+  ],
+  "_assoc": [
+   "юнга в матроске сидит в кресле мэра с золотой цепью и ставит печати",
+   "здание мэрии целиком из светящегося янтаря, в стенах застыли древние жуки",
+   "мэр с золотой цепью уже принимает горожан на голом фундаменте будущей мэрии"
+  ],
+  "_why": [
+   "ayuntamiento читается «аюнтамьенто», начало звучит как «а юнга»",
+   "«ЯНТАрь» → аЮНТАмьенто: почти те же звуки «янта / юнта»",
+   "«фунДАМЕНТ» → аюнТАМЬЕНТо: рифма на длинный конец «-дамент / -тамьент»"
+  ],
+  "1.1": "Inside a solemn town hall office with flags and tall windows, a small ship's boy in a sailor suit and a sailor cap sits in the mayor's huge leather chair behind a massive desk, wearing a heavy golden mayor's chain around his neck. He importantly stamps papers with a big seal. Two officials in suits wait respectfully.",
+  "1.2": "Inside a solemn town hall office with flags and tall windows, exactly three small cabin boys in sailor suits and sailor caps sit side by side in three huge leather chairs of the mayor behind one massive desk, each wearing a heavy golden chain of office, and importantly stamp papers with big seals. Exactly five officials in suits wait respectfully in a row.",
+  "1.3": "Inside a gigantic town hall office as big as a palace, with flags as long as rivers, a tiny cabin boy in a sailor suit and a sailor cap sits in a leather chair of the mayor as tall as a tower behind a desk as big as a field, wearing a golden chain as heavy as an anchor chain, and stamps papers with a seal as big as a barrel.",
+  "2.1": "In the middle of an old town square stands a town hall built entirely of glowing amber: translucent golden-orange walls, amber balconies and amber steps, with ancient beetles and leaves frozen inside the bricks. The sun shines through it like through honey, and a plump mayor with a golden chain of office greets townspeople on the steps.",
+  "2.2": "Inside a town hall office where everything is made of glowing amber, the walls, the desks and the chairs, exactly seven officials work at amber desks with ancient beetles frozen inside them, and the mayor wears a chain of exactly twelve big amber beads. Sunlight pours through the amber walls and paints the whole room golden orange.",
+  "2.3": "A gigantic town hall carved out of one piece of amber as big as a mountain glows like a second sun above an old town, and an ancient beetle as big as a bus is frozen in its wall. Tiny townspeople with papers climb its endless amber steps to the mayor, who looks like a speck on the balcony.",
+  "3.1": "On a construction site only the concrete foundation of a new town hall has been laid, with steel rods sticking out, but the mayor in a suit and a heavy golden chain of office already sits at a massive desk right on the bare foundation, signing papers beside a flag on a pole. A queue of townspeople waits on wooden planks, and builders lay bricks around him.",
+  "3.2": "On a construction site only the concrete foundation of a new town hall has been laid, yet exactly four officials already sit at four desks on it under umbrellas, signing papers, and the mayor with a golden chain presides in the middle. Exactly nine townspeople queue on wooden planks, and exactly two cranes carry walls over their heads.",
+  "3.3": "A gigantic concrete foundation as big as a whole city district lies in a huge pit, with steel rods as tall as trees sticking out, and right in its middle the mayor with a golden chain sits at a desk that looks like a tiny dot, receiving an endless queue of tiny townspeople. Cranes as tall as towers stand around.",
+  "_ru": {
+   "1.1": "В кабинете мэрии в огромном кресле мэра сидит юнга в матроске и бескозырке, на шее у него тяжёлая золотая цепь, и он важно ставит печати.",
+   "1.2": "В торжественном кабинете мэрии с флагами и высокими окнами за одним массивным столом бок о бок сидят в трёх огромных кожаных креслах мэра три маленьких юнги в матросках и бескозырках, у каждого на шее тяжёлая золотая цепь, и они важно ставят печати на бумаги. Пятеро чиновников в костюмах почтительно ждут в ряд.",
+   "1.3": "В кабинете мэрии-великана величиной с дворец, с флагами длиной с реку, в кожаном кресле мэра высотой с башню за столом размером с поле сидит крошечный юнга в матроске и бескозырке, на шее у него золотая цепь, тяжёлая, как якорная, и он ставит на бумаги печать величиной с бочку.",
+   "2.1": "Посреди старинной площади стоит мэрия, целиком построенная из светящегося янтаря: полупрозрачные золотисто-оранжевые стены, янтарные балконы и ступени, а внутри кирпичей застыли древние жуки и листья. Солнце просвечивает её, как мёд, а толстый мэр с золотой цепью встречает на ступенях горожан.",
+   "2.2": "В кабинете мэрии, где всё из светящегося янтаря — стены, столы и стулья, — семь чиновников работают за янтарными столами, внутри которых застыли древние жуки, а на мэре цепь из двенадцати крупных янтарных бусин. Солнечный свет льётся сквозь янтарные стены и окрашивает всю комнату в золотисто-оранжевый цвет.",
+   "2.3": "Мэрия-великан, вырезанная из одного куска янтаря величиной с гору, сияет над старинным городом, как второе солнце, а в её стене застыл древний жук величиной с автобус. Крошечные горожане с бумагами поднимаются по её бесконечным янтарным ступеням к мэру, который на балконе кажется точкой.",
+   "3.1": "На стройке залит пока только бетонный фундамент новой мэрии, из него торчат железные прутья, но мэр в костюме и с тяжёлой золотой цепью уже сидит за массивным столом прямо на голом фундаменте и подписывает бумаги рядом с флагом на шесте. Очередь горожан ждёт на деревянных мостках, а строители кладут вокруг него кирпичи.",
+   "3.2": "На стройке залит пока только бетонный фундамент новой мэрии, но на нём под зонтами уже сидят за четырьмя столами четыре чиновника и подписывают бумаги, а в середине восседает мэр с золотой цепью. Девять горожан стоят в очереди на деревянных мостках, а два подъёмных крана проносят над их головами стены.",
+   "3.3": "Бетонный фундамент-великан величиной с целый городской район лежит в огромном котловане, из него торчат железные прутья высотой с дерево, а в самой середине мэр с золотой цепью сидит за столом, который кажется крошечной точкой, и принимает бесконечную очередь крошечных горожан. Вокруг стоят подъёмные краны высотой с башню."
+  }
+ },
+ "el hospital": {
+  "_title": "el hospital — больница",
+  "_sound": "оспитАль",
+  "_best": 1,
+  "_key": [
+   "госпиталь",
+   "капитан",
+   "деталь"
+  ],
+  "_assoc": [
+   "здание больницы само заболело и лежит в кровати с градусником",
+   "старый морской капитан в фуражке с якорем работает главврачом и делает обход",
+   "в больничной палате лечат детали: шестерёнки, пружины и болты"
+  ],
+  "_why": [
+   "hospital это наш «госпиталь», только h не читается: «оспиталь»",
+   "«каПИТАн» → осПИТАль: тот же кусок «пита» с ударным «та»",
+   "«деТАЛЬ» → оспиТАЛЬ: рифма на ударное «-таль»"
+  ],
+  "1.1": "A hospital building with a red cross on its wall and a cartoon face has fallen ill itself: it lies in a gigantic bed under a blanket, with a thermometer in its mouth and a hot water bottle on its roof. A male doctor in a white coat stands on a ladder and listens to its wall with a stethoscope. Soft light.",
+  "1.2": "Exactly three clinic buildings with red crosses on their walls and cartoon faces have fallen ill and lie side by side in exactly three gigantic beds under blankets, each with a thermometer in its mouth and a hot water bottle on its roof. Exactly two male doctors in white coats stand on tall ladders and listen to their walls with stethoscopes. Soft light.",
+  "1.3": "A gigantic clinic building as tall as a skyscraper, with a red cross on its wall and a cartoon face, has fallen ill and lies in a bed as big as a city block under a blanket, with a thermometer as tall as a tower in its mouth. A tiny male doctor on the extended ladder of a fire truck listens to its wall with a stethoscope.",
+  "2.1": "In a bright clinic ward with round portholes instead of windows, an old sea captain with a white beard, a navy peaked cap with a golden anchor and a white doctor coat over his navy jacket does the morning rounds and listens to a patient with a stethoscope. A life ring with a red cross hangs on the wall, and the nurses salute him.",
+  "2.2": "In a long clinic ward with round portholes instead of windows, exactly four old sea captains with white beards, in navy peaked caps with golden anchors and white doctor coats, do the rounds together along exactly ten beds, listening to patients with stethoscopes. Exactly three nurses salute them, and a life ring with a red cross hangs by the door.",
+  "2.3": "A gigantic old sea captain as tall as a skyscraper, with a white beard, a navy peaked cap with a golden anchor and a white doctor coat, stands beside a big clinic building with a red cross and examines the patients through its windows with a stethoscope as long as a fire hose. Tiny nurses salute him from the roof.",
+  "3.1": "In a bright clinic ward, instead of people, machine parts with cartoon faces lie in the beds: a big gear with a bandage around one tooth, a coiled spring with a thermometer, a bolt with an ice pack on its head and a nut wrapped in a blanket. A male doctor in a white coat treats them with a wrench and an oil can.",
+  "3.2": "In a long clinic ward exactly eight machine parts with cartoon faces lie in exactly eight beds: gears with bandaged teeth, springs with thermometers, bolts with ice packs and nuts in blankets. Exactly two doctors in white coats go from bed to bed with wrenches and oil cans, and a nurse pushes a cart full of new screws.",
+  "3.3": "A gigantic gear as big as a house, with a cartoon face, lies in a clinic bed as big as a football field, with a bandage around one of its teeth and a thermometer as tall as a tree in its mouth. Tiny doctors in white coats climb over it with wrenches and oil cans, and a crane brings it a spare tooth.",
+  "_ru": {
+   "1.1": "Здание больницы с красным крестом само заболело: лежит в гигантской кровати с градусником во рту и грелкой на крыше, а врач слушает его стену фонендоскопом.",
+   "1.2": "Три больничных здания с красными крестами на стенах и лицами заболели и лежат рядом в трёх гигантских кроватях под одеялами, у каждого градусник во рту и грелка на крыше. Двое врачей в белых халатах стоят на высоких лестницах и слушают их стены фонендоскопами. Мягкий свет.",
+   "1.3": "Больничное здание-великан высотой с небоскрёб, с красным крестом на стене и лицом, заболело и лежит под одеялом в кровати величиной с городской квартал, а во рту у него градусник высотой с башню. Крошечный врач на выдвинутой лестнице пожарной машины слушает его стену фонендоскопом.",
+   "2.1": "В светлой больничной палате с круглыми иллюминаторами вместо окон старый морской капитан с белой бородой, в тёмно-синей фуражке с золотым якорем и белом врачебном халате поверх кителя делает утренний обход и слушает больного фонендоскопом. На стене висит спасательный круг с красным крестом, а медсёстры отдают ему честь.",
+   "2.2": "В длинной больничной палате с круглыми иллюминаторами вместо окон четыре старых морских капитана с белыми бородами, в тёмно-синих фуражках с золотыми якорями и белых врачебных халатах, вместе обходят десять коек и слушают больных фонендоскопами. Три медсестры отдают им честь, а у двери висит спасательный круг с красным крестом.",
+   "2.3": "Старый морской капитан-великан ростом с небоскрёб, с белой бородой, в тёмно-синей фуражке с золотым якорем и белом врачебном халате, стоит рядом с больницей с красным крестом и осматривает больных через окна фонендоскопом длиной с пожарный шланг. Крошечные медсёстры отдают ему честь с крыши.",
+   "3.1": "В светлой больничной палате вместо людей на кроватях лежат детали с лицами: большая шестерёнка с забинтованным зубцом, пружина с градусником, болт с пузырём льда на голове и гайка, закутанная в одеяло. Врач в белом халате лечит их гаечным ключом и маслёнкой.",
+   "3.2": "В длинной больничной палате на восьми кроватях лежат восемь деталей с лицами: шестерёнки с забинтованными зубцами, пружины с градусниками, болты с пузырями льда и гайки в одеялах. Двое врачей в белых халатах ходят от кровати к кровати с гаечными ключами и маслёнками, а медсестра везёт тележку, полную новых винтиков.",
+   "3.3": "Шестерёнка-великан величиной с дом, с лицом, лежит на больничной кровати размером с футбольное поле, с забинтованным зубцом и градусником высотой с дерево во рту. По ней карабкаются крошечные врачи в белых халатах с гаечными ключами и маслёнками, а подъёмный кран несёт ей запасной зубец."
+  }
  }
 }
