@@ -1,0 +1,246 @@
+{
+ "_comment": "Урок 11: 3 ассоциации x 3 уровня силы на каждое слово. Номер: ассоциация.уровень (1 обычный, 2 усиленный, 3 максимальный). В блоке слова: номер -> сцена на английском, _ru -> то же по-русски, _key -> ключ, _assoc -> название ассоциации, _why -> созвучие, _best -> самая удачная ассоциация. Файл собирает python tools/assoc.py build из tools/assoc/, руками его не править. Картинки: python tools/gen_images.py --test этот_файл.",
+ "_title": "Урок 11: 9 вариантов на слово (3 ассоциации × 3 уровня силы)",
+ "_sheet": "Промпты - урок 11.md",
+ "_style": "Vivid cartoon illustration in the style of a modern animated film, expressive exaggerated characters, bold clean shapes, rich saturated colors, cinematic lighting, one clear focal point, main subject centered. Landscape image, aspect ratio 4:3. No text, no letters, no numbers, no captions, no speech bubbles, no watermark.",
+ "gustar": {
+  "_title": "gustar — нравиться",
+  "_sound": "густАр",
+  "_best": 1,
+  "_key": [
+   "«густо», дегустатор",
+   "гусляр",
+   "куст"
+  ],
+  "_assoc": [
+   "толстый дегустатор пробует суп, такой густой, что ложка стоит в нём торчком, и показывает большой палец",
+   "седобородый гусляр играет на гуслях на лавочке, а прохожим нравится: улыбаются и показывают большой палец, над ними сердечки",
+   "мужчина подстриг большой куст в форме сердца, любуется им и показывает большой палец: ему нравится"
+  ],
+  "_why": [
+   "gustar начинается как «густо» и родня слову «дегустация»",
+   "«ГУСЛЯР» → ГУСТАР: то же начало «гус» и «-ар» с ударением на конце",
+   "«КУСТ» → ГУСТар: «к» и «г» — пара, звучат почти одинаково"
+  ],
+  "1.1": "A plump food taster with a napkin tucked into his collar sits at a restaurant table and tastes a soup so thick that a spoon stands upright in the bowl by itself. He closes his eyes in bliss, licks his lips and raises a big thumbs-up, small red hearts floating around his head. Elegant restaurant, delighted face.",
+  "1.2": "Exactly three plump food tasters with napkins tucked into their collars sit side by side at a restaurant table and taste a soup so thick that a spoon stands upright in each bowl by itself. All three close their eyes in bliss, lick their lips and raise big thumbs-up, small red hearts floating around their heads. Elegant restaurant, delighted faces.",
+  "1.3": "A gigantic plump food taster with a napkin tucked into his collar, as tall as a building, sits at a table in a town square and tastes a soup so thick that a spoon as tall as a lamppost stands upright in the huge bowl by itself. He closes his eyes in bliss and raises a big thumbs-up, small red hearts float around his head. Tiny people stare.",
+  "2.1": "On a bench in a sunny village square, a grey-bearded bard in a long embroidered linen shirt plays a gusli, a wing-shaped wooden string instrument lying across his knees, and music notes float in the air. Passers-by stop and listen with pleasure: they smile widely and raise big thumbs-up, small red hearts floating above their heads. Sunny summer day.",
+  "2.2": "On a bench in a sunny village square, exactly three grey-bearded bards in long embroidered linen shirts play three gusli side by side, wing-shaped wooden string instruments lying across their knees, and music notes float in the air. Passers-by stop and listen with pleasure, smile widely and raise big thumbs-up, small red hearts floating above their heads.",
+  "2.3": "A gigantic grey-bearded bard in a long embroidered linen shirt, as tall as a tower, sits on a hill above a village and plays a gusli as big as a house lying across his knees, huge music notes floating over the rooftops. Tiny villagers below listen with pleasure, smile and raise thumbs-up, small red hearts floating above them. Sunny day.",
+  "3.1": "In a sunny garden, a man in a green apron has just trimmed a big green bush into the shape of a perfect heart. He steps back with garden shears in one hand, admires his work with a wide smile and raises a big thumbs-up with the other hand, small red hearts floating around his head. Delighted face.",
+  "3.2": "In a sunny garden stand exactly three big green bushes in a row, each trimmed into the shape of a perfect heart. A man in a green apron steps back with garden shears in one hand, admires them with a wide smile and raises a big thumbs-up with the other, small red hearts floating around his head. Delighted face.",
+  "3.3": "A gigantic green bush trimmed into the shape of a perfect heart, as tall as a building, rises in the middle of a city park. A tiny man in a green apron stands at its foot with garden shears and raises a big thumbs-up, and tiny passers-by around smile and raise thumbs-up too, small red hearts floating above them.",
+  "_ru": {
+   "1.1": "Толстый дегустатор пробует суп, такой густой, что ложка стоит в нём торчком, жмурится от удовольствия и показывает большой палец.",
+   "1.2": "Трое толстых дегустаторов с салфетками, заправленными за воротник, сидят рядом за ресторанным столом и пробуют суп, такой густой, что в каждой тарелке ложка сама стоит торчком. Все трое жмурятся от блаженства, облизываются и показывают большой палец, вокруг их голов парят маленькие красные сердечки. Элегантный ресторан, восторженные лица.",
+   "1.3": "Гигантский толстый дегустатор с салфеткой, заправленной за воротник, ростом с дом, сидит за столом на городской площади и пробует суп, такой густой, что ложка высотой с фонарный столб сама стоит торчком в огромной тарелке. Он жмурится от блаженства и показывает большой палец, вокруг его головы парят маленькие красные сердечки. Крошечные люди глазеют.",
+   "2.1": "На лавочке посреди солнечной деревенской площади седобородый гусляр в длинной вышитой льняной рубахе играет на гуслях — крыловидном деревянном струнном инструменте, лежащем у него на коленях, и в воздухе парят ноты. Прохожие останавливаются и с удовольствием слушают: широко улыбаются и показывают большой палец, над их головами парят маленькие красные сердечки. Солнечный летний день.",
+   "2.2": "На лавочке посреди солнечной деревенской площади трое седобородых гусляров в длинных вышитых льняных рубахах играют рядом на трёх гуслях — крыловидных деревянных струнных инструментах на коленях, и в воздухе парят ноты. Прохожие останавливаются и с удовольствием слушают, широко улыбаются и показывают большой палец, над их головами парят маленькие красные сердечки.",
+   "2.3": "Гигантский седобородый гусляр в длинной вышитой льняной рубахе, ростом с башню, сидит на холме над деревней и играет на гуслях размером с дом, лежащих у него на коленях, а над крышами плывут огромные ноты. Крошечные деревенские жители внизу с удовольствием слушают, улыбаются и показывают большой палец, над ними парят маленькие красные сердечки. Солнечный день.",
+   "3.1": "В солнечном саду мужчина в зелёном фартуке только что подстриг большой зелёный куст в форме идеального сердца. Он отступает на шаг с садовыми ножницами в одной руке, любуется работой с широкой улыбкой и другой рукой показывает большой палец, вокруг его головы парят маленькие красные сердечки. Восторженное лицо.",
+   "3.2": "В солнечном саду в ряд стоят три больших зелёных куста, каждый подстрижен в форме идеального сердца. Мужчина в зелёном фартуке отступает на шаг с садовыми ножницами в одной руке, любуется ими с широкой улыбкой и другой рукой показывает большой палец, вокруг его головы парят маленькие красные сердечки. Восторженное лицо.",
+   "3.3": "Гигантский зелёный куст, подстриженный в форме идеального сердца, высотой с дом, возвышается посреди городского парка. Крошечный мужчина в зелёном фартуке стоит у его подножия с садовыми ножницами и показывает большой палец, а крошечные прохожие вокруг улыбаются и тоже показывают большой палец, над ними парят маленькие красные сердечки."
+  }
+ },
+ "encantar": {
+  "_title": "encantar — восхищать, обожать",
+  "_sound": "энкантАр",
+  "_best": 1,
+  "_key": [
+   "кентавр и поклонники",
+   "канатоходец",
+   "инкубатор"
+  ],
+  "_assoc": [
+   "поющий кентавр стоит на сцене, а толпа поклонников визжит от восторга, падает в обморок и бросает цветы и сердечки",
+   "канатоходец делает пируэт на канате высоко над площадью, а толпа внизу в восторге: глаза-сердечки, аплодисменты, цветы",
+   "в стеклянном инкубаторе вылупляются пушистые жёлтые цыплята, и все посетители в восторге: ладони у щёк, глаза-сердечки"
+  ],
+  "_why": [
+   "encantar это en и cantar: «околдовать пением», а поющий кентавр пришёл из карточки cantar",
+   "«КАНАТоходец» → энКАНТАр: «канат» почти то же, что «кант»",
+   "«ИНКУБАТОР» → ЭНКАНТАР: похожие начало «ин-к» и конец «-тор/-тар»"
+  ],
+  "1.1": "A centaur, half man and half horse, sings on a big concert stage with a hand on his chest, and a huge crowd of fans in front of the stage goes wild with adoration: they scream, cry with happiness, faint, throw flowers and hold up big red paper hearts. Their eyes are shaped like hearts. Stage lights, total delight.",
+  "1.2": "Exactly three centaurs, half men and half horses, sing side by side on a big concert stage with their hands on their chests, and a huge crowd of fans in front of the stage goes wild with adoration: they scream, cry with happiness, faint, throw flowers and hold up big red paper hearts. Their eyes are shaped like hearts. Stage lights, total delight.",
+  "1.3": "A gigantic centaur, half man and half horse, as tall as a tower, sings on a stage as wide as a stadium with a hand on his chest, and a sea of tiny fans below goes wild with adoration: they scream, cry with happiness, throw flowers and hold up red paper hearts, their eyes shaped like hearts. Stage lights, total delight.",
+  "2.1": "High above a sunny town square, a tightrope walker in a sparkling costume walks along a rope stretched between two towers, balancing with a long pole, and makes a graceful pirouette on one foot. The crowd below is enchanted: people press their hands to their cheeks, their eyes shaped like hearts, they applaud and throw flowers up to him.",
+  "2.2": "High above a sunny town square, exactly three tightrope walkers in sparkling costumes walk along three parallel ropes stretched between two towers, balancing with long poles, and make graceful pirouettes at the same moment. The crowd below is enchanted: people press their hands to their cheeks, their eyes shaped like hearts, they applaud and throw flowers.",
+  "2.3": "A gigantic tightrope walker in a sparkling costume, as tall as a tower, walks along a thick rope stretched between two mountain peaks high above a little town in a valley, balancing with a very long pole. The tiny crowd in the streets below is enchanted: people press their hands to their cheeks, their eyes shaped like hearts, and applaud.",
+  "3.1": "On a farm, visitors gather around a big glass incubator where fluffy yellow chicks are hatching from white eggs under a warm lamp: one chick has just pushed off its shell cap and blinks. Everyone is enchanted: people press their hands to their cheeks, their eyes shaped like hearts, wide smiles on their faces. Warm cozy light.",
+  "3.2": "On a farm stand exactly three big glass incubators in a row, and in each, fluffy yellow chicks are hatching from white eggs under a warm lamp. Visitors crowd around them enchanted: they press their hands to their cheeks, their eyes shaped like hearts, wide smiles on their faces. Warm cozy light.",
+  "3.3": "A gigantic glass incubator as big as a house stands in a town square, and inside it, under a huge warm lamp, enormous fluffy yellow chicks are hatching from giant white eggs. Tiny townspeople around it are enchanted: they press their hands to their cheeks, their eyes shaped like hearts, wide smiles on their faces. Warm cozy light.",
+  "_ru": {
+   "1.1": "Поющий кентавр из карточки cantar стоит на сцене, а толпа поклонников перед ним визжит от восторга, падает в обморок и бросает ему цветы и сердечки.",
+   "1.2": "Три кентавра, наполовину люди, наполовину кони, поют рядом на большой концертной сцене, прижав руки к груди, а огромная толпа поклонников перед сценой сходит с ума от обожания: визжат, плачут от счастья, падают в обморок, бросают цветы и поднимают большие красные бумажные сердца. Глаза у них в форме сердечек. Свет прожекторов, полный восторг.",
+   "1.3": "Гигантский кентавр, наполовину человек, наполовину конь, ростом с башню, поёт на сцене шириной со стадион, прижав руку к груди, а море крошечных поклонников внизу сходит с ума от обожания: визжат, плачут от счастья, бросают цветы и поднимают красные бумажные сердца, глаза у них в форме сердечек. Свет прожекторов, полный восторг.",
+   "2.1": "Высоко над солнечной городской площадью канатоходец в сверкающем костюме идёт по канату, натянутому между двумя башнями, балансируя длинным шестом, и делает изящный пируэт на одной ноге. Толпа внизу в восторге: люди прижимают ладони к щекам, глаза у них в форме сердечек, они аплодируют и бросают ему цветы.",
+   "2.2": "Высоко над солнечной городской площадью трое канатоходцев в сверкающих костюмах идут по трём параллельным канатам, натянутым между двумя башнями, балансируя длинными шестами, и одновременно делают изящные пируэты. Толпа внизу в восторге: люди прижимают ладони к щекам, глаза у них в форме сердечек, они аплодируют и бросают цветы.",
+   "2.3": "Гигантский канатоходец в сверкающем костюме, ростом с башню, идёт по толстому канату, натянутому между двумя горными вершинами высоко над городком в долине, балансируя очень длинным шестом. Крошечная толпа на улицах внизу в восторге: люди прижимают ладони к щекам, глаза у них в форме сердечек, они аплодируют.",
+   "3.1": "На ферме посетители столпились вокруг большого стеклянного инкубатора, где под тёплой лампой из белых яиц вылупляются пушистые жёлтые цыплята: один только что сбросил с головы скорлупку и моргает. Все в восторге: люди прижимают ладони к щекам, глаза у них в форме сердечек, на лицах широкие улыбки. Тёплый уютный свет.",
+   "3.2": "На ферме в ряд стоят три больших стеклянных инкубатора, и в каждом под тёплой лампой из белых яиц вылупляются пушистые жёлтые цыплята. Посетители толпятся вокруг в восторге: прижимают ладони к щекам, глаза у них в форме сердечек, на лицах широкие улыбки. Тёплый уютный свет.",
+   "3.3": "Гигантский стеклянный инкубатор размером с дом стоит на городской площади, а в нём под огромной тёплой лампой из громадных белых яиц вылупляются огромные пушистые жёлтые цыплята. Крошечные горожане вокруг в восторге: прижимают ладони к щекам, глаза у них в форме сердечек, на лицах широкие улыбки. Тёплый уютный свет."
+  }
+ },
+ "apetecer": {
+  "_title": "apetecer — желать, хотеть",
+  "_sound": "апетесЭр",
+  "_best": 1,
+  "_key": [
+   "аппетит",
+   "шапито",
+   "Петергоф"
+  ],
+  "_assoc": [
+   "мужчина с салфеткой на шее сжал вилку и нож и, пуская слюнки, смотрит на проплывающий мимо торт",
+   "мужчина встал на цыпочки и с тоской заглядывает в щёлку циркового шатра: ему ужасно хочется внутрь, на представление",
+   "в жару вспотевший турист смотрит на фонтаны с позолоченными статуями, высунув язык: ему ужасно хочется прыгнуть в воду"
+  ],
+  "_why": [
+   "apetecer родня слову «аппетит»: у него разыгрался аппетит, ему хочется",
+   "«шАПИТо» → АПЕТесер: внутри слышно «апит», почти «апет»",
+   "«ПЕТЕРгоф» → аПЕТЕСер: «петер» звучит почти как «петес»"
+  ],
+  "1.1": "A man with a napkin tied around his neck sits at an empty table, clutching a fork and a knife upright in his fists, and stares with huge hungry eyes at a magnificent cream cake with cherries that floats past him on a waiter's tray. His tongue hangs out, drops of saliva fall, his stomach growls with visible waves.",
+  "1.2": "A man with a napkin tied around his neck sits at an empty table, clutching a fork and a knife upright in his fists, and stares with huge hungry eyes as exactly three magnificent cream cakes with cherries float past him on waiters' trays one after another. His tongue hangs out, drops of saliva fall, his stomach growls with visible waves.",
+  "1.3": "A gigantic magnificent cream cake with cherries, as tall as a building, floats past on a tray carried by tiny waiters, and a tiny man with a napkin tied around his neck sits at an empty table below, clutching a fork and a knife upright in his fists. He stares up with huge hungry eyes, drops of saliva fall, and tiny diners around stare too.",
+  "2.1": "Outside a big red-and-white striped circus tent on an evening fairground, a man in a cap stands on tiptoe and peeks longingly through a narrow gap in the canvas: he wants so much to get inside to the show. His eyes are huge, his mouth hangs open, one hand reaches toward the gap. Bright lights, stars and music notes spill out from inside.",
+  "2.2": "Outside a big red-and-white striped circus tent on an evening fairground, exactly three men in caps stand on tiptoe side by side and peek longingly through three narrow gaps in the canvas: they want so much to get inside to the show. Their eyes are huge, their mouths hang open. Bright lights and music notes spill out from inside.",
+  "2.3": "A gigantic red-and-white striped circus tent, taller than the hills, stands on an evening plain and glows from inside, with music notes and bright lights spilling out of its top. Crowds of tiny men in caps stand on tiptoe around its edge and peek longingly through gaps in the canvas, their eyes huge: they all want so much to get inside.",
+  "3.1": "On a scorching hot day, a sweaty tourist in a sun hat stands in front of a grand palace cascade of sparkling fountains with gilded statues and stares at the cool water with huge longing eyes, his tongue hanging out, drops of sweat flying off him: he wants so much to jump in. Heat waves shimmer in the air.",
+  "3.2": "On a scorching hot day, exactly three sweaty tourists in sun hats stand in a row in front of a grand palace cascade of sparkling fountains with gilded statues and stare at the cool water with huge longing eyes, their tongues hanging out, drops of sweat flying off them: they want so much to jump in. Heat waves shimmer in the air.",
+  "3.3": "A gigantic palace cascade of sparkling fountains with gilded statues, as tall as a mountain, roars with cool water on a scorching hot day. At its foot crowds of tiny sweaty tourists in sun hats stare up at the water with huge longing eyes, their tongues hanging out: they all want so much to jump in. Heat waves shimmer in the air.",
+  "_ru": {
+   "1.1": "Мужчина с салфеткой на шее сжал в кулаках вилку и нож и, пуская слюнки, смотрит на проплывающий мимо торт.",
+   "1.2": "Мужчина с салфеткой, повязанной на шее, сидит за пустым столом, сжимая в кулаках поставленные торчком вилку и нож, и огромными голодными глазами смотрит, как мимо него один за другим проплывают на подносах официантов три великолепных кремовых торта с вишнями. Язык у него высунут, капают слюнки, живот урчит видимыми волнами.",
+   "1.3": "Гигантский великолепный кремовый торт с вишнями, высотой с дом, проплывает мимо на подносе, который несут крошечные официанты, а крошечный мужчина с салфеткой, повязанной на шее, сидит внизу за пустым столом, сжимая в кулаках поставленные торчком вилку и нож. Он смотрит вверх огромными голодными глазами, капают слюнки, и крошечные посетители вокруг тоже глазеют.",
+   "2.1": "У большого красно-белого полосатого циркового шатра на вечерней ярмарке мужчина в кепке встал на цыпочки и с тоской заглядывает в узкую щёлку в брезенте: ему ужасно хочется внутрь, на представление. Глаза у него огромные, рот открыт, одна рука тянется к щёлке. Изнутри вырываются яркие огни, звёздочки и ноты.",
+   "2.2": "У большого красно-белого полосатого циркового шатра на вечерней ярмарке трое мужчин в кепках встали рядом на цыпочки и с тоской заглядывают в три узкие щёлки в брезенте: им ужасно хочется внутрь, на представление. Глаза у них огромные, рты открыты. Изнутри вырываются яркие огни и ноты.",
+   "2.3": "Гигантский красно-белый полосатый цирковой шатёр выше холмов стоит на вечерней равнине и светится изнутри, из его верхушки вырываются ноты и яркие огни. Толпы крошечных мужчин в кепках стоят на цыпочках по его краю и с тоской заглядывают в щёлки в брезенте, глаза у них огромные: всем ужасно хочется внутрь.",
+   "3.1": "В палящую жару вспотевший турист в панаме стоит перед величественным дворцовым каскадом сверкающих фонтанов с позолоченными статуями и смотрит на прохладную воду огромными тоскующими глазами, высунув язык, с него летят капли пота: ему ужасно хочется прыгнуть в воду. Воздух дрожит от зноя.",
+   "3.2": "В палящую жару трое вспотевших туристов в панамах стоят в ряд перед величественным дворцовым каскадом сверкающих фонтанов с позолоченными статуями и смотрят на прохладную воду огромными тоскующими глазами, высунув языки, с них летят капли пота: им ужасно хочется прыгнуть в воду. Воздух дрожит от зноя.",
+   "3.3": "Гигантский дворцовый каскад сверкающих фонтанов с позолоченными статуями, высотой с гору, шумит прохладной водой в палящую жару. У его подножия толпы крошечных вспотевших туристов в панамах смотрят на воду огромными тоскующими глазами, высунув языки: всем ужасно хочется прыгнуть в воду. Воздух дрожит от зноя."
+  }
+ },
+ "interesar": {
+  "_title": "interesar — интересовать",
+  "_sound": "интересАр",
+  "_best": 1,
+  "_key": [
+   "интерес",
+   "терраса",
+   "интервью"
+  ],
+  "_assoc": [
+   "мальчик с лупой лежит на траве и с горящими глазами разглядывает крошечную летающую тарелку на ромашке",
+   "все посетители кафе на террасе у моря свесились через перила и с жгучим любопытством смотрят на загадочное свечение под водой",
+   "репортёр берёт интервью у старушки на лавочке, и все вокруг слушают, разинув рты, над головами вопросительные знаки"
+  ],
+  "_why": [
+   "interesar родня слову «интерес»: ему страшно интересно",
+   "«ТЕРРАСА» → инТЕРЕСАр: почти те же звуки «тер-е-са»",
+   "«ИНТЕРвью» → ИНТЕРесар: то же начало «интер»"
+  ],
+  "1.1": "A boy lies on his stomach on the grass and with huge shining eyes, mouth open in fascination, examines one single tiny flying saucer the size of a button that has landed on a daisy flower. He holds a big magnifying glass right over the daisy, so the daisy with the saucer on it is seen enlarged inside the lens. A miniature green alien waves from the saucer's hatch. Sunny garden, the boy is completely absorbed.",
+  "1.2": "A boy lies on his stomach on the grass and with huge shining eyes, mouth open in fascination, examines exactly three tiny flying saucers the size of buttons that have landed on three daisy flowers in a row. He holds a big magnifying glass over them, so the daisies with the saucers are seen enlarged inside the lens. Miniature green aliens wave from the hatches. Sunny garden.",
+  "1.3": "A gigantic magnifying glass as tall as a house stands on its handle in a sunny garden over a daisy flower on which a tiny flying saucer has landed, and the daisy with the saucer is seen hugely enlarged inside the lens. A tiny boy lies on his stomach in the grass in front of it with huge shining eyes, mouth open in fascination. A miniature green alien waves from the hatch.",
+  "2.1": "On the long wooden terrace of a seaside cafe, all the visitors have left their tables and crowd at the railing, leaning far out with burning curiosity to look at a mysterious turquoise glow under the water below. Their eyes are huge, their mouths open, and question marks float above their heads. Sunny day, umbrellas over the empty tables.",
+  "2.2": "A seaside building has exactly three long wooden terraces, one above another, and on each all the visitors crowd at the railing, leaning far out with burning curiosity to look at a mysterious turquoise glow under the water below. Their eyes are huge, their mouths open, and question marks float above their heads. Sunny day.",
+  "2.3": "A gigantic wooden terrace, as long as the whole coastline, juts out high over the sea, and hundreds of tiny visitors crowd at its railing, leaning far out with burning curiosity to look at a huge mysterious turquoise glow under the water. Their eyes are huge, and question marks float above their heads. Sunny day.",
+  "3.1": "On a city street, a TV reporter in a suit holds out a microphone to a cheerful old lady in a flowered hat on a bench, who tells an amazing story with wide gestures. The reporter and a crowd of passers-by lean in close with huge curious eyes and open mouths, question marks floating above their heads. Sunny day.",
+  "3.2": "On a city street, exactly three TV reporters in suits hold out three microphones to a cheerful old lady in a flowered hat on a bench, who tells an amazing story with wide gestures. The reporters and a crowd of passers-by lean in close with huge curious eyes and open mouths, question marks floating above their heads. Sunny day.",
+  "3.3": "A gigantic microphone on a stand, as tall as a tower, leans over a city square toward a tiny cheerful old lady in a flowered hat on a bench, who tells an amazing story with wide gestures. Crowds of tiny passers-by fill the square and lean in with huge curious eyes and open mouths, question marks floating above their heads.",
+  "_ru": {
+   "1.1": "Мальчик с лупой лежит на траве и с горящими глазами разглядывает крошечную летающую тарелку, которая села на ромашку.",
+   "1.2": "Мальчик лежит на животе в траве и огромными сияющими глазами, раскрыв рот от восхищения, разглядывает три крошечные летающие тарелки размером с пуговицу, севшие на три ромашки в ряд. Он держит над ними большую лупу, и ромашки с тарелками видны в линзе увеличенными. Из люков машут миниатюрные зелёные инопланетяне. Солнечный сад.",
+   "1.3": "Гигантская лупа высотой с дом стоит на ручке в солнечном саду над ромашкой, на которую села крошечная летающая тарелка, и ромашка с тарелкой видна в линзе огромной. Крошечный мальчик лежит перед ней на животе в траве с огромными сияющими глазами, раскрыв рот от восхищения. Из люка машет миниатюрный зелёный инопланетянин.",
+   "2.1": "На длинной деревянной террасе приморского кафе все посетители бросили свои столики и столпились у перил, далеко свесившись с жгучим любопытством, чтобы рассмотреть загадочное бирюзовое свечение под водой внизу. Глаза у них огромные, рты открыты, над головами парят вопросительные знаки. Солнечный день, зонтики над опустевшими столиками.",
+   "2.2": "У приморского здания три длинные деревянные террасы одна над другой, и на каждой все посетители столпились у перил, далеко свесившись с жгучим любопытством, чтобы рассмотреть загадочное бирюзовое свечение под водой внизу. Глаза у них огромные, рты открыты, над головами парят вопросительные знаки. Солнечный день.",
+   "2.3": "Гигантская деревянная терраса длиной во всё побережье нависает высоко над морем, и сотни крошечных посетителей толпятся у её перил, далеко свесившись с жгучим любопытством, чтобы рассмотреть огромное загадочное бирюзовое свечение под водой. Глаза у них огромные, над головами парят вопросительные знаки. Солнечный день.",
+   "3.1": "На городской улице телерепортёр в костюме протягивает микрофон весёлой старушке в шляпке с цветами на лавочке, а та с размахом рассказывает удивительную историю. Репортёр и толпа прохожих подались вперёд, глаза у всех огромные и любопытные, рты открыты, над головами парят вопросительные знаки. Солнечный день.",
+   "3.2": "На городской улице трое телерепортёров в костюмах протягивают три микрофона весёлой старушке в шляпке с цветами на лавочке, а та с размахом рассказывает удивительную историю. Репортёры и толпа прохожих подались вперёд, глаза у всех огромные и любопытные, рты открыты, над головами парят вопросительные знаки. Солнечный день.",
+   "3.3": "Гигантский микрофон на стойке, высотой с башню, склонился над городской площадью к крошечной весёлой старушке в шляпке с цветами на лавочке, а та с размахом рассказывает удивительную историю. Толпы крошечных прохожих заполнили площадь и подались вперёд, глаза у всех огромные и любопытные, рты открыты, над головами парят вопросительные знаки."
+  }
+ },
+ "molestar": {
+  "_title": "molestar — беспокоить, мешать",
+  "_sound": "молестАр",
+  "_best": 1,
+  "_key": [
+   "молоток",
+   "молекула",
+   "лестница"
+  ],
+  "_assoc": [
+   "сосед среди ночи колотит молотком в стену, а человек за стеной лежит с красными глазами и накрыл голову подушкой",
+   "мужчина несёт огромную модель молекулы из шаров и палочек, а она застряла в дверях, и очередь сотрудников не может пройти и сердится",
+   "мужчина поставил высокую лестницу прямо перед туристами, пришедшими смотреть закат, и загородил всё солнце"
+  ],
+  "_why": [
+   "molestar начинается почти как слово «молоток»: молоток мешает спать",
+   "«МОЛЕкула» → МОЛЕстар: то же начало «моле»",
+   "«ЛЕСТница» → моЛЕСТар: внутри то же «лест»"
+  ],
+  "1.1": "Cutaway view of two neighboring apartments at night: on the left a cheerful neighbor in striped pajamas grips a big hammer by the end of its wooden handle and strikes a nail in the shared wall with the heavy iron head of the hammer, the head hitting the nail, visible shock waves spreading from each blow. On the right a tormented man lies in bed with red sleepless eyes, pressing a pillow over his head, his bed and lamp shaking.",
+  "1.2": "Cutaway view of two neighboring apartments at night: on the left exactly three cheerful neighbors in striped pajamas stand in a row, each gripping a big hammer by the end of its wooden handle and striking a nail in the shared wall with the heavy iron head, visible shock waves spreading from each blow. On the right a tormented man lies in bed with red sleepless eyes, pressing a pillow over his head, his bed and lamp shaking.",
+  "1.3": "Cutaway view of an apartment building at night: a gigantic cheerful neighbor in striped pajamas, as tall as the whole building, grips a huge hammer by the end of its wooden handle and strikes a nail in the wall with its heavy iron head, shock waves shaking every floor. In the apartment next door a tiny tormented man lies in bed with red sleepless eyes, pressing a pillow over his head, and tiny neighbors wake up at all the windows.",
+  "2.1": "In a narrow office corridor, a man in a shirt and tie carries a huge model of a molecule made of big colorful balls joined by sticks, and it has got stuck in a doorway, blocking the way completely. A long queue of annoyed office workers with folders and coffee cups waits behind him, frowning, rolling their eyes and tapping their feet.",
+  "2.2": "In a narrow office corridor, exactly three men in shirts and ties carry three huge models of molecules made of big colorful balls joined by sticks, and all three have got stuck in three doorways in a row, blocking the way completely. A long queue of annoyed office workers with folders waits behind them, frowning and rolling their eyes.",
+  "2.3": "A gigantic model of a molecule made of colorful balls joined by sticks, as big as a building, has got stuck between two houses across a city street, blocking it completely. A long line of tiny cars waits in front of it, and tiny annoyed drivers lean out of the windows, frowning and rolling their eyes.",
+  "3.1": "On a seaside viewpoint, tourists with cameras have gathered to watch the sunset, but a man has set up a tall wooden stepladder right in front of them and stands on its top, blocking the whole sun with his back. The tourists behind him frown, jump up and down and wave their arms in annoyance. Orange evening sky.",
+  "3.2": "On a seaside viewpoint, tourists with cameras have gathered to watch the sunset, but exactly three men have set up three tall wooden stepladders right in front of them and stand on their tops, blocking the whole sun. The tourists behind them frown, jump up and down and wave their arms in annoyance. Orange evening sky.",
+  "3.3": "A gigantic wooden ladder as tall as a tower stands on a seaside viewpoint right in front of the setting sun, and a man on its very top blocks the whole sunset with his back. Crowds of tiny tourists with cameras below frown, jump up and down and wave their arms in annoyance. Orange evening sky.",
+  "_ru": {
+   "1.1": "Сосед среди ночи колотит молотком в стену, а человек за стеной лежит в кровати с красными глазами и накрыл голову подушкой.",
+   "1.2": "Разрез двух соседних квартир ночью: слева в ряд стоят трое весёлых соседей в полосатых пижамах, каждый сжимает большой молоток за конец деревянной ручки и тяжёлым железным бойком бьёт по гвоздю в общей стене, от каждого удара расходятся видимые волны. Справа измученный мужчина лежит в кровати с красными бессонными глазами и прижимает к голове подушку, кровать и лампа трясутся.",
+   "1.3": "Разрез многоквартирного дома ночью: гигантский весёлый сосед в полосатой пижаме, ростом с весь дом, сжимает огромный молоток за конец деревянной ручки и тяжёлым железным бойком бьёт по гвоздю в стене, и волны от ударов трясут все этажи. В соседней квартире крошечный измученный мужчина лежит в кровати с красными бессонными глазами и прижимает к голове подушку, а во всех окнах просыпаются крошечные соседи.",
+   "2.1": "В узком офисном коридоре мужчина в рубашке и галстуке несёт огромную модель молекулы из больших разноцветных шаров, соединённых палочками, и она застряла в дверном проёме, полностью перегородив проход. Позади ждёт длинная очередь раздражённых сотрудников с папками и стаканчиками кофе: они хмурятся, закатывают глаза и притопывают ногой.",
+   "2.2": "В узком офисном коридоре трое мужчин в рубашках и галстуках несут три огромные модели молекул из больших разноцветных шаров, соединённых палочками, и все три застряли в трёх дверных проёмах подряд, полностью перегородив проход. Позади ждёт длинная очередь раздражённых сотрудников с папками: они хмурятся и закатывают глаза.",
+   "2.3": "Гигантская модель молекулы из разноцветных шаров, соединённых палочками, размером с дом, застряла между двумя домами поперёк городской улицы и полностью её перегородила. Перед ней стоит длинная вереница крошечных машин, а крошечные раздражённые водители высовываются из окон, хмурятся и закатывают глаза.",
+   "3.1": "На смотровой площадке у моря туристы с фотоаппаратами собрались посмотреть на закат, но мужчина поставил прямо перед ними высокую деревянную стремянку и стоит на самом верху, загородив спиной всё солнце. Туристы позади него хмурятся, подпрыгивают и раздражённо машут руками. Оранжевое вечернее небо.",
+   "3.2": "На смотровой площадке у моря туристы с фотоаппаратами собрались посмотреть на закат, но трое мужчин поставили прямо перед ними три высокие деревянные стремянки и стоят на самом верху, загородив всё солнце. Туристы позади них хмурятся, подпрыгивают и раздражённо машут руками. Оранжевое вечернее небо.",
+   "3.3": "Гигантская деревянная лестница высотой с башню стоит на смотровой площадке у моря прямо перед заходящим солнцем, и мужчина на самом её верху загородил спиной весь закат. Толпы крошечных туристов с фотоаппаратами внизу хмурятся, подпрыгивают и раздражённо машут руками. Оранжевое вечернее небо."
+  }
+ },
+ "doler": {
+  "_title": "doler — болеть",
+  "_sound": "долЭр",
+  "_best": 1,
+  "_key": [
+   "доллар",
+   "дальнобойщик",
+   "дельтаплан"
+  ],
+  "_assoc": [
+   "гигантская золотая монета со знаком доллара упала мужчине на ногу: ступня распухла, а он прыгает на одной ноге и воет",
+   "дальнобойщик вылез из кабины после долгой дороги и держится за поясницу: спина болит, красные пульсирующие линии",
+   "пилот дельтаплана приземлился после долгого полёта, и у него болят плечи и руки: всё красное и пульсирует"
+  ],
+  "_why": [
+   "doler читается «долэр», почти как «доллар»: доллар упал, и нога болит",
+   "«ДАЛЬнобойщик» → ДОЛэр: похожее начало «даль/дол»",
+   "«ДЕЛЬтаплан» → ДОЛэр: похожее начало «дель/дол»"
+  ],
+  "1.1": "A gigantic heavy golden coin with a dollar sign on it has just fallen on a man's bare foot. The foot is swollen, bright red and throbbing with pain lines radiating from it, and the man hops on his other leg, clutching the injured foot with both hands and howling with his mouth wide open. Street, comic agony.",
+  "1.2": "Exactly three men hop in a row on one leg along a street, each clutching his swollen, bright red, throbbing bare foot with both hands and howling with his mouth wide open, pain lines radiating from the feet. Next to each man lies a gigantic heavy golden coin with a dollar sign on it that has just fallen on his foot. Street, comic agony.",
+  "1.3": "A gigantic heavy golden coin with a dollar sign on it, as tall as a building, stands on its edge in the middle of a street, and in front of it a tiny man hops on one leg, clutching his swollen, bright red, throbbing bare foot with both hands and howling with his mouth wide open. Tiny passers-by around wince in sympathy. Street, comic agony.",
+  "2.1": "At a roadside cafe in the evening, a trucker in a cap and a plaid shirt has just climbed down from the cab of his huge long-distance truck after a very long drive, and clutches his lower back with both hands: the back is bright red and throbbing with pain lines radiating from it. His face is twisted, his mouth wide open with a groan.",
+  "2.2": "At a roadside cafe in the evening, exactly three truckers in caps and plaid shirts have just climbed down from three huge long-distance trucks after a very long drive, and stand in a row clutching their lower backs with both hands: their backs are bright red and throbbing with pain lines. Their faces are twisted, their mouths wide open with groans.",
+  "2.3": "A gigantic trucker in a cap and a plaid shirt, taller than his huge long-distance truck, stands on a highway and clutches his lower back with both hands: the back is bright red and throbbing with pain lines radiating from it, his face twisted with a groan. Tiny drivers in tiny cars around him wince in sympathy.",
+  "3.1": "On a green hillside, a hang glider pilot in a helmet has just landed after a very long flight under his big colorful hang glider, and stands rubbing his shoulders: his arms and shoulders are bright red and throbbing with pain lines radiating from them. His face is twisted, his mouth wide open with a groan. Sunny day.",
+  "3.2": "On a green hillside, exactly three hang glider pilots in helmets have just landed after a very long flight under three big colorful hang gliders, and stand in a row rubbing their shoulders: their arms and shoulders are bright red and throbbing with pain lines. Their faces are twisted, their mouths wide open with groans. Sunny day.",
+  "3.3": "A gigantic colorful hang glider, wider than the whole hill, has landed on a green meadow, and under it a tiny pilot in a helmet rubs his shoulders: his arms and shoulders are bright red and throbbing with pain lines radiating from them, his face twisted with a groan. Tiny people around wince in sympathy. Sunny day.",
+  "_ru": {
+   "1.1": "Гигантская золотая монета со знаком доллара упала мужчине на ногу: ступня распухла и пульсирует красным, а он прыгает на одной ноге и воет.",
+   "1.2": "Трое мужчин в ряд прыгают по улице на одной ноге, и каждый обеими руками держится за распухшую, ярко-красную, пульсирующую босую ступню и воет, широко раскрыв рот, от ступней расходятся линии боли. Рядом с каждым лежит гигантская тяжёлая золотая монета со знаком доллара, которая только что упала ему на ногу. Улица, комичная мука.",
+   "1.3": "Гигантская тяжёлая золотая монета со знаком доллара, высотой с дом, стоит на ребре посреди улицы, а перед ней крошечный мужчина прыгает на одной ноге, обеими руками держась за распухшую, ярко-красную, пульсирующую босую ступню, и воет, широко раскрыв рот. Крошечные прохожие вокруг сочувственно морщатся. Улица, комичная мука.",
+   "2.1": "Вечером у придорожного кафе дальнобойщик в кепке и клетчатой рубашке только что вылез из кабины своего огромного грузовика после очень долгой дороги и держится обеими руками за поясницу: спина ярко-красная и пульсирует, от неё расходятся линии боли. Лицо у него перекошено, рот широко раскрыт в стоне.",
+   "2.2": "Вечером у придорожного кафе трое дальнобойщиков в кепках и клетчатых рубашках только что вылезли из трёх огромных грузовиков после очень долгой дороги и стоят в ряд, держась обеими руками за поясницу: спины ярко-красные и пульсируют от боли. Лица перекошены, рты широко раскрыты в стоне.",
+   "2.3": "Гигантский дальнобойщик в кепке и клетчатой рубашке, выше своего огромного грузовика, стоит на шоссе и держится обеими руками за поясницу: спина ярко-красная и пульсирует, от неё расходятся линии боли, лицо перекошено от стона. Крошечные водители в крошечных машинах вокруг сочувственно морщатся.",
+   "3.1": "На зелёном склоне пилот в шлеме только что приземлился на своём большом разноцветном дельтаплане после очень долгого полёта и растирает плечи: руки и плечи ярко-красные и пульсируют, от них расходятся линии боли. Лицо у него перекошено, рот широко раскрыт в стоне. Солнечный день.",
+   "3.2": "На зелёном склоне трое пилотов в шлемах только что приземлились на трёх больших разноцветных дельтапланах после очень долгого полёта и стоят в ряд, растирая плечи: руки и плечи ярко-красные и пульсируют от боли. Лица перекошены, рты широко раскрыты в стоне. Солнечный день.",
+   "3.3": "Гигантский разноцветный дельтаплан шире всего холма приземлился на зелёный луг, а под ним крошечный пилот в шлеме растирает плечи: руки и плечи ярко-красные и пульсируют, от них расходятся линии боли, лицо перекошено от стона. Крошечные люди вокруг сочувственно морщатся. Солнечный день."
+  }
+ }
+}
