@@ -722,5 +722,245 @@
    "3.2": "Живой чёрный рояль с лицом хохочет так, что подпрыгивает на ножках и катается по сцене: крышка хлопает, как смеющийся рот, слёзы смеха брызжут, потому что пять котят бегают по клавишам вверх и вниз и щекочут их. Ноты вылетают, как фейерверк, пюпитры падают. Тёплый свет сцены, пустой зал.",
    "3.3": "Живой чёрный рояль-великан с лицом, величиной с концертный зал, стоит на городской площади и хохочет до слёз: крышка хлопает, как смеющийся рот, клавиши величиной с дверь, слёзы смеха льются водопадами, потому что целая толпа кошек бегает по клавишам, как по мосту, и щекочет их. Над крышами летят ноты размером с зонтик."
   }
+ },
+ "conocer": {
+  "_title": "conocer — быть знакомым",
+  "_sound": "коносЭр",
+  "_best": 1,
+  "_key": [
+   "конус",
+   "кокос",
+   "консьержка"
+  ],
+  "_assoc": [
+   "два дорожных конуса встретились и узнали друг друга, как старые знакомые",
+   "кокос приплыл к пляжу и узнал старого друга",
+   "добрая консьержка знает в лицо всех жильцов дома"
+  ],
+  "_why": [
+   "«конус» → коносЭр, то же начало «конос-»",
+   "«кокос» → коносЭр: «ко-кос» почти как «ко-нос-», отличается одна буква",
+   "«консьержка» → коносЭр: «кон-сьер» почти как «коно-сэр»"
+  ],
+  "1.1": "Exactly two orange traffic cones with white stripes, cartoon faces, thin arms and legs meet by chance on a city sidewalk and joyfully recognize each other: both spread their arms wide and rush into a hug like old friends, eyes shining. One has dropped its little briefcase in surprise. Sunny street, warm happy reunion.",
+  "1.2": "Exactly two orange traffic cones with white stripes, cartoon faces, thin arms and legs recognize each other from opposite ends of a long city street and rush toward each other with arms spread wide, leaping over puddles and pigeons, tears of joy flying, while their dropped briefcases and hats lie behind them. Passers-by stop and smile. Sunny street, joyful reunion.",
+  "1.3": "Exactly two gigantic orange traffic cones with white stripes, cartoon faces, arms and legs, each as tall as a tower, meet in a city and joyfully recognize each other: they spread their arms wide and rush into a hug like old friends, eyes shining. Tiny cars stop between their feet, tiny people look up and wave. Sunny day, warm happy reunion.",
+  "2.1": "A coconut with a hairy brown shell, a cartoon face, thin arms and legs floats in from the sea on a wave and suddenly recognizes an old friend, another coconut building a sandcastle on the beach: both cry out with joy, spread their arms wide and rush toward each other into a hug like old friends. Sunny tropical beach, seagulls.",
+  "2.2": "On a tropical beach exactly ten coconuts with hairy brown shells, cartoon faces, thin arms and legs recognize each other at once, as if at a big school reunion: they shout with joy, hug in a huge pile, lift one another into the air, cry tears of happiness and show each other old photographs. Seagulls circle above. Sunny beach, a very joyful reunion.",
+  "2.3": "A gigantic coconut with a hairy brown shell, a cartoon face, arms and legs, as big as a hill, floats in from the sea to a tropical island and recognizes an old friend, a tiny ordinary coconut on the beach: the giant bends down with shining eyes, and the tiny friend hugs its huge finger. The waves splash, tiny holidaymakers watch in amazement.",
+  "3.1": "A kind elderly concierge lady in round glasses and a knitted shawl sits in her little glass booth in the entrance hall of an apartment building, knitting, and greets every resident who passes by with a warm smile: a man with a dog, a lady with a pram, a boy with a scooter. They all wave back to her like old friends. Cozy lobby with potted plants.",
+  "3.2": "A kind elderly concierge lady in round glasses and a knitted shawl sits in her little glass booth in the entrance hall of an apartment building, its walls covered with dozens of framed portraits of all the residents and their pets. She greets everyone by sight with both hands at once: residents, the postman, a dog, a cat, even a pigeon at the window. All of them wave back.",
+  "3.3": "A gigantic kind elderly concierge lady in round glasses and a knitted shawl, as tall as a tower block, sits beside an apartment building and greets the residents through the windows of every floor with a warm smile. From all the windows tiny residents lean out and wave to her like an old friend, and a tiny cat on a balcony waves too. Sunny evening.",
+  "_ru": {
+   "1.1": "Два оранжевых дорожных конуса встретились на улице и радостно узнали друг друга: раскинули руки и бросились обниматься, как старые знакомые.",
+   "1.2": "Два оранжевых дорожных конуса с белыми полосками, с лицами, ручками и ножками узнали друг друга с разных концов длинной улицы и мчатся навстречу, раскинув руки, перепрыгивая через лужи и голубей, слёзы радости летят, а брошенные портфели и шляпы остались позади. Прохожие останавливаются и улыбаются.",
+   "1.3": "Два исполинских оранжевых дорожных конуса с белыми полосками, с лицами, руками и ногами, каждый высотой с башню, встретились посреди города и радостно узнали друг друга: раскинули руки и бросились обниматься, как старые знакомые, глаза сияют. Между их ногами останавливаются крошечные машины, крошечные люди машут им снизу.",
+   "2.1": "Кокос с волосатой коричневой скорлупой, с лицом, ручками и ножками приплывает с моря на волне и вдруг узнаёт старого друга, другой кокос, который строит на пляже песочный замок: оба вскрикивают от радости, раскидывают руки и бросаются друг к другу обниматься, как старые знакомые. Солнечный тропический пляж, чайки.",
+   "2.2": "На тропическом пляже десять кокосов с волосатой скорлупой, с лицами, ручками и ножками разом узнают друг друга, как на встрече одноклассников: кричат от радости, обнимаются кучей, подбрасывают друг друга в воздух, плачут от счастья и показывают друг другу старые фотографии. Над ними кружат чайки.",
+   "2.3": "Кокос-великан с волосатой скорлупой, с лицом, руками и ногами, величиной с холм, приплывает с моря к тропическому острову и узнаёт старого друга, крошечный обычный кокос на пляже: великан наклоняется с сияющими глазами, а крошечный друг обнимает его огромный палец. Плещут волны, крошечные отдыхающие изумлённо смотрят.",
+   "3.1": "Добрая пожилая консьержка в круглых очках и вязаной шали сидит в своей стеклянной будочке в подъезде многоэтажного дома, вяжет и с тёплой улыбкой здоровается с каждым жильцом: с мужчиной с собакой, с дамой с коляской, с мальчиком на самокате. Все машут ей в ответ, как старой знакомой. Уютный холл с цветами в горшках.",
+   "3.2": "Добрая пожилая консьержка в круглых очках и вязаной шали сидит в стеклянной будочке в подъезде, а стены будочки увешаны десятками портретов всех жильцов и их питомцев. Она узнаёт всех в лицо и машет обеими руками сразу: жильцам, почтальону, собаке, кошке и даже голубю за окном. Все машут ей в ответ.",
+   "3.3": "Добрая пожилая консьержка-великанша в круглых очках и вязаной шали, ростом с многоэтажный дом, сидит рядом с домом и с тёплой улыбкой здоровается с жильцами через окна всех этажей. Изо всех окон высовываются крошечные жильцы и машут ей, как старой знакомой, и даже крошечная кошка на балконе машет лапкой."
+  }
+ },
+ "traducir": {
+  "_title": "traducir — переводить",
+  "_sound": "традусИр",
+  "_best": 1,
+  "_key": [
+   "страус",
+   "трубочист",
+   "трамвай"
+  ],
+  "_assoc": [
+   "страус в наушниках переводит пингвину рычание льва",
+   "трубочист на крыше переводит вороне, что говорит аист",
+   "живой трамвай в наушниках переводит кошке, что лает собака"
+  ],
+  "_why": [
+   "«страус» → традусИр, начало похоже",
+   "«трубочист» → традусИр: то же «тр» в начале, три слога и ударное «и» в последнем",
+   "«трамвай» → традусИр: то же начало «тра-»"
+  ],
+  "1.1": "An ostrich wearing a headset with a microphone stands between a big lion and a small penguin and works as an interpreter: the lion roars into the ostrich's ear on one side, and the ostrich leans down and passes the message to the attentive penguin on the other side, gesturing with a wing. Conference room with a round table, businesslike mood.",
+  "1.2": "An ostrich wearing exactly three headsets with microphones stands in the middle of a round conference table and works as an interpreter for a whole crowd of animals at once: a lion roars, an elephant trumpets, a frog croaks, and the ostrich turns its long neck in all directions, passing each message on with both wings. Sweat flies from its head. Businesslike conference room.",
+  "1.3": "A gigantic ostrich as tall as a tower, wearing a headset with a microphone, stands between two mountains and works as an interpreter: on one mountain a gigantic lion roars, and the ostrich bends its long neck across the valley and passes the message on to a whole colony of penguins on the other mountain, gesturing with a wing. Clouds float around its neck.",
+  "2.1": "A chimney sweep in a black top hat and sooty black clothes, with a round brush on a rope over his shoulder and a headset with a microphone, sits on a rooftop between a stork in its nest and a crow on a chimney and works as an interpreter: the stork clatters its beak at him, and he turns to the crow and passes the message on with lively gestures. Old town roofs.",
+  "2.2": "A chimney sweep in a black top hat and sooty clothes, wearing exactly three headsets at once, sits astride the ridge of a roof and interprets for all the birds of the town at the same time: storks clatter, crows caw, pigeons coo, sparrows chirp, and he turns in all directions, passing every message on with his hands and his brush. Soot flies everywhere.",
+  "2.3": "A gigantic chimney sweep in a black top hat and sooty clothes, as tall as a tower block, sits on the roofs of a whole old town, wearing a headset with a microphone, and works as an interpreter between a huge flock of storks in the sky and all the tiny cats of the town on the roofs below, passing the messages on with sweeping gestures of his brush.",
+  "3.1": "A living red tram with a cartoon face on its front, thin arms and a headset with a microphone stands at a tram stop between a barking dog and a hissing cat and works as an interpreter: it listens to the dog, then turns to the cat and calmly explains the message with gestures. The cat stops hissing and listens. Sunny city street.",
+  "3.2": "A living red tram with a cartoon face, thin arms and exactly three headsets stands at a busy tram stop and works as an interpreter for a whole crowd of animals waiting for it: a dog barks, a cat hisses, a cow moos, a goat bleats and a frog croaks, and the tram turns from one to another, passing on every message with both hands. Busy street.",
+  "3.3": "A gigantic living red tram with a cartoon face, as tall as a house and as long as a whole street, wears a headset with a microphone and works as an interpreter between a big elephant and a tiny mouse: the elephant trumpets, and the tram bends down to the mouse and explains the message with gestures. Tiny passers-by watch from the sidewalks.",
+  "_ru": {
+   "1.1": "Страус в наушниках с микрофоном стоит между львом и пингвином: лев рычит ему в одно ухо, а страус тут же пересказывает пингвину.",
+   "1.2": "Страус в трёх наушниках с микрофонами стоит посреди круглого стола переговоров и переводит сразу целой толпе зверей: лев рычит, слон трубит, лягушка квакает, а страус вертит длинной шеей во все стороны и обоими крыльями передаёт каждому сказанное. С его головы летят капли пота.",
+   "1.3": "Страус-великан ростом с башню, в наушниках с микрофоном, стоит между двумя горами и работает переводчиком: на одной горе рычит огромный лев, а страус перегибает длинную шею через долину и передаёт сказанное целой колонии пингвинов на другой горе, показывая крылом. Вокруг его шеи плывут облака.",
+   "2.1": "Трубочист в чёрном цилиндре и закопчённой чёрной одежде, с круглым ёршиком на верёвке через плечо и в наушниках с микрофоном, сидит на крыше между аистом в гнезде и вороной на соседней трубе и работает переводчиком: аист трещит ему клювом, а он поворачивается к вороне и живо пересказывает ей сказанное. Крыши старого города.",
+   "2.2": "Трубочист в чёрном цилиндре и закопчённой одежде, сразу в трёх наушниках, сидит верхом на коньке крыши и переводит всем птицам города одновременно: аисты трещат, вороны каркают, голуби воркуют, воробьи чирикают, а он вертится во все стороны и передаёт каждому сказанное руками и ёршиком. Во все стороны летит сажа.",
+   "2.3": "Трубочист-великан в чёрном цилиндре и закопчённой одежде, ростом с многоэтажный дом, сидит на крышах целого старого города, в наушниках с микрофоном, и работает переводчиком между огромной стаей аистов в небе и всеми крошечными кошками города на крышах внизу, передавая сказанное широкими взмахами ёршика.",
+   "3.1": "Живой красный трамвай с лицом спереди, тонкими ручками и в наушниках с микрофоном стоит на остановке между лающей собакой и шипящей кошкой и работает переводчиком: выслушивает собаку, потом поворачивается к кошке и спокойно объясняет ей сказанное жестами. Кошка перестаёт шипеть и слушает. Солнечная городская улица.",
+   "3.2": "Живой красный трамвай с лицом, тонкими ручками и сразу в трёх наушниках стоит на людной остановке и переводит целой толпе зверей, которые его ждут: собака лает, кошка шипит, корова мычит, коза блеет, лягушка квакает, а трамвай поворачивается от одного к другому и обеими руками передаёт каждому сказанное.",
+   "3.3": "Живой красный трамвай-великан с лицом, высотой с дом и длиной с целую улицу, в наушниках с микрофоном работает переводчиком между большим слоном и крошечной мышкой: слон трубит, а трамвай наклоняется к мышке и объясняет ей сказанное жестами. Крошечные прохожие смотрят с тротуаров."
+  }
+ },
+ "producir": {
+  "_title": "producir — производить",
+  "_sound": "продусИр",
+  "_best": 1,
+  "_key": [
+   "продукты",
+   "продюсер",
+   "пирожок"
+  ],
+  "_assoc": [
+   "фабрика-машина выпускает бесконечный поток продуктов",
+   "продюсер дёргает рычаг, и машина выпускает поп-звёзд",
+   "бабушка лепит пирожки со скоростью фабрики"
+  ],
+  "_why": [
+   "producir начинается как «продукты», слова родственные",
+   "«продюсер» → продусИр, почти то же слово, и слова родственные",
+   "«пирожок» → продусИр: «п-р» в начале, три слога и ударение на последнем"
+  ],
+  "1.1": "A big puffing cartoon factory machine with pipes, gears and a smoking chimney works at full power. From its wide opening a conveyor belt carries out an endless row of fresh groceries: loaves of bread, wheels of yellow cheese, sausages and bottles of milk. A worker in overalls at the end of the belt cannot keep up with packing them. Bright factory floor.",
+  "1.2": "A big puffing cartoon factory machine with pipes, gears and exactly three smoking chimneys works at full power, shaking and whistling. From its wide opening exactly three conveyor belts carry out an endless flood of fresh groceries: loaves of bread, wheels of yellow cheese, sausages, bottles of milk and crates of eggs. Workers in overalls run around, unable to keep up with packing. Bright factory floor.",
+  "1.3": "A gigantic puffing cartoon factory machine as big as a mountain, with pipes, gears and smoking chimneys, works at full power, and from its opening a conveyor belt as wide as a river carries out an endless flood of groceries: loaves of bread as big as buses, wheels of cheese as big as houses, sausages as long as trains. Tiny workers drive trucks to keep up.",
+  "2.1": "A plump music producer in sunglasses, a velvet jacket and gold rings stands beside a big shiny machine and pulls its lever with a satisfied smile. Out of the machine comes a conveyor belt with an endless row of identical sparkling pop singers holding microphones, each striking the same pose. Behind him hang golden records. Glamorous office, neon light.",
+  "2.2": "A plump music producer in sunglasses and a velvet jacket pulls exactly three levers of a huge shiny machine at once, and it produces stars at full speed: one conveyor belt carries out pop singers with microphones, another rock bands with guitars, the third whole choirs, while golden records shoot out of its top like a fountain. He laughs and keeps pulling.",
+  "2.3": "A gigantic plump music producer in sunglasses and a velvet jacket, as tall as a tower block, pulls the lever of a shiny machine as big as a factory, and a conveyor belt as long as a highway carries an endless row of tiny sparkling pop singers with microphones straight into a huge stadium. Fireworks burst above the stadium. Night city, neon lights.",
+  "3.1": "A plump rosy-cheeked grandmother in an apron and a headscarf sits at a wooden kitchen table and makes small oval golden pies at the speed of a factory: her hands move so fast that they blur, and the finished pies fly out of them in a long arc one after another, landing in a tall pyramid on a big dish. Flour hangs in the air. Cozy village kitchen.",
+  "3.2": "A plump rosy-cheeked grandmother in an apron and a headscarf stands at a long table and makes small oval golden pies so fast that her hands blur: the pies pour from them like from a machine, a mountain of them rises to the ceiling, and exactly five grandchildren carry them away in baskets, unable to keep up. Steam and flour fill the kitchen.",
+  "3.3": "A gigantic plump rosy-cheeked grandmother in an apron and a headscarf, as tall as a tower, sits on a hill beside a village and makes golden pies, each as big as a boat, at the speed of a factory: they fly from her hands in a long arc and pile up into a mountain beside the houses. Tiny villagers carry them away on carts.",
+  "_ru": {
+   "1.1": "Дымящая фабрика-машина гудит, а с её конвейера сходят продукты: батоны, головки сыра, колбаса и бутылки молока.",
+   "1.2": "Огромная пыхтящая фабрика-машина с трубами, шестерёнками и тремя дымящими трубами работает на полную мощность, трясётся и свистит. Из её широкого проёма три конвейера выносят бесконечный поток продуктов: батоны, головки жёлтого сыра, колбасу, бутылки молока и ящики яиц. Рабочие в комбинезонах мечутся и не успевают всё упаковывать.",
+   "1.3": "Исполинская пыхтящая фабрика-машина величиной с гору, с трубами, шестерёнками и дымящими трубами, работает на полную мощность, а из её проёма конвейер шириной с реку выносит бесконечный поток продуктов: батоны величиной с автобус, головки сыра величиной с дом, колбасы длиной с поезд. Крошечные рабочие едва успевают вывозить их на грузовиках.",
+   "2.1": "Толстый музыкальный продюсер в тёмных очках, бархатном пиджаке и с золотыми перстнями стоит у большой блестящей машины и с довольной улыбкой дёргает рычаг. Из машины выезжает конвейер с бесконечным рядом одинаковых блестящих поп-певцов с микрофонами, и все стоят в одной и той же позе. За ним висят золотые пластинки. Шикарный офис, неоновый свет.",
+   "2.2": "Толстый музыкальный продюсер в тёмных очках и бархатном пиджаке дёргает сразу три рычага огромной блестящей машины, и она выпускает звёзд на полной скорости: по одному конвейеру едут поп-певцы с микрофонами, по другому рок-группы с гитарами, по третьему целые хоры, а из её верха фонтаном бьют золотые пластинки. Он хохочет и не отпускает рычаги.",
+   "2.3": "Толстый продюсер-великан в тёмных очках и бархатном пиджаке, ростом с многоэтажный дом, дёргает рычаг блестящей машины величиной с завод, и конвейер длиной с шоссе везёт бесконечный ряд крошечных блестящих поп-певцов с микрофонами прямо на огромный стадион. Над стадионом гремит фейерверк. Ночной город, неон.",
+   "3.1": "Румяная полная бабушка в фартуке и платке сидит за деревянным кухонным столом и лепит маленькие золотистые пирожки со скоростью фабрики: руки мелькают так быстро, что сливаются, а готовые пирожки один за другим вылетают из них длинной дугой и ложатся высокой пирамидой на большое блюдо. В воздухе висит мука. Уютная деревенская кухня.",
+   "3.2": "Румяная полная бабушка в фартуке и платке стоит у длинного стола и лепит маленькие золотистые пирожки так быстро, что руки сливаются: пирожки сыплются из них, как из машины, их гора поднимается до потолка, а пятеро внуков уносят их корзинами и не успевают. Кухня в пару и муке.",
+   "3.3": "Румяная полная бабушка-великанша в фартуке и платке, ростом с башню, сидит на холме у деревни и лепит золотистые пирожки, каждый величиной с лодку, со скоростью фабрики: они вылетают из её рук длинной дугой и складываются в гору рядом с домами. Крошечные жители увозят их на телегах."
+  }
+ },
+ "ofrecer": {
+  "_title": "ofrecer — предлагать",
+  "_sound": "офресЭр",
+  "_best": 1,
+  "_key": [
+   "офицер",
+   "апельсин",
+   "фрейлина"
+  ],
+  "_assoc": [
+   "офицер на одном колене предлагает даме кольцо",
+   "девушка у калитки протягивает усталому путнику апельсин",
+   "фрейлина делает реверанс и протягивает принцессе диадему"
+  ],
+  "_why": [
+   "«офицер» → офресЭр, почти то же слово",
+   "«апельсин» → офресЭр: тот же рисунок а-пель-сИн / о-фре-сЭр, «п» как «ф», «л» как «р» и ударный слог на «с»",
+   "«фрейлина» → офресЭр: то же «фре» в середине слова"
+  ],
+  "1.1": "A dashing officer in a parade uniform with golden epaulettes, a sash and a sword at his side kneels on one knee before a lady in a ball gown and offers her an open little box with a sparkling ring, holding it out on his palm. His other hand is pressed to his heart. Ballroom with chandeliers, the lady is surprised.",
+  "1.2": "A dashing officer in a parade uniform with golden epaulettes and a sash kneels on one knee before a lady in a ball gown and offers her exactly five open little boxes with sparkling rings at once, fanned out on both palms like playing cards, while a whole row of servants behind him holds out more rings on velvet cushions. Ballroom with chandeliers, the lady is amazed.",
+  "1.3": "A gigantic dashing officer in a parade uniform with golden epaulettes, as tall as a tower, kneels on one knee before a tiny lady in a ball gown on the steps of a mansion and offers her an open box with a sparkling ring as big as a wagon wheel, holding it out on his huge palm. His other hand is pressed to his heart. Tiny guests gasp.",
+  "2.1": "A cheerful young woman in a yellow dress stands at a garden gate and offers a tired traveler with a backpack a big juicy orange, cut in half so that its bright segments shine, holding it out on her open palm with a kind smile. The traveler wipes his forehead and reaches for it. Hot sunny day, an orange tree heavy with fruit behind the fence.",
+  "2.2": "A cheerful young woman in a yellow dress stands at a garden gate and offers a tired traveler with a backpack a whole pyramid of exactly ten big juicy oranges on a tray, a glass jug of orange juice and a bowl of orange slices, holding them all out at once with a beaming smile. The traveler stares, overwhelmed. Hot sunny day, orange trees all around.",
+  "2.3": "A cheerful young woman in a yellow dress stands at a garden gate and offers a tired traveler with a backpack a gigantic juicy orange as big as a hot-air balloon, cut in half so that its bright segments shine like windows, rolling it toward him with both hands and a kind smile. The tiny traveler gapes up at it. Hot sunny day.",
+  "3.1": "In a sunny palace garden a young lady-in-waiting in a wide pink court gown and a tall powdered wig curtsies deeply and offers a little princess a velvet cushion with a sparkling tiara, holding it out with both hands and an inviting smile. The princess claps her hands in delight. Trimmed hedges and flower beds.",
+  "3.2": "In a sunny palace garden a young lady-in-waiting in a wide pink court gown and a tall powdered wig curtsies and offers a little princess everything at once: she balances exactly five silver trays on her arms and even on top of her wig, with a tiara, a fan, a kitten, a bowl of cherries and a music box. The princess gasps in delight.",
+  "3.3": "A gigantic young lady-in-waiting in a wide pink court gown and a tall powdered wig, as tall as a palace tower, curtsies in a palace park and offers a tiny princess a velvet cushion as big as a meadow with a sparkling tiara as big as a carousel, holding it out with both hands and an inviting smile. Tiny courtiers gape in amazement.",
+  "_ru": {
+   "1.1": "Бравый офицер в парадном мундире с эполетами встал на одно колено и протягивает даме раскрытую коробочку с кольцом.",
+   "1.2": "Бравый офицер в парадном мундире с золотыми эполетами и лентой стоит на одном колене перед дамой в бальном платье и протягивает ей сразу пять раскрытых коробочек с кольцами, разложенных веером на обеих ладонях, как карты, а за ним целый ряд слуг держит наготове ещё кольца на бархатных подушечках. Бальный зал с люстрами, дама поражена.",
+   "1.3": "Бравый офицер-великан в парадном мундире с золотыми эполетами, ростом с башню, стоит на одном колене перед крошечной дамой в бальном платье на ступенях особняка и протягивает ей на огромной ладони раскрытую коробочку с кольцом величиной с тележное колесо. Другую руку он прижал к сердцу. Крошечные гости ахают.",
+   "2.1": "Весёлая девушка в жёлтом платье стоит у садовой калитки и с доброй улыбкой протягивает усталому путнику с рюкзаком большой сочный апельсин, разрезанный пополам так, что сверкают яркие дольки, держа его на открытой ладони. Путник вытирает лоб и тянется к нему. Жаркий солнечный день, за забором апельсиновое дерево, усыпанное плодами.",
+   "2.2": "Весёлая девушка в жёлтом платье стоит у садовой калитки и с сияющей улыбкой протягивает усталому путнику с рюкзаком сразу всё: пирамиду из десяти больших сочных апельсинов на подносе, стеклянный кувшин апельсинового сока и миску апельсиновых долек. Путник ошеломлённо смотрит. Жаркий солнечный день, вокруг апельсиновые деревья.",
+   "2.3": "Весёлая девушка в жёлтом платье стоит у садовой калитки и с доброй улыбкой обеими руками подкатывает усталому путнику с рюкзаком исполинский сочный апельсин величиной с воздушный шар, разрезанный пополам так, что дольки сияют, как окна. Путник рядом с ним совсем крошечный и смотрит вверх, разинув рот.",
+   "3.1": "В солнечном дворцовом саду юная фрейлина в широком розовом придворном платье и высоком напудренном парике делает глубокий реверанс и обеими руками с приглашающей улыбкой протягивает маленькой принцессе бархатную подушечку со сверкающей диадемой. Принцесса хлопает в ладоши от восторга. Стриженые кусты и клумбы.",
+   "3.2": "В солнечном дворцовом саду юная фрейлина в широком розовом придворном платье и высоком напудренном парике приседает в реверансе и предлагает маленькой принцессе всё сразу: на руках и даже на макушке парика она удерживает пять серебряных подносов с диадемой, веером, котёнком, миской вишен и музыкальной шкатулкой. Принцесса ахает от восторга.",
+   "3.3": "Юная фрейлина-великанша в широком розовом придворном платье и высоком напудренном парике, ростом с дворцовую башню, делает реверанс в дворцовом парке и обеими руками с приглашающей улыбкой протягивает крошечной принцессе бархатную подушку величиной с лужайку со сверкающей диадемой размером с карусель. Крошечные придворные разинули рты."
+  }
+ },
+ "agradecer": {
+  "_title": "agradecer — благодарить",
+  "_sound": "аградесЭр",
+  "_best": 1,
+  "_key": [
+   "награда",
+   "виноград",
+   "огород"
+  ],
+  "_assoc": [
+   "толстяк-повар со слезами благодарит зал за награду",
+   "лиса из басни наконец достала виноград и благодарит садовника",
+   "хозяйка кланяется своему огороду и благодарит его за урожай"
+  ],
+  "_why": [
+   "в слове а-гра-де-сЭр слышна «награда»",
+   "«виноград» → аградесЭр: то же «град» внутри слова",
+   "«огород» → аградесЭр: «о-г-р-д» почти как «а-гр-д», безударное «о» звучит как «а»"
+  ],
+  "1.1": "A plump chef in a white hat stands on a stage in a spotlight, tears of happiness rolling down his cheeks. He presses a golden award statuette to his chest with one hand, bows low and blows kisses to the audience with the other hand, thanking everyone. Flowers fly onto the stage. Festive award ceremony, deeply touched face.",
+  "1.2": "A plump chef in a white hat stands on a stage in a spotlight and thanks everyone so hard that he cannot stop: tears of happiness pour from his eyes in streams, he presses his golden award statuette to his chest, bows so low that his hat falls off, blows kisses with both hands and hugs exactly three presenters at once. Flowers rain onto the stage.",
+  "1.3": "A gigantic plump chef in a white hat, as tall as a tower, stands on a stage as wide as a stadium and presses to his chest a golden award statuette as big as a house. Tears of happiness pour from his eyes like waterfalls, he bows low and blows kisses to an audience of thousands of tiny people. Spotlights as big as lighthouses shine on him.",
+  "2.1": "A red fox from the old fable finally holds a big bunch of purple grapes: it stands on top of a wooden ladder that a kind old gardener holds steady for it under the vine. With the grapes in one paw, the fox presses its other paw to its heart and bows to the gardener, thanking him with shining grateful eyes. Sunny vineyard.",
+  "2.2": "A red fox from the old fable stands on a wooden ladder under a vine with exactly five big bunches of purple grapes hanging around its neck and thanks the kind old gardener who holds the ladder with all its heart: it showers him with kisses, hugs his head, cries tears of gratitude and puts a wreath of vine leaves on his hat. The gardener laughs, embarrassed. Sunny vineyard.",
+  "2.3": "A red fox from the old fable stands on top of a tall ladder beside a gigantic bunch of purple grapes as big as a house, each grape as big as a beach ball, hanging from a vine as tall as a tower. A kind old gardener holds the ladder below. The fox presses its paw to its heart and bows to him with tears of gratitude.",
+  "3.1": "At the end of summer a cheerful woman in overalls and a wide sun hat with a red ribbon stands in her vegetable garden among neat beds of cabbages and carrots and bows low to the beds with her hand pressed to her heart, thanking the garden for the harvest. Full baskets stand beside her, a scarecrow waves in the background. Warm golden evening.",
+  "3.2": "At the end of summer a cheerful woman in overalls and a wide sun hat with a red ribbon thanks her vegetable garden with all her heart: she bows to each of exactly ten neat beds in turn, blows kisses to the cabbages, kneels before the carrots and hugs the scarecrow, tears of gratitude streaming down her cheeks. Behind her stand wheelbarrows overflowing with harvest.",
+  "3.3": "A gigantic vegetable garden as big as a valley, with cabbages as big as houses and carrot tops as tall as trees, stretches to the horizon at the end of summer, and a whole tiny village stands at its edge in a long row: men, women and children bow low to it with their hands pressed to their hearts, thanking it for the harvest. Golden evening light.",
+  "_ru": {
+   "1.1": "Толстяк-повар на сцене со слезами прижимает к груди золотую награду, кланяется и посылает залу воздушные поцелуи.",
+   "1.2": "Толстяк-повар в белом колпаке стоит на сцене в луче прожектора и благодарит всех так, что не может остановиться: слёзы счастья текут ручьями, он прижимает к груди золотую статуэтку, кланяется так низко, что падает колпак, шлёт воздушные поцелуи обеими руками и обнимает сразу трёх ведущих. На сцену дождём сыплются цветы.",
+   "1.3": "Толстяк-повар-великан в белом колпаке, ростом с башню, стоит на сцене шириной со стадион и прижимает к груди золотую статуэтку величиной с дом. Слёзы счастья льются водопадами, он низко кланяется и шлёт воздушные поцелуи тысячам крошечных зрителей. На него светят прожекторы величиной с маяк.",
+   "2.1": "Рыжая лиса из старой басни наконец держит большую гроздь лилового винограда: она стоит на верхушке деревянной стремянки, которую ей придерживает под лозой добрый старый садовник. Держа гроздь одной лапой, другую лиса прижимает к сердцу и кланяется садовнику, благодаря его сияющими благодарными глазами. Солнечный виноградник.",
+   "2.2": "Рыжая лиса из старой басни стоит на деревянной стремянке под лозой, на шее у неё висят пять больших гроздей лилового винограда, и всем сердцем благодарит доброго старого садовника, который держит стремянку: осыпает его поцелуями, обнимает за голову, плачет от благодарности и надевает ему на шляпу венок из виноградных листьев. Садовник смущённо смеётся.",
+   "2.3": "Рыжая лиса из старой басни стоит на верхушке высокой лестницы рядом с исполинской гроздью лилового винограда величиной с дом, где каждая виноградина размером с пляжный мяч, а гроздь свисает с лозы высотой с башню. Добрый старый садовник внизу держит лестницу. Лиса прижимает лапу к сердцу и кланяется ему со слезами благодарности.",
+   "3.1": "В конце лета весёлая женщина в комбинезоне и широкополой шляпе с красной лентой стоит в своём огороде среди ровных грядок капусты и морковки и низко кланяется грядкам, прижав руку к сердцу, благодаря огород за урожай. Рядом стоят полные корзины, на заднем плане машет рукавами пугало. Тёплый золотой вечер.",
+   "3.2": "В конце лета весёлая женщина в комбинезоне и широкополой шляпе с красной лентой от всей души благодарит свой огород: по очереди кланяется каждой из десяти ровных грядок, шлёт воздушные поцелуи капусте, становится на колени перед морковкой и обнимает пугало, по щекам текут слёзы благодарности. Позади стоят тачки, доверху полные урожая.",
+   "3.3": "Исполинский огород величиной с долину, где капуста величиной с дом, а морковная ботва высотой с дерево, тянется до горизонта, а у его края длинным рядом стоит вся крошечная деревня: мужчины, женщины и дети низко кланяются ему, прижав руки к сердцу, и благодарят за урожай. Золотой вечерний свет."
+  }
+ },
+ "hacer": {
+  "_title": "hacer — делать",
+  "_sound": "асЭр",
+  "_best": 1,
+  "_key": [
+   "оса",
+   "осёл",
+   "осётр"
+  ],
+  "_assoc": [
+   "оса в каске мастерит табуретку сразу четырьмя лапами",
+   "ослик за гончарным кругом делает глиняный кувшин",
+   "осётр на берегу реки плетёт корзины из камыша"
+  ],
+  "_why": [
+   "h не читается: hacer звучит «асэр», начало как у слова «оса»",
+   "«осёл» → асЭр: два слога, «с» и ударный второй слог, «л» почти как «р»",
+   "«осётр» → асЭр: то же «ос-», ударный слог «сё» и «р» в конце"
+  ],
+  "1.1": "A striped yellow-and-black wasp in a construction hard hat and a work apron stands at a workbench and builds a wooden stool, working with exactly four hands at once: one holds a hammer, another a saw, the third a screwdriver, the fourth a paintbrush. Sawdust and wood shavings fly around. Bright workshop, the wasp is busy and focused.",
+  "1.2": "A striped yellow-and-black wasp in a construction hard hat and a work apron stands at a workbench and builds a whole set of furniture at once, working with exactly six hands: one hammers, one saws, one drills, one screws, one paints and one glues. A finished table, a stool and a bookshelf already stand behind it. Sawdust flies like a snowstorm. Bright workshop.",
+  "1.3": "A gigantic striped yellow-and-black wasp in a construction hard hat and a work apron, as big as a house, stands at a workbench as long as a street and builds a wooden stool as big as a cottage, working with four hands at once: a hammer as big as a log, a saw as long as a bridge, a screwdriver and a paintbrush. Tiny carpenters watch in awe.",
+  "2.1": "A grey donkey with long ears, wearing a potter's apron splashed with clay, sits at a potter's wheel and makes a tall clay jug: it spins the wheel with one hoof and shapes the wet clay with its front hooves, its tongue sticking out in concentration. Finished jugs and bowls stand on a shelf beside it. Sunny pottery workshop.",
+  "2.2": "A grey donkey with long ears, wearing a potter's apron splashed with clay, makes pottery at exactly three potter's wheels at once: it spins them with its hind hooves and its tail and shapes jugs with its front hooves and even its long ears. Hundreds of finished jugs, bowls and vases are stacked to the ceiling around it. Clay splashes everywhere. Busy pottery workshop.",
+  "2.3": "A gigantic grey donkey with long ears, as big as a hill, wearing a potter's apron, sits at a potter's wheel as wide as a town square and makes a clay jug as tall as a tower, shaping it with its huge front hooves, its tongue sticking out in concentration. Tiny villagers carry water to it in buckets and watch in awe.",
+  "3.1": "A long grey sturgeon with a pointed snout and rows of bony plates along its back lies on a sunny riverbank and weaves a basket from reeds with its fins, deeply concentrated, its eyes squinting. Finished baskets and a reed hat already lie beside it. Quiet river, tall reeds, dragonflies.",
+  "3.2": "A long grey sturgeon with a pointed snout and rows of bony plates along its back lies on a sunny riverbank and makes things at full speed: with its fins it weaves exactly three reed baskets at once, with its tail it braids a long reed rope, and with its pointed snout it threads reeds into a little hut. Dozens of finished baskets pile up around it like a hill. Curious frogs watch from water lilies.",
+  "3.3": "A gigantic long grey sturgeon with a pointed snout and rows of bony plates along its back, as long as a bridge, lies across a wide river and weaves a reed basket as big as a house with its huge fins, deeply concentrated. Tiny people on both banks bring it armfuls of reeds and watch in amazement.",
+  "_ru": {
+   "1.1": "Оса в строительной каске стоит у верстака и мастерит табуретку сразу четырьмя лапами: молотком, пилой, отвёрткой и кистью.",
+   "1.2": "Полосатая жёлто-чёрная оса в строительной каске и рабочем фартуке стоит у верстака и мастерит сразу целый мебельный гарнитур шестью лапами: одной забивает гвозди, другой пилит, третьей сверлит, четвёртой закручивает винты, пятой красит, шестой клеит. Позади уже стоят готовые стол, табуретка и книжная полка. Опилки летят метелью.",
+   "1.3": "Полосатая жёлто-чёрная оса-великан в строительной каске и рабочем фартуке, величиной с дом, стоит у верстака длиной с улицу и мастерит деревянную табуретку размером с домик сразу четырьмя лапами: молотком величиной с бревно, пилой длиной с мост, отвёрткой и кистью. Крошечные плотники смотрят с благоговением.",
+   "2.1": "Серый ослик с длинными ушами, в фартуке гончара, забрызганном глиной, сидит за гончарным кругом и делает высокий глиняный кувшин: одним копытом крутит круг, передними копытами формует мокрую глину и от усердия высунул язык. На полке рядом стоят готовые кувшины и миски. Солнечная гончарная мастерская.",
+   "2.2": "Серый ослик с длинными ушами, в фартуке гончара, забрызганном глиной, работает сразу за тремя гончарными кругами: крутит их задними копытами и хвостом, а кувшины формует передними копытами и даже длинными ушами. Вокруг до потолка громоздятся сотни готовых кувшинов, мисок и ваз. Глина брызжет во все стороны.",
+   "2.3": "Серый осёл-великан с длинными ушами, величиной с холм, в фартуке гончара, сидит за гончарным кругом шириной с городскую площадь и делает глиняный кувшин высотой с башню, формуя его огромными передними копытами и от усердия высунув язык. Крошечные жители носят ему воду вёдрами и смотрят с благоговением.",
+   "3.1": "Длинный серый осётр с острым носом и рядами костяных пластин на спине лежит на солнечном берегу реки и плетёт плавниками корзину из камыша, сосредоточенно прищурившись. Рядом уже лежат готовые корзины и камышовая шляпа. Тихая река, высокий камыш, стрекозы.",
+   "3.2": "Длинный серый осётр с острым носом и рядами костяных пластин на спине лежит на солнечном берегу реки и мастерит всё сразу: плавниками плетёт три камышовые корзины, хвостом сплетает длинную верёвку, а острым носом вплетает камыш в маленький шалаш. Вокруг горой громоздятся десятки готовых корзин. Любопытные лягушки смотрят с кувшинок.",
+   "3.3": "Длинный серый осётр-великан с острым носом и рядами костяных пластин на спине, длиной с мост, лежит поперёк широкой реки и огромными плавниками сосредоточенно плетёт камышовую корзину величиной с дом. Крошечные люди с обоих берегов подносят ему охапки камыша и изумлённо смотрят."
+  }
  }
 }
