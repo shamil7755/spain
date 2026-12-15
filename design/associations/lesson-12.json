@@ -722,5 +722,245 @@
    "3.2": "В роскошном бутике три великолепных больших карпа кои с яркими красными, белыми и чёрными пятнами плавают в трёх хрустальных аквариумах на бархатных пьедесталах под лучами прожекторов, и у каждого ценник с длинным рядом значков-монет. Покупатель стоит перед ними, разинув рот от шока.",
    "3.3": "Гигантский карп кои с яркими красными, белыми и чёрными пятнами размером с дом плавает в гигантском хрустальном аквариуме на бархатном пьедестале посреди городской площади, рядом ценник с рядом значков-монет длиной во всю площадь. Крошечные прохожие глазеют на него, разинув рты от шока."
   }
+ },
+ "barato": {
+  "_title": "barato — дешевый",
+  "_sound": "барАто",
+  "_best": 1,
+  "_key": [
+   "барахло",
+   "барабан",
+   "ворота"
+  ],
+  "_assoc": [
+   "продавец на блошином рынке отдаёт целую гору барахла за одну монетку: дырявый сапог, сломанный зонт, чайник без носика",
+   "продавец отдаёт большой блестящий барабан за одну крошечную монетку, и покупатель тут же радостно барабанит",
+   "в садовом магазине огромные кованые ворота с завитками продаются за одну крошечную монетку, и покупатель уносит их на спине"
+  ],
+  "_why": [
+   "barato начинается как слово «барахло»; барахло отдают за копейки",
+   "«БАРАбан» → BARAto: то же начало «бара» с ударным «ра»",
+   "«ВоРОТа» → BaRATo: безударное «о» звучит как «а», выходит «варота», а испанские b и v звучат одинаково"
+  ],
+  "1.1": "A cheerful male seller at a flea market hands over an enormous heap of worthless junk in exchange for one single small coin: a boot with a hole, a broken umbrella, a teapot without a spout, a one-eared toy bear, a bent bicycle wheel. The happy buyer holds out the coin. Sunny market square.",
+  "1.2": "A cheerful male seller at a flea market pushes exactly three enormous heaps of worthless junk toward a buyer in exchange for one single small coin: boots with holes, broken umbrellas, teapots without spouts, one-eared toy bears, bent bicycle wheels. The happy buyer holds out the coin. Sunny market square.",
+  "1.3": "A cheerful male seller at a flea market hands over a gigantic heap of worthless junk as tall as a tower in exchange for one single small coin: boots with holes, broken umbrellas, teapots without spouts, one-eared toy bears, bent bicycle wheels. The happy buyer holds out the coin, and tiny passers-by stare up in amazement.",
+  "2.1": "At a street stall, a cheerful male seller hands a big shiny red drum with white ropes to a delighted man in exchange for one single tiny coin. The price tag on the drum shows just one small coin symbol. The buyer already beats the drum happily with drumsticks. Sunny street, the drum is the center of the picture.",
+  "2.2": "At a street stall, a cheerful male seller hands exactly three big shiny red drums with white ropes to a delighted man, all three for one single tiny coin. The price tag shows just one small coin symbol. The buyer carries one drum on each shoulder and one on his head and beats them happily. Sunny street.",
+  "2.3": "At a street stall, a cheerful male seller hands a gigantic shiny red drum as big as a house to a delighted man in exchange for one single tiny coin, the price tag showing just one small coin symbol. The man rolls the gigantic drum down the street, and tiny passers-by stare at it in amazement.",
+  "3.1": "In a big garden store stands a pair of magnificent tall wrought-iron gates with curly patterns, and the price tag on them shows just one single tiny coin symbol. A delighted man pays with one tiny coin and happily carries the huge gates away on his back. Other shoppers stare in surprise.",
+  "3.2": "In a big garden store stand exactly three pairs of magnificent tall wrought-iron gates with curly patterns, all three for one single tiny coin, as the price tag shows with one small coin symbol. A delighted man pays with one tiny coin and drags all the gates away at once, other shoppers stare in surprise.",
+  "3.3": "In a city square stands a pair of gigantic magnificent wrought-iron gates with curly patterns, as tall as a tower, with a price tag showing just one single tiny coin symbol. A delighted man hands over one tiny coin to the seller, and tiny passers-by stare up at the gates in amazement.",
+  "_ru": {
+   "1.1": "Продавец на блошином рынке отдаёт целую гору барахла за одну монетку: дырявый сапог, сломанный зонт, чайник без носика.",
+   "1.2": "Весёлый продавец на блошином рынке подталкивает к покупателю сразу три огромные кучи никчёмного барахла в обмен на одну маленькую монетку: дырявые сапоги, сломанные зонты, чайники без носика, одноухие плюшевые мишки, погнутые велосипедные колёса. Довольный покупатель протягивает монетку. Солнечная рыночная площадь.",
+   "1.3": "Весёлый продавец на блошином рынке отдаёт гигантскую кучу никчёмного барахла высотой с башню в обмен на одну маленькую монетку: дырявые сапоги, сломанные зонты, чайники без носика, одноухие плюшевые мишки, погнутые велосипедные колёса. Довольный покупатель протягивает монетку, а крошечные прохожие изумлённо смотрят вверх.",
+   "2.1": "У уличного прилавка весёлый продавец отдаёт большой блестящий красный барабан с белыми шнурами довольному мужчине в обмен на одну крошечную монетку. На ценнике барабана всего один маленький значок монеты. Покупатель уже радостно барабанит палочками. Солнечная улица, барабан в центре картинки.",
+   "2.2": "У уличного прилавка весёлый продавец отдаёт довольному мужчине три больших блестящих красных барабана с белыми шнурами, все три за одну крошечную монетку. На ценнике всего один маленький значок монеты. Покупатель несёт по барабану на каждом плече и один на голове и радостно на них барабанит. Солнечная улица.",
+   "2.3": "У уличного прилавка весёлый продавец отдаёт довольному мужчине гигантский блестящий красный барабан размером с дом в обмен на одну крошечную монетку, на ценнике всего один маленький значок монеты. Мужчина катит гигантский барабан по улице, а крошечные прохожие изумлённо на него глазеют.",
+   "3.1": "В большом садовом магазине стоят великолепные высокие кованые ворота с завитками, а на ценнике всего один крошечный значок монеты. Довольный мужчина платит одну крошечную монетку и радостно уносит огромные ворота на спине. Другие покупатели удивлённо глазеют.",
+   "3.2": "В большом садовом магазине стоят три пары великолепных высоких кованых ворот с завитками, все три за одну крошечную монетку: так показывает ценник с одним маленьким значком монеты. Довольный мужчина платит одну крошечную монетку и утаскивает все ворота разом, другие покупатели удивлённо глазеют.",
+   "3.3": "На городской площади стоят гигантские великолепные кованые ворота с завитками высотой с башню, а на ценнике всего один крошечный значок монеты. Довольный мужчина протягивает продавцу одну крошечную монетку, а крошечные прохожие изумлённо смотрят на ворота снизу вверх."
+  }
+ },
+ "bonito": {
+  "_title": "bonito — красивый (о вещи)",
+  "_sound": "бонИто",
+  "_best": 1,
+  "_key": [
+   "бонсай",
+   "нитка",
+   "пиньята"
+  ],
+  "_assoc": [
+   "садовник умилённо любуется крошечным деревцем бонсай в изящном горшке, всё в розовых цветах",
+   "на столе большая катушка ярко-красной нитки, и эта нитка вышила на белой скатерти красивый узор из цветов и птиц",
+   "мастер любуется только что сделанной красивой пиньятой: большая звезда в радужной бумажной бахроме, лентах и блёстках"
+  ],
+  "_why": [
+   "bonito начинается как слово «бонсай»; красивое деревце",
+   "«НИТка» → boNITo: то же ударное «нит»",
+   "«пиНЬЯТа» → boNITo: тот же склад «пи-нья-та / бо-ни-то», «п» почти как «б» и ударение на втором слоге"
+  ],
+  "1.1": "A male gardener clasps his hands and gazes with delight at a tiny elegant bonsai tree in a delicate blue ceramic pot, standing on a table. The little tree is covered with pink blossoms, and small star-shaped sparkles shimmer around it. Soft light falls on the tree, quiet garden room, the bonsai is the center of the picture.",
+  "1.2": "A male gardener clasps his hands and gazes with delight at exactly three tiny elegant bonsai trees in delicate blue ceramic pots, standing in a row on a table. The little trees are covered with pink blossoms, and small star-shaped sparkles shimmer around them. Soft light, quiet garden room, the three bonsai trees are the center of the picture.",
+  "1.3": "In a sunny city park stands a gigantic elegant bonsai tree as tall as a tower in a delicate blue ceramic pot as big as a house. The tree is covered with pink blossoms, and big star-shaped sparkles shimmer around it. A male gardener and tiny passers-by clasp their hands and gaze up at it with delight.",
+  "2.1": "A big wooden spool of bright red thread stands on a table, and its long thread runs across a white linen tablecloth, where it has embroidered a beautiful pattern of flowers, leaves and birds. A woman clasps her hands and gazes at the embroidery with delight. Warm cozy room, the spool and the red thread are the center of the picture.",
+  "2.2": "Exactly three big wooden spools of bright red, blue and yellow thread stand on a table, and their long threads run across a white linen tablecloth, where they have embroidered a beautiful pattern of flowers, leaves and birds in three colors. A woman clasps her hands and gazes at the embroidery with delight. Warm cozy room.",
+  "2.3": "A gigantic wooden spool of bright red thread as tall as a tower stands in a city square, and its thread, thick as a rope, has embroidered a beautiful pattern of flowers, leaves and birds across a white linen cloth covering the whole square. Tiny passers-by walk along the embroidery and gaze at it with delight.",
+  "3.1": "In a sunny craft workshop, a male craftsman steps back and clasps his hands, admiring the beautiful pinata he has just finished: a big star with long cones, covered with rainbow paper fringe, shiny ribbons and sparkles, hanging from the ceiling on a rope. Scissors and rolls of colored paper lie on the table.",
+  "3.2": "In a sunny craft workshop, a male craftsman clasps his hands, admiring exactly three beautiful pinatas he has just finished, hanging in a row from the ceiling on ropes: big stars with long cones, covered with rainbow paper fringe, shiny ribbons and sparkles. Scissors and rolls of colored paper lie on the table.",
+  "3.3": "A gigantic beautiful pinata as big as a house hangs on a thick rope stretched between two towers over a city square: a star with long cones, covered with rainbow paper fringe, shiny ribbons and sparkles that glitter in the sun. Tiny passers-by stop, clasp their hands and gaze up at it with delight.",
+  "_ru": {
+   "1.1": "Садовник умилённо любуется крошечным деревцем бонсай в изящном горшке: оно всё в розовых цветах и искрится.",
+   "1.2": "Садовник сложил руки и восхищённо любуется тремя крошечными изящными деревцами бонсай в нежных голубых керамических горшках, стоящими в ряд на столе. Деревца все в розовых цветах, вокруг них мерцают маленькие искорки-звёздочки. Мягкий свет, тихая садовая комната, три бонсай в центре картинки.",
+   "1.3": "В солнечном городском парке стоит гигантское изящное деревце бонсай высотой с башню в нежном голубом керамическом горшке размером с дом. Дерево всё в розовых цветах, вокруг мерцают большие искорки-звёздочки. Садовник и крошечные прохожие сложили руки и восхищённо смотрят на него снизу вверх.",
+   "2.1": "На столе стоит большая деревянная катушка ярко-красной нитки, и длинная нитка тянется по белой льняной скатерти, на которой она вышила красивый узор из цветов, листьев и птиц. Женщина сложила руки и восхищённо любуется вышивкой. Тёплая уютная комната, катушка и красная нитка в центре картинки.",
+   "2.2": "На столе стоят три большие деревянные катушки ярко-красной, синей и жёлтой нитки, и их длинные нитки тянутся по белой льняной скатерти, на которой они вышили красивый трёхцветный узор из цветов, листьев и птиц. Женщина сложила руки и восхищённо любуется вышивкой. Тёплая уютная комната.",
+   "2.3": "На городской площади стоит гигантская деревянная катушка ярко-красной нитки высотой с башню, и её нитка толщиной с канат вышила красивый узор из цветов, листьев и птиц на белом льняном полотне, покрывающем всю площадь. Крошечные прохожие идут вдоль вышивки и восхищённо её разглядывают.",
+   "3.1": "В солнечной мастерской мастер отступил на шаг и сложил руки, любуясь красивой пиньятой, которую только что закончил: большая звезда с длинными лучами-конусами в радужной бумажной бахроме, блестящих лентах и блёстках висит на верёвке под потолком. На столе лежат ножницы и рулоны цветной бумаги.",
+   "3.2": "В солнечной мастерской мастер сложил руки, любуясь тремя красивыми пиньятами, которые только что закончил: они висят в ряд на верёвках под потолком, большие звёзды с длинными лучами-конусами в радужной бумажной бахроме, блестящих лентах и блёстках. На столе лежат ножницы и рулоны цветной бумаги.",
+   "3.3": "Гигантская красивая пиньята размером с дом висит на толстом канате, натянутом между двумя башнями над городской площадью: звезда с длинными лучами-конусами в радужной бумажной бахроме, блестящих лентах и блёстках, сверкающих на солнце. Крошечные прохожие останавливаются, складывают руки и восхищённо смотрят вверх."
+  }
+ },
+ "feo": {
+  "_title": "feo — некрасивый",
+  "_sound": "фЕо",
+  "_best": 1,
+  "_key": [
+   "«фе!»",
+   "конфета",
+   "рефери"
+  ],
+  "_assoc": [
+   "мужчина скривился, высунул язык и отшатнулся от донельзя уродливой вазы на постаменте",
+   "мужчина развернул нарядную блестящую обёртку, а внутри уродливая кривая бородавчатая конфета, и он брезгливо морщится",
+   "футбольный рефери в полосатой форме с отвращением показывает красную карточку донельзя уродливому бугристому мячу"
+  ],
+  "_why": [
+   "feo звучит как «фе!»; так морщатся при виде безобразной вещи",
+   "«конФЕта» → FEo: тот же ударный слог «фе»",
+   "«реФЕри» → FEo: тот же ударный слог «фе»"
+  ],
+  "1.1": "A man grimaces in disgust with his tongue sticking out and leans away, pushing the air with both palms, in front of an extremely ugly vase displayed on a pedestal: it is crooked and lumpy, covered with warts, muddy brown-green in color, with one withered flower in it. Gallery hall, comic revulsion.",
+  "1.2": "A man grimaces in disgust with his tongue sticking out and leans away, pushing the air with both palms, in front of exactly three extremely ugly vases displayed in a row on pedestals: they are crooked and lumpy, covered with warts, muddy brown-green in color, each with one withered flower in it. Gallery hall, comic revulsion.",
+  "1.3": "In a city square stands a gigantic extremely ugly vase as tall as a tower on a pedestal: it is crooked and lumpy, covered with warts, muddy brown-green in color, with one huge withered flower in it. A man grimaces with his tongue sticking out, and tiny passers-by lean away in disgust. Comic revulsion.",
+  "2.1": "At a table, a man unwraps a candy in a shiny, festive pink-and-silver wrapper with twisted ends, and inside lies an extremely ugly candy: crooked and lumpy, covered with warts, muddy brown-green in color. The man grimaces in disgust with his tongue sticking out and holds the candy far away from himself. Comic revulsion.",
+  "2.2": "At a table, a man unwraps exactly three candies in shiny, festive pink-and-silver wrappers with twisted ends, and inside each lies an extremely ugly candy: crooked and lumpy, covered with warts, muddy brown-green in color. The man grimaces in disgust with his tongue sticking out and pushes them away with both palms. Comic revulsion.",
+  "2.3": "In a city square lies a gigantic candy as big as a house in a shiny, festive pink-and-silver wrapper with twisted ends, half unwrapped, and inside it is extremely ugly: crooked and lumpy, covered with warts, muddy brown-green in color. Tiny passers-by grimace in disgust with their tongues sticking out and lean away.",
+  "3.1": "On a green soccer field, a referee in a black-and-white striped shirt grimaces in disgust and holds up a red card at an extremely ugly soccer ball lying on the grass: it is crooked and lumpy, covered with warts, muddy brown-green in color. The players step back and grimace too. Sunny stadium, comic revulsion.",
+  "3.2": "On a green soccer field, exactly three referees in black-and-white striped shirts grimace in disgust and hold up red cards at an extremely ugly soccer ball lying on the grass: it is crooked and lumpy, covered with warts, muddy brown-green in color. The players step back and grimace too. Sunny stadium, comic revulsion.",
+  "3.3": "A gigantic referee as tall as a tower, in a black-and-white striped shirt, stands over a stadium, grimaces in disgust and holds up a red card as big as a house at an extremely ugly soccer ball lying on the field: crooked and lumpy, covered with warts, muddy brown-green. Tiny players and spectators lean away in disgust.",
+  "_ru": {
+   "1.1": "Мужчина скривился, высунул язык и отшатнулся от донельзя уродливой вазы на постаменте: она кривая, в бородавках и грязно-бурого цвета.",
+   "1.2": "Мужчина брезгливо скривился, высунул язык и отшатнулся, отталкивая воздух обеими ладонями, перед тремя донельзя уродливыми вазами в ряд на постаментах: они кривые и бугристые, в бородавках, грязно-бурого с зеленью цвета, в каждой по одному увядшему цветку. Зал галереи, комическое отвращение.",
+   "1.3": "На городской площади на постаменте стоит гигантская донельзя уродливая ваза высотой с башню: кривая и бугристая, в бородавках, грязно-бурого с зеленью цвета, с одним огромным увядшим цветком. Мужчина скривился и высунул язык, а крошечные прохожие брезгливо отшатываются. Комическое отвращение.",
+   "2.1": "За столом мужчина разворачивает конфету в блестящей нарядной розово-серебристой обёртке с закрученными концами, а внутри донельзя уродливая конфета: кривая и бугристая, в бородавках, грязно-бурого с зеленью цвета. Мужчина брезгливо скривился, высунул язык и держит конфету подальше от себя. Комическое отвращение.",
+   "2.2": "За столом мужчина разворачивает три конфеты в блестящих нарядных розово-серебристых обёртках с закрученными концами, а внутри каждой донельзя уродливая конфета: кривая и бугристая, в бородавках, грязно-бурого с зеленью цвета. Мужчина брезгливо скривился, высунул язык и отодвигает их обеими ладонями. Комическое отвращение.",
+   "2.3": "На городской площади лежит гигантская конфета размером с дом в блестящей нарядной розово-серебристой обёртке с закрученными концами, наполовину развёрнутая, а внутри она донельзя уродливая: кривая и бугристая, в бородавках, грязно-бурого с зеленью цвета. Крошечные прохожие брезгливо кривятся, высовывают языки и отшатываются.",
+   "3.1": "На зелёном футбольном поле рефери в чёрно-белой полосатой форме брезгливо кривится и показывает красную карточку донельзя уродливому мячу, лежащему на траве: он кривой и бугристый, в бородавках, грязно-бурого с зеленью цвета. Игроки тоже отступают и морщатся. Солнечный стадион, комическое отвращение.",
+   "3.2": "На зелёном футбольном поле три рефери в чёрно-белой полосатой форме брезгливо кривятся и показывают красные карточки донельзя уродливому мячу, лежащему на траве: он кривой и бугристый, в бородавках, грязно-бурого с зеленью цвета. Игроки тоже отступают и морщатся. Солнечный стадион, комическое отвращение.",
+   "3.3": "Гигантский рефери ростом с башню в чёрно-белой полосатой форме стоит над стадионом, брезгливо кривится и показывает красную карточку размером с дом донельзя уродливому мячу на поле: кривому и бугристому, в бородавках, грязно-бурого с зеленью цвета. Крошечные игроки и зрители брезгливо отшатываются."
+  }
+ },
+ "cómodo": {
+  "_title": "cómodo — удобный",
+  "_sound": "кОмодо",
+  "_best": 1,
+  "_key": [
+   "комод",
+   "кимоно",
+   "кокон"
+  ],
+  "_assoc": [
+   "мужчина блаженно развалился в выдвинутом ящике комода, как в шезлонге",
+   "мужчина в мягком шёлковом кимоно с широкими рукавами блаженно развалился на горе подушек с чашкой чая",
+   "мужчина, укутанный до подбородка в мягкий шёлковый кокон, висит на ветке и блаженно улыбается"
+  ],
+  "_why": [
+   "cómodo это почти слово «комод», и это родня: комод так назвали за удобство",
+   "«КиМОнО» → CóMOdO: те же «к», «мо» в середине и «о» на конце, три слога",
+   "«КОкон» → CÓmodo: то же ударное начало «ко»"
+  ],
+  "1.1": "A man lies blissfully stretched out in a huge pulled-out lower drawer of a wooden chest of drawers, as if in a deck chair: a soft pillow under his head, legs crossed, a cocktail in his hand, slippers on his feet. He smiles with closed eyes in complete comfort. Cozy bedroom, warm light.",
+  "1.2": "Exactly three men lie blissfully stretched out in three huge pulled-out drawers of one tall wooden chest of drawers, one above the other, as if in deck chairs: soft pillows under their heads, legs crossed, cocktails in their hands, slippers on their feet. They smile with closed eyes in complete comfort. Cozy bedroom, warm light.",
+  "1.3": "A man lies blissfully stretched out in a huge pulled-out drawer of a gigantic wooden chest of drawers as tall as a tower standing in a city square, as if in a deck chair: a soft pillow under his head, legs crossed, a cocktail in his hand. He smiles with closed eyes, and tiny passers-by stare up in amazement.",
+  "2.1": "A man in a soft, loose silk kimono with wide sleeves, a wide sash and a pattern of pink blossoms lounges blissfully on a big pile of soft floor cushions, holding a cup of tea. His eyes are closed in complete comfort, fuzzy slippers on his feet. Cozy room with paper screens, warm light.",
+  "2.2": "Exactly three men in soft, loose silk kimonos with wide sleeves, wide sashes and patterns of pink blossoms lounge blissfully side by side on a big pile of soft floor cushions, holding cups of tea. Their eyes are closed in complete comfort. Cozy room with paper screens, warm light.",
+  "2.3": "A gigantic man as tall as a tower, in a soft, loose silk kimono with wide sleeves and a pattern of pink blossoms, lounges blissfully on a pile of floor cushions as big as houses in a city square, holding a cup of tea, his eyes closed in complete comfort. Tiny passers-by stare up at him in amazement.",
+  "3.1": "In a sunny garden, a man is wrapped up to his chin in a big soft white silk cocoon hanging from a thick tree branch, swaying gently in the breeze. Only his happy face peeks out, his eyes closed in complete comfort, a little bird sits on top of the cocoon. Warm light.",
+  "3.2": "In a sunny garden, exactly three men are wrapped up to their chins in big soft white silk cocoons hanging side by side from a thick tree branch, swaying gently in the breeze. Only their happy faces peek out, their eyes closed in complete comfort, little birds sit on top of the cocoons. Warm light.",
+  "3.3": "A gigantic soft white silk cocoon as big as a house hangs from a huge old oak in a city park, swaying gently. A gigantic man is wrapped inside it up to his chin, only his happy face peeking out, eyes closed in complete comfort. Tiny passers-by stare up at the cocoon in amazement.",
+  "_ru": {
+   "1.1": "Мужчина блаженно развалился в выдвинутом ящике комода, как в шезлонге: под головой подушка, в руке коктейль.",
+   "1.2": "Трое мужчин блаженно развалились в трёх огромных выдвинутых ящиках одного высокого деревянного комода, один над другим, как в шезлонгах: под головой мягкие подушки, ноги скрещены, в руках коктейли, на ногах тапочки. Они улыбаются с закрытыми глазами, им совершенно удобно. Уютная спальня, тёплый свет.",
+   "1.3": "Мужчина блаженно развалился, как в шезлонге, в огромном выдвинутом ящике гигантского деревянного комода высотой с башню, который стоит на городской площади: под головой мягкая подушка, ноги скрещены, в руке коктейль. Он улыбается с закрытыми глазами, а крошечные прохожие изумлённо смотрят вверх.",
+   "2.1": "Мужчина в мягком свободном шёлковом кимоно с широкими рукавами, широким поясом и узором из розовых цветов блаженно развалился на большой горе мягких напольных подушек с чашкой чая в руке. Глаза закрыты, ему совершенно удобно, на ногах пушистые тапочки. Уютная комната с бумажными ширмами, тёплый свет.",
+   "2.2": "Трое мужчин в мягких свободных шёлковых кимоно с широкими рукавами, широкими поясами и узором из розовых цветов блаженно развалились рядом на большой горе мягких напольных подушек с чашками чая. Глаза закрыты, им совершенно удобно. Уютная комната с бумажными ширмами, тёплый свет.",
+   "2.3": "Гигантский мужчина ростом с башню в мягком свободном шёлковом кимоно с широкими рукавами и узором из розовых цветов блаженно развалился на горе напольных подушек размером с дом посреди городской площади, с чашкой чая в руке и закрытыми глазами: ему совершенно удобно. Крошечные прохожие изумлённо смотрят на него снизу вверх.",
+   "3.1": "В солнечном саду мужчина, укутанный до подбородка в большой мягкий белый шёлковый кокон, висит на толстой ветке дерева и тихонько покачивается на ветру. Наружу выглядывает только его счастливое лицо, глаза закрыты, ему совершенно удобно, на верхушке кокона сидит маленькая птичка. Тёплый свет.",
+   "3.2": "В солнечном саду трое мужчин, укутанных до подбородка в большие мягкие белые шёлковые коконы, висят рядом на толстой ветке дерева и тихонько покачиваются на ветру. Наружу выглядывают только их счастливые лица, глаза закрыты, им совершенно удобно, на верхушках коконов сидят маленькие птички. Тёплый свет.",
+   "3.3": "С огромного старого дуба в городском парке свисает гигантский мягкий белый шёлковый кокон размером с дом и тихонько покачивается. В него до подбородка укутан гигантский мужчина, наружу выглядывает только его счастливое лицо, глаза закрыты, ему совершенно удобно. Крошечные прохожие изумлённо смотрят на кокон снизу вверх."
+  }
+ },
+ "incómodo": {
+  "_title": "incómodo — неудобный",
+  "_sound": "инкОмодо",
+  "_best": 1,
+  "_key": [
+   "комод, неудобно",
+   "индюк",
+   "анаконда"
+  ],
+  "_assoc": [
+   "тот же мужчина втиснут в маленький верхний ящик комода: колени у ушей, шея согнута",
+   "огромный индюк втиснут в крошечное кукольное креслице: крылья прижаты, хвост упёрся в стену, лапы торчат",
+   "огромная анаконда втиснута в слишком короткий стеклянный террариум и сложена тесными зигзагами"
+  ],
+  "_why": [
+   "incómodo это cómodo, «удобный», с приставкой in-, которая значит «не»",
+   "«ИНдюК» → INCómodo: то же начало «ин», и в обоих словах рядом слышно «к»",
+   "«анаКОНДа» → inCÓmoDo: то же ударное «ко» после «н», та же «д» и «а/о» на конце, по четыре слога"
+  ],
+  "1.1": "An adult man with tousled brown hair, in a white T-shirt and plaid pajama trousers, is crammed into the small pulled-out top drawer of a tall wooden chest of drawers, a drawer obviously far too small for him. His whole body is folded up inside it: his knees are pressed against his ears, his neck is bent sideways, one elbow and both feet in fuzzy slippers stick out over the edges at awkward angles. His face is twisted in suffering, teeth clenched. Bedroom with a plain bare wall, comic discomfort.",
+  "1.2": "Exactly three adult men in white T-shirts and plaid pajama trousers are crammed into three small pulled-out drawers in the top row of a tall wooden chest of drawers, drawers obviously far too small for them. Their knees are pressed against their ears, necks bent sideways, feet in fuzzy slippers stick out at awkward angles. Their faces are twisted in suffering. Bedroom with a plain bare wall, comic discomfort.",
+  "1.3": "In a city square stands a gigantic wooden chest of drawers as tall as a tower, and a gigantic adult man in a white T-shirt and plaid pajama trousers is crammed into its small pulled-out top drawer, far too small for him: knees pressed against his ears, neck bent sideways, feet in fuzzy slippers sticking out. His face is twisted in suffering. Tiny passers-by stare up in amazement.",
+  "2.1": "A big turkey with a red wattle and a big fan of tail feathers is squeezed into a tiny doll armchair in a living room: its wings are pressed tightly to its sides, the tail fan is bent against the wall, both legs stick out over the armrests. Its beak is twisted in a grimace of discomfort. Comic discomfort, warm light.",
+  "2.2": "Exactly three big turkeys with red wattles and big fans of tail feathers are squeezed side by side into three tiny doll armchairs in a living room: their wings are pressed tightly to their sides, the tail fans bent against the wall, legs sticking out over the armrests. Their beaks are twisted in grimaces of discomfort. Comic discomfort, warm light.",
+  "2.3": "A gigantic turkey as big as a house, with a red wattle and a huge fan of tail feathers, is squeezed into a small garden gazebo in a city park: its wings stick out of the windows, the tail fan is bent against the roof, its legs stick out of the doorway. Its beak is twisted in a grimace of discomfort. Tiny passers-by stare in amazement.",
+  "3.1": "In a zoo, a huge green anaconda is squeezed inside a narrow glass terrarium that is far too short for it: its long body is folded into tight zigzags pressed against the glass, its head is bent against the lid, and it grimaces in discomfort. A male zookeeper scratches his head. Comic discomfort.",
+  "3.2": "In a zoo, exactly three huge green anacondas are squeezed inside three narrow glass terrariums that are far too short for them: their long bodies are folded into tight zigzags pressed against the glass, their heads bent against the lids, and they grimace in discomfort. A male zookeeper scratches his head. Comic discomfort.",
+  "3.3": "In a city square, a gigantic green anaconda as long as a street is squeezed inside a narrow glass terrarium that is far too short for it, even though the terrarium is as big as a house: its body is folded into tight zigzags pressed against the glass, and it grimaces in discomfort. Tiny passers-by stare in amazement.",
+  "_ru": {
+   "1.1": "Тот же мужчина втиснут в маленький верхний ящик комода: колени у ушей, шея согнута, лицо перекошено.",
+   "1.2": "Трое взрослых мужчин в белых футболках и клетчатых пижамных штанах втиснуты в три маленьких выдвинутых ящика верхнего ряда высокого деревянного комода, явно слишком тесных для них. Колени прижаты к ушам, шеи согнуты набок, ноги в пушистых тапочках торчат под неудобными углами. Лица перекошены от мучений. Спальня с голой стеной, комическое неудобство.",
+   "1.3": "На городской площади стоит гигантский деревянный комод высотой с башню, и гигантский взрослый мужчина в белой футболке и клетчатых пижамных штанах втиснут в его маленький выдвинутый верхний ящик, слишком тесный для него: колени прижаты к ушам, шея согнута набок, ноги в пушистых тапочках торчат наружу. Лицо перекошено от мучений. Крошечные прохожие изумлённо смотрят вверх.",
+   "2.1": "Большой индюк с красной бородкой и большим веером хвостовых перьев втиснут в крошечное кукольное креслице в гостиной: крылья плотно прижаты к бокам, хвост-веер упёрся в стену и согнулся, обе лапы торчат через подлокотники. Клюв перекошен в гримасе неудобства. Комическое неудобство, тёплый свет.",
+   "2.2": "Три больших индюка с красными бородками и большими веерами хвостовых перьев втиснуты рядом в три крошечных кукольных креслица в гостиной: крылья плотно прижаты к бокам, хвосты-веера упёрлись в стену и согнулись, лапы торчат через подлокотники. Клювы перекошены в гримасах неудобства. Комическое неудобство, тёплый свет.",
+   "2.3": "Гигантский индюк размером с дом, с красной бородкой и огромным веером хвостовых перьев, втиснут в маленькую садовую беседку в городском парке: крылья торчат из окон, хвост-веер упёрся в крышу и согнулся, лапы торчат из дверного проёма. Клюв перекошен в гримасе неудобства. Крошечные прохожие изумлённо глазеют.",
+   "3.1": "В зоопарке огромная зелёная анаконда втиснута в узкий стеклянный террариум, который ей слишком короток: её длинное тело сложено тесными зигзагами и прижато к стеклу, голова упёрлась в крышку, и она морщится от неудобства. Смотритель зоопарка чешет затылок. Комическое неудобство.",
+   "3.2": "В зоопарке три огромные зелёные анаконды втиснуты в три узких стеклянных террариума, которые им слишком коротки: их длинные тела сложены тесными зигзагами и прижаты к стеклу, головы упёрлись в крышки, и они морщатся от неудобства. Смотритель зоопарка чешет затылок. Комическое неудобство.",
+   "3.3": "На городской площади гигантская зелёная анаконда длиной с улицу втиснута в узкий стеклянный террариум, который ей слишком короток, хотя он размером с дом: её тело сложено тесными зигзагами и прижато к стеклу, и она морщится от неудобства. Крошечные прохожие изумлённо глазеют."
+  }
+ },
+ "ancho": {
+  "_title": "ancho — широкий",
+  "_sound": "Анчо",
+  "_best": 1,
+  "_key": [
+   "анчоус",
+   "пончо",
+   "начос"
+  ],
+  "_assoc": [
+   "на столе лежит рыбка анчоус, растянутая в ширину на весь стол, и повар разводит руки, чтобы её измерить",
+   "мужчина идёт по улице в таком широченном полосатом пончо, что под ним рядом шагают пятеро друзей и выглядывают из лишних дырок",
+   "двое мужчин не могут вынести из кухни одну-единственную чипсину начос: она шире дверного проёма"
+  ],
+  "_why": [
+   "ancho это начало слова «анчоус»; очень широкий анчоус",
+   "«пОНЧО» → aNCHO: конец «-нчо» тот же, другое только начало",
+   "«НАЧОс» → ANCHO: те же «а», «ч», «о» и ударное «а»"
+  ],
+  "1.1": "A single small silver anchovy fish lies on a long kitchen table, absurdly stretched sideways so that it is as wide as the whole table, from one edge of the picture to the other, like an accordion. A cook stands behind it and spreads both arms as far as he can to show its width, eyes wide.",
+  "1.2": "Exactly three small silver anchovy fish lie one above another on a long kitchen table, each absurdly stretched sideways so that it is as wide as the whole table, from one edge of the picture to the other. A cook stands behind them and spreads both arms as far as he can to show their width, eyes wide.",
+  "1.3": "A single silver anchovy fish lies in a city square, absurdly stretched sideways so that it is as wide as the whole square, from one row of houses to the other. A cook stands behind it, spreads both arms as far as he can to show its width, and tiny passers-by stare in amazement.",
+  "2.1": "A cheerful man walks down a sunny city street in an absurdly wide colorful striped wool poncho with fringe, so wide that five of his friends walk under it beside him, their heads peeking out through extra holes in the poncho. The poncho stretches across the whole sidewalk, passers-by step aside in surprise.",
+  "2.2": "Exactly three cheerful men walk side by side down a sunny city street in absurdly wide colorful striped wool ponchos with fringe, each so wide that several friends walk under it, their heads peeking out through extra holes. The three ponchos stretch across the whole street, passers-by step aside in surprise.",
+  "2.3": "A gigantic cheerful man as tall as a tower walks through a city in a colorful striped wool poncho with fringe as wide as a stadium, and a whole crowd of tiny people walks under it with him, their heads peeking out through hundreds of extra holes. Tiny passers-by stare up in amazement.",
+  "3.1": "In a small kitchen, two men try to carry out a single triangular nacho chip with melted yellow cheese on top, so absurdly wide that it does not fit through the doorway: its edges stick far out on both sides of the door frame, and they tilt it in confusion. Sunny day, comic effort.",
+  "3.2": "In a small kitchen, exactly three triangular nacho chips with melted yellow cheese on top, each so absurdly wide that it does not fit through the doorway, are stuck one behind another in the door frame, their edges sticking far out on both sides. Two men push and tilt them in confusion. Comic effort.",
+  "3.3": "In a city square lies a gigantic triangular nacho chip with melted yellow cheese on top, as wide as a stadium, stretching from one side of the square to the other. Tiny people walk across it as if across a bridge, and tiny cars stop at its edge, unable to drive around it. Tiny passers-by stare in amazement.",
+  "_ru": {
+   "1.1": "На столе лежит рыбка анчоус, растянутая в ширину на весь стол, как гармошка, и повар разводит руки, чтобы её измерить.",
+   "1.2": "На длинном кухонном столе одна над другой лежат три маленькие серебристые рыбки анчоус, и каждая нелепо растянута в ширину на весь стол, от края до края картинки. Повар стоит за ними и разводит руки как можно шире, чтобы показать их ширину, глаза круглые.",
+   "1.3": "Посреди городской площади лежит одна серебристая рыбка анчоус, нелепо растянутая в ширину на всю площадь, от одного ряда домов до другого. Повар стоит за ней и разводит руки как можно шире, чтобы показать её ширину, а крошечные прохожие изумлённо глазеют.",
+   "2.1": "Весёлый мужчина идёт по солнечной городской улице в нелепо широком пёстром полосатом шерстяном пончо с бахромой, таком широком, что под ним рядом с ним шагают пятеро его друзей, а их головы выглядывают из лишних дырок в пончо. Пончо растянулось на весь тротуар, прохожие удивлённо расступаются.",
+   "2.2": "Трое весёлых мужчин идут рядом по солнечной городской улице в нелепо широких пёстрых полосатых шерстяных пончо с бахромой, и каждое такое широкое, что под ним шагают несколько друзей, а их головы выглядывают из лишних дырок. Три пончо растянулись на всю улицу, прохожие удивлённо расступаются.",
+   "2.3": "Гигантский весёлый мужчина ростом с башню идёт через город в пёстром полосатом шерстяном пончо с бахромой шириной со стадион, и под ним вместе с ним шагает целая толпа крошечных людей, а их головы выглядывают из сотен лишних дырок. Крошечные прохожие изумлённо смотрят вверх.",
+   "3.1": "На маленькой кухне двое мужчин пытаются вынести одну-единственную треугольную чипсину начос с расплавленным жёлтым сыром сверху, такую нелепо широкую, что она не проходит в дверной проём: её края далеко торчат по обе стороны дверной рамы, и мужчины растерянно её наклоняют. Солнечный день, комическое усилие.",
+   "3.2": "На маленькой кухне три треугольные чипсины начос с расплавленным жёлтым сыром сверху, каждая такая нелепо широкая, что не проходит в дверной проём, застряли одна за другой в дверной раме, и их края далеко торчат по обе стороны. Двое мужчин растерянно толкают и наклоняют их. Комическое усилие.",
+   "3.3": "На городской площади лежит гигантская треугольная чипсина начос с расплавленным жёлтым сыром сверху, шириной со стадион, от одного края площади до другого. Крошечные люди переходят по ней, как по мосту, крошечные машины останавливаются у её края, не в силах объехать. Крошечные прохожие изумлённо глазеют."
+  }
  }
 }
