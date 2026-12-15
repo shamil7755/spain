@@ -642,5 +642,245 @@
    "3.2": "В весеннем саду три садовника в фартуках и соломенных шляпах стоят у клумбы с красными тюльпанами, где на трёх рядах зелёных стеблей вместо цветов выросли маленькие румяные булочки в форме тюльпанов. Каждый садовник срывает по хлебному тюльпану, и все три в один миг откусывают.",
    "3.3": "Красный тюльпан-великан высотой с башню растёт посреди зелёного поля, а в его огромной раскрытой чашечке лежит целый круглый каравай величиной с дом, тёплый и дымящийся. Крошечные мужчины с лестницами карабкаются по зелёному стеблю и пилят хлеб на ломти. Вокруг кружат крошечные птички."
   }
+ },
+ "el agua": {
+  "_title": "el agua — вода",
+  "_sound": "Агуа",
+  "_best": 1,
+  "_key": [
+   "аквариум, «аква»",
+   "игуана",
+   "огурец"
+  ],
+  "_assoc": [
+   "измученный жаждой мужчина жадно пьёт воду через соломинку прямо из аквариума, а золотая рыбка возмущённо грозит ему плавником",
+   "большая игуана блаженно стоит под струёй воды из лейки, как под душем",
+   "мужчина лежит в бассейне на огромном огурце, как на надувном матрасе, и плещет воду ногами"
+  ],
+  "_why": [
+   "agua родня слову «аква» в «аквариуме» и «аквапарке»",
+   "«иГУАна» → аГУА: то же «гуа»",
+   "«оГУрец» (звучит «агурец») → АГУа: то же «агу» в начале"
+  ],
+  "1.1": "A thirsty sweating man in a desert hat leans over a big glass aquarium full of clear water and greedily drinks from it through a long drinking straw. The water level has already dropped by half. Inside the aquarium an outraged goldfish shakes its fin at him. Hot sunny room, the water sparkles.",
+  "1.2": "Exactly three thirsty sweating men in desert hats lean over exactly three big glass aquariums full of clear water standing in a row and greedily drink from them through long drinking straws. In each aquarium the water level has already dropped by half, and an outraged goldfish shakes its fin. Hot sunny room, the water sparkles.",
+  "1.3": "A gigantic glass aquarium as big as a house stands in a city square, and a thirsty man on a ladder drinks water from it greedily through a straw as thick as a pipe, while a goldfish as big as a boat angrily shakes its fin at him. The water level drops fast. Tiny men below stare in amazement.",
+  "2.1": "A big green iguana with a spiky crest along its back stands on its hind legs under a stream of water from a watering can, which a man in a straw hat holds over it like a shower. The iguana closes its eyes in bliss, water streams down its scales and splashes around. Sunny garden.",
+  "2.2": "Exactly three big green iguanas with spiky crests stand on their hind legs in a row under exactly three streams of water from exactly three watering cans, which exactly three men in straw hats hold over them like showers. All three iguanas close their eyes in bliss, water streaming down their scales. Sunny garden.",
+  "2.3": "A gigantic green iguana as big as a hill, with a spiky crest like a mountain ridge, sits under a huge waterfall as under a shower, eyes closed in bliss, and drinks the falling water with its mouth wide open. Water streams down its scales. Tiny men on the riverbank stare in amazement.",
+  "3.1": "In a blue swimming pool full of sparkling water, a man in sunglasses lies on a huge fresh green cucumber that floats like an inflatable mattress, his hands behind his head, and splashes water with his feet. Water drops glitter in the sun. Palm trees and sun loungers around the pool.",
+  "3.2": "In a blue swimming pool full of sparkling water, exactly three men in sunglasses lie on exactly three huge fresh green cucumbers that float side by side like inflatable mattresses, and all three splash water with their feet. Exactly three more cucumbers float nearby. Palm trees around the pool.",
+  "3.3": "A gigantic fresh green cucumber as big as an ocean liner floats on a calm blue sea, sparkling water splashing against its sides, and tiny men in swimsuits sunbathe on top of it on tiny towels, dive from it into the water and wave. Tiny boats sail around.",
+  "_ru": {
+   "1.1": "Измученный жаждой мужчина жадно пьёт воду через соломинку прямо из аквариума, а золотая рыбка внутри возмущённо грозит плавником.",
+   "1.2": "Трое измученных жаждой вспотевших мужчин в панамах пустынника склонились над тремя большими стеклянными аквариумами с чистой водой, стоящими в ряд, и жадно пьют из них через длинные соломинки. В каждом аквариуме вода уже убыла наполовину, и возмущённая золотая рыбка грозит плавником. Жаркая солнечная комната, вода искрится.",
+   "1.3": "Стеклянный аквариум-великан величиной с дом стоит на городской площади, а измученный жаждой мужчина на лестнице жадно пьёт из него воду через соломинку толщиной с трубу, и золотая рыбка размером с лодку возмущённо грозит ему плавником. Вода быстро убывает. Крошечные мужчины внизу изумлённо смотрят.",
+   "2.1": "Большая зелёная игуана с колючим гребнем на спине стоит на задних лапах под струёй воды из лейки, которую мужчина в соломенной шляпе держит над ней, как душ. Игуана блаженно зажмурилась, вода струится по чешуе и разлетается брызгами. Солнечный сад.",
+   "2.2": "Три большие зелёные игуаны с колючими гребнями стоят в ряд на задних лапах под тремя струями воды из трёх леек, которые трое мужчин в соломенных шляпах держат над ними, как душ. Все три игуаны блаженно зажмурились, вода струится по чешуе. Солнечный сад.",
+   "2.3": "Зелёная игуана-великан величиной с холм, с колючим гребнем, похожим на горный хребет, сидит под огромным водопадом, как под душем, блаженно зажмурившись, и пьёт падающую воду широко раскрытой пастью. Вода струится по её чешуе. Крошечные мужчины на берегу реки изумлённо смотрят.",
+   "3.1": "В голубом бассейне с искрящейся водой мужчина в тёмных очках лежит на огромном свежем зелёном огурце, который плавает, как надувной матрас, закинув руки за голову, и плещет воду ногами. Капли воды сверкают на солнце. Вокруг бассейна пальмы и шезлонги.",
+   "3.2": "В голубом бассейне с искрящейся водой трое мужчин в тёмных очках лежат на трёх огромных свежих зелёных огурцах, которые плавают рядом, как надувные матрасы, и все трое плещут воду ногами. Рядом плавают ещё три огурца. Вокруг бассейна пальмы.",
+   "3.3": "Свежий зелёный огурец-великан размером с океанский лайнер плавает по спокойному синему морю, искрящаяся вода плещется о его бока, а крошечные мужчины в плавках загорают на нём на крошечных полотенцах, ныряют с него в воду и машут руками. Вокруг плавают крошечные лодки."
+  }
+ },
+ "el amigo": {
+  "_title": "el amigo — друг",
+  "_sound": "амИго",
+  "_best": 1,
+  "_key": [
+   "«амиго», «мигает»",
+   "тигр",
+   "мотыга"
+  ],
+  "_assoc": [
+   "двое друзей в сомбреро стоят в обнимку, и один весело подмигивает зрителю",
+   "мужчина и тигр сидят в обнимку, как лучшие друзья, и тигр подмигивает",
+   "два друга вместе пропалывают грядку мотыгами, болтают и смеются"
+  ],
+  "_why": [
+   "слово «амиго» знают все; в середине слышно «миг»: друг мигает",
+   "«тИГр» → амИГо: то же ударное «иг»; тот же герой, что у la amiga, только с мужчинами",
+   "«мотЫГа» → амИГо: рифма «-ыга / -иго»; тот же герой, что у la amiga"
+  ],
+  "1.1": "Exactly two men, best friends, stand with their arms around each other's shoulders, both wearing big colorful sombreros and ponchos. One of them has a guitar on his back and cheerfully winks one eye at the viewer, showing a thumbs-up, the other laughs. Sunny street with cactuses in pots, warm friendly mood.",
+  "1.2": "Exactly three young men, best friends, stand hugging one another by the shoulders, all three in big colorful sombreros, and one of them has a guitar on his back. All three cheerfully wink one eye at the viewer at the same moment and show exactly three thumbs-up. Sunny street, warm friendly mood.",
+  "1.3": "Two gigantic young men, best friends, as tall as houses, stand hugging one another by the shoulders in a town square, wearing bright sombreros as wide as flowerbeds, and one has a guitar as big as a boat on his back. He winks one huge eye at the viewer, the other laughs. Tiny men in the square wave at them.",
+  "2.1": "A young man and a big striped tiger, best friends, sit side by side on a riverbank: the man hugs the tiger around the neck, and the tiger, wearing the straw hat of the man, puts one big paw around his shoulders and cheerfully winks one eye at the viewer. The man laughs. Sunny jungle river, warm friendly mood.",
+  "2.2": "Exactly three young men and exactly three big striped tigers, best friends, sit in a row in pairs on a riverbank, hugging: each man hugs his tiger around the neck, and each tiger puts a big paw around his shoulders. All three tigers cheerfully wink at the viewer at the same moment. Sunny jungle river.",
+  "2.3": "A gigantic striped tiger as big as a hill lies by a jungle river and gently hugs a tiny young man with one enormous paw, like a best friend, and winks one huge eye at the viewer. The tiny man sits on its paw, hugs one of its whiskers and laughs. Tiny parrots flutter around them.",
+  "3.1": "Two young men, best friends, in straw hats and checked shirts, work side by side on a long garden bed in a sunny vegetable garden, each with a wooden garden hoe with a flat metal blade, chopping weeds, and they chat and laugh. One of them winks at the viewer. A wheelbarrow by the village fence behind.",
+  "3.2": "Exactly three young men, best friends, in straw hats work side by side on one long garden bed, each with a wooden garden hoe with a flat metal blade, so exactly three hoes chop the weeds at once, and all three chat, laugh and wink at the viewer. Exactly three wheelbarrows stand along the fence.",
+  "3.3": "Two young men, best friends, swing together one gigantic garden hoe as long as a bridge, with a blade as big as a barn door, and with one stroke clear a whole field of weeds as tall as trees. They laugh, one winks at the viewer. Tiny rooks fly up from the field.",
+  "_ru": {
+   "1.1": "Двое друзей в сомбреро стоят в обнимку, у одного гитара за спиной, и он весело подмигивает зрителю.",
+   "1.2": "Трое молодых мужчин, лучшие друзья, стоят в обнимку, все в больших разноцветных сомбреро, у одного за спиной гитара. Все трое в один миг весело подмигивают зрителю и показывают три больших пальца. Солнечная улица, тёплое дружеское настроение.",
+   "1.3": "Двое друзей-великанов высотой с дом стоят в обнимку на городской площади в ярких сомбреро шириной с клумбу, у одного за спиной гитара величиной с лодку. Он подмигивает зрителю огромным глазом, другой смеётся. Крошечные мужчины на площади машут им.",
+   "2.1": "Молодой мужчина и большой полосатый тигр, лучшие друзья, сидят рядом на берегу реки: мужчина обнимает тигра за шею, а тигр в соломенной шляпе мужчины обнимает его за плечи огромной лапой и весело подмигивает зрителю. Мужчина смеётся. Солнечная река в джунглях, тёплое дружеское настроение.",
+   "2.2": "Трое молодых мужчин и три больших полосатых тигра, лучшие друзья, сидят в ряд парами в обнимку на берегу реки: каждый мужчина обнимает своего тигра за шею, а каждый тигр обнимает его за плечи огромной лапой. Все три тигра в один миг весело подмигивают зрителю. Солнечная река в джунглях.",
+   "2.3": "Полосатый тигр-великан величиной с холм лежит у реки в джунглях, нежно обнимает огромной лапой крошечного молодого мужчину, как лучшего друга, и подмигивает зрителю огромным глазом. Крошечный мужчина сидит у него на лапе, обнимает его ус и смеётся. Вокруг порхают крошечные попугаи.",
+   "3.1": "Двое молодых мужчин, лучшие друзья, в соломенных шляпах и клетчатых рубашках работают бок о бок на длинной грядке в солнечном огороде, у каждого деревянная мотыга с плоским железным лезвием, они рубят сорняки, болтают и смеются. Один из них подмигивает зрителю. Сзади у деревенского забора тачка.",
+   "3.2": "Трое молодых мужчин, лучшие друзья, в соломенных шляпах работают бок о бок на одной длинной грядке, у каждого деревянная мотыга с плоским железным лезвием, так что сорняки рубят сразу три мотыги, и все трое болтают, смеются и подмигивают зрителю. Вдоль забора стоят три тачки.",
+   "3.3": "Двое молодых мужчин, лучшие друзья, вместе замахиваются мотыгой-великаном длиной с мост, с лезвием размером с ворота сарая, и одним ударом расчищают целое поле от сорняков высотой с дерево. Они смеются, один подмигивает зрителю. С поля взлетают крошечные грачи."
+  }
+ },
+ "el anillo": {
+  "_title": "el anillo — кольцо",
+  "_sound": "анИйо",
+  "_best": 1,
+  "_key": [
+   "аниме",
+   "пианино",
+   "горилла"
+  ],
+  "_assoc": [
+   "парень из аниме с огромными блестящими глазами протягивает зрителю сверкающее золотое кольцо",
+   "мужчина поднимает крышку пианино, как крышку шкатулки, а внутри на бархате лежит огромное кольцо с бриллиантом",
+   "огромная горилла любуется крошечным колечком с бриллиантом на своём мизинце"
+  ],
+  "_why": [
+   "двойная ll читается как «й»: anillo звучит «анийо», начало как у слова «аниме»",
+   "«пиАНИно» → АНИйо: то же «ани» с ударением на «и»",
+   "«гоРИЛЛа» → анИЙо: ударное «и», а пишется anILLo, как «-илла»"
+  ],
+  "1.1": "A teenage boy drawn with features of a Japanese animation hero, with huge sparkling eyes and spiky blue hair, holds out toward the viewer a big shining golden ring between two fingers. The ring gleams with star-shaped sparkles and is in the very center of the picture. Dramatic speed lines in the background.",
+  "1.2": "Exactly three teenage boys drawn in the style of Japanese animation, with huge sparkling eyes and spiky colorful hair, stand in a row and hold out toward the viewer exactly three big shining golden rings between two fingers, all three with the same dramatic determined expression. Star-shaped sparkles and speed lines around them.",
+  "1.3": "A gigantic teenage boy drawn in the style of Japanese animation, as tall as a skyscraper, with huge sparkling eyes and spiky blue hair, holds out over a city a shining golden ring as big as a stadium between two fingers, and its star-shaped sparkle lights up the whole sky. Tiny men in the streets below shield their eyes.",
+  "2.1": "A young man in a sweater sits at an old upright piano in a cozy room and lifts its top lid like the lid of a jewelry box, and inside, instead of strings and hammers, a huge golden ring with a sparkling diamond lies on red velvet, shining so brightly that light fills the room. He gasps in delight.",
+  "2.2": "A young man in a sweater stands before exactly three old upright pianos in a row and has lifted all three top lids like the lids of jewelry boxes, and inside each piano, on red velvet, lies a huge golden ring with a sparkling diamond, so exactly three rings shine at once and light fills the room.",
+  "2.3": "A gigantic old upright piano as big as a house stands in a city square with its top lid wide open like a jewelry box, and inside, on red velvet, lies a golden ring with a diamond as big as a car, sparkling so brightly that the whole square shines. Tiny men climb up ladders to look inside.",
+  "3.1": "A huge black gorilla sits on a mossy rock in a green jungle and admires a tiny golden ring with a sparkling diamond on its little finger, holding its enormous hand up to the light and turning it this way and that with a dreamy smile. A man explorer in a khaki hat peeks out of the leaves in surprise.",
+  "3.2": "Exactly three huge black gorillas sit in a row on mossy rocks in a green jungle, and each admires a tiny golden ring with a sparkling diamond on its little finger, holding up its enormous hand to the light with a dreamy smile. Exactly three men explorers in khaki hats peek out of the leaves in surprise.",
+  "3.3": "A gigantic black gorilla as tall as a mountain sits above a jungle and admires a golden ring with a sparkling diamond on its little finger, and the diamond is as big as a house and shines like a second sun over the forest. Tiny men explorers on a hill shield their eyes and stare.",
+  "_ru": {
+   "1.1": "Парень из аниме, с огромными блестящими глазами и колючей причёской, протягивает зрителю сверкающее золотое кольцо.",
+   "1.2": "Трое подростков, нарисованных в стиле японской анимации, с огромными блестящими глазами и колючими разноцветными причёсками стоят в ряд и протягивают зрителю три больших сверкающих золотых кольца, зажатых между двумя пальцами, у всех троих одинаково драматичное решительное лицо. Вокруг звёздочки-блёстки и линии скорости.",
+   "1.3": "Подросток-великан, нарисованный в стиле японской анимации, высотой с небоскрёб, с огромными блестящими глазами и колючей синей причёской, держит над городом между двумя пальцами сверкающее золотое кольцо размером со стадион, и его звёздный блеск освещает всё небо. Крошечные мужчины на улицах внизу прикрывают глаза.",
+   "2.1": "Молодой мужчина в свитере сидит за старым пианино в уютной комнате и поднимает верхнюю крышку, как крышку шкатулки, а внутри вместо струн и молоточков на красном бархате лежит огромное золотое кольцо со сверкающим бриллиантом и сияет так ярко, что свет заливает комнату. Он ахает от восторга.",
+   "2.2": "Молодой мужчина в свитере стоит перед тремя старыми пианино в ряд и поднял все три верхние крышки, как крышки шкатулок, а внутри каждого пианино на красном бархате лежит огромное золотое кольцо со сверкающим бриллиантом, так что сияют сразу три кольца и свет заливает комнату.",
+   "2.3": "Старое пианино-великан величиной с дом стоит на городской площади с широко открытой верхней крышкой, как шкатулка, а внутри на красном бархате лежит золотое кольцо с бриллиантом размером с автомобиль и сверкает так ярко, что сияет вся площадь. Крошечные мужчины взбираются по лестницам, чтобы заглянуть внутрь.",
+   "3.1": "Огромная чёрная горилла сидит на замшелом камне в зелёных джунглях и любуется крошечным золотым колечком со сверкающим бриллиантом на своём мизинце: подняла огромную руку к свету и мечтательно поворачивает её туда-сюда. Мужчина-путешественник в шляпе цвета хаки удивлённо выглядывает из листвы.",
+   "3.2": "Три огромные чёрные гориллы сидят в ряд на замшелых камнях в зелёных джунглях, и каждая любуется крошечным золотым колечком со сверкающим бриллиантом на мизинце, мечтательно подняв огромную руку к свету. Трое мужчин-путешественников в шляпах цвета хаки удивлённо выглядывают из листвы.",
+   "3.3": "Чёрная горилла-великан высотой с гору сидит над джунглями и любуется золотым кольцом со сверкающим бриллиантом на мизинце, а бриллиант величиной с дом сияет над лесом, как второе солнце. Крошечные мужчины-путешественники на холме прикрывают глаза и смотрят."
+  }
+ },
+ "el barrio": {
+  "_title": "el barrio — район, квартал",
+  "_sound": "бАррьо",
+  "_best": 1,
+  "_key": [
+   "баррикада",
+   "баржа",
+   "барбекю"
+  ],
+  "_assoc": [
+   "уютный квартал из десятка домиков со всех сторон обнесён баррикадой из диванов, шкафов и бочек",
+   "по реке плывёт баржа, а на ней стоит целый жилой квартал с домиками, улочками и площадью",
+   "вид сверху на квартал: в каждом дворе дымит круглый гриль-барбекю, и соседи машут друг другу щипцами"
+  ],
+  "_why": [
+   "barrio начинается как слово «баррикада»; квартал за баррикадой",
+   "«БАРжа» → БАРрьо: то же ударное начало «бар»",
+   "«БАРбекю» → БАРрьо: то же начало «бар»"
+  ],
+  "1.1": "View from above of a cozy little city neighborhood: about ten colorful houses with red roofs, a few short streets and a small square with a tree. The whole neighborhood is surrounded on all sides by a barricade built of sofas, wardrobes, barrels and chairs. A man stands on top of the barricade and waves a small flag.",
+  "1.2": "View from above: a cozy neighborhood of small houses with gardens is surrounded by exactly three rings of barricades, one inside another, built of sofas, wardrobes and barrels, and on each ring stands a man resident waving a little flag. Sunny day, curious birds circle above.",
+  "1.3": "View from above: a whole cozy neighborhood of small houses with gardens is surrounded by a gigantic barricade as tall as a castle wall, built of sofas as big as buses, wardrobes as tall as towers and barrels as big as houses. A tiny man resident on top waves a little flag. Clouds float around.",
+  "2.1": "A long flat river barge slowly floats down a wide river, and on its deck stands a whole cozy city neighborhood: small houses with tiled roofs, narrow streets with lampposts, a little square with a fountain and trees. A man resident waters flowers on his balcony and waves to the riverbank. Sunny day.",
+  "2.2": "Exactly three long flat river barges float one after another down a wide river, and on the deck of each stands a whole cozy city neighborhood of small houses with tiled roofs, narrow streets and a little square. On each barge a man resident waves from a balcony, so exactly three men wave at once. Sunny day.",
+  "2.3": "A gigantic flat river barge as long as a whole town floats down a huge river, and on its deck stands an entire city district with hundreds of houses, streets, squares and parks, smoke rising from its chimneys. Tiny men fishing on the riverbank drop their rods in amazement.",
+  "3.1": "View from above: a cozy neighborhood of small houses with green yards, and in every yard a man in an apron stands at a round black kettle barbecue grill with a domed lid, grilling corn, while white smoke rises from every grill and merges into one big cloud above the whole neighborhood. The men wave tongs at each other over the fences.",
+  "3.2": "View from above: a cozy neighborhood of exactly three streets of small houses with green yards, and in every yard a man in an apron grills corn at exactly three round black kettle barbecue grills with domed lids standing in a row. White smoke from all the grills merges into one big cloud above the neighborhood.",
+  "3.3": "A gigantic round black kettle barbecue grill with a domed lid, as big as a stadium, stands in the middle of a city district, and on its grate lie ears of corn as big as buses. Thick white smoke from it covers the whole district. Tiny men from all the surrounding houses come with plates and wave tongs.",
+  "_ru": {
+   "1.1": "Вид сверху: уютный квартал из десятка домиков со всех сторон обнесён баррикадой из диванов, шкафов и бочек, а житель на ней машет флажком.",
+   "1.2": "Вид сверху: уютный квартал из маленьких домиков с садами обнесён тремя кольцами баррикад, одно внутри другого, из диванов, шкафов и бочек, и на каждом кольце стоит житель и машет флажком. Солнечный день, над кварталом кружат любопытные птицы.",
+   "1.3": "Вид сверху: целый уютный квартал из маленьких домиков с садами обнесён баррикадой-великаном высотой с крепостную стену из диванов размером с автобус, шкафов высотой с башню и бочек величиной с дом. Крошечный житель наверху машет флажком. Вокруг плывут облака.",
+   "2.1": "Длинная плоская речная баржа медленно плывёт по широкой реке, а на её палубе стоит целый уютный городской квартал: домики с черепичными крышами, узкие улочки с фонарями, маленькая площадь с фонтаном и деревьями. Житель поливает цветы на балконе и машет берегу. Солнечный день.",
+   "2.2": "Три длинные плоские речные баржи одна за другой плывут по широкой реке, и на палубе каждой стоит целый уютный городской квартал из домиков с черепичными крышами, узких улочек и маленькой площади. На каждой барже житель машет с балкона, так что машут сразу трое мужчин. Солнечный день.",
+   "2.3": "Речная баржа-великан длиной с целый город плывёт по огромной реке, а на её палубе стоит целый городской район с сотнями домов, улицами, площадями и парками, из труб поднимается дымок. Крошечные мужчины-рыбаки на берегу от изумления роняют удочки.",
+   "3.1": "Вид сверху: уютный квартал из маленьких домиков с зелёными дворами, и в каждом дворе мужчина в фартуке стоит у круглого чёрного гриля-барбекю с куполообразной крышкой и жарит кукурузу, а белый дым от всех грилей сливается в одно большое облако над всем кварталом. Соседи машут друг другу щипцами через заборы.",
+   "3.2": "Вид сверху: уютный квартал из трёх улиц с маленькими домиками и зелёными дворами, и в каждом дворе мужчина в фартуке жарит кукурузу сразу на трёх круглых чёрных грилях-барбекю с куполообразными крышками, стоящих в ряд. Белый дым от всех грилей сливается в одно большое облако над кварталом.",
+   "3.3": "Круглый чёрный гриль-барбекю-великан с куполообразной крышкой, размером со стадион, стоит посреди городского района, а на его решётке лежат початки кукурузы величиной с автобус. Густой белый дым от него окутал весь район. Крошечные мужчины из всех окрестных домов идут к нему с тарелками и машут щипцами."
+  }
+ },
+ "los pendientes": {
+  "_title": "los pendientes — серьги",
+  "_sound": "пендьЕнтес",
+  "_best": 1,
+  "_key": [
+   "пингвины",
+   "пенальти",
+   "пенсионеры"
+  ],
+  "_assoc": [
+   "два пингвина красуются перед зеркалом в огромных золотых серьгах-кольцах",
+   "футболист бьёт пенальти, а его огромные золотые серьги так сверкают, что вратарь зажмурился",
+   "бодрые пенсионеры делают утреннюю зарядку в парке, а в ушах у них качаются огромные золотые серьги"
+  ],
+  "_why": [
+   "pendientes на слух похоже на «пингвины»; вспомните и продавца-пингвина, dependiente",
+   "«ПЕНальти» → ПЕНдьентес: то же начало «пен»",
+   "«ПЕНсионЕры» → ПЕНдьЕнтес: то же начало «пен», потом ударное «е», и оба слова во множественном числе"
+  ],
+  "1.1": "Exactly two penguins stand in front of a mirror and admire themselves, each wearing a pair of enormous golden hoop earrings hanging on both sides of its head and reaching down to its shoulders. One penguin turns its head to show off, the earrings swing and sparkle. Jewelry shop, soft warm light.",
+  "1.2": "Exactly three penguins stand in a row in front of a big mirror and admire themselves, and each wears a pair of enormous golden hoop earrings hanging at both sides of its head and reaching down to its shoulders. All three turn their heads proudly at the same moment, and the earrings swing and sparkle. Jewelry shop, soft warm light.",
+  "1.3": "A gigantic penguin as tall as an iceberg stands on the ice in front of a frozen lake that shines like a mirror and admires itself, wearing a pair of golden hoop earrings as big as Ferris wheels. Tiny penguins around it look up in awe, tiny men on the ice shield their eyes from the shine.",
+  "2.1": "On a green football field, a footballer in a plain red uniform without numbers runs up to take a penalty kick, and enormous golden hoop earrings swing in both his ears and flash so brightly in the sun that the goalkeeper in the goal squints and covers his eyes. The ball lies on the white spot. Crowded stands behind.",
+  "2.2": "On a green football field, exactly three footballers in plain red uniforms without numbers stand in a row behind the ball before a penalty kick, and each wears enormous golden hoop earrings that flash in the sun, so the goalkeeper in the goal squints and covers his eyes with both hands. Crowded stands behind.",
+  "2.3": "A gigantic footballer as tall as the stadium towers over a football field and prepares to take a penalty kick, with golden hoop earrings as big as car tires swinging in his ears and flashing like spotlights. The tiny goalkeeper in the goal shields his eyes. Tiny men in the stands gasp.",
+  "3.1": "Two cheerful elderly men pensioners with grey hair and glasses, in old-fashioned tracksuits, do morning exercises on a green park lawn, bending to the side and swinging their arms, and enormous sparkling golden hoop earrings swing wildly in their ears with every move. Sunrise, birds on the trees.",
+  "3.2": "Exactly three cheerful elderly men pensioners with grey hair, in old-fashioned tracksuits, do morning exercises in a row on a park lawn, all raising their arms at the same moment, and each wears exactly three golden hoop earrings in each ear that swing and jingle with every move. Sunrise.",
+  "3.3": "A gigantic cheerful elderly man pensioner as tall as a tower, with grey hair and glasses, in an old-fashioned tracksuit, does morning exercises in the middle of a park, swinging his arms above the treetops, and golden hoop earrings as big as wagon wheels swing in his ears. Tiny men on the paths below stare in amazement.",
+  "_ru": {
+   "1.1": "Два пингвина красуются перед зеркалом, у каждого по бокам головы висят огромные золотые серьги-кольца.",
+   "1.2": "Три пингвина стоят в ряд перед большим зеркалом и любуются собой, у каждого по бокам головы висит пара огромных золотых серёг-колец до самых плеч. Все три в один миг гордо поворачивают головы, и серьги качаются и сверкают. Ювелирный магазин, мягкий тёплый свет.",
+   "1.3": "Пингвин-великан высотой с айсберг стоит на льду перед замёрзшим озером, которое блестит, как зеркало, и любуется собой, а в ушах у него пара золотых серёг-колец величиной с колесо обозрения. Крошечные пингвины вокруг благоговейно смотрят вверх, крошечные мужчины на льду прикрывают глаза от блеска.",
+   "2.1": "На зелёном футбольном поле футболист в простой красной форме без номеров разбегается, чтобы пробить пенальти, а в обоих ушах у него качаются огромные золотые серьги-кольца и так сверкают на солнце, что вратарь в воротах щурится и закрывает глаза рукой. Мяч лежит на белой отметке. Сзади полные трибуны.",
+   "2.2": "На зелёном футбольном поле трое футболистов в простой красной форме без номеров стоят в ряд за мячом перед пенальти, и у каждого в ушах огромные золотые серьги-кольца, которые сверкают на солнце, так что вратарь в воротах щурится и закрывает глаза обеими руками. Сзади полные трибуны.",
+   "2.3": "Футболист-великан ростом со стадион возвышается над футбольным полем и готовится пробить пенальти, а в ушах у него качаются золотые серьги-кольца величиной с автомобильную шину и сверкают, как прожекторы. Крошечный вратарь в воротах прикрывает глаза. Крошечные мужчины на трибунах ахают.",
+   "3.1": "Двое бодрых пенсионеров с седыми волосами и в очках, в старомодных спортивных костюмах, делают утреннюю зарядку на зелёной лужайке в парке, наклоняются в стороны и машут руками, а в ушах у них при каждом движении лихо качаются огромные сверкающие золотые серьги-кольца. Рассвет, птицы на деревьях.",
+   "3.2": "Трое бодрых седых пенсионеров в старомодных спортивных костюмах делают утреннюю зарядку в ряд на лужайке в парке, все в один миг поднимают руки, и у каждого в каждом ухе по три золотые серьги-кольца, которые качаются и звенят при каждом движении. Рассвет.",
+   "3.3": "Бодрый пенсионер-великан высотой с башню, седой и в очках, в старомодном спортивном костюме, делает утреннюю зарядку посреди парка, размахивая руками над верхушками деревьев, а в ушах у него качаются золотые серьги-кольца величиной с тележное колесо. Крошечные мужчины на дорожках внизу изумлённо смотрят."
+  }
+ },
+ "la madera": {
+  "_title": "la madera — дерево",
+  "_sound": "мадЭра",
+  "_best": 1,
+  "_key": [
+   "матрёшка",
+   "фанера",
+   "мадам"
+  ],
+  "_assoc": [
+   "мастерица вырезает из свежего бревна большую матрёшку, летит стружка, видны годовые кольца",
+   "женщина летит над городом на листе фанеры, как на ковре-самолёте",
+   "важная мадам в шляпе с перьями прогуливается в бальном платье, сделанном целиком из дерева"
+  ],
+  "_why": [
+   "madera на слух похоже на «матрёшка», а матрёшку всегда делают из дерева",
+   "«фаНЕра» → маДЭра: рифма «-эра» и тот же рисунок гласных «а-э-а»",
+   "«МАДам» → МАДэра: то же начало «мад» и ударение на втором слоге"
+  ],
+  "1.1": "A woman woodcarver in an apron carves a big nesting doll shape with a round head out of a fresh light wooden log, with a chisel and a mallet. The doll is unpainted, the wood grain and growth rings are clearly visible, curls of wood shavings fly around. Logs and planks are stacked in the workshop.",
+  "1.2": "A woman woodcarver in an apron carves exactly three big nesting dolls side by side out of exactly three fresh round logs with a chisel and a mallet, so exactly three unpainted wooden dolls with round heads appear at once. Curls of wood shavings fly, the growth rings are clearly visible. Logs and planks are stacked around.",
+  "1.3": "A gigantic unpainted wooden nesting doll as tall as a tower stands half carved out of a gigantic tree trunk in a forest clearing, its growth rings clearly visible, and a tiny woman carver with a chisel works on its round head from a high ladder. Curls of wood shavings as big as hoops fly around. Tiny women watch below.",
+  "2.1": "A woman in a flying scarf and goggles sits cross-legged on a big flat sheet of light plywood and flies on it high over a city like on a flying carpet, holding its front edge, her scarf fluttering behind. The wood grain of the plywood is clearly visible. Rooftops, chimneys and pigeons below, sunny sky.",
+  "2.2": "Exactly three women in flying scarves and goggles sit cross-legged on exactly three big flat sheets of light plywood and fly over a city in a row like on flying carpets, holding the front edges, their scarves fluttering behind. The wood grain of the plywood is clearly visible. Rooftops and chimneys below.",
+  "2.3": "A gigantic flat sheet of light plywood as big as a football field flies over a city like a flying carpet, casting a huge shadow on the streets, its wood grain clearly visible, and a tiny woman in a flying scarf sits on its front edge and steers it. Tiny women on the rooftops below look up in amazement.",
+  "3.1": "A haughty elegant madam in a huge hat with tall feathers and with a lorgnette strolls along a park alley in a magnificent ball gown made entirely of wood: a wide skirt of polished wooden planks, a bodice of carved wood with visible growth rings and grain, and a wooden fan in her hand. Passing women stare.",
+  "3.2": "Exactly three haughty elegant madams in huge hats with tall feathers and with lorgnettes stroll in a row along a park alley, each in a magnificent ball gown made entirely of polished wood, with wide skirts of wooden planks and wooden fans in their hands. Their wooden skirts knock against each other. Passing women stare.",
+  "3.3": "A gigantic haughty madam as tall as a tower, in a huge feathered hat and a ball gown made entirely of wood, with a skirt of wooden planks as wide as a square, strolls through a town, holding a lorgnette as big as a bicycle. Tiny women in the streets step aside and stare in amazement.",
+  "_ru": {
+   "1.1": "Мастерица вырезает из свежего бревна большую матрёшку: летит стружка, видны годовые кольца, вокруг лежат поленья.",
+   "1.2": "Мастерица в фартуке стамеской и киянкой вырезает рядом три большие матрёшки из трёх свежих круглых брёвен, так что сразу появляются три неокрашенные деревянные куклы с круглыми головами. Летит стружка, хорошо видны годовые кольца. Вокруг сложены брёвна и доски.",
+   "1.3": "Неокрашенная деревянная матрёшка-великанша высотой с башню наполовину вырезана из огромного ствола дерева на лесной поляне, хорошо видны годовые кольца, а крошечная мастерица со стамеской обрабатывает её круглую голову, стоя на высокой лестнице. Вокруг летят завитки стружки величиной с обруч. Крошечные женщины внизу смотрят.",
+   "2.1": "Женщина в развевающемся шарфе и лётных очках сидит, скрестив ноги, на большом плоском листе светлой фанеры и летит на нём высоко над городом, как на ковре-самолёте, держась за передний край, а шарф развевается за спиной. Хорошо видны древесные узоры фанеры. Внизу крыши, трубы и голуби, солнечное небо.",
+   "2.2": "Три женщины в развевающихся шарфах и лётных очках сидят, скрестив ноги, на трёх больших плоских листах светлой фанеры и летят в ряд над городом, как на коврах-самолётах, держась за передние края, а шарфы развеваются за спиной. Хорошо видны древесные узоры фанеры. Внизу крыши и трубы.",
+   "2.3": "Лист светлой фанеры-великан размером с футбольное поле летит над городом, как ковёр-самолёт, отбрасывая на улицы огромную тень, хорошо видны древесные узоры, а на его переднем краю сидит крошечная женщина в развевающемся шарфе и правит им. Крошечные женщины на крышах внизу изумлённо смотрят вверх.",
+   "3.1": "Надменная элегантная мадам в огромной шляпе с высокими перьями и с лорнетом прогуливается по аллее парка в роскошном бальном платье, целиком сделанном из дерева: широкая юбка из полированных деревянных досок, резной деревянный корсаж с видными годовыми кольцами и узорами древесины и деревянный веер в руке. Прохожие женщины изумлённо смотрят.",
+   "3.2": "Три надменные элегантные мадам в огромных шляпах с высокими перьями и с лорнетами прогуливаются в ряд по аллее парка, каждая в роскошном бальном платье, целиком сделанном из полированного дерева, с широкими юбками из деревянных досок и деревянными веерами в руках. Их деревянные юбки стучат друг о друга. Прохожие женщины изумлённо смотрят.",
+   "3.3": "Надменная мадам-великанша высотой с башню, в огромной шляпе с перьями и в бальном платье, целиком сделанном из дерева, с юбкой из деревянных досок шириной с площадь, прогуливается по городу, держа лорнет величиной с велосипед. Крошечные женщины на улицах расступаются и изумлённо смотрят."
+  }
  }
 }
