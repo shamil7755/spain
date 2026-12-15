@@ -242,5 +242,245 @@
    "3.2": "Живой красный трамвай с лицом, тонкими ручками, при галстуке и сразу в трёх наушниках переводит для целой международной конференции: едет по рельсам, проложенным прямо через зал, от одной стеклянной кабинки к другой, говорит во все микрофоны и звенит между фразами. Делегаты в наушниках отпрыгивают, когда он проезжает.",
    "3.3": "Живой красный трамвай-великан длиной с целую улицу, с лицом, при галстуке и в наушниках, стоит у конгресс-холла величиной со стадион и переводит для конференции, наклонившись к микрофону высотой с фонарный столб, который торчит из окна зала. Сквозь стеклянные стены видно, как тысячи крошечных делегатов слушают через наушники."
   }
+ },
+ "programador": {
+  "_title": "programador — программист",
+  "_sound": "програмадОр",
+  "_best": 1,
+  "_key": [
+   "программист",
+   "граммофон",
+   "мотор"
+  ],
+  "_assoc": [
+   "бородатый программист в худи печатает сразу на четырёх клавиатурах руками и ногами",
+   "старинный граммофон с лицом сидит за компьютером и пишет программу",
+   "живой лодочный мотор в наушниках так быстро пишет программу, что у него крутится винт"
+  ],
+  "_why": [
+   "programador почти «программист»: то же начало «програм-»",
+   "«ГРАММофон» → проГРАМадор: то же «грам» внутри",
+   "«мотОр» (говорим «матОр») → програ-мадОр: тот же ударный конец «-матор / -мадор»"
+  ],
+  "1.1": "A bearded programmer in a hoodie and headphones sits in a dark room and types on exactly four keyboards at once, two with his hands and two with his bare feet. Several monitors glow around him with colorful abstract blocks and lines. A tall wobbly tower of empty coffee cups stands beside him. Night, blue screen light.",
+  "1.2": "A bearded programmer in a hoodie and headphones sits in a dark room inside a ring of exactly eight glowing monitors and types on their keyboards with his hands, his bare feet, his elbows and even the tip of his nose, spinning on his office chair from screen to screen. A wobbly tower of coffee cups sways beside him. Night, blue screen light.",
+  "1.3": "A gigantic bearded programmer in a hoodie and headphones, as tall as a skyscraper, sits on a city square at night and types on a keyboard as long as a street. The glowing windows of all the skyscrapers around him serve as his monitors, filled with colorful abstract blocks and lines. Beside him stands a tower of coffee cups as tall as a television tower.",
+  "2.1": "In a cozy study at night an old gramophone with a big shiny golden horn and a cartoon face on its wooden box sits on a chair at a computer desk and types on a keyboard with two thin wooden arms, turning its horn toward the glowing monitor like a head. The monitor shows colorful abstract blocks and lines. Its black record spins happily.",
+  "2.2": "In a cozy study at night an old gramophone with a big golden horn and a cartoon face types with exactly six thin wooden arms on three keyboards at once, in front of exactly three glowing monitors full of colorful abstract blocks, and its black record spins so fast that it smokes. Crumpled papers and coffee cups lie all around.",
+  "2.3": "A gigantic old gramophone as big as a house, with a golden horn as big as a hot-air balloon and a cartoon face on its wooden box, sits on a city square at night and types on a keyboard as long as a bus, turning its huge horn toward a monitor as big as the wall of a building. Tiny people stare in amazement.",
+  "3.1": "A living outboard boat motor with a cartoon face, thin arms and big headphones sits in an office chair at a computer desk and types on a keyboard so fast that its propeller spins like a fan and blows the papers off the desk. The monitor glows with colorful abstract blocks and lines. A cup of coffee stands beside it.",
+  "3.2": "A living outboard boat motor with a cartoon face, thin arms and big headphones types on exactly three keyboards at once in front of exactly three glowing monitors and works so hard that its propeller roars like a jet engine: papers, coffee cups and a potted plant whirl around the office. Its colleagues cling to their desks.",
+  "3.3": "A gigantic living outboard boat motor as big as a lighthouse, with a cartoon face and headphones, stands in a harbor at night and types on a keyboard as long as a pier, while its propeller, as big as a windmill, whips up huge waves. A monitor as big as a building glows on the shore with colorful abstract blocks. Tiny boats rock on the waves.",
+  "_ru": {
+   "1.1": "Бородатый программист в худи печатает сразу на четырёх клавиатурах руками и босыми ногами, вокруг мониторы и башня из кофейных стаканчиков.",
+   "1.2": "Бородатый программист в худи и наушниках сидит в тёмной комнате внутри кольца из восьми светящихся мониторов и печатает на их клавиатурах руками, босыми ногами, локтями и даже кончиком носа, крутясь на офисном кресле от экрана к экрану. Рядом качается шаткая башня из кофейных стаканчиков. Ночь, синий свет экранов.",
+   "1.3": "Бородатый программист-великан в худи и наушниках, ростом с небоскрёб, сидит ночью на городской площади и печатает на клавиатуре длиной с улицу. Светящиеся окна всех небоскрёбов вокруг служат ему мониторами, на них разноцветные абстрактные блоки и линии. Рядом стоит башня из кофейных стаканчиков высотой с телебашню.",
+   "2.1": "Ночью в уютном кабинете старинный граммофон с большой блестящей золотой трубой и лицом на деревянном корпусе сидит на стуле за компьютерным столом и печатает на клавиатуре двумя тонкими деревянными ручками, повернув трубу к светящемуся монитору, как голову. На мониторе разноцветные абстрактные блоки и линии. Его чёрная пластинка весело крутится.",
+   "2.2": "Ночью в уютном кабинете старинный граммофон с большой золотой трубой и лицом печатает шестью тонкими деревянными ручками сразу на трёх клавиатурах перед тремя светящимися мониторами с разноцветными абстрактными блоками, а его чёрная пластинка крутится так быстро, что дымится. Вокруг валяются скомканные бумаги и кофейные стаканчики.",
+   "2.3": "Старинный граммофон-великан величиной с дом, с золотой трубой размером с воздушный шар и лицом на деревянном корпусе, сидит ночью на городской площади и печатает на клавиатуре длиной с автобус, повернув огромную трубу к монитору величиной со стену здания. Крошечные люди изумлённо глазеют.",
+   "3.1": "Живой лодочный мотор с лицом, тонкими ручками и в больших наушниках сидит в офисном кресле за компьютерным столом и печатает на клавиатуре так быстро, что его винт крутится, как вентилятор, и сдувает со стола бумаги. Монитор светится разноцветными абстрактными блоками и линиями. Рядом стоит чашка кофе.",
+   "3.2": "Живой лодочный мотор с лицом, тонкими ручками и в больших наушниках печатает сразу на трёх клавиатурах перед тремя светящимися мониторами и работает так усердно, что его винт ревёт, как реактивный двигатель: по офису кружат бумаги, кофейные стаканчики и цветок в горшке. Коллеги вцепились в свои столы.",
+   "3.3": "Живой лодочный мотор-великан величиной с маяк, с лицом и в наушниках, стоит ночью в гавани и печатает на клавиатуре длиной с причал, а его винт размером с ветряную мельницу поднимает огромные волны. На берегу светится монитор величиной со здание, на нём разноцветные абстрактные блоки. Крошечные лодки качаются на волнах."
+  }
+ },
+ "doctor": {
+  "_title": "doctor — врач",
+  "_sound": "доктОр",
+  "_best": 1,
+  "_key": [
+   "доктор",
+   "кондуктор",
+   "кактус"
+  ],
+  "_assoc": [
+   "врач на стремянке слушает стетоскопом длинную шею больного жирафа",
+   "кондукторша в троллейбусе вместо продажи билетов лечит пассажиров",
+   "кактус в белом халате делает уколы собственными иголками"
+  ],
+  "_why": [
+   "doctor это наш «доктор»: по-испански так зовут любого врача",
+   "«конДУКТОР» → ДОКТОР: тот же конец «-ктор», разница только в начале",
+   "«кАКТус» → дОКТор: два слога и то же «-кт-» посередине; а иголки кактуса как уколы"
+  ],
+  "1.1": "A male doctor in a white coat and round glasses stands on a stepladder and listens with a stethoscope to the very long neck of a sick giraffe, which is wrapped in a striped scarf and holds a thermometer in its mouth. The giraffe looks miserable, the doctor is calm and attentive. Bright clinic room with a high ceiling.",
+  "1.2": "A calm male physician in a white coat and round glasses stands on a tall stepladder and presses exactly three stethoscopes at once to different spots along the very long neck of a sick giraffe, while the giraffe, wrapped in a striped scarf, holds exactly five thermometers sticking out of its mouth and looks miserable. Bright clinic room with a high ceiling.",
+  "1.3": "A tiny calm physician in a white coat stands at the top of a fire ladder as tall as a tower and listens with a stethoscope to the endless neck of a gigantic sick giraffe whose head rises above the clouds. The giraffe is wrapped in a striped scarf as long as a road and holds a thermometer as big as a lamppost in its mouth.",
+  "2.1": "Inside an old city trolleybus a plump woman conductor in a knitted cardigan, with a roll of paper tickets and a leather money bag hanging on her chest, walks down the aisle and treats the passengers instead of selling tickets: she listens to a man's chest with a stethoscope, looks into an old lady's throat with a wooden spatula and hands out pills from her bag.",
+  "2.2": "Inside an old city trolleybus a plump woman conductor with a roll of tickets and a leather money bag on her chest treats a whole queue of exactly ten passengers at once: she listens with two stethoscopes at the same time, a thermometer sticks out of every mouth, and she shakes pills from her bag into every open palm. Passengers wait in the aisle like at a clinic.",
+  "2.3": "A gigantic plump woman conductor as tall as a tower, with a roll of tickets as big as a barrel and a leather money bag as big as a car on her chest, bends over a tiny trolleybus in the street and examines all its passengers at once through the open windows, pressing a stethoscope as big as a satellite dish to the roof. Tiny passengers stick out their tongues.",
+  "3.1": "In a bright clinic room a tall green cactus in a clay pot, wearing a white medical coat and a round head mirror, stands beside an examination couch and very carefully gives a nervous man an injection in the shoulder with one of its own long spines, like a real medic. The man squeezes his eyes shut. A jar of cotton balls stands on the table.",
+  "3.2": "In a bright clinic room a tall green cactus in a clay pot, wearing a white medical coat and a round head mirror, gives injections with exactly six of its long spines at once to a whole bench of nervous patients with rolled-up sleeves, all of them squeezing their eyes shut. A long queue of new patients stretches out of the door.",
+  "3.3": "A gigantic green cactus in a clay pot, as tall as a tower, wearing a white medical coat and a round head mirror as big as a round table, stands in a city square and gives injections with its spines as long as spears to a long queue of tiny people with rolled-up sleeves that winds around the whole block. Each one squeezes his eyes shut.",
+  "_ru": {
+   "1.1": "Доктор в белом халате стоит на стремянке и слушает фонендоскопом длинную шею жирафа, обмотанную шарфом.",
+   "1.2": "Спокойный врач в белом халате и круглых очках стоит на высокой стремянке и прикладывает сразу три стетоскопа к разным местам очень длинной шеи больного жирафа, а жираф, укутанный в полосатый шарф, держит во рту пять градусников и выглядит несчастным. Светлый кабинет с высоким потолком.",
+   "1.3": "Крошечный спокойный врач в белом халате стоит на верхушке пожарной лестницы высотой с башню и слушает стетоскопом бесконечную шею исполинского больного жирафа, чья голова поднимается выше облаков. Жираф укутан в полосатый шарф длиной с дорогу и держит во рту градусник величиной с фонарный столб.",
+   "2.1": "В старом городском троллейбусе полная кондукторша в вязаной кофте, с рулоном бумажных билетов и кожаной сумкой для денег на груди, идёт по проходу и вместо продажи билетов лечит пассажиров: слушает стетоскопом грудь мужчины, деревянной лопаточкой смотрит горло пожилой дамы и раздаёт из сумки таблетки.",
+   "2.2": "В старом городском троллейбусе полная кондукторша с рулоном билетов и кожаной сумкой для денег на груди лечит сразу целую очередь из десяти пассажиров: слушает двумя стетоскопами одновременно, у каждого во рту торчит градусник, а она сыплет таблетки из сумки в каждую подставленную ладонь. Пассажиры ждут в проходе, как в поликлинике.",
+   "2.3": "Полная кондукторша-великан ростом с башню, с рулоном билетов размером с бочку и кожаной сумкой для денег величиной с автомобиль на груди, склонилась над крошечным троллейбусом на улице и осматривает сразу всех его пассажиров через открытые окна, приложив к крыше стетоскоп величиной со спутниковую тарелку. Крошечные пассажиры высовывают языки.",
+   "3.1": "В светлом врачебном кабинете высокий зелёный кактус в глиняном горшке, в белом медицинском халате и с круглым налобным зеркалом, стоит у кушетки и очень осторожно делает нервному мужчине укол в плечо одной из собственных длинных иголок, как настоящий врач. Мужчина зажмурился. На столе банка с ватными шариками.",
+   "3.2": "В светлом врачебном кабинете высокий зелёный кактус в глиняном горшке, в белом медицинском халате и с круглым налобным зеркалом, делает уколы сразу шестью длинными иголками целой скамье нервных пациентов с закатанными рукавами, и все они зажмурились. Из двери тянется длинная очередь новых пациентов.",
+   "3.3": "Зелёный кактус-великан в глиняном горшке, ростом с башню, в белом медицинском халате и с круглым налобным зеркалом величиной с круглый стол, стоит на городской площади и делает уколы иголками длиной с копьё длинной очереди крошечных людей с закатанными рукавами, которая вьётся вокруг всего квартала. Каждый зажмуривается."
+  }
+ },
+ "peluquero": {
+  "_title": "peluquero — парикмахер",
+  "_sound": "пелукЕро",
+  "_best": 1,
+  "_key": [
+   "пеликан",
+   "пельмень",
+   "лук"
+  ],
+  "_assoc": [
+   "пеликан в фартуке парикмахера стрижёт нервного клиента, расчёски торчат из мешка под клювом",
+   "живой пельмень в фартуке стрижёт клиента и делает ему такую же причёску с защипом, как у себя",
+   "парикмахер стрижёт огромную луковицу и обливается слезами"
+  ],
+  "_why": [
+   "peluquero начинается как «пеликан»: «пел-» в начале и «к» в середине",
+   "«ПЕЛЬмень» → ПЕЛУкеро: то же начало «пел-»",
+   "пе-ЛУК-еро: в середине прямо слышится «лук»"
+  ],
+  "1.1": "A big white pelican in a barber's apron stands on a stool behind a customer sitting in a barber chair and cuts his hair with scissors held in its wing. Combs, brushes and a spray bottle stick out of the large pouch under its beak like out of a tool bag. The customer looks nervous. Bright barbershop with a sunny window and shelves of plain bottles, exactly one pelican in the picture.",
+  "1.2": "A big white pelican in a barber's apron stands on a stool behind exactly three customers sitting in a row of barber chairs and cuts all three at once: one pair of scissors in each wing and a third pair in its beak. Combs, brushes and exactly five spray bottles stick out of the huge pouch under its beak. The customers look nervous. Bright barbershop.",
+  "1.3": "A gigantic white pelican as tall as a lighthouse, in a barber's apron as big as a sail, stands in a town square and cuts the hair of a tiny customer in a barber chair with scissors as long as a canoe. The pouch under its beak, as big as a swimming pool, holds a whole mountain of combs and brushes. Tiny passers-by watch in awe.",
+  "2.1": "In a bright barbershop a big plump living dumpling, a pelmeni made of white dough, with a cartoon face, thin arms and a neatly crimped edge on top like a fancy hairdo, stands on a stool in a barber's apron and cuts a customer's hair with scissors and a comb, giving him the same crimped hairstyle as its own. The customer stares into the mirror in surprise.",
+  "2.2": "In a bright barbershop a big plump living pelmeni dumpling with a cartoon face, a crimped edge on top and a barber's apron cuts hair with exactly four pairs of scissors at once, held in four thin arms, while a whole row of exactly five customers already sit with identical crimped hairstyles. Snips of hair fly around like snow.",
+  "2.3": "A gigantic living pelmeni dumpling as big as a house, with a cartoon face, a crimped edge on top and a barber's apron as big as a sail, stands in a town square and cuts the hair of a tiny customer in a barber chair with scissors as long as a bus. A crowd of tiny people with identical crimped haircuts watches.",
+  "3.1": "In a bright barbershop a barber in a white apron gives a haircut to a big onion the size of a person, sitting in the barber chair under a striped cape: he carefully trims its long green sprouts like hair with scissors and a comb. Tears stream down the barber's cheeks from the onion, and he wipes them with his sleeve.",
+  "3.2": "In a bright barbershop exactly five big onions the size of people sit in a row of barber chairs under striped capes, and exactly five barbers in white aprons trim their long green sprouts like hair, all sobbing so hard that tears gush from their eyes like fountains and a puddle spreads across the floor. A cleaner with a mop can barely keep up.",
+  "3.3": "In a town square a tiny barber on a tall ladder trims the long green sprouts of a gigantic onion as big as a house, covered with a striped cape as big as a tent, and his tears flow down the ladder in a stream as wide as a river, on which tiny people sail past in little boats. Sunny day.",
+  "_ru": {
+   "1.1": "Пеликан в фартуке парикмахера стрижёт клиента в кресле, а ножницы и расчёски достаёт из мешка под клювом.",
+   "1.2": "Большой белый пеликан в фартуке парикмахера стоит на табурете за тремя клиентами, которые сидят в ряд в парикмахерских креслах, и стрижёт всех троих разом: по ножницам в каждом крыле и третьи ножницы в клюве. Из огромного мешка под клювом торчат расчёски, щётки и пять пульверизаторов. Клиенты нервничают. Светлая парикмахерская.",
+   "1.3": "Белый пеликан-великан высотой с маяк, в фартуке парикмахера размером с парус, стоит на городской площади и стрижёт крошечного клиента в парикмахерском кресле ножницами длиной с каноэ. Мешок под его клювом, величиной с бассейн, полон целой горой расчёсок и щёток. Крошечные прохожие смотрят с благоговением.",
+   "2.1": "В светлой парикмахерской большой пухлый живой пельмень из белого теста, с лицом, тонкими ручками и аккуратным защипом сверху, похожим на модную причёску, стоит на табурете в фартуке парикмахера и стрижёт клиента ножницами и расчёской, делая ему такую же причёску с защипом, как у себя. Клиент изумлённо смотрит в зеркало.",
+   "2.2": "В светлой парикмахерской большой пухлый живой пельмень с лицом, защипом сверху и в фартуке парикмахера стрижёт сразу четырьмя ножницами в четырёх тонких ручках, а рядом уже сидит целый ряд из пяти клиентов с одинаковыми причёсками с защипом. Обрезки волос летают, как снег.",
+   "2.3": "Живой пельмень-великан величиной с дом, с лицом, защипом сверху и в фартуке парикмахера размером с парус, стоит на городской площади и стрижёт крошечного клиента в парикмахерском кресле ножницами длиной с автобус. За ним наблюдает толпа крошечных людей с одинаковыми стрижками с защипом.",
+   "3.1": "В светлой парикмахерской парикмахер в белом фартуке стрижёт большую луковицу размером с человека, которая сидит в кресле под полосатой накидкой: он аккуратно подравнивает ножницами и расчёской её длинные зелёные перья, как волосы. По щекам парикмахера от лука текут слёзы, и он вытирает их рукавом.",
+   "3.2": "В светлой парикмахерской пять больших луковиц размером с человека сидят в ряд в креслах под полосатыми накидками, и пять парикмахеров в белых фартуках подстригают их длинные зелёные перья, как волосы, и все так рыдают, что слёзы бьют из глаз фонтанами, а по полу растекается лужа. Уборщица со шваброй едва успевает вытирать.",
+   "3.3": "На городской площади крошечный парикмахер на высокой лестнице подстригает длинные зелёные перья исполинской луковицы величиной с дом, укрытой полосатой накидкой размером с шатёр, а его слёзы стекают по лестнице потоком шириной с реку, по которому крошечные люди плывут на лодочках. Солнечный день."
+  }
+ },
+ "estudiante": {
+  "_title": "estudiante — студент",
+  "_sound": "эстудьЯнте",
+  "_best": 1,
+  "_key": [
+   "студент",
+   "студень",
+   "эстафета"
+  ],
+  "_assoc": [
+   "студент уснул на лекции на подушке из учебников за стеной из книг",
+   "студень-студент трясётся от страха на экзамене",
+   "студенты бегут эстафету по университетскому коридору и вместо палочки передают учебник"
+  ],
+  "_why": [
+   "estudiante это наш «студент», только с «э» впереди",
+   "тот же студень, что в estudiar; «СТУДЕНЬ» → эСТУДьянте: то же «студ», а студень трясётся, как студент на экзамене",
+   "«ЭСТафета» → ЭСТудьянте: то же начало «эст-», которого нет в «студенте»"
+  ],
+  "1.1": "Side view of a young male student with a backpack who has fallen asleep at his desk in a lecture hall, his cheek resting on a pillow made of thick textbooks. On the desk, between him and the front of the hall, stands a tall wall of other books he has built to hide behind. A pencil is still in his hand and trails a wavy line off his notebook page, his glasses have slipped to the tip of his nose. Other students in the rows behind write with pens in plain paper notebooks.",
+  "1.2": "Side view of a young male student with a backpack who has fallen asleep at his desk in a lecture hall on a pillow of exactly five thick textbooks, hidden behind a wall of books so tall that it reaches the ceiling. Exactly three friends shake his shoulders and shout into his ears, but he keeps sleeping, his glasses on the tip of his nose. Other students write in plain notebooks.",
+  "1.3": "A gigantic young student with a backpack, as big as a house, has fallen asleep in a lecture hall as vast as a stadium, his cheek on a pillow of textbooks as big as wardrobes, hidden behind a wall of books as tall as a city wall. Tiny students in the rows write in their notebooks, and a tiny lecturer stares up at him.",
+  "2.1": "In a university classroom a big wobbly translucent aspic, a savory meat jelly with carrot slices inside, with a cartoon face, round glasses and a student backpack, sits at the exam table holding a plain exam ticket and trembles all over with fear in front of two strict examiners in grey suits, wobbling so hard that the table shakes.",
+  "2.2": "In a university classroom a big wobbly translucent aspic with carrot slices inside, a cartoon face and round glasses sits at the exam table holding exactly five exam tickets at once and trembles with fear so hard that the whole room shakes: the examiners' glasses jump on their noses, the chandelier swings and pens roll off the table.",
+  "2.3": "A gigantic wobbly translucent aspic with carrot slices inside, as big as a house, with a cartoon face and round glasses, sits in a lecture hall as vast as a stadium in front of a tiny exam table, holding a tiny exam ticket and trembling with fear like an earthquake, so that the tiny examiners bounce up and down in their chairs.",
+  "3.1": "In a long bright university corridor with tall windows students with backpacks run a relay race: one student, running at full speed, passes a thick textbook like a relay baton into the outstretched hand of the next student, who is already starting to run. Classmates along the walls cheer and clap.",
+  "3.2": "In a long university corridor exactly eight students with backpacks run a relay race at full speed and pass a whole swaying tower of thick textbooks from hand to hand like a relay baton, pages fluttering, while the last runner dives across a finish ribbon held by two professors in glasses. Classmates cheer from every doorway.",
+  "3.3": "Gigantic students as tall as towers, with backpacks as big as houses, run a relay race through a university town, stepping over rooftops, and one passes a textbook as big as a bus into the huge outstretched hand of the next. Tiny professors on the rooftops cheer and wave their hats.",
+  "_ru": {
+   "1.1": "Студент с рюкзаком уснул прямо на лекции, построив себе из учебников подушку и стену от преподавателя.",
+   "1.2": "Вид сбоку: молодой студент с рюкзаком уснул за партой в аудитории на подушке из пяти толстых учебников, спрятавшись за стеной из книг до самого потолка. Три друга трясут его за плечи и кричат ему в уши, но он продолжает спать, очки сползли на кончик носа. Другие студенты пишут в простых тетрадях.",
+   "1.3": "Студент-великан с рюкзаком, величиной с дом, уснул в аудитории размером со стадион, положив щёку на подушку из учебников величиной со шкаф, и спрятался за стеной из книг высотой с крепостную стену. Крошечные студенты в рядах пишут в тетрадях, а крошечный преподаватель смотрит на него снизу вверх.",
+   "2.1": "В университетской аудитории большой дрожащий прозрачный студень, мясной холодец с кружочками морковки внутри, с лицом, в круглых очках и со студенческим рюкзаком, сидит за экзаменационным столом с чистым билетом в руке и весь трясётся от страха перед двумя строгими экзаменаторами в серых костюмах, так что дрожит даже стол.",
+   "2.2": "В университетской аудитории большой дрожащий прозрачный студень с кружочками морковки внутри, с лицом и в круглых очках сидит за экзаменационным столом, держа сразу пять билетов, и трясётся от страха так сильно, что трясётся вся аудитория: у экзаменаторов прыгают на носу очки, раскачивается люстра, со стола скатываются ручки.",
+   "2.3": "Дрожащий прозрачный студень-великан с кружочками морковки внутри, величиной с дом, с лицом и в круглых очках, сидит в аудитории размером со стадион перед крошечным экзаменационным столом, держит крошечный билет и трясётся от страха, как при землетрясении, так что крошечные экзаменаторы подпрыгивают на стульях.",
+   "3.1": "В длинном светлом университетском коридоре с высокими окнами студенты с рюкзаками бегут эстафету: один студент на полном ходу передаёт толстый учебник, как эстафетную палочку, в протянутую руку следующего, который уже срывается с места. Однокурсники вдоль стен кричат и хлопают.",
+   "3.2": "В длинном университетском коридоре восемь студентов с рюкзаками на полной скорости бегут эстафету и передают из рук в руки, как эстафетную палочку, целую шаткую башню толстых учебников, страницы трепещут, а последний бегун ныряет через финишную ленточку, которую держат два преподавателя в очках. Из каждой двери кричат однокурсники.",
+   "3.3": "Студенты-великаны ростом с башню, с рюкзаками величиной с дом, бегут эстафету через университетский городок, перешагивая через крыши, и один передаёт учебник величиной с автобус в огромную протянутую руку следующего. Крошечные преподаватели на крышах кричат и машут шляпами."
+  }
+ },
+ "economista": {
+  "_title": "economista — экономист",
+  "_sound": "экономИста",
+  "_best": 1,
+  "_key": [
+   "экономист",
+   "астроном",
+   "эквилибрист"
+  ],
+  "_assoc": [
+   "экономист показывает указкой на график со стрелкой вверх и бросает монету в огромную копилку",
+   "астроном смотрит в телескоп, а звёзды на небе сложились в график со стрелкой вверх",
+   "эквилибрист в галстуке стоит на шаре и держит шест: на одном конце мешок денег, на другом пачка счетов"
+  ],
+  "_why": [
+   "economista это наш «экономист» с «а» на конце",
+   "«астрОНОМ» → экОНОМиста: тот же кусок «-оном-» в середине",
+   "«ЭКвилибрИСТ» → ЭКономИСТа: то же «эк-» в начале и «-ист» в конце; а экономист, как эквилибрист, держит бюджет в равновесии"
+  ],
+  "1.1": "A neat male economist in a grey suit and glasses stands in an office next to a wall chart with colored bars and one big arrow rising steeply upward, and points at it with a pointer. With his other hand he drops a gold coin into a giant pink piggy bank standing on the desk. He smiles with satisfaction.",
+  "1.2": "A neat male economist in a grey suit and glasses stands in an office among exactly four wall charts with colored bars and big arrows rising steeply upward, pointing at two of them with two pointers at once, and pours a whole stream of gold coins from a bucket into exactly three giant pink piggy banks standing in a row. He beams with satisfaction.",
+  "1.3": "A gigantic neat economist in a grey suit and glasses, as tall as a skyscraper, stands among city buildings and points with a pointer as long as a crane at a chart that covers a whole skyscraper wall, where one huge arrow rises steeply into the clouds, while he drops a gold coin as big as a wheel into a pink piggy bank as big as a house.",
+  "2.1": "On the roof of an observatory at night an astronomer in a grey vest and glasses looks through a big white telescope at the starry sky, where the stars have lined up into a giant chart: glowing columns and one big arrow rising steeply upward. He notes it down in a thick ledger with a satisfied smile. Deep blue night.",
+  "2.2": "On the roof of an observatory at night an astronomer in a grey vest and glasses runs between exactly three big white telescopes, because the whole starry sky has turned into exactly five giant charts with glowing columns and arrows rising upward, and he excitedly writes in two ledgers at once with both hands. Shooting stars fly by.",
+  "2.3": "A gigantic astronomer as tall as a mountain, in a grey vest and glasses, sits on a hilltop at night and looks through a telescope as long as a bridge at the sky, where the stars have formed a chart that spans the whole horizon, with one huge glowing arrow rising steeply upward. Tiny towns sleep in the valley below.",
+  "3.1": "In a busy office an equilibrist in a sparkly leotard, a grey business tie and round glasses stands on one foot on top of a big striped circus ball and balances a long pole on his shoulders: a fat money bag hangs on one end and a thick stack of paper invoices on the other, and the pole stays perfectly level. Office workers hold their breath.",
+  "3.2": "In a busy office an equilibrist in a sparkly leotard, a grey tie and round glasses balances on top of exactly three striped circus balls stacked on each other and holds a long pole with exactly four money bags on one end and four thick stacks of invoices on the other, all perfectly level, with a big calculator balanced on his nose. Office workers gasp.",
+  "3.3": "A gigantic equilibrist as tall as a skyscraper, in a sparkly leotard, a grey tie and round glasses, stands on one foot on a striped ball as big as a stadium dome among city towers and balances a pole as long as a bridge, with a money bag as big as a house on one end and a stack of invoices as tall as a tower on the other. Tiny office workers stare from the windows.",
+  "_ru": {
+   "1.1": "Экономист в очках и костюме кормит монетками огромную свинью-копилку и показывает указкой на график со стрелкой вверх.",
+   "1.2": "Аккуратный экономист в сером костюме и очках стоит в кабинете среди четырёх настенных графиков с цветными столбиками и большими стрелками, круто идущими вверх, показывает сразу на два из них двумя указками и сыплет из ведра целый поток золотых монет в три огромные розовые копилки, стоящие в ряд. Он сияет от удовольствия.",
+   "1.3": "Аккуратный экономист-великан в сером костюме и очках, ростом с небоскрёб, стоит среди городских зданий и указкой длиной с подъёмный кран показывает на график во всю стену небоскрёба, где огромная стрелка круто уходит в облака, а сам бросает золотую монету величиной с колесо в розовую копилку величиной с дом.",
+   "2.1": "Ночью на крыше обсерватории астроном в сером жилете и очках смотрит в большой белый телескоп на звёздное небо, где звёзды выстроились в гигантский график: светящиеся столбики и одна большая стрелка, круто идущая вверх. Он с довольной улыбкой записывает это в толстую книгу учёта. Глубокая синяя ночь.",
+   "2.2": "Ночью на крыше обсерватории астроном в сером жилете и очках бегает между тремя большими белыми телескопами, потому что всё звёздное небо превратилось в пять гигантских графиков со светящимися столбиками и стрелками вверх, и он взволнованно пишет обеими руками сразу в две книги учёта. Мимо летят падающие звёзды.",
+   "2.3": "Астроном-великан ростом с гору, в сером жилете и очках, сидит ночью на вершине холма и смотрит в телескоп длиной с мост на небо, где звёзды сложились в график через весь горизонт с одной огромной светящейся стрелкой, круто идущей вверх. Внизу в долине спят крошечные городки.",
+   "3.1": "В оживлённом офисе эквилибрист в блестящем трико, сером деловом галстуке и круглых очках стоит на одной ноге на большом полосатом цирковом шаре и удерживает на плечах длинный шест: на одном конце висит толстый мешок с деньгами, на другом толстая пачка бумажных счетов, и шест стоит идеально ровно. Сотрудники затаили дыхание.",
+   "3.2": "В оживлённом офисе эквилибрист в блестящем трико, сером галстуке и круглых очках балансирует на трёх полосатых цирковых шарах, поставленных друг на друга, и держит длинный шест: на одном конце четыре мешка с деньгами, на другом четыре толстые пачки счетов, и всё идеально ровно, а на носу у него балансирует большой калькулятор. Сотрудники ахают.",
+   "3.3": "Эквилибрист-великан ростом с небоскрёб, в блестящем трико, сером галстуке и круглых очках, стоит на одной ноге на полосатом шаре величиной с купол стадиона среди городских башен и удерживает шест длиной с мост: на одном конце мешок с деньгами величиной с дом, на другом пачка счетов высотой с башню. Крошечные сотрудники смотрят из окон."
+  }
+ },
+ "cocinero": {
+  "_title": "cocinero — повар",
+  "_sound": "косинЕро",
+  "_best": 1,
+  "_key": [
+   "коса",
+   "кузнец",
+   "косички"
+  ],
+  "_assoc": [
+   "повар косой косит гигантскую петрушку прямо на кухонном столе",
+   "кузнец в поварском колпаке отбивает отбивную молотом на наковальне и жарит еду на горне",
+   "повариха с очень длинными косичками: одной мешает суп, другой переворачивает блин"
+  ],
+  "_why": [
+   "cocinero начинается как «коси»: повар косит косой",
+   "«КУЗНЕц» → КОСИНЕро: похожие звуки «к-з-н / к-с-н» и ударное «не»",
+   "«КОСИчки» → КОСИнеро: то же начало «коси-»"
+  ],
+  "1.1": "A male chef in a tall white hat and a white jacket stands in a restaurant kitchen and swings a big farmer's scythe with a long wooden handle, mowing a giant bunch of green parsley that grows right on the kitchen table like a meadow. Green leaves fly in all directions. Pots steam on the stove behind him.",
+  "1.2": "A male chef in a tall white hat and a white jacket stands in a restaurant kitchen and swings exactly two big farmer's scythes at once, one in each hand, mowing a whole meadow of giant parsley, dill and lettuce that grows right on the kitchen tables, while exactly three kitchen helpers rake the cut greens into haystacks. Green leaves fly everywhere.",
+  "1.3": "A gigantic male chef in a tall white hat, as big as a house, swings a farmer's scythe as long as a bridge and mows a whole field of giant green parsley that grows on a kitchen table as big as a football field. Tiny cooks run from the flying leaves, and pots as big as water towers steam behind him.",
+  "2.1": "In a dark smithy a burly blacksmith in a leather apron and a tall white chef's hat cooks dinner: he pounds a big cutlet flat on the anvil with his heavy hammer, and on the glowing coals of the forge a frying pan sizzles with sausages and eggs. Sparks and steam fly up. A hungry customer waits at a little table with a fork.",
+  "2.2": "In a dark smithy a burly blacksmith in a leather apron and a tall white chef's hat cooks for a whole crowd: he pounds exactly four cutlets at once on four anvils with two heavy hammers, while exactly six frying pans sizzle on the glowing forge. A long table of hungry customers bangs their forks. Sparks and steam fill the air.",
+  "2.3": "A gigantic burly blacksmith as tall as a tower, in a leather apron and a tall white chef's hat, stands at a forge as big as a volcano and pounds a cutlet as big as a carpet on an anvil as big as a house with a hammer the size of a truck, while a frying pan as big as a pond sizzles on the coals. Tiny people wait with forks.",
+  "3.1": "In a busy restaurant kitchen a cheerful woman cook in a white chef's jacket has two very long braids that move like extra arms: with the tip of one braid she holds a ladle and stirs a big pot of soup, with the other she flips a pancake in a frying pan, while her hands chop carrots on a board. Steam rises from the pots.",
+  "3.2": "In a busy restaurant kitchen a cheerful woman cook in a white chef's jacket has exactly eight very long braids that move like arms, each one busy: they stir pots, flip pancakes, whisk eggs, salt the soup, wash plates and pass dishes through the serving window, while her hands chop carrots. The other cooks stare in amazement.",
+  "3.3": "A gigantic cheerful woman cook as tall as a tower, in a white chef's jacket, stands in a kitchen as big as a stadium, and her two braids, as long as rivers, snake across the whole kitchen: one stirs a pot as big as a swimming pool with a ladle as long as a boat, the other flips a pancake as big as a carpet. Tiny cooks run between them.",
+  "_ru": {
+   "1.1": "Повар в белом колпаке размахнулся и косит крестьянской косой гигантский пучок петрушки прямо на кухонном столе, зелень летит во все стороны.",
+   "1.2": "Повар в высоком белом колпаке и белой куртке стоит на ресторанной кухне и машет сразу двумя большими крестьянскими косами, по одной в каждой руке, скашивая целый луг гигантской петрушки, укропа и салата, который растёт прямо на кухонных столах, а три помощника сгребают скошенную зелень граблями в стога. Повсюду летят зелёные листья.",
+   "1.3": "Повар-великан в высоком белом колпаке, величиной с дом, машет крестьянской косой длиной с мост и косит целое поле гигантской зелёной петрушки, которая растёт на кухонном столе величиной с футбольное поле. Крошечные повара разбегаются от летящих листьев, а позади него дымятся кастрюли величиной с водонапорную башню.",
+   "2.1": "В тёмной кузнице здоровенный кузнец в кожаном фартуке и высоком белом поварском колпаке готовит ужин: тяжёлым молотом отбивает на наковальне большую отбивную, а на раскалённых углях горна шкворчит сковорода с сосисками и яичницей. Вверх летят искры и пар. Голодный посетитель ждёт за маленьким столиком с вилкой в руке.",
+   "2.2": "В тёмной кузнице здоровенный кузнец в кожаном фартуке и высоком белом поварском колпаке готовит на целую толпу: двумя тяжёлыми молотами отбивает сразу четыре отбивные на четырёх наковальнях, а на раскалённом горне шкворчат шесть сковородок. Длинный стол голодных посетителей стучит вилками. В воздухе искры и пар.",
+   "2.3": "Кузнец-великан ростом с башню, в кожаном фартуке и высоком белом поварском колпаке, стоит у горна величиной с вулкан и молотом размером с грузовик отбивает отбивную величиной с ковёр на наковальне величиной с дом, а на углях шкворчит сковорода размером с пруд. Крошечные люди ждут с вилками.",
+   "3.1": "На оживлённой ресторанной кухне у весёлой поварихи в белой поварской куртке две очень длинные косички, которые двигаются, как лишние руки: кончиком одной она держит половник и мешает большую кастрюлю супа, другой переворачивает блин на сковороде, а руками режет на доске морковку. Над кастрюлями поднимается пар.",
+   "3.2": "На оживлённой ресторанной кухне у весёлой поварихи в белой поварской куртке восемь очень длинных косичек, которые двигаются, как руки, и каждая занята делом: мешают кастрюли, переворачивают блины, взбивают яйца, солят суп, моют тарелки и подают блюда в окно раздачи, а руками она режет морковку. Другие повара смотрят в изумлении.",
+   "3.3": "Весёлая повариха-великан ростом с башню, в белой поварской куртке, стоит на кухне величиной со стадион, а её две косички длиной с реку извиваются через всю кухню: одна мешает кастрюлю размером с бассейн половником длиной с лодку, другая переворачивает блин величиной с ковёр. Между ними бегают крошечные повара."
+  }
  }
 }
