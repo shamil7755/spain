@@ -722,5 +722,245 @@
    "3.2": "На солнечной лужайке в парке три больших латунных лазера на треногах бьют ярко-красными лучами в трёх мужчин, которые минуту назад были седыми стариками: теперь они снова молодые, как много лет назад, но всё ещё в дедушкиных кофтах и тапочках, и они подпрыгивают от радости, отбрасывая трости. Над лазерами светится изогнутая стрелка назад. Своей очереди ждёт вереница седобородых стариков.",
    "3.3": "Гигантский латунный лазер высотой с башню стоит на холме над старым городом и бьёт вниз, на площадь, ярко-красным лучом шириной с реку: каждый крошечный седобородый старик, которого коснётся луч, снова становится молодым, как много лет назад, и подпрыгивает от радости, всё ещё в кофте и тапочках. В небе светится изогнутая стрелка назад. Со всех улиц к лучу спешат крошечные старики."
   }
+ },
+ "la hora": {
+  "_title": "la hora — час",
+  "_sound": "Ора",
+  "_best": 1,
+  "_key": [
+   "«орёт»",
+   "горы",
+   "нора"
+  ],
+  "_assoc": [
+   "башенные часы с лицом орут на всю площадь, отбивая час, а женщина внизу зажимает уши",
+   "среди гор вершина отбрасывает тень, как стрелка солнечных часов, и показывает час",
+   "белая крольчиха в кружевном платье смотрит на карманные часы — который час? — и ныряет в свою нору"
+  ],
+  "_why": [
+   "h не читается: hora звучит «ора», как «ор», «орёт»; часы орут каждый час",
+   "«гОРы» → ОРа: то же ударное «ор», только «ы» вместо «а»",
+   "«нОРА» → hORA: те же буквы «ора», а латинская h даже похожа на нашу «н»"
+  ],
+  "1.1": "A tall clock tower with a cartoon face on its round dial without numbers opens a huge mouth and yells at the top of its voice across the town square, striking the hour, visible sound waves bursting from its mouth and its bell swinging wildly. A woman on the square below covers her ears with both hands. Pigeons scatter.",
+  "1.2": "Exactly three tall clock towers with cartoon faces on their round dials without numbers stand side by side on a town square and yell at the top of their voices all at once, striking the hour, visible sound waves bursting from their mouths and their bells swinging wildly. Exactly three women below cover their ears. Pigeons scatter.",
+  "1.3": "A gigantic clock tower with a cartoon face on its round dial without numbers, taller than the clouds, yells at the top of its voice over a whole city, striking the hour, visible sound waves as big as rainbows rolling over the rooftops and its bell as big as a house swinging wildly. Tiny women in the streets below cover their ears. Flocks of pigeons scatter.",
+  "2.1": "In a green valley among high mountains, in the afternoon sun, the tallest pointed peak casts a long sharp shadow, like the hand of a sundial, across a ring of twelve big white boulders laid out on the meadow like a clock face. The shadow points at one boulder, showing the hour. Women hikers with backpacks check their wristwatches against it.",
+  "2.2": "In a green valley among high mountains, in the afternoon sun, exactly three pointed peaks in a row cast exactly three long sharp shadows, like the hands of sundials, across exactly three rings of big white boulders laid out on the meadow like clock faces, each showing the hour. Women hikers check their wristwatches.",
+  "2.3": "A gigantic mountain range as big as a country forms one huge sundial: the tallest snowy peak, higher than the clouds, casts a shadow as long as a river across a ring of white hills laid out like a clock face, showing the hour. Tiny women hikers in the valley check their wristwatches.",
+  "3.1": "On a green meadow by an old oak, a white rabbit lady in a lace dress and a little bonnet looks at a big pocket watch without numbers on a chain with a worried face, checking the hour, and is about to dive headfirst into her burrow under the roots. Women having a picnic nearby watch her in surprise.",
+  "3.2": "On a green meadow by an old oak, exactly three white rabbit ladies in lace dresses and little bonnets look at exactly three big pocket watches without numbers on chains with worried faces, checking the hour, and dive headfirst into exactly three burrows under the roots. Women having a picnic nearby watch in surprise.",
+  "3.3": "A gigantic white rabbit lady in a lace dress and a bonnet, as tall as a tower, looks at a pocket watch without numbers as big as a carousel with a worried face, checking the hour, and dives headfirst into a burrow as wide as a tunnel at the foot of a hill. Tiny women run out of her way.",
+  "_ru": {
+   "1.1": "Башенные часы с лицом распахнули рот и орут на всю площадь, отбивая час, а женщина внизу зажимает уши.",
+   "1.2": "Три высокие башни с часами, у которых на круглых циферблатах без цифр нарисованы лица, стоят рядом на городской площади и все разом орут во всё горло, отбивая час: изо ртов вырываются видимые звуковые волны, колокола бешено раскачиваются. Три женщины внизу зажимают уши. Голуби разлетаются.",
+   "1.3": "Гигантская башня с часами выше облаков, с лицом на круглом циферблате без цифр, орёт во всё горло над целым городом, отбивая час: над крышами катятся видимые звуковые волны величиной с радугу, а колокол величиной с дом бешено раскачивается. Крошечные женщины на улицах внизу зажимают уши. Стаи голубей разлетаются.",
+   "2.1": "В зелёной долине среди высоких гор, в лучах послеполуденного солнца, самая высокая островерхая вершина отбрасывает длинную острую тень, словно стрелку солнечных часов, на круг из двенадцати больших белых валунов, выложенных на лугу, как циферблат. Тень указывает на один валун и показывает час. Туристки с рюкзаками сверяют по ней свои наручные часы.",
+   "2.2": "В зелёной долине среди высоких гор, в лучах послеполуденного солнца, три островерхие вершины в ряд отбрасывают три длинные острые тени, словно стрелки солнечных часов, на три круга из больших белых валунов, выложенных на лугу, как циферблаты, и каждая показывает час. Туристки сверяют свои наручные часы.",
+   "2.3": "Гигантский горный хребет величиной со страну образует одни огромные солнечные часы: самая высокая снежная вершина, выше облаков, отбрасывает тень длиной с реку на круг из белых холмов, выложенных, как циферблат, и показывает час. Крошечные туристки в долине сверяют свои наручные часы.",
+   "3.1": "На зелёном лугу у старого дуба белая крольчиха в кружевном платье и маленьком чепчике с тревогой смотрит на большие карманные часы без цифр на цепочке — который час? — и вот-вот нырнёт головой вперёд в свою нору под корнями. Женщины на пикнике неподалёку удивлённо смотрят на неё.",
+   "3.2": "На зелёном лугу у старого дуба три белые крольчихи в кружевных платьях и маленьких чепчиках, каждая со своими большими карманными часами без цифр на цепочке, с тревогой смотрят на них — который час? — и ныряют головой вперёд в три норы под корнями. Женщины на пикнике неподалёку удивлённо смотрят на них.",
+   "3.3": "Белая крольчиха-великан ростом с башню, в кружевном платье и чепчике, с тревогой смотрит на карманные часы без цифр величиной с карусель — который час? — и ныряет головой вперёд в нору шириной с тоннель у подножия холма. Крошечные женщины разбегаются у неё с дороги."
+  }
+ },
+ "la semana": {
+  "_title": "la semana — неделя",
+  "_sound": "семАна",
+  "_best": 1,
+  "_key": [
+   "семь",
+   "семена",
+   "семафор"
+  ],
+  "_assoc": [
+   "семь девушек в ряд, как дни недели: пять в касках с портфелями, две в гамаках с коктейлями",
+   "семь горшков в ряд, как дни недели: в первом только что посеяны семена, в седьмом уже цветёт цветок",
+   "на старом семафоре семь фонарей: пять горят красным, как рабочие дни, два зелёным, как выходные"
+  ],
+  "_why": [
+   "semana начинается со слова «семь»: семь дней, пять рабочих и два выходных",
+   "«СЕМЕНА» → СЕМАНА: почти те же звуки, только одна гласная другая",
+   "«СЕМАфор» → СЕМАна: то же начало «сема»"
+  ],
+  "1.1": "Exactly seven young women in a row from left to right, like the days of a week: the first five stand in construction hard hats with briefcases and tired faces, and the last two lie in hammocks in sunglasses with cocktails, relaxing. All seven wear dresses of different colors. Plain bright background, clear row composition.",
+  "1.2": "Exactly seven young women in a row from left to right, like the days of a week: the first five in construction hard hats stagger under towering piles of briefcases and folders, sweating, and the last two float in hammocks over a sparkling pool in sunglasses with cocktails, blissfully relaxing. All seven wear dresses of different colors. Bright background.",
+  "1.3": "Exactly seven gigantic young women as tall as skyscrapers stand in a row across a whole city, like the days of a week: the first five in construction hard hats carry briefcases as big as houses, and the last two lie in hammocks stretched between towers, in sunglasses with cocktails. Tiny women in the streets look up.",
+  "2.1": "On a sunny windowsill stand exactly seven flower pots in a row, like the days of a week: in the first a woman has just sown seeds into bare soil, in each next pot the sprout is taller, and in the seventh a big bright red flower is in full bloom. The woman in an apron counts the pots on her fingers, smiling.",
+  "2.2": "In a sunny greenhouse, exactly three women in aprons stand by exactly three rows of seven flower pots on three long shelves, like the days of a week: in each row the first pot holds freshly sown seeds in bare soil, each next sprout is taller, and the seventh holds a big bright red flower. The women count on their fingers.",
+  "2.3": "Exactly seven gigantic flower pots as big as houses stand in a row across a field, like the days of a week: in the first lie freshly sown seeds as big as boulders, each next sprout is taller, and in the seventh a bright red flower as tall as a tower blooms. Tiny women climb ladders to look at it.",
+  "3.1": "At a small country railway crossing, a woman signal keeper in an orange vest stands beside a tall old railway semaphore with a long striped arm and exactly seven round lamps in a column, like the days of a week: the top five glow red, like workdays, and the bottom two glow green, like the weekend. She proudly points at the green ones.",
+  "3.2": "At a small country railway crossing stand exactly three tall old railway semaphores in a row, each with a long striped arm and seven round lamps in a column, like the days of a week: the top five glow red, like workdays, and the bottom two glow green, like the weekend. Exactly three women signal keepers in orange vests wave.",
+  "3.3": "A gigantic old railway semaphore as tall as a skyscraper rises over a small town, with a striped arm as long as a bridge and exactly seven round lamps as big as hot-air balloons in a column, like the days of a week: the top five glow red, the bottom two green. Tiny women on the rails below look up.",
+  "_ru": {
+   "1.1": "Семь девушек стоят в ряд, как дни недели: пять в рабочих касках и с портфелями, а две последние лежат в гамаках с коктейлями.",
+   "1.2": "Семь девушек стоят в ряд слева направо, как дни недели: первые пять в строительных касках, обливаясь потом, шатаются под высоченными стопками портфелей и папок, а две последние блаженно покачиваются в гамаках над сверкающим бассейном, в тёмных очках и с коктейлями. Все семь в платьях разных цветов. Яркий фон.",
+   "1.3": "Семь девушек-великанш ростом с небоскрёб стоят в ряд через весь город, как дни недели: первые пять в строительных касках несут портфели величиной с дом, а две последние лежат в гамаках, натянутых между башнями, в тёмных очках и с коктейлями. Крошечные женщины на улицах смотрят вверх.",
+   "2.1": "На солнечном подоконнике в ряд стоят семь цветочных горшков, как дни недели: в первый женщина только что посеяла семена в голую землю, в каждом следующем росток выше, а в седьмом пышно цветёт большой ярко-красный цветок. Женщина в фартуке с улыбкой пересчитывает горшки на пальцах.",
+   "2.2": "В солнечной теплице три женщины в фартуках стоят у трёх рядов по семь цветочных горшков на трёх длинных полках, как дни недели: в каждом ряду в первом горшке только что посеянные семена в голой земле, в каждом следующем росток выше, а в седьмом большой ярко-красный цветок. Женщины считают на пальцах.",
+   "2.3": "Семь гигантских цветочных горшков величиной с дом стоят в ряд через всё поле, как дни недели: в первом лежат только что посеянные семена величиной с валун, в каждом следующем росток выше, а в седьмом цветёт ярко-красный цветок высотой с башню. Крошечные женщины карабкаются по лестницам, чтобы на него посмотреть.",
+   "3.1": "У маленького сельского железнодорожного переезда женщина-стрелочница в оранжевом жилете стоит возле высокого старого семафора с длинным полосатым крылом и семью круглыми фонарями в столбик, как дни недели: верхние пять горят красным, как рабочие дни, а нижние два зелёным, как выходные. Она с гордостью показывает на зелёные.",
+   "3.2": "У маленького сельского железнодорожного переезда в ряд стоят три высоких старых семафора, у каждого длинное полосатое крыло и семь круглых фонарей в столбик, как дни недели: верхние пять горят красным, как рабочие дни, а нижние два зелёным, как выходные. Три стрелочницы в оранжевых жилетах машут руками.",
+   "3.3": "Гигантский старый семафор высотой с небоскрёб возвышается над маленьким городом: полосатое крыло длиной с мост и семь круглых фонарей величиной с воздушный шар в столбик, как дни недели: верхние пять горят красным, нижние два зелёным. Крошечные женщины на рельсах внизу смотрят вверх."
+  }
+ },
+ "la primavera": {
+  "_title": "la primavera — весна",
+  "_sound": "примабЭра",
+  "_best": 1,
+  "_key": [
+   "примерка",
+   "примула",
+   "примус"
+  ],
+  "_assoc": [
+   "девушка в венке примеряет перед зеркалом платье из живых цветов, а за окном тает снег",
+   "из-под тающего снега пробиваются весёлые примулы и дуют тёплым ветром, а женщина снимает шарф",
+   "женщина ставит на сугроб старый примус и разогревает весну: снег вокруг тает, распускаются цветы"
+  ],
+  "_why": [
+   "primavera читается «примабера», на слух похоже на «примерка»: природа примеряет новый наряд",
+   "«ПРИМула» → ПРИМабера: то же начало «прим»; примула и цветёт одной из первых весной",
+   "«ПРИМус» → ПРИМабера: то же начало «прим»"
+  ],
+  "1.1": "A young woman with a wreath of snowdrops in her hair tries on, in front of a tall mirror, a dress made entirely of fresh flowers and young green leaves, turning to admire it. Outside the open window the snow is melting, icicles drip, buds open on the branches and birds return. Bright fresh morning light.",
+  "1.2": "Exactly three young women with wreaths of snowdrops in their hair try on, in front of exactly three tall mirrors, dresses made entirely of fresh flowers and young green leaves, turning to admire them. Outside the open window the snow is melting, icicles drip, buds open on the branches and birds return. Bright fresh morning light.",
+  "1.3": "A gigantic young woman as tall as a mountain, with a wreath of snowdrops in her hair, tries on a dress made of whole flowering meadows and young green groves, admiring her reflection in a huge mountain lake. Around her feet the snow melts, streams start to flow and flocks of birds return. Tiny women below cheer.",
+  "2.1": "In a snowy park, bright pink, purple and yellow primroses, small flowers with heart-shaped petals and yellow centers in rosettes of wrinkled leaves, push up through the melting snow with tiny cheerful faces, puff out their cheeks and blow warm wind: snowdrifts melt into streams and icicles drip. A woman in a winter coat smiles and takes off her scarf.",
+  "2.2": "In a snowy park, exactly three big clumps of bright pink, purple and yellow primroses, small flowers with heart-shaped petals and yellow centers, push up through the melting snow with tiny cheerful faces, puff out their cheeks and blow warm wind: snowdrifts melt into streams. Exactly three women in winter coats take off their scarves, smiling.",
+  "2.3": "A gigantic pink primrose with heart-shaped petals, a yellow center and a cheerful face, as tall as a tower, pushes up through the snow in the middle of a frozen town, puffs out its cheeks and blows a warm wind: all the snow in the town melts into rushing streams, and trees burst into blossom. Tiny women throw off their coats.",
+  "3.1": "In a snowy garden, a cheerful woman in a knitted hat sets an old brass kerosene stove with three curved legs and a round tank right on a snowdrift and lights its blue flame: around it the snow melts, green grass and flowers spring up, a tree bursts into blossom and birds return. She warms her hands, smiling.",
+  "3.2": "In a snowy garden, exactly three cheerful women in knitted hats set exactly three old brass kerosene stoves with curved legs and round tanks on the snowdrifts and light their blue flames: around them the snow melts, green grass and flowers spring up, trees burst into blossom and birds return. The women warm their hands, smiling.",
+  "3.3": "A gigantic old brass kerosene stove with curved legs and a round tank, as big as a house, stands on a hill above a frozen town, its huge blue flame roaring: all the snow in the valley melts, rivers flow, gardens burst into blossom and flocks of birds return. Tiny women below take off their coats.",
+  "_ru": {
+   "1.1": "Девушка в венке примеряет перед зеркалом платье из живых цветов и первых листьев, за окном тает снег и звенит капель.",
+   "1.2": "Три девушки в венках из подснежников примеряют перед тремя высокими зеркалами платья из живых цветов и молодых зелёных листьев и вертятся, любуясь собой. За открытым окном тает снег, звенит капель, на ветках раскрываются почки и возвращаются птицы. Яркий свежий утренний свет.",
+   "1.3": "Девушка-великанша ростом с гору, с венком из подснежников в волосах, примеряет платье из целых цветущих лугов и молодых зелёных рощ и любуется своим отражением в огромном горном озере. У её ног тает снег, бегут ручьи и возвращаются стаи птиц. Крошечные женщины внизу ликуют.",
+   "2.1": "В заснеженном парке яркие розовые, лиловые и жёлтые примулы — маленькие цветы с сердцевидными лепестками и жёлтой серединкой в розетках морщинистых листьев — с весёлыми личиками пробиваются сквозь тающий снег, надувают щёки и дуют тёплым ветром: сугробы тают и бегут ручьями, звенит капель. Женщина в зимнем пальто улыбается и снимает шарф.",
+   "2.2": "В заснеженном парке три большие куртинки ярких розовых, лиловых и жёлтых примул — маленьких цветов с сердцевидными лепестками и жёлтой серединкой — с весёлыми личиками пробиваются сквозь тающий снег, надувают щёки и дуют тёплым ветром: сугробы тают и бегут ручьями. Три женщины в зимних пальто с улыбкой снимают шарфы.",
+   "2.3": "Розовая примула-великан с сердцевидными лепестками, жёлтой серединкой и весёлым личиком, высотой с башню, пробивается сквозь снег посреди замёрзшего города, надувает щёки и дует тёплым ветром: весь снег в городе тает и мчится ручьями, а деревья покрываются цветами. Крошечные женщины сбрасывают пальто.",
+   "3.1": "В заснеженном саду весёлая женщина в вязаной шапке ставит прямо на сугроб старый латунный примус на трёх изогнутых ножках с круглым бачком и зажигает его синее пламя: вокруг тает снег, пробиваются зелёная трава и цветы, дерево покрывается цветами, возвращаются птицы. Она греет руки и улыбается.",
+   "3.2": "В заснеженном саду три весёлые женщины в вязаных шапках ставят на сугробы три старых латунных примуса на изогнутых ножках с круглыми бачками и зажигают их синее пламя: вокруг тает снег, пробиваются зелёная трава и цветы, деревья покрываются цветами, возвращаются птицы. Женщины греют руки и улыбаются.",
+   "3.3": "Гигантский старый латунный примус на изогнутых ножках с круглым бачком, величиной с дом, стоит на холме над замёрзшим городом, и гудит его огромное синее пламя: весь снег в долине тает, бегут реки, сады покрываются цветами, возвращаются стаи птиц. Крошечные женщины внизу снимают пальто."
+  }
+ },
+ "el día": {
+  "_title": "el día — день",
+  "_sound": "дИа",
+  "_best": 1,
+  "_key": [
+   "диджей",
+   "дыня",
+   "Диоген"
+  ],
+  "_assoc": [
+   "солнце в наушниках крутит пластинки за диджейским пультом в зените, а город внизу танцует",
+   "в полдень вместо солнца в небе сияет огромная жёлтая дыня, и всё залито дневным светом",
+   "старик среди бела дня вылезает из огромного глиняного кувшина с зажжённым фонарём: «днём с огнём»"
+  ],
+  "_why": [
+   "día начинается как слово «диджей»; диджей-солнце работает днём",
+   "«ДЫня» → ДИа: почти то же ударное начало, «ды» вместо «ди»",
+   "«ДИОген» → ДИа: то же начало «ди» и гласная за ним; а фонарь среди бела дня это «днём с огнём»"
+  ],
+  "1.1": "A bright yellow sun with a cheerful male cartoon face, wearing big headphones, stands high in a clear blue sky behind a DJ console and spins vinyl records with its ray hands. Below, a town flooded with bright daylight dances: people in the streets raise their hands. No moon, no stars, full sunny noon.",
+  "1.2": "Exactly three bright yellow suns with cheerful male cartoon faces, wearing big headphones, stand high in a clear blue sky behind exactly three DJ consoles and spin vinyl records with their ray hands. Below, a town flooded with triple bright daylight dances: men in the streets raise their hands. No moon, no stars, full sunny noon.",
+  "1.3": "A gigantic bright yellow sun with a cheerful male cartoon face, wearing headphones as big as mountains, fills half the sky behind a DJ console as long as a city and spins vinyl records as big as lakes with its ray hands. Below, a whole country flooded with daylight dances: tiny men raise their hands. Full sunny noon.",
+  "2.1": "At bright noon, instead of the sun, a huge glowing yellow oval melon with a netted rind hangs high in a clear blue sky and shines with warm rays, flooding a small town with daylight. Men in the streets put on sunglasses, and a man on a balcony shades his eyes and licks his lips.",
+  "2.2": "At bright noon, instead of the sun, exactly three huge glowing yellow oval melons with netted rinds hang in a row high in a clear blue sky and shine with warm rays, flooding a small town with dazzling daylight. Men in the streets put on sunglasses, and men on balconies shade their eyes and lick their lips.",
+  "2.3": "A gigantic glowing yellow oval melon with a netted rind, as big as a mountain, hangs in the noon sky instead of the sun and floods a whole country with bright daylight: fields, rivers and cities shine. Tiny men below hold up slices of melon like umbrellas against the heat.",
+  "3.1": "In broad daylight on a sunny square among white marble columns, under a blazing noon sun, a skinny old bearded man in a ragged tunic climbs out of a huge clay jar lying on its side, holding a lit glass lantern high, and peers around searching for someone. Men on the square laugh and point at his useless lantern in the bright daylight.",
+  "3.2": "In broad daylight on a sunny square among white marble columns, under a blazing noon sun, exactly three skinny old bearded men in ragged tunics climb out of exactly three huge clay jars lying on their sides, holding lit glass lanterns high, and peer around searching. Men on the square laugh at the useless lanterns.",
+  "3.3": "A gigantic skinny old bearded man in a ragged tunic, as tall as a tower, climbs out of a clay jar as big as a house in broad daylight, under a blazing noon sun, and holds up a lit lantern as big as a lighthouse, peering over the rooftops. Tiny men in the sunny streets below laugh and point.",
+  "_ru": {
+   "1.1": "Яркое солнце в наушниках стоит за диджейским пультом в зените и крутит пластинки, город внизу залит светом и танцует.",
+   "1.2": "Три ярких жёлтых солнца с весёлыми лицами, в больших наушниках, стоят высоко в ясном небе за тремя диджейскими пультами и крутят пластинки руками-лучами. Внизу город, залитый тройным ярким светом, танцует: мужчины на улицах поднимают руки. Ни луны, ни звёзд, солнечный полдень.",
+   "1.3": "Гигантское яркое жёлтое солнце с весёлым лицом, в наушниках величиной с гору, занимает полнеба за диджейским пультом длиной с город и крутит руками-лучами пластинки величиной с озеро. Внизу танцует целая страна, залитая дневным светом: крошечные мужчины поднимают руки. Солнечный полдень.",
+   "2.1": "В яркий полдень вместо солнца высоко в ясном небе висит огромная светящаяся жёлтая продолговатая дыня с сетчатой коркой и сияет тёплыми лучами, заливая маленький город дневным светом. Мужчины на улицах надевают тёмные очки, а мужчина на балконе прикрывает глаза ладонью и облизывается.",
+   "2.2": "В яркий полдень вместо солнца высоко в ясном небе в ряд висят три огромные светящиеся жёлтые продолговатые дыни с сетчатой коркой и сияют тёплыми лучами, заливая маленький город ослепительным дневным светом. Мужчины на улицах надевают тёмные очки, а мужчины на балконах прикрывают глаза ладонью и облизываются.",
+   "2.3": "Гигантская светящаяся жёлтая продолговатая дыня с сетчатой коркой, величиной с гору, висит в полуденном небе вместо солнца и заливает ярким дневным светом целую страну: сияют поля, реки и города. Крошечные мужчины внизу прикрываются от жары ломтиками дыни, как зонтиками.",
+   "3.1": "Среди бела дня на солнечной площади среди белых мраморных колонн, под палящим полуденным солнцем, худой бородатый старик в рваном хитоне выбирается из огромного глиняного кувшина, лежащего на боку, высоко поднимает зажжённый стеклянный фонарь и озирается, кого-то ища. Мужчины на площади смеются и показывают на его ненужный фонарь при ярком свете дня.",
+   "3.2": "Среди бела дня на солнечной площади среди белых мраморных колонн, под палящим полуденным солнцем, три худых бородатых старика в рваных хитонах выбираются из трёх огромных глиняных кувшинов, лежащих на боку, высоко поднимают зажжённые стеклянные фонари и озираются, кого-то ища. Мужчины на площади смеются над ненужными фонарями.",
+   "3.3": "Худой бородатый старик-великан ростом с башню, в рваном хитоне, среди бела дня, под палящим полуденным солнцем, выбирается из глиняного кувшина величиной с дом, поднимает зажжённый фонарь величиной с маяк и озирается поверх крыш. Крошечные мужчины на солнечных улицах внизу смеются и показывают на него пальцами."
+  }
+ },
+ "el mes": {
+  "_title": "el mes — месяц",
+  "_sound": "мес",
+  "_best": 1,
+  "_key": [
+   "месяц",
+   "пресс",
+   "мешок"
+  ],
+  "_assoc": [
+   "золотой месяц в ночном небе карандашом зачёркивает клеточки на большом календаре",
+   "за один месяц мужчина накачал пресс: слева он с животиком, справа с кубиками, а на календаре зачёркнут весь месяц",
+   "мужчина подставляет мешок, и все зачёркнутые клеточки месяца слетают с календаря прямо в него"
+  ],
+  "_why": [
+   "mes это начало слова «месяц», и значит оно то же самое",
+   "«прЕС» → мЕС: та же рифма «-ес»; а «пресс за месяц» слышал каждый",
+   "«МЕШок» → МЕС: почти то же начало, «ш» вместо «с»"
+  ],
+  "1.1": "A golden crescent moon with a male cartoon face and a nightcap hangs in a starry night sky and, with a big pencil in its hand, crosses out the squares one after another on a large wall calendar sheet made of a grid of blank squares. Almost all the squares are already marked with crosses. Calm night.",
+  "1.2": "Exactly three golden crescent moons with male cartoon faces and nightcaps hang in a starry night sky and, each with a big pencil, cross out the squares on exactly three large wall calendar sheets made of grids of blank squares. Almost all the squares are already crossed out. Calm night.",
+  "1.3": "A gigantic golden crescent moon with a male cartoon face and a nightcap, as big as half the sky, crosses out, with a pencil as long as a tower, the squares of a calendar sheet as big as a city spread across the starry sky. Almost all the squares are crossed out. Tiny men on the roofs below watch.",
+  "2.1": "Two halves of one picture show the same man in a home gym corner: on the left he has a round soft belly and looks at a wall calendar sheet with a grid of thirty blank squares; on the right, a month later, he proudly shows a perfect six-pack, and all thirty squares on the sheet are crossed out. An exercise mat lies on the floor.",
+  "2.2": "Two halves of one picture show exactly three men in a home gym: on the left all three have round soft bellies and look at a wall calendar sheet with a grid of thirty blank squares; on the right, a month later, the same three men proudly show perfect six-packs, and all thirty squares are crossed out.",
+  "2.3": "A gigantic man as tall as a tower stands in a city square and proudly shows a perfect six-pack as big as a building, while behind him a wall calendar sheet as big as a skyscraper has all thirty squares crossed out: one month of training. Tiny men around him poke their own round bellies and sigh.",
+  "3.1": "In a cozy room, a man holds a big burlap sack open under a large wall calendar sheet with a grid of thirty crossed-out squares: the squares peel off one after another and fly into the sack like little paper leaves. The month is over, and the sack bulges. He grins with satisfaction.",
+  "3.2": "In a cozy room, exactly three men hold exactly three big burlap sacks open under exactly three large wall calendar sheets with grids of thirty crossed-out squares: the squares peel off one after another and fly into the sacks like little paper leaves. The month is over, and the sacks bulge.",
+  "3.3": "A gigantic burlap sack as big as a house stands open in a town square, and a calendar sheet as big as a stadium with a grid of thirty crossed-out squares hangs over it: the squares peel off one after another and fly into the sack like paper kites. Tiny men push the mouth of the sack wider.",
+  "_ru": {
+   "1.1": "Золотой месяц в ночном небе держит карандаш и зачёркивает клеточку за клеточкой на большом календаре: уже почти все перечёркнуты.",
+   "1.2": "Три золотых месяца с лицами и в ночных колпаках висят в звёздном небе и большими карандашами зачёркивают клеточки на трёх больших настенных листах календаря из пустых клеток. Почти все клеточки уже зачёркнуты. Спокойная ночь.",
+   "1.3": "Гигантский золотой месяц с лицом и в ночном колпаке, величиной с полнеба, карандашом длиной с башню зачёркивает клеточки на листе календаря величиной с город, растянутом по звёздному небу. Почти все клеточки уже зачёркнуты. Крошечные мужчины на крышах внизу смотрят вверх.",
+   "2.1": "Две половинки одной картинки показывают одного и того же мужчину в домашнем спортивном уголке: слева у него круглый мягкий животик, и он смотрит на висящий на стене лист календаря с сеткой из тридцати пустых клеточек; справа, месяц спустя, он гордо показывает идеальные кубики пресса, а все тридцать клеточек на листе зачёркнуты. На полу лежит коврик для упражнений.",
+   "2.2": "Две половинки одной картинки показывают трёх мужчин в домашнем спортзале: слева у всех троих круглые мягкие животики, и они смотрят на лист календаря на стене с сеткой из тридцати пустых клеточек; справа, месяц спустя, те же трое гордо показывают идеальные кубики пресса, а все тридцать клеточек зачёркнуты.",
+   "2.3": "Мужчина-великан ростом с башню стоит посреди городской площади и гордо показывает идеальные кубики пресса величиной с дом, а за ним лист календаря величиной с небоскрёб, на котором зачёркнуты все тридцать клеточек: месяц тренировок. Крошечные мужчины вокруг тычут пальцем в свои круглые животики и вздыхают.",
+   "3.1": "В уютной комнате мужчина держит раскрытый большой холщовый мешок под большим настенным листом календаря с сеткой из тридцати зачёркнутых клеточек: клеточки одна за другой отклеиваются и, как бумажные листочки, влетают в мешок. Месяц закончился, мешок раздулся. Мужчина довольно ухмыляется.",
+   "3.2": "В уютной комнате три мужчины держат три раскрытых больших холщовых мешка под тремя большими настенными листами календаря с сеткой из тридцати зачёркнутых клеточек: клеточки одна за другой отклеиваются и, как бумажные листочки, влетают в мешки. Месяц закончился, мешки раздулись.",
+   "3.3": "Гигантский холщовый мешок величиной с дом стоит раскрытым посреди городской площади, а над ним висит лист календаря величиной со стадион с сеткой из тридцати зачёркнутых клеточек: клеточки одна за другой отклеиваются и, как бумажные воздушные змеи, влетают в мешок. Крошечные мужчины растягивают горловину мешка пошире."
+  }
+ },
+ "el año": {
+  "_title": "el año — год",
+  "_sound": "Аньо",
+  "_best": 1,
+  "_key": [
+   "баня",
+   "сани",
+   "манго"
+  ],
+  "_assoc": [
+   "трое друзей в простынях и войлочных шапках парятся в бане, а в углу стоит наряженная новогодняя ёлка",
+   "мужчина едет на санях по одной дороге через весь год: зимний снег, весенние ручьи, летние луга и осенние листья",
+   "в жарких тропиках мужчина наряжает к Новому году вместо ёлки манговое дерево"
+  ],
+  "_why": [
+   "ñ читается как «нь»: año звучит «аньо», почти как «баня»; в баню раз в год, под Новый год",
+   "«сАНИ» → АНьо: то же ударное «а» и мягкое «нь» после него",
+   "«мАНГо» → АНьо: то же ударное «а», потом «н» и «о» на конце"
+  ],
+  "1.1": "Exactly three male friends wrapped in white sheets and wearing felt sauna hats sit on a wooden bench in a steamy wooden bathhouse, holding leafy birch whisks and laughing. In the corner of the steam room stands a decorated New Year fir tree with shiny balls and a star on top. Hot steam, warm light.",
+  "1.2": "Exactly twelve male friends wrapped in white sheets and felt sauna hats, like the twelve months of a year, sit on wooden benches in tiers in a steamy wooden bathhouse, holding leafy birch whisks and laughing. In the corner stands a decorated New Year fir tree with shiny balls and a star on top. Hot steam, warm light.",
+  "1.3": "A gigantic wooden bathhouse as big as a mountain puffs clouds of steam into the winter sky, and through its open door three giant men in white sheets and felt sauna hats wave birch whisks as big as trees. Beside it stands a decorated New Year fir tree as tall as a tower. Tiny men queue in the snow.",
+  "2.1": "A man in a fur hat and a sheepskin coat drives a wooden horse-drawn sleigh along one long road that passes through all four seasons of a year: first deep winter snow, then spring streams and blossoming trees, then green summer meadows, then yellow and red autumn leaves. The man looks around in amazement as the seasons change.",
+  "2.2": "Exactly three men in fur hats and sheepskin coats drive exactly three wooden horse-drawn sleighs one after another along a long road that passes through all four seasons of a year: deep winter snow, spring streams and blossoming trees, green summer meadows, then yellow and red autumn leaves. The men look around in amazement.",
+  "2.3": "A gigantic wooden sleigh as big as a ship, pulled by horses as tall as towers, rides in a huge circle around a whole country, through all four seasons of a year at once: snowy winter, blossoming spring, green summer and red autumn. Tiny men in the villages below wave to it.",
+  "3.1": "In a hot tropical garden at New Year midnight, a cheerful man in swimming trunks and a red fur-trimmed winter hat decorates a mango tree instead of a fir tree: shiny glass balls and tinsel hang among the ripe orange-red mangoes, and a star shines on top. Other men in swimming trunks clap and cheer under the stars.",
+  "3.2": "In a hot tropical garden at New Year midnight, exactly three cheerful men in swimming trunks and red fur-trimmed winter hats decorate exactly three mango trees instead of fir trees: shiny glass balls and tinsel hang among the ripe orange-red mangoes, and a star shines on each top. Other men clap and cheer under the stars.",
+  "3.3": "A gigantic mango tree as tall as a skyscraper, decorated for New Year instead of a fir tree, rises over a hot tropical town at midnight: glass balls as big as houses and tinsel as long as rivers hang among ripe orange-red mangoes as big as cars, and a star shines on top. Tiny men in swimming trunks cheer below.",
+  "_ru": {
+   "1.1": "Трое друзей в простынях и войлочных шапках парятся с вениками в бане, а в углу стоит наряженная новогодняя ёлка: они ходят сюда раз в год.",
+   "1.2": "Двенадцать друзей, как двенадцать месяцев года, в простынях и войлочных шапках сидят ярусами на деревянных полках в жаркой деревянной бане, держат берёзовые веники и хохочут. В углу стоит наряженная новогодняя ёлка с блестящими шарами и звездой на макушке. Горячий пар, тёплый свет.",
+   "1.3": "Гигантская деревянная баня величиной с гору выпускает в зимнее небо облака пара, а в её открытых дверях три мужчины-великана в простынях и войлочных шапках машут берёзовыми вениками величиной с дерево. Рядом стоит наряженная новогодняя ёлка высотой с башню. Крошечные мужчины стоят в очереди по снегу.",
+   "2.1": "Мужчина в меховой шапке и тулупе правит деревянными санями, запряжёнными лошадью, по одной длинной дороге, которая проходит через все четыре времени года: сначала глубокий зимний снег, потом весенние ручьи и цветущие деревья, потом зелёные летние луга, потом жёлтые и красные осенние листья. Мужчина изумлённо оглядывается, пока времена года сменяются.",
+   "2.2": "Три мужчины в меховых шапках и тулупах друг за другом правят тремя деревянными санями, запряжёнными лошадьми, по длинной дороге через все четыре времени года: глубокий зимний снег, весенние ручьи и цветущие деревья, зелёные летние луга, а затем жёлтые и красные осенние листья. Мужчины изумлённо оглядываются.",
+   "2.3": "Гигантские деревянные сани величиной с корабль, запряжённые лошадьми высотой с башню, едут огромным кругом вокруг целой страны сразу через все четыре времени года: снежную зиму, цветущую весну, зелёное лето и красную осень. Крошечные мужчины в деревнях внизу машут им вслед.",
+   "3.1": "В жарком тропическом саду в новогоднюю полночь весёлый мужчина в плавках и красной зимней шапке с меховой опушкой наряжает вместо ёлки манговое дерево: среди спелых оранжево-красных манго висят блестящие стеклянные шары и мишура, а на макушке сияет звезда. Другие мужчины в плавках хлопают и ликуют под звёздами.",
+   "3.2": "В жарком тропическом саду в новогоднюю полночь три весёлых мужчины в плавках и красных зимних шапках с меховой опушкой наряжают вместо ёлок три манговых дерева: среди спелых оранжево-красных манго висят блестящие стеклянные шары и мишура, а на каждой макушке сияет звезда. Другие мужчины хлопают и ликуют под звёздами.",
+   "3.3": "Гигантское манговое дерево высотой с небоскрёб, наряженное к Новому году вместо ёлки, возвышается в полночь над жарким тропическим городом: среди спелых оранжево-красных манго величиной с автомобиль висят стеклянные шары величиной с дом и мишура длиной с реку, а на макушке сияет звезда. Крошечные мужчины в плавках ликуют внизу."
+  }
  }
 }
