@@ -934,7 +934,7 @@
   ],
   "_assoc": [
    "трое друзей в простынях и войлочных шапках парятся в бане, а в углу стоит наряженная новогодняя ёлка",
-   "мужчина едет на санях по одной дороге через весь год: зимний снег, весенние ручьи, летние луга и осенние листья",
+   "мужчина мчится на санях с горы по одной дороге через весь год: зимний снег, весенние ручьи, летние луга и осенние листья",
    "в жарких тропиках мужчина наряжает к Новому году вместо ёлки манговое дерево"
   ],
   "_why": [
@@ -945,9 +945,9 @@
   "1.1": "Exactly three male friends wrapped in white sheets and wearing felt sauna hats sit on a wooden bench in a steamy wooden bathhouse, holding leafy birch whisks and laughing. In the corner of the steam room stands a decorated New Year fir tree with shiny balls and a star on top. Hot steam, warm light.",
   "1.2": "Exactly twelve male friends wrapped in white sheets and felt sauna hats, like the twelve months of a year, sit on wooden benches in tiers in a steamy wooden bathhouse, holding leafy birch whisks and laughing. In the corner stands a decorated New Year fir tree with shiny balls and a star on top. Hot steam, warm light.",
   "1.3": "A gigantic wooden bathhouse as big as a mountain puffs clouds of steam into the winter sky, and through its open door three giant men in white sheets and felt sauna hats wave birch whisks as big as trees. Beside it stands a decorated New Year fir tree as tall as a tower. Tiny men queue in the snow.",
-  "2.1": "A man in a fur hat and a sheepskin coat drives a wooden horse-drawn sleigh along one long road that passes through all four seasons of a year: first deep winter snow, then spring streams and blossoming trees, then green summer meadows, then yellow and red autumn leaves. The man looks around in amazement as the seasons change.",
-  "2.2": "Exactly three men in fur hats and sheepskin coats drive exactly three wooden horse-drawn sleighs one after another along a long road that passes through all four seasons of a year: deep winter snow, spring streams and blossoming trees, green summer meadows, then yellow and red autumn leaves. The men look around in amazement.",
-  "2.3": "A gigantic wooden sleigh as big as a ship, pulled by horses as tall as towers, rides in a huge circle around a whole country, through all four seasons of a year at once: snowy winter, blossoming spring, green summer and red autumn. Tiny men in the villages below wave to it.",
+  "2.1": "A man in a fur hat and a sheepskin coat rides a big old wooden sleigh down one long winding hill road that passes through all four seasons of a year: at the top deep winter snow, then spring streams and blossoming trees, then green summer meadows, and at the bottom yellow and red autumn leaves. He looks around in amazement.",
+  "2.2": "Exactly three men in fur hats and sheepskin coats ride exactly three big old wooden sleighs one after another down a long winding hill road that passes through all four seasons of a year: deep winter snow at the top, then spring blossoms, green summer meadows and, at the bottom, yellow and red autumn leaves.",
+  "2.3": "A gigantic old wooden sleigh as big as a ship slides down a mountain road as long as a whole country, passing through all four seasons of a year at once: snowy winter at the top, then blossoming spring, green summer and red autumn at the bottom. Tiny men in the villages along the road wave to it.",
   "3.1": "In a hot tropical garden at New Year midnight, a cheerful man in swimming trunks and a red fur-trimmed winter hat decorates a mango tree instead of a fir tree: shiny glass balls and tinsel hang among the ripe orange-red mangoes, and a star shines on top. Other men in swimming trunks clap and cheer under the stars.",
   "3.2": "In a hot tropical garden at New Year midnight, exactly three cheerful men in swimming trunks and red fur-trimmed winter hats decorate exactly three mango trees instead of fir trees: shiny glass balls and tinsel hang among the ripe orange-red mangoes, and a star shines on each top. Other men clap and cheer under the stars.",
   "3.3": "A gigantic mango tree as tall as a skyscraper, decorated for New Year instead of a fir tree, rises over a hot tropical town at midnight: glass balls as big as houses and tinsel as long as rivers hang among ripe orange-red mangoes as big as cars, and a star shines on top. Tiny men in swimming trunks cheer below.",
@@ -955,12 +955,132 @@
    "1.1": "Трое друзей в простынях и войлочных шапках парятся с вениками в бане, а в углу стоит наряженная новогодняя ёлка: они ходят сюда раз в год.",
    "1.2": "Двенадцать друзей, как двенадцать месяцев года, в простынях и войлочных шапках сидят ярусами на деревянных полках в жаркой деревянной бане, держат берёзовые веники и хохочут. В углу стоит наряженная новогодняя ёлка с блестящими шарами и звездой на макушке. Горячий пар, тёплый свет.",
    "1.3": "Гигантская деревянная баня величиной с гору выпускает в зимнее небо облака пара, а в её открытых дверях три мужчины-великана в простынях и войлочных шапках машут берёзовыми вениками величиной с дерево. Рядом стоит наряженная новогодняя ёлка высотой с башню. Крошечные мужчины стоят в очереди по снегу.",
-   "2.1": "Мужчина в меховой шапке и тулупе правит деревянными санями, запряжёнными лошадью, по одной длинной дороге, которая проходит через все четыре времени года: сначала глубокий зимний снег, потом весенние ручьи и цветущие деревья, потом зелёные летние луга, потом жёлтые и красные осенние листья. Мужчина изумлённо оглядывается, пока времена года сменяются.",
-   "2.2": "Три мужчины в меховых шапках и тулупах друг за другом правят тремя деревянными санями, запряжёнными лошадьми, по длинной дороге через все четыре времени года: глубокий зимний снег, весенние ручьи и цветущие деревья, зелёные летние луга, а затем жёлтые и красные осенние листья. Мужчины изумлённо оглядываются.",
-   "2.3": "Гигантские деревянные сани величиной с корабль, запряжённые лошадьми высотой с башню, едут огромным кругом вокруг целой страны сразу через все четыре времени года: снежную зиму, цветущую весну, зелёное лето и красную осень. Крошечные мужчины в деревнях внизу машут им вслед.",
+   "2.1": "Мужчина в меховой шапке и тулупе мчится на больших старых деревянных санях вниз по одной длинной извилистой дороге с горы, которая проходит через все четыре времени года: наверху глубокий зимний снег, потом весенние ручьи и цветущие деревья, потом зелёные летние луга, а внизу жёлтые и красные осенние листья. Он изумлённо оглядывается.",
+   "2.2": "Трое мужчин в меховых шапках и тулупах друг за другом мчатся на трёх больших старых деревянных санях вниз по длинной извилистой дороге с горы через все четыре времени года: наверху глубокий зимний снег, потом весеннее цветение, зелёные летние луга, а внизу жёлтые и красные осенние листья.",
+   "2.3": "Гигантские старые деревянные сани величиной с корабль скользят вниз по горной дороге длиной с целую страну, проезжая сразу через все четыре времени года: наверху снежная зима, потом цветущая весна, зелёное лето, а внизу красная осень. Крошечные мужчины в деревнях вдоль дороги машут им вслед.",
    "3.1": "В жарком тропическом саду в новогоднюю полночь весёлый мужчина в плавках и красной зимней шапке с меховой опушкой наряжает вместо ёлки манговое дерево: среди спелых оранжево-красных манго висят блестящие стеклянные шары и мишура, а на макушке сияет звезда. Другие мужчины в плавках хлопают и ликуют под звёздами.",
    "3.2": "В жарком тропическом саду в новогоднюю полночь три весёлых мужчины в плавках и красных зимних шапках с меховой опушкой наряжают вместо ёлок три манговых дерева: среди спелых оранжево-красных манго висят блестящие стеклянные шары и мишура, а на каждой макушке сияет звезда. Другие мужчины хлопают и ликуют под звёздами.",
    "3.3": "Гигантское манговое дерево высотой с небоскрёб, наряженное к Новому году вместо ёлки, возвышается в полночь над жарким тропическим городом: среди спелых оранжево-красных манго величиной с автомобиль висят стеклянные шары величиной с дом и мишура длиной с реку, а на макушке сияет звезда. Крошечные мужчины в плавках ликуют внизу."
+  }
+ },
+ "el invierno": {
+  "_title": "el invierno — зима",
+  "_sound": "инбьЕрно",
+  "_best": 1,
+  "_key": [
+   "имбирь",
+   "иней",
+   "изба"
+  ],
+  "_assoc": [
+   "имбирный человечек в шарфе лепит снеговика под снегопадом и греется имбирным чаем",
+   "морозным утром весь сад в пушистом инее, и у мужчины даже борода и брови белые от инея",
+   "изба занесена снегом почти до крыши, и мужчина в валенках роет лопатой тоннель к двери"
+  ],
+  "_why": [
+   "v читается как «б»: invierno звучит «инбьерно», на слух похоже на «имбирь»",
+   "«Иней» → ИНбьерно: то же начало «ин»; а пушистый иней и есть примета зимы",
+   "«иЗБа» → иНБьерно: почти то же начало, «изб/инб»"
+  ],
+  "1.1": "A living gingerbread man with white icing buttons, wearing a red scarf and a knitted hat, builds a snowman in a snowy yard under heavy snowfall and warms himself with a steaming cup of hot ginger tea with a slice of ginger root on its rim. Snow-covered fir trees and a cozy house with glowing windows.",
+  "1.2": "Exactly three living gingerbread men with white icing buttons, in red scarves and knitted hats, build exactly three snowmen in a row in a snowy yard under heavy snowfall, each warming himself with a steaming cup of hot ginger tea with a slice of ginger root on its rim. Snow-covered fir trees, a cozy house.",
+  "1.3": "A gigantic living gingerbread man with white icing buttons, as tall as a tower, in a red scarf and a knitted hat, builds a snowman as big as a mountain in a snowy town under heavy snowfall and sips hot ginger tea from a steaming cup as big as a swimming pool. Tiny men below throw snowballs.",
+  "2.1": "On a frosty winter morning, a whole garden is covered with thick fluffy white hoarfrost: every branch, every fence post and every blade of grass sparkles in the low sun. A young man in a fur hat stands among the trees, and even his short beard, moustache and eyebrows are white and fluffy with hoarfrost. His breath makes a cloud of steam.",
+  "2.2": "On a frosty winter morning, a whole garden is covered with thick fluffy white hoarfrost: every branch and every fence post sparkles in the low sun. Exactly three young men in fur hats stand among the trees, and even their beards, moustaches and eyebrows are white and fluffy with hoarfrost. Their breath makes clouds of steam.",
+  "2.3": "Gigantic feathery hoarfrost crystals, each as big as a house, cover a whole frozen town on a frosty winter morning: they grow on roofs, trees and lampposts like huge white sparkling ferns. Tiny men in fur hats walk between them and gaze up in wonder, their breath steaming.",
+  "3.1": "A traditional wooden log hut with carved window frames is buried in snow almost up to its roof in a winter village: only the roof, the chimney with curling smoke and the tops of the windows stick out. A man in felt boots and a sheepskin coat digs a tunnel to the door with a shovel.",
+  "3.2": "Exactly three traditional wooden log huts with carved window frames stand in a row in a winter village, buried in snow almost up to their roofs: only the roofs, the chimneys with curling smoke and the tops of the windows stick out. Exactly three men in felt boots dig tunnels to the doors with shovels.",
+  "3.3": "A gigantic traditional wooden log hut with carved window frames, as big as a mountain, stands buried in snow in a winter valley, smoke from its chimney rising like a cloud and icicles as long as trees hanging from its roof. Tiny men in felt boots dig a long tunnel through the snowdrift to its enormous door.",
+  "_ru": {
+   "1.1": "Имбирный человечек в шарфе лепит под снегопадом снеговика и греется чашкой горячего имбирного чая.",
+   "1.2": "Три живых имбирных человечка с пуговицами из белой глазури, в красных шарфах и вязаных шапках, лепят в ряд трёх снеговиков в заснеженном дворе под сильным снегопадом, и каждый греется дымящейся чашкой горячего имбирного чая с ломтиком корня имбиря на краю. Заснеженные ёлки, уютный дом.",
+   "1.3": "Живой имбирный человечек-великан с пуговицами из белой глазури, ростом с башню, в красном шарфе и вязаной шапке, лепит посреди заснеженного города снеговика величиной с гору под сильным снегопадом и прихлёбывает горячий имбирный чай из дымящейся чашки величиной с бассейн. Крошечные мужчины внизу играют в снежки.",
+   "2.1": "Морозным зимним утром весь сад покрыт густым пушистым белым инеем: каждая ветка, каждый столбик забора и каждая травинка сверкают в низком солнце. Молодой мужчина в меховой шапке стоит среди деревьев, и даже его короткая борода, усы и брови стали белыми и пушистыми от инея. Изо рта у него идёт облачко пара.",
+   "2.2": "Морозным зимним утром весь сад покрыт густым пушистым белым инеем: каждая ветка и каждый столбик забора сверкают в низком солнце. Трое молодых мужчин в меховых шапках стоят среди деревьев, и даже их бороды, усы и брови стали белыми и пушистыми от инея. Изо рта у них идут облачка пара.",
+   "2.3": "Гигантские перистые кристаллы инея, каждый величиной с дом, покрыли морозным зимним утром целый замёрзший город: они растут на крышах, деревьях и фонарях, как огромные белые сверкающие папоротники. Крошечные мужчины в меховых шапках ходят между ними и с восхищением смотрят вверх, изо рта у них идёт пар.",
+   "3.1": "Деревянная изба с резными наличниками в зимней деревне занесена снегом почти до самой крыши: торчат только крыша, труба с вьющимся дымком и верхушки окон. Мужчина в валенках и тулупе роет лопатой тоннель к двери.",
+   "3.2": "Три деревянные избы с резными наличниками стоят в ряд в зимней деревне, занесённые снегом почти до самых крыш: торчат только крыши, трубы с вьющимся дымком и верхушки окон. Трое мужчин в валенках роют лопатами тоннели к дверям.",
+   "3.3": "Деревянная изба-великан с резными наличниками, величиной с гору, стоит, занесённая снегом, в зимней долине: дым из её трубы поднимается, как облако, а с крыши свисают сосульки длиной с дерево. Крошечные мужчины в валенках роют длинный тоннель через сугроб к её огромной двери."
+  }
+ },
+ "el verano": {
+  "_title": "el verano — лето",
+  "_sound": "берАно",
+  "_best": 1,
+  "_key": [
+   "баран",
+   "веранда",
+   "варенье"
+  ],
+  "_assoc": [
+   "кудрявый баран в плавках и тёмных очках загорает в шезлонге на пляже с мороженым",
+   "жарким летом мужчина в соломенной шляпе сидит на деревянной веранде дачи с клубникой и холодным морсом",
+   "летом на даче мужчина варит клубничное варенье и слизывает пенку с ложки"
+  ],
+  "_why": [
+   "v читается как «б»: verano звучит «берано», почти как «баран»",
+   "«верАНда» → берАНо: то же «ерАн» с тем же ударным «а», а v в испанском звучит как «б»",
+   "«ВаРеНье» → ВеРаНо: те же «в-р-н» в том же порядке"
+  ],
+  "1.1": "A curly white ram with spiral horns, wearing swimming trunks and dark sunglasses, sunbathes in a deck chair on a hot sandy beach under a striped beach umbrella, licking an ice cream cone held in its hoof. A beach ball, flip-flops and the blue sea with a sailboat. Blazing summer sun.",
+  "1.2": "Exactly three curly white rams with spiral horns, wearing swimming trunks and dark sunglasses, sunbathe in a row in exactly three deck chairs on a hot sandy beach under striped beach umbrellas, licking ice cream cones held in their hooves. A beach ball, flip-flops and the blue sea with a sailboat. Blazing summer sun.",
+  "1.3": "A gigantic curly white ram with spiral horns, as big as a hill, wearing swimming trunks and dark sunglasses, sunbathes on a hot sandy beach in a deck chair as big as a house, licking an ice cream cone as tall as a lighthouse. Tiny men build sandcastles around its hooves. Blazing summer sun.",
+  "2.1": "On the wide wooden veranda of a country house on a hot summer day, a man in a straw hat and a light linen shirt sits at a table with a bowl of strawberries and a jug of cold berry juice, fanning himself with a big burdock leaf. Around the veranda the garden blooms, butterflies flutter in the blazing sun.",
+  "2.2": "A wooden country house with exactly three wide verandas, one above another, stands in a blooming garden on a hot summer day: on each veranda a man in a straw hat and a light linen shirt sits with a bowl of strawberries and a jug of cold berry juice, fanning himself with a big burdock leaf.",
+  "2.3": "A gigantic wooden veranda as big as a stadium stretches along the edge of a summer forest on a hot sunny day, with a table as long as a street covered with bowls of strawberries and jugs of cold berry juice. Tiny men in straw hats relax on it, fanning themselves with burdock leaves.",
+  "3.1": "In the garden of a country house on a hot summer day, a man in an apron and a straw hat stirs bright red strawberry jam in a big copper pot on a small outdoor brick stove and licks the sweet pink foam from a long wooden spoon with delight. Rows of filled glass jars stand on a table, baskets of fresh berries wait nearby.",
+  "3.2": "In the garden of a country house on a hot summer day, exactly three men in aprons and straw hats stir bright red strawberry jam in exactly three big copper pots on small outdoor brick stoves and lick the sweet pink foam from long wooden spoons. Rows of filled glass jars stand on a long table.",
+  "3.3": "A gigantic copper pot as big as a house, full of bubbling bright red strawberry jam, stands on a hill on a hot summer day, and its sweet pink foam overflows like a waterfall down the slope. Tiny men in straw hats scoop the jam into glass jars and lick their spoons with delight.",
+  "_ru": {
+   "1.1": "Кудрявый баран в плавках и тёмных очках загорает в шезлонге на пляже под зонтом, в копыте мороженое.",
+   "1.2": "Три кудрявых белых барана с закрученными рогами, в плавках и тёмных очках, загорают в ряд в трёх шезлонгах на жарком песчаном пляже под полосатыми зонтами и лижут мороженое, зажатое в копытах. Пляжный мяч, шлёпанцы и синее море с парусником. Палящее летнее солнце.",
+   "1.3": "Кудрявый белый баран-великан с закрученными рогами, величиной с холм, в плавках и тёмных очках, загорает на жарком песчаном пляже в шезлонге величиной с дом и лижет мороженое высотой с маяк. Крошечные мужчины строят песочные замки вокруг его копыт. Палящее летнее солнце.",
+   "2.1": "На широкой деревянной веранде дачи в жаркий летний день мужчина в соломенной шляпе и лёгкой льняной рубашке сидит за столом с миской клубники и кувшином холодного морса и обмахивается большим лопухом. Вокруг веранды цветёт сад, под палящим солнцем порхают бабочки.",
+   "2.2": "Деревянный дачный дом с тремя широкими верандами, одна над другой, стоит в цветущем саду в жаркий летний день: на каждой веранде мужчина в соломенной шляпе и лёгкой льняной рубашке сидит с миской клубники и кувшином холодного морса и обмахивается большим лопухом.",
+   "2.3": "Гигантская деревянная веранда величиной со стадион тянется вдоль опушки летнего леса в жаркий солнечный день, а на ней стоит стол длиной с улицу, уставленный мисками клубники и кувшинами холодного морса. Крошечные мужчины в соломенных шляпах отдыхают на ней и обмахиваются лопухами.",
+   "3.1": "В саду у дачи в жаркий летний день мужчина в фартуке и соломенной шляпе варит в большой медной кастрюле на маленькой уличной кирпичной печке ярко-красное клубничное варенье и с наслаждением слизывает сладкую розовую пенку с длинной деревянной ложки. На столе рядами стоят полные стеклянные банки, рядом ждут корзины свежих ягод.",
+   "3.2": "В саду у дачи в жаркий летний день трое мужчин в фартуках и соломенных шляпах варят ярко-красное клубничное варенье в трёх больших медных кастрюлях на маленьких уличных кирпичных печках и слизывают сладкую розовую пенку с длинных деревянных ложек. На длинном столе рядами стоят полные стеклянные банки.",
+   "3.3": "Гигантская медная кастрюля величиной с дом, полная булькающего ярко-красного клубничного варенья, стоит на холме в жаркий летний день, и сладкая розовая пенка переливается через край и водопадом стекает по склону. Крошечные мужчины в соломенных шляпах черпают варенье в стеклянные банки и с наслаждением облизывают ложки."
+  }
+ },
+ "el otoño": {
+  "_title": "el otoño — осень",
+  "_sound": "отОньо",
+  "_best": 1,
+  "_key": [
+   "«о, тону!»",
+   "ротонда",
+   "«о, тонко!»"
+  ],
+  "_assoc": [
+   "дворник по самую шею утонул в гигантской куче жёлтых и красных листьев и зовёт на помощь",
+   "в осеннем парке белая ротонда до самого купола засыпана листьями, и они водопадом сыплются между колоннами",
+   "поздней осенью мужчина ступает на первый тонкий лёд лужи с вмёрзшими листьями, и лёд трещит"
+  ],
+  "_why": [
+   "otoño читается «отоньо», на слух это «о, тону!»",
+   "«роТОНда» → оТОНьо: то же ударное «тон»",
+   "«о, тОНко!» → отОНьо: почти те же звуки, только «к» лишнее"
+  ],
+  "1.1": "A male street sweeper has sunk up to his neck in a gigantic pile of yellow, orange and red fallen maple leaves: only his head in a knitted hat and one hand holding a rake stick out, his mouth open in a cry for help. More leaves keep falling from bare trees. Grey sky, drizzle, a puddle with an umbrella.",
+  "1.2": "Exactly three male street sweepers have sunk up to their necks in a gigantic pile of yellow, orange and red fallen maple leaves: only their heads in knitted hats and three hands holding rakes stick out, mouths open in cries for help. More leaves keep falling from bare trees. Grey sky, drizzle, puddles.",
+  "1.3": "A tiny male street sweeper has sunk up to his neck in a gigantic pile of yellow, orange and red maple leaves as high as a mountain, each leaf as big as a car: only his head in a knitted hat and one hand with a rake stick out, crying for help. Grey sky, drizzle, giant puddles.",
+  "2.1": "In an autumn park, a white round rotunda with slender columns and a dome is filled to the very top with yellow, orange and red fallen leaves, which pour out between its columns like a colorful waterfall. A man in a raincoat stands beside it with his mouth open, a single maple leaf on his head. Drizzle, grey sky.",
+  "2.2": "In an autumn park, exactly three white round rotundas with slender columns and domes stand in a row, each filled to the very top with yellow, orange and red fallen leaves that pour out between the columns like colorful waterfalls. Exactly three men in raincoats stare with their mouths open. Drizzle, grey sky.",
+  "2.3": "A gigantic white round rotunda with columns and a dome, as big as a palace, stands in an autumn park, filled to the top with yellow, orange and red leaves that pour out between its columns like a waterfall and flood the alleys. Tiny men in raincoats wade knee-deep through the leaves.",
+  "3.1": "On a frosty late autumn morning, a man in a warm coat carefully steps onto the first thin ice of a big puddle with red and yellow maple leaves frozen inside it. The thin ice cracks under his boot with white lines spreading, and he freezes, arms out, with a frightened face. Bare trees, the last leaves falling.",
+  "3.2": "On a frosty late autumn morning, exactly three men in warm coats carefully step onto the first thin ice of exactly three big puddles with red and yellow maple leaves frozen inside. The thin ice cracks under their boots with white lines spreading, and they freeze, arms out, with frightened faces. Bare trees.",
+  "3.3": "A gigantic puddle as big as a lake, covered with the first thin ice of late autumn, with red and yellow maple leaves as big as boats frozen inside, spreads across a whole town square. White cracks shoot across the ice under the boots of tiny men who freeze in fright, arms out. Bare trees.",
+  "_ru": {
+   "1.1": "Дворник по самую шею утонул в гигантской куче жёлтых и красных листьев: торчат только голова в шапке и рука с граблями.",
+   "1.2": "Три дворника по самую шею утонули в гигантской куче жёлтых, оранжевых и красных кленовых листьев: торчат только головы в вязаных шапках и три руки с граблями, рты раскрыты в крике о помощи. С голых деревьев падают всё новые листья. Серое небо, морось, лужи.",
+   "1.3": "Крошечный дворник по самую шею утонул в гигантской куче жёлтых, оранжевых и красных кленовых листьев высотой с гору, каждый лист величиной с автомобиль: торчат только голова в вязаной шапке и рука с граблями, он зовёт на помощь. Серое небо, морось, огромные лужи.",
+   "2.1": "В осеннем парке белая круглая ротонда с тонкими колоннами и куполом до самого верха засыпана жёлтыми, оранжевыми и красными опавшими листьями, и они пёстрым водопадом сыплются между колоннами. Рядом стоит мужчина в плаще с раскрытым ртом, на голове у него один кленовый лист. Морось, серое небо.",
+   "2.2": "В осеннем парке в ряд стоят три белые круглые ротонды с тонкими колоннами и куполами, и каждая до самого верха засыпана жёлтыми, оранжевыми и красными опавшими листьями, которые пёстрыми водопадами сыплются между колоннами. Трое мужчин в плащах смотрят на это, раскрыв рты. Морось, серое небо.",
+   "2.3": "Гигантская белая круглая ротонда с колоннами и куполом, величиной с дворец, стоит в осеннем парке, до самого верха засыпанная жёлтыми, оранжевыми и красными листьями, которые водопадом сыплются между колоннами и затапливают аллеи. Крошечные мужчины в плащах бредут по колено в листьях.",
+   "3.1": "Морозным утром поздней осени мужчина в тёплом пальто осторожно ступает на первый тонкий лёд большой лужи, в который вмёрзли красные и жёлтые кленовые листья. Тонкий лёд трещит под его ботинком, по нему бегут белые трещины, и мужчина замирает, раскинув руки, с испуганным лицом. Голые деревья, падают последние листья.",
+   "3.2": "Морозным утром поздней осени трое мужчин в тёплых пальто осторожно ступают на первый тонкий лёд трёх больших луж, в который вмёрзли красные и жёлтые кленовые листья. Тонкий лёд трещит под их ботинками, по нему бегут белые трещины, и мужчины замирают, раскинув руки, с испуганными лицами. Голые деревья.",
+   "3.3": "Гигантская лужа величиной с озеро, затянутая первым тонким льдом поздней осени, с вмёрзшими красными и жёлтыми кленовыми листьями величиной с лодку, растеклась по всей городской площади. Под ботинками крошечных мужчин по льду разбегаются белые трещины, и они в испуге замирают, раскинув руки. Голые деревья."
   }
  }
 }
