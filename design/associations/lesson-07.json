@@ -162,5 +162,245 @@
    "3.2": "В кабинете физики три больших фикуса в горшках с мультяшными лицами висят под потолком на трёх длинных верёвках и качаются рядом, как огромные маятники, все три в такт. Три женщины-физика в круглых очках следят за их качанием, и каждая подняла палец. За ними доска с тремя стрелками.",
    "3.3": "Фикус-великан в горшке размером с автобус, с листьями величиной с зонт и мультяшным лицом, висит на длинном тросе подъёмного крана и медленно качается над городской площадью, как гигантский маятник. Крошечная женщина-физик на площади следит за его качанием, подняв палец, а крошечные голуби разлетаются."
   }
+ },
+ "la química": {
+  "_title": "la química — химия",
+  "_sound": "кИмика",
+  "_best": 1,
+  "_key": [
+   "химия",
+   "кикимора",
+   "мимика"
+  ],
+  "_assoc": [
+   "женщина-химик смешала две колбы, и из них вырвался столб разноцветного дыма",
+   "лохматая кикимора в защитных очках смешивает в избушке колбы, и из них валит разноцветный дым",
+   "женщина-мим без слов показывает химический опыт с невидимыми колбами и корчит изумлённую рожицу"
+  ],
+  "_why": [
+   "química это наша «химия», слова родственные; qu читается как «к»: «кимика»",
+   "«кикИМора» → кИМика: то же «ким» с ударением на «и»",
+   "«МИМИКА» → КИМИКА: отличаются одной первой буквой"
+  ],
+  "1.1": "A woman chemist in a white lab coat and safety goggles holds two glass flasks and has just mixed their liquids, and a huge column of rainbow-colored smoke with sparks bursts out of them up to the ceiling. Her hair stands on end, her face is covered with soot, but she grins with delight. Laboratory with test tubes.",
+  "1.2": "Exactly three women chemists in white lab coats and safety goggles stand in a row, each holding two glass flasks, and all three have just mixed their liquids at the same moment: exactly three huge columns of rainbow-colored smoke burst up to the ceiling. Their hair stands on end, faces covered with soot, and all three grin with delight. Laboratory.",
+  "1.3": "A woman chemist in a white lab coat and safety goggles has mixed two glass flasks, and a gigantic column of rainbow-colored smoke bursts out of them, breaks through the roof of the laboratory and rises above the whole city into the clouds. Her hair stands on end, her face is covered with soot, but she grins. Tiny birds scatter in the sky.",
+  "2.1": "In a cramped dark room of an old wooden hut, a skinny hunched little female creature from old fairy tales, with a long pointed nose, huge round yellow eyes, wild grey hair sticking out in all directions, bony fingers and a ragged patched dress, wears safety goggles and mixes two bubbling glass flasks, and a column of rainbow-colored smoke bursts up from them. She cackles with delight. Shelves with strange bottles.",
+  "2.2": "In a cramped dark room of an old wooden hut, exactly three skinny hunched little female creatures from old fairy tales, with long pointed noses, huge round yellow eyes and wild grey hair sticking out in all directions, wear safety goggles and each mixes two bubbling glass flasks, so exactly three columns of rainbow-colored smoke burst up to the ceiling. All three cackle with delight.",
+  "2.3": "A gigantic skinny hunched female creature from old fairy tales, as tall as a lighthouse, with a long pointed nose, huge round yellow eyes and wild grey hair sticking out in all directions, stands over a sleepy village of wooden houses in safety goggles and mixes two glass flasks as big as barrels, and a gigantic column of rainbow-colored smoke rises above the roofs. Tiny hens in the yards stare.",
+  "3.1": "A woman mime artist with a white painted face, dark eyebrows, white gloves and plain black clothes stands in an empty white room and holds two invisible flasks, as if she has just mixed them, and makes a huge exaggerated surprised face, eyes wide and mouth open, as if an invisible explosion has just happened. Her hair stands on end.",
+  "3.2": "Exactly three women mime artists with white painted faces, white gloves and plain black clothes stand in a row in an empty white room, each holding two invisible flasks as if they have just mixed them, and all three make the same huge exaggerated surprised face, eyes wide and mouths open. Their hair stands on end.",
+  "3.3": "A gigantic woman mime artist as tall as a skyscraper, with a white painted face, white gloves and plain black clothes, stands in a city square, holds two invisible flasks as if she has just mixed them, and makes a huge exaggerated surprised face, her eyes as big as windows. Tiny women at her feet look up and copy her face.",
+  "_ru": {
+   "1.1": "Женщина-химик в защитных очках смешала две колбы, и из них вырвался столб разноцветного дыма, волосы у неё встали дыбом.",
+   "1.2": "Три женщины-химика в белых халатах и защитных очках стоят в ряд, у каждой по две стеклянные колбы, и все три в один миг смешали жидкости: к потолку вырвались три огромных столба разноцветного дыма. Волосы у них встали дыбом, лица в саже, а все три сияют от восторга. Лаборатория.",
+   "1.3": "Женщина-химик в белом халате и защитных очках смешала две колбы, и из них вырвался гигантский столб разноцветного дыма, который пробил крышу лаборатории и поднялся над всем городом до облаков. Волосы у неё встали дыбом, лицо в саже, но она сияет. Крошечные птицы разлетаются по небу.",
+   "2.1": "В тесной тёмной комнате старой деревянной избушки сгорбленная тощая кикимора из старых сказок, с длинным острым носом, огромными круглыми жёлтыми глазами, торчащими во все стороны седыми лохмами, костлявыми пальцами и в рваном залатанном платье, надела защитные очки и смешивает две бурлящие стеклянные колбы, а из них вырывается столб разноцветного дыма. Она хохочет от восторга. Полки со странными бутылочками.",
+   "2.2": "В тесной тёмной комнате старой деревянной избушки три сгорбленные тощие кикиморы из старых сказок, с длинными острыми носами, огромными круглыми жёлтыми глазами и торчащими во все стороны седыми лохмами, надели защитные очки, и каждая смешивает две бурлящие колбы, так что к потолку вырываются три столба разноцветного дыма. Все три хохочут от восторга.",
+   "2.3": "Кикимора-великанша высотой с маяк, сгорбленная и тощая, с длинным острым носом, огромными круглыми жёлтыми глазами и торчащими во все стороны седыми лохмами, стоит в защитных очках над сонной деревней из деревянных домиков и смешивает две колбы величиной с бочку, а над крышами поднимается гигантский столб разноцветного дыма. Крошечные курицы во дворах изумлённо смотрят.",
+   "3.1": "Женщина-мим с выбеленным лицом, тёмными бровями, в белых перчатках и простой чёрной одежде стоит в пустой белой комнате, держит в руках две невидимые колбы, будто только что их смешала, и корчит огромную преувеличенно изумлённую рожицу: глаза распахнуты, рот открыт, словно только что грянул невидимый взрыв. Волосы у неё стоят дыбом.",
+   "3.2": "Три женщины-мима с выбеленными лицами, в белых перчатках и простой чёрной одежде стоят в ряд в пустой белой комнате, каждая держит две невидимые колбы, будто только что их смешала, и все три корчат одинаковую огромную изумлённую рожицу: глаза распахнуты, рты открыты. Волосы у них стоят дыбом.",
+   "3.3": "Женщина-мим-великанша высотой с небоскрёб, с выбеленным лицом, в белых перчатках и простой чёрной одежде, стоит на городской площади, держит две невидимые колбы, будто только что их смешала, и корчит огромную изумлённую рожицу, глаза у неё величиной с окна. Крошечные женщины у её ног смотрят вверх и повторяют её гримасу."
+  }
+ },
+ "la leche": {
+  "_title": "la leche — молоко",
+  "_sound": "лЕче",
+  "_best": 1,
+  "_key": [
+   "«лечит»",
+   "лев",
+   "кузнечик"
+  ],
+  "_assoc": [
+   "корова в шапочке медсестры лечит простуженного телёнка тёплым молоком",
+   "огромный лев с гривой лакает молоко из крошечного блюдечка, как котёнок",
+   "кузнечик сидит на травинке и пьёт молоко через соломинку из напёрстка"
+  ],
+  "_why": [
+   "leche читается «лече», как начало слова «лечит»; молоко лечит",
+   "«ЛЕв» → ЛЕче: то же ударное начало «ле»",
+   "«кузнЕЧик» → лЕЧе: рифма «-ечик / -ече»"
+  ],
+  "1.1": "A kind cow in a white nurse's cap stands at the bedside of a little sick calf with a scarf wrapped around its throat and gives it a big glass of warm white milk to drink, holding the glass to its lips. A full milk jug stands on the bedside table. Cozy bedroom, the calf already smiles.",
+  "1.2": "Exactly three kind cows in white nurse caps stand at the bedsides of exactly three little sick calves with scarves around their throats, and each cow holds a big glass of warm white milk to the lips of her calf. Exactly three full milk jugs stand on the bedside tables. Cozy bedroom, all three calves already smile.",
+  "1.3": "A kind cow in a white nurse cap stands at the bedside of a little sick calf with a scarf around its throat and holds a gigantic glass of warm white milk as tall as the cow herself, and the calf drinks from it through a long straw. A milk jug as big as a barrel stands beside the bed. Cozy bedroom, the calf smiles.",
+  "2.1": "A huge lion with a magnificent golden mane lies on the savanna grass and, like a little kitten, laps white milk from a small saucer with its pink tongue, eyes closed with pleasure. Drops of milk shine on its whiskers and mane. A woman zookeeper in a khaki shirt stands nearby with a milk jug and smiles. Sunset.",
+  "2.2": "Exactly three huge lions with golden manes lie side by side on the savanna grass and, like little kittens, lap white milk from exactly three small saucers, eyes closed with pleasure, drops of milk on their whiskers. A woman zookeeper stands nearby with exactly three milk jugs and smiles. Sunset.",
+  "2.3": "A gigantic lion as big as a hill, with a golden mane like a forest, lies on the savanna and, like a kitten, laps white milk from a saucer as big as a lake, eyes closed with pleasure. A tiny woman zookeeper pours more milk into it from a tanker truck. Tiny antelopes stare.",
+  "3.1": "A big bright green grasshopper with long legs sits on a blade of grass in a sunny meadow and drinks white milk through a tiny straw from a silver thimble, holding it with its front legs, a white milk moustache on its face. A woman in a straw hat kneels nearby and pours more milk from a little jug. Summer flowers around.",
+  "3.2": "Exactly three big bright green grasshoppers sit on exactly three blades of grass in a sunny meadow and drink white milk through tiny straws from exactly three silver thimbles, white milk moustaches on their faces. A woman in a straw hat kneels nearby with exactly three little milk jugs. Summer flowers around.",
+  "3.3": "A gigantic bright green grasshopper as big as a bus sits in a meadow and drinks white milk through a straw as thick as a pipe from a silver bowl as big as a pool, a white milk moustache on its face. A tiny woman in a straw hat pours in more milk from a milk truck. Tiny cows stare.",
+  "_ru": {
+   "1.1": "Корова в шапочке медсестры лечит простуженного телёнка с завязанным горлом: поит его тёплым молоком из большого стакана.",
+   "1.2": "Три добрые коровы в белых шапочках медсестёр стоят у кроваток трёх простуженных телят с завязанным горлом, и каждая подносит своему телёнку большой стакан тёплого молока. На тумбочках стоят три полных кувшина молока. Уютная спальня, все три телёнка уже улыбаются.",
+   "1.3": "Добрая корова в белой шапочке медсестры стоит у кроватки простуженного телёнка с завязанным горлом и держит гигантский стакан тёплого молока высотой с саму корову, а телёнок пьёт из него через длинную соломинку. Рядом с кроваткой стоит кувшин молока величиной с бочку. Уютная спальня, телёнок улыбается.",
+   "2.1": "Огромный лев с великолепной золотой гривой лежит на траве саванны и, как маленький котёнок, лакает розовым языком белое молоко из крошечного блюдечка, зажмурившись от удовольствия. На усах и гриве блестят капли молока. Рядом стоит женщина-смотритель в рубашке цвета хаки с кувшином молока и улыбается. Закат.",
+   "2.2": "Три огромных льва с золотыми гривами лежат рядом на траве саванны и, как маленькие котята, лакают молоко из трёх крошечных блюдечек, зажмурившись от удовольствия, на усах блестят капли молока. Рядом стоит женщина-смотритель с тремя кувшинами молока и улыбается. Закат.",
+   "2.3": "Лев-великан величиной с холм, с золотой гривой, похожей на лес, лежит в саванне и, как котёнок, лакает молоко из блюдца размером с озеро, зажмурившись от удовольствия. Крошечная женщина-смотритель подливает в него молоко из цистерны. Крошечные антилопы изумлённо смотрят.",
+   "3.1": "Большой ярко-зелёный кузнечик с длинными ногами сидит на травинке посреди солнечного луга и пьёт белое молоко через крошечную соломинку из серебряного напёрстка, держа его передними лапками, а на мордочке у него белые молочные усы. Рядом присела женщина в соломенной шляпе и подливает ему молоко из маленького кувшинчика. Вокруг летние цветы.",
+   "3.2": "Три больших ярко-зелёных кузнечика сидят на трёх травинках посреди солнечного луга и пьют молоко через крошечные соломинки из трёх серебряных напёрстков, у всех на мордочках белые молочные усы. Рядом присела женщина в соломенной шляпе с тремя маленькими кувшинчиками молока. Вокруг летние цветы.",
+   "3.3": "Ярко-зелёный кузнечик-великан размером с автобус сидит на лугу и пьёт молоко через соломинку толщиной с трубу из серебряной чаши размером с бассейн, а на мордочке у него белые молочные усы. Крошечная женщина в соломенной шляпе подливает молоко из молоковоза. Крошечные коровы изумлённо смотрят."
+  }
+ },
+ "la carne": {
+  "_title": "la carne — мясо",
+  "_sound": "кАрне",
+  "_best": 1,
+  "_key": [
+   "карнавал",
+   "карниз",
+   "карусель"
+  ],
+  "_assoc": [
+   "кусок мяса в маске и уборе из перьев пляшет самбу на карнавале рядом с танцовщицей",
+   "на карнизе вместо штор висят куски мяса, и женщина раздвигает их, как шторы",
+   "на карусели вместо лошадок катаются по кругу куски мяса с мультяшными лицами"
+  ],
+  "_why": [
+   "carne это начало слова «карнавал», а оно значит «прощай, мясо»; мясо на карнавале",
+   "«КАРНиз» → КАРНе: то же начало «карн»",
+   "«КАРусель» → КАРне: то же начало «кар»"
+  ],
+  "1.1": "A big juicy raw beef steak with a white fat stripe and a bone, with a cartoon face, thin arms and legs, wears a glittering carnival mask and a huge headdress of colorful feathers and dances samba in a carnival parade. Beside it dances a woman in a sparkling ankle-length carnival dress with long sleeves, a high neckline and a wide ruffled skirt, with a fan of feathers on her back. Confetti, drums, night lights.",
+  "1.2": "Exactly three big juicy raw beef steaks with white fat stripes and bones, with cartoon faces, thin arms and legs, wear glittering carnival masks and huge headdresses of colorful feathers and dance samba in a row in a carnival parade. Beside them dance exactly three women in sparkling ankle-length carnival dresses with long sleeves and high necklines. Confetti, drums, night lights.",
+  "1.3": "A gigantic juicy raw beef steak as big as a carnival float, with a white fat stripe, a bone, a cartoon face and thin arms and legs, wears a glittering carnival mask and a headdress of feathers as tall as palm trees and dances samba down a wide avenue. Tiny women dancers in sparkling long dresses dance around its feet. Confetti, night lights.",
+  "2.1": "In a cozy living room, instead of curtains, big juicy raw beef steaks with white fat stripes hang in a row on clips from a long wooden curtain rod above the window. A woman in a house dress pulls them apart with both hands like curtains to let in the morning sun, and sunlight shines between the steaks. Potted flowers on the windowsill.",
+  "2.2": "In a cozy living room with exactly three windows, a long wooden curtain rod hangs above each window, and on each rod instead of curtains hang exactly three big juicy raw beef steaks on clips. Exactly three women in house dresses pull the steaks apart like curtains to let in the morning sun. Sunlight shines between the steaks.",
+  "2.3": "On the front of a tall city building, a gigantic curtain rod as long as the whole building hangs above a huge window, and instead of curtains enormous raw beef steaks as big as sails hang from it. A tiny woman on the balcony pulls them apart like curtains. Tiny pigeons sit on the rod and stare.",
+  "3.1": "At a funfair stands a colorful old merry-go-round with a striped roof and golden poles, but instead of wooden horses, big juicy raw beef steaks with white fat stripes, bones and cartoon faces ride on the poles, going round and round with happy faces. A woman operator in a red jacket waves. Lights and music notes in the air.",
+  "3.2": "At a funfair stand exactly three colorful old merry-go-rounds with striped roofs side by side, and on each one, instead of wooden horses, exactly three big juicy raw beef steaks with cartoon faces ride on golden poles, going round and round. Exactly three women operators in red jackets wave. Lights in the air.",
+  "3.3": "A gigantic merry-go-round as big as a stadium, with a striped roof as high as a tower, turns in the middle of a city, and instead of wooden horses gigantic raw beef steaks as big as buses with cartoon faces ride on its golden poles, going round and round. Tiny women in the crowd below wave at them. Lights.",
+  "_ru": {
+   "1.1": "Большой кусок мяса на ножках, в маске и пышном уборе из перьев, отплясывает самбу на карнавале рядом с танцовщицей.",
+   "1.2": "Три больших сочных куска сырой говядины с белыми прожилками жира и косточками, с мультяшными лицами, тонкими ручками и ножками, в блестящих карнавальных масках и пышных уборах из разноцветных перьев отплясывают самбу в ряд на карнавальном шествии. Рядом танцуют три женщины в сверкающих карнавальных платьях до пят с длинными рукавами и высоким воротом. Конфетти, барабаны, ночные огни.",
+   "1.3": "Кусок сырой говядины-великан величиной с карнавальную платформу, с белой прожилкой жира, косточкой, мультяшным лицом и тонкими ручками и ножками, в блестящей карнавальной маске и уборе из перьев высотой с пальму пляшет самбу по широкому проспекту. Вокруг его ног танцуют крошечные танцовщицы в сверкающих длинных платьях. Конфетти, ночные огни.",
+   "2.1": "В уютной гостиной вместо штор на длинном деревянном карнизе над окном висят в ряд на прищепках большие сочные куски сырой говядины с белыми прожилками жира. Женщина в домашнем платье раздвигает их обеими руками, как шторы, чтобы впустить утреннее солнце, и между кусками мяса пробиваются солнечные лучи. На подоконнике цветы в горшках.",
+   "2.2": "В уютной гостиной три окна, над каждым висит длинный деревянный карниз, и на каждом карнизе вместо штор висят на прищепках три больших сочных куска сырой говядины. Три женщины в домашних платьях раздвигают мясо, как шторы, чтобы впустить утреннее солнце. Между кусками пробиваются солнечные лучи.",
+   "2.3": "На фасаде высокого городского дома над огромным окном висит карниз-великан длиной во всё здание, и вместо штор на нём висят огромные куски сырой говядины величиной с парус. Крошечная женщина на балконе раздвигает их, как шторы. Крошечные голуби сидят на карнизе и глазеют.",
+   "3.1": "На ярмарке стоит разноцветная старинная карусель с полосатой крышей и золотыми шестами, но вместо деревянных лошадок на шестах катаются по кругу большие сочные куски сырой говядины с белыми прожилками жира, косточками и мультяшными лицами, и все довольно улыбаются. Женщина-карусельщица в красной куртке машет рукой. Огоньки и музыкальные ноты в воздухе.",
+   "3.2": "На ярмарке рядом стоят три разноцветные старинные карусели с полосатыми крышами, и на каждой вместо деревянных лошадок по кругу катаются на золотых шестах по три больших сочных куска сырой говядины с мультяшными лицами. Три женщины-карусельщицы в красных куртках машут руками. Огоньки в воздухе.",
+   "3.3": "Посреди города крутится карусель-великан размером со стадион, с полосатой крышей высотой с башню, и вместо деревянных лошадок на её золотых шестах катаются по кругу гигантские куски сырой говядины размером с автобус с мультяшными лицами. Крошечные женщины в толпе внизу машут им. Огоньки."
+  }
+ },
+ "la cerveza": {
+  "_title": "la cerveza — пиво",
+  "_sound": "сербЭса",
+  "_best": 1,
+  "_key": [
+   "сервиз",
+   "серпантин",
+   "принцесса"
+  ],
+  "_assoc": [
+   "дама в шляпке наливает пенное пиво из фарфорового чайника в чашечки чайного сервиза",
+   "по горному серпантину сверху вниз течёт река пенного пива, а женщина внизу подставляет кружку",
+   "принцесса в остроконечной шляпе с вуалью пьёт на балу пиво из огромной пенной кружки"
+  ],
+  "_why": [
+   "буква v читается как «б»: cerveza звучит «сербеса», начало похоже на «сервиз»; пиво в сервизе",
+   "«СЕРПантин» → СЕРБэса: похожее начало «серп / серб»",
+   "«принцЕССА» → сербЭСА: рифма «-есса / -эса»"
+  ],
+  "1.1": "An elegant lady in a hat with flowers sits at a tea table and gracefully pours golden beer with thick white foam from a delicate porcelain teapot into small porcelain teacups of a fine tea set decorated with roses. Foam overflows from the cups onto the saucers. Sunny garden gazebo, she smiles politely.",
+  "1.2": "Exactly three elegant ladies in hats with flowers sit at a round tea table and gracefully pour golden beer with thick white foam from exactly three delicate porcelain teapots into small porcelain teacups of a fine tea set decorated with roses. Foam overflows from exactly three cups onto the saucers. Sunny garden gazebo, all three smile politely.",
+  "1.3": "An elegant lady in a hat with flowers sits at a tea table and pours golden beer with thick white foam from a gigantic porcelain teapot as big as a car into porcelain teacups as big as barrels, and rivers of white foam flow over the saucers onto the lawn. Tiny birds sip the foam.",
+  "2.1": "A narrow road winds in sharp zigzags down a steep green mountain, and instead of cars, a river of golden beer with thick white foam flows along the whole winding road from the top to the bottom. At the foot of the mountain a woman in a hiking jacket holds out a big glass mug to catch it, laughing. Sunny day, blue sky.",
+  "2.2": "Exactly three narrow roads wind in sharp zigzags down exactly three steep green mountains side by side, and along each winding road a river of golden beer with thick white foam flows from the top to the bottom. At the foot of each mountain a woman in a hiking jacket holds out a big glass mug, so exactly three mugs fill at once.",
+  "2.3": "A gigantic winding mountain road with hundreds of sharp zigzags climbs the side of an enormous snowy mountain up into the clouds, and a whole river of golden beer with white foam as thick as snowdrifts flows down along it. At the foot a tiny woman holds out a mug. Tiny goats on the slopes stare.",
+  "3.1": "At a royal ball in a palace hall with chandeliers, a young princess in a long pink gown and a tall pointed cone hat with a floating veil holds a huge glass mug of golden beer with thick white foam in both hands and takes a big sip, foam on her lip. The court ladies around her gasp and cover their mouths with fans.",
+  "3.2": "At a royal ball in a palace hall, exactly three young princesses in long pink gowns and tall pointed cone hats with veils stand in a row, each holding a huge glass mug of golden beer with thick white foam, and all three take a big sip at the same moment. Exactly three court ladies gasp behind their fans.",
+  "3.3": "A gigantic young princess as tall as a castle tower, in a long pink gown and a pointed cone hat with a veil that floats like a cloud, sits beside her palace and drinks golden beer from a glass mug as big as a barrel, white foam dripping down like a waterfall. Tiny court ladies below gasp behind their fans.",
+  "_ru": {
+   "1.1": "Дама в шляпке с изящным видом наливает пенное пиво из фарфорового чайника в чашечки чайного сервиза.",
+   "1.2": "Три элегантные дамы в шляпках с цветами сидят за круглым чайным столиком и изящно наливают золотистое пиво с густой белой пеной из трёх изящных фарфоровых чайников в маленькие фарфоровые чашечки чайного сервиза с розами. Пена переливается из трёх чашек на блюдца. Солнечная садовая беседка, все три вежливо улыбаются.",
+   "1.3": "Элегантная дама в шляпке с цветами сидит за чайным столиком и наливает золотистое пиво с густой белой пеной из фарфорового чайника-великана размером с автомобиль в фарфоровые чашки величиной с бочку, и реки белой пены стекают с блюдец на лужайку. Крошечные птички пробуют пену.",
+   "2.1": "По крутому зелёному склону горы резкими зигзагами вьётся узкий серпантин, и вместо машин по всей извилистой дороге сверху вниз течёт река золотистого пива с густой белой пеной. У подножия горы женщина в походной куртке смеётся и подставляет большую стеклянную кружку. Солнечный день, синее небо.",
+   "2.2": "Рядом стоят три крутые зелёные горы, по склону каждой резкими зигзагами вьётся узкий серпантин, и по каждой извилистой дороге сверху вниз течёт река золотистого пива с густой белой пеной. У подножия каждой горы женщина в походной куртке подставляет большую стеклянную кружку, так что наполняются сразу три кружки.",
+   "2.3": "Серпантин-великан с сотнями резких зигзагов поднимается по склону огромной снежной горы до самых облаков, и по нему вниз течёт целая река золотистого пива с белой пеной, густой, как сугробы. У подножия крошечная женщина подставляет кружку. Крошечные горные козы на склонах изумлённо смотрят.",
+   "3.1": "На королевском балу в зале дворца с люстрами юная принцесса в длинном розовом платье и высокой остроконечной шляпе с развевающейся вуалью держит обеими руками огромную стеклянную кружку золотистого пива с густой белой пеной и делает большой глоток, на губе у неё пена. Придворные дамы вокруг ахают и прикрывают рты веерами.",
+   "3.2": "На королевском балу в зале дворца в ряд стоят три юные принцессы в длинных розовых платьях и высоких остроконечных шляпах с вуалями, каждая держит огромную стеклянную кружку золотистого пива с густой белой пеной, и все три в один миг делают большой глоток. Три придворные дамы ахают, прикрывшись веерами.",
+   "3.3": "Принцесса-великанша высотой с башню замка, в длинном розовом платье и остроконечной шляпе с вуалью, которая развевается, как облако, сидит рядом со своим дворцом и пьёт золотистое пиво из стеклянной кружки величиной с бочку, а белая пена стекает вниз, как водопад. Крошечные придворные дамы внизу ахают, прикрывшись веерами."
+  }
+ },
+ "la novela": {
+  "_title": "la novela — роман",
+  "_sound": "нобЭла",
+  "_best": 1,
+  "_key": [
+   "новелла",
+   "гобелен",
+   "колыбель"
+  ],
+  "_assoc": [
+   "читательница забралась по лестнице на книгу высотой с дом и переворачивает страницу размером с парус",
+   "на стене замка висит огромный гобелен, на котором выткана целая история в картинках, и читательница читает его со свечой",
+   "женщина качает колыбель, а в ней вместо младенца под одеяльцем лежит толстый роман"
+  ],
+  "_why": [
+   "novela родня нашей «новелле», но по-испански это не короткий рассказ, а большой роман; v читается как «б»: «нобэла»",
+   "«гОБЕЛен» → нОБЭЛа: то же «обел»",
+   "«колыБЕЛь» → ноБЭЛа: рифма «бель / бэла» с ударением на «е»"
+  ],
+  "1.1": "A gigantic thick book as tall as a house stands open on a city square. A woman reader has climbed a tall ladder leaning against it and turns one enormous page, as big as a sail, with both hands, completely absorbed in reading. The pages are covered with grey wavy lines. Tiny people below look up.",
+  "1.2": "Exactly three gigantic thick books as tall as houses stand open side by side on a city square. On exactly three tall ladders leaning against them, exactly three women readers turn exactly three enormous pages as big as sails, completely absorbed in reading. The pages are covered with grey wavy lines. Tiny women below look up.",
+  "1.3": "One endless open book as tall as a skyscraper stands in the middle of a city, its pages as big as football fields. A woman reader has flown up in a hot air balloon and turns one enormous page with both hands, completely absorbed in reading. The pages are covered with grey wavy lines. Tiny women in the streets look up.",
+  "2.1": "In a dim castle gallery hangs one huge old woven tapestry along the whole stone wall, showing a long story in a row of woven pictures: a ship, a castle, a ball, a storm and a garden. A woman reader in a long dress walks along it with a candle and reads it like a book, completely absorbed, one finger pointing at the next picture.",
+  "2.2": "In a dim castle gallery hang exactly three huge old woven tapestries side by side along the stone wall, each showing a long story in a row of woven pictures. In front of each tapestry stands a woman reader in a long dress with a candle, so exactly three readers read them like books, completely absorbed, and exactly three candles glow.",
+  "2.3": "A gigantic old woven tapestry as tall as a castle tower and as long as a street hangs from the castle walls down to the ground, showing an endless story in woven pictures: ships, storms, balls and gardens. A tiny woman reader with a candle walks along its lower edge, reading it like a book. Tiny bats fly past.",
+  "3.1": "In a cozy nursery, a woman in a long nightgown gently rocks an old wooden cradle, but instead of a baby, a thick novel lies in the cradle under a little quilted blanket and a lace bonnet, its pages open, and she reads it tenderly by the light of a night lamp. Stars shine in the window.",
+  "3.2": "In a cozy nursery stand exactly three old wooden cradles in a row, and in each, instead of a baby, a thick open novel lies under a little quilted blanket and a lace bonnet. Exactly three women in long nightgowns gently rock them and read the novels tenderly by the light of exactly three night lamps.",
+  "3.3": "A gigantic old wooden cradle as big as a house rocks slowly in a moonlit meadow, and in it, instead of a baby, lies a gigantic thick open novel under a quilted blanket as big as a field and a lace bonnet as big as a tent. A tiny woman in a nightgown rocks it with a long rope and reads aloud. Stars shine.",
+  "_ru": {
+   "1.1": "Читательница забралась по лестнице на книгу высотой с дом и переворачивает страницу размером с парус.",
+   "1.2": "На городской площади рядом стоят раскрытыми три гигантские толстые книги высотой с дом. На трёх высоких лестницах, прислонённых к ним, три читательницы переворачивают три огромные страницы величиной с парус, совсем погрузившись в чтение. Страницы покрыты серыми волнистыми линиями. Крошечные женщины внизу смотрят вверх.",
+   "1.3": "Посреди города стоит раскрытая бесконечная книга высотой с небоскрёб, её страницы размером с футбольное поле. Читательница поднялась на воздушном шаре и обеими руками переворачивает одну огромную страницу, совсем погрузившись в чтение. Страницы покрыты серыми волнистыми линиями. Крошечные женщины на улицах смотрят вверх.",
+   "2.1": "В полутёмной галерее замка вдоль всей каменной стены висит огромный старинный гобелен, на котором вытканы в ряд картинки длинной истории: корабль, замок, бал, буря и сад. Читательница в длинном платье идёт вдоль него со свечой и читает его, как книгу, совсем погрузившись, и показывает пальцем на следующую картинку.",
+   "2.2": "В полутёмной галерее замка вдоль каменной стены рядом висят три огромных старинных гобелена, на каждом в ряд вытканы картинки длинной истории. Перед каждым гобеленом стоит читательница в длинном платье со свечой, так что три читательницы читают их, как книги, совсем погрузившись, и светятся три свечи.",
+   "2.3": "Гобелен-великан высотой с башню замка и длиной с улицу свисает со стен замка до самой земли, и на нём вытканы картинки бесконечной истории: корабли, бури, балы и сады. Крошечная читательница со свечой идёт вдоль его нижнего края и читает его, как книгу. Мимо пролетают крошечные летучие мыши.",
+   "3.1": "В уютной детской женщина в длинной ночной рубашке тихонько качает старинную деревянную колыбель, но вместо младенца в ней под стёганым одеяльцем и в кружевном чепчике лежит толстый раскрытый роман, и она нежно читает его при свете ночника. В окне светят звёзды.",
+   "3.2": "В уютной детской в ряд стоят три старинные деревянные колыбели, и в каждой вместо младенца под стёганым одеяльцем и в кружевном чепчике лежит толстый раскрытый роман. Три женщины в длинных ночных рубашках тихонько качают их и нежно читают романы при свете трёх ночников.",
+   "3.3": "Деревянная колыбель-великан величиной с дом медленно качается на залитом луной лугу, а в ней вместо младенца лежит гигантский толстый раскрытый роман под стёганым одеялом размером с поле и в кружевном чепчике величиной с шатёр. Крошечная женщина в ночной рубашке качает её за длинную верёвку и читает вслух. Светят звёзды."
+  }
+ },
+ "la amiga": {
+  "_title": "la amiga — подруга",
+  "_sound": "амИга",
+  "_best": 1,
+  "_key": [
+   "«амиго», «мигает»",
+   "тигр",
+   "мотыга"
+  ],
+  "_assoc": [
+   "две подруги в сомбреро стоят в обнимку, и одна весело подмигивает зрителю",
+   "женщина и тигрица стоят в обнимку, как лучшие подруги, и тигрица подмигивает",
+   "две подруги вместе пропалывают грядку мотыгами, болтают и смеются"
+  ],
+  "_why": [
+   "слово «амиго» знают все, а amiga это его женская форма с -a на конце; в середине слышно «миг»: подруга мигает",
+   "«тИГр» → амИГа: то же ударное «иг»",
+   "«мотЫГА» → амИГА: рифма «-ыга / -ига»"
+  ],
+  "1.1": "Exactly two young women, best friends, stand with their arms around each other's shoulders, both wearing big colorful sombreros and bright dresses. One of them cheerfully winks one eye at the viewer and shows a thumbs-up, the other laughs. Sunny street with cactuses in pots, warm friendly mood.",
+  "1.2": "Exactly three young women, best friends, stand hugging one another by the shoulders, all three wearing big colorful sombreros and bright dresses. All three cheerfully wink one eye at the viewer at the same moment and show exactly three thumbs-up. Sunny street with exactly three flower pots on a white wall, warm friendly mood.",
+  "1.3": "Two gigantic young women, best friends, as tall as houses, stand hugging one another by the shoulders in a town square, wearing bright sombreros as wide as flowerbeds. One of them winks one huge eye at the viewer and shows a thumbs-up, the other laughs. Tiny women in the square below wave at them.",
+  "2.1": "A young woman and a big striped tigress, best friends, stand side by side: the woman hugs the tigress around the neck, and the tigress puts one big paw around the shoulders of the woman. The tigress cheerfully winks one eye at the viewer, and the woman laughs. Sunny jungle clearing, warm friendly mood.",
+  "2.2": "Exactly three young women and exactly three big striped tigresses, best friends, stand in a row in pairs, hugging: each woman hugs her tigress around the neck, and each tigress puts a big paw around her shoulders. All three tigresses cheerfully wink at the viewer at the same moment. Sunny jungle clearing.",
+  "2.3": "A gigantic striped tigress as big as a hill lies in the jungle and gently hugs a tiny young woman with one enormous paw, like a best friend, and winks one huge eye at the viewer. The tiny woman hugs one of its whiskers and laughs. Tiny butterflies flutter around them.",
+  "3.1": "Two young women, best friends, in straw hats and bright summer dresses work side by side on a long garden bed in a sunny vegetable garden, each with a wooden garden hoe with a flat metal blade, chopping weeds, and they chat and laugh. One of them winks at the viewer. Village fence behind.",
+  "3.2": "Exactly three young women, best friends, in straw hats work side by side on one long garden bed, each with a wooden garden hoe with a flat metal blade, so exactly three hoes chop the weeds at once, and all three chat, laugh and wink at the viewer. Exactly three clay pots hang upside down on the fence posts.",
+  "3.3": "Two young women, best friends, hold together the handle of one gigantic garden hoe as long as a bridge, with a blade as big as a barn door, and chop the weeds on a whole field with one stroke. They laugh, and one of them winks at the viewer. Tiny crows fly up from the field.",
+  "_ru": {
+   "1.1": "Две подруги в сомбреро стоят в обнимку, и одна весело подмигивает зрителю.",
+   "1.2": "Три молодые женщины, лучшие подруги, стоят в обнимку, все в больших разноцветных сомбреро и ярких платьях. Все три в один миг весело подмигивают зрителю и показывают три больших пальца. Солнечная улица с тремя цветочными горшками на белой стене, тёплое дружеское настроение.",
+   "1.3": "Две подруги-великанши высотой с дом стоят в обнимку на городской площади, на них яркие сомбреро шириной с клумбу. Одна из них подмигивает зрителю огромным глазом и показывает большой палец, другая смеётся. Крошечные женщины на площади внизу машут им.",
+   "2.1": "Молодая женщина и большая полосатая тигрица, лучшие подруги, стоят рядом: женщина обнимает тигрицу за шею, а тигрица обнимает её за плечи огромной лапой. Тигрица весело подмигивает зрителю, а женщина смеётся. Солнечная поляна в джунглях, тёплое дружеское настроение.",
+   "2.2": "Три молодые женщины и три большие полосатые тигрицы, лучшие подруги, стоят в ряд парами в обнимку: каждая женщина обнимает свою тигрицу за шею, а каждая тигрица обнимает её за плечи огромной лапой. Все три тигрицы в один миг весело подмигивают зрителю. Солнечная поляна в джунглях.",
+   "2.3": "Полосатая тигрица-великанша величиной с холм лежит в джунглях, нежно обнимает огромной лапой крошечную молодую женщину, как лучшую подругу, и подмигивает зрителю огромным глазом. Крошечная женщина обнимает её ус и смеётся. Вокруг порхают крошечные бабочки.",
+   "3.1": "Две молодые женщины, лучшие подруги, в соломенных шляпах и ярких летних платьях работают бок о бок на длинной грядке в солнечном огороде, у каждой деревянная мотыга с плоским железным лезвием, они рубят сорняки, болтают и смеются. Одна из них подмигивает зрителю. Сзади деревенский забор.",
+   "3.2": "Три молодые женщины, лучшие подруги, в соломенных шляпах работают бок о бок на одной длинной грядке, у каждой деревянная мотыга с плоским железным лезвием, так что сорняки рубят сразу три мотыги, и все три болтают, смеются и подмигивают зрителю. На столбиках забора вверх дном висят три глиняных горшка.",
+   "3.3": "Две молодые женщины, лучшие подруги, вместе держат черенок мотыги-великана длиной с мост, с лезвием размером с ворота сарая, и одним ударом рубят сорняки на целом поле. Они смеются, и одна из них подмигивает зрителю. С поля взлетают крошечные вороны."
+  }
  }
 }
