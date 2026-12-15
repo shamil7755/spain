@@ -1,0 +1,246 @@
+{
+ "_comment": "Урок 3: 3 ассоциации x 3 уровня силы на каждое слово. Номер: ассоциация.уровень (1 обычный, 2 усиленный, 3 максимальный). В блоке слова: номер -> сцена на английском, _ru -> то же по-русски, _key -> ключ, _assoc -> название ассоциации, _why -> созвучие, _best -> самая удачная ассоциация. Файл собирает python tools/assoc.py build из tools/assoc/, руками его не править. Картинки: python tools/gen_images.py --test этот_файл.",
+ "_title": "Урок 3: 9 вариантов на слово (3 ассоциации × 3 уровня силы)",
+ "_sheet": "Промпты - урок 03.md",
+ "_style": "Vivid cartoon illustration in the style of a modern animated film, expressive exaggerated characters, bold clean shapes, rich saturated colors, cinematic lighting, one clear focal point, main subject centered. Landscape image, aspect ratio 4:3. No text, no letters, no numbers, no captions, no speech bubbles, no watermark.",
+ "vivir": {
+  "_title": "vivir — жить",
+  "_sound": "бибИр",
+  "_best": 2,
+  "_key": [
+   "киви",
+   "бибика",
+   "библиотека"
+  ],
+  "_assoc": [
+   "птица киви живёт в домике из плода киви",
+   "человек живёт в машинке-бибике, как в доме",
+   "старик-библиотекарь живёт прямо в библиотеке"
+  ],
+  "_why": [
+   "«киви» → бибИр: буква v читается «б», звучит похоже",
+   "«бибика» → бибИр, то же начало «биби-»",
+   "«библиотека» → бибИр, то же начало «биб-»"
+  ],
+  "1.1": "A small brown kiwi bird with a long beak lives in a cozy house made from one giant fuzzy kiwi fruit: it has a little wooden door, a round window showing the green flesh inside, and a chimney with smoke. The bird stands in the doorway in slippers and waters flowers on the windowsill. Green meadow, peaceful homely mood.",
+  "1.2": "A small brown kiwi bird with a long beak lives in a cozy house made of exactly two giant fuzzy kiwi fruits stacked one on the other: the lower one has a wooden door and a round window, the upper one a balcony with a rocking chair and a chimney with smoke. The bird in slippers and a bathrobe waters flowers on the balcony. A mailbox, a tiny garden, green meadow.",
+  "1.3": "A gigantic fuzzy kiwi fruit as big as a mountain has become an apartment block for a whole town of small brown kiwi birds: hundreds of round windows, wooden doors, balconies and smoking chimneys cover its skin. Kiwi birds in slippers water flowers at every window, hang laundry between balconies and wave to each other. Green valley, peaceful homely mood.",
+  "2.1": "A tiny round toy-like car has been turned into a cozy home: a chimney with smoke sticks out of its roof, curtains and flower pots decorate its windows, a doormat lies by the door and a mailbox stands beside it. Its owner in pajamas and slippers sits on the hood with a cup of tea and a cat on his knees. Quiet street, morning light.",
+  "2.2": "A tiny round toy-like car is home to a whole family: a second floor with a balcony and an attic has been built on its roof, a chimney smokes, laundry dries on a line stretched from its mirror, flower pots stand on the hood. Father in slippers reads in a rocking chair on the roof, mother waters flowers, exactly three children wave from the windows.",
+  "2.3": "A gigantic round toy-like car as big as an apartment block stands in a city square and serves as a home for hundreds of people: its body is covered with windows with curtains, balconies with flowers and smoking chimneys, laundry lines stretch between its mirrors, a garden grows on its roof. Residents in slippers wave from every window. Evening, lights glow inside.",
+  "3.1": "An old librarian with glasses, in a cardigan and slippers, lives right inside a library: his hammock hangs between tall bookshelves, his socks dry on a line stretched from shelf to shelf, and he fries eggs on a small stove standing on a pile of thick books. A kettle steams, a cat sleeps on an open atlas. Warm lamp light, cozy homely mood.",
+  "3.2": "An old librarian with glasses, in slippers and a bathrobe, has built himself a whole house out of books in the middle of a library: walls of thick volumes, a roof of open books, a chimney of rolled maps with smoke. He waters flowers at its window. A bathtub, a hammock and laundry lines fill the aisle between the shelves, a cat and a goat live there too.",
+  "3.3": "A gigantic library hall with bookshelves as tall as skyscrapers has turned into a town: on every shelf, between the books, people live in tiny apartments with windows, balconies, flower pots and smoking chimneys. Laundry lines and rope bridges stretch from shelf to shelf, ladders serve as streets. An old librarian in slippers waters flowers on his shelf balcony. Warm lamp light.",
+  "_ru": {
+   "1.1": "Птица киви живёт в домике из огромного плода киви: в нём дверь, окошко и труба с дымком, а хозяйка в тапочках поливает цветы на подоконнике.",
+   "1.2": "Маленькая бурая птица киви с длинным клювом живёт в уютном домике из двух огромных мохнатых плодов киви, поставленных друг на друга: в нижнем деревянная дверь и круглое окошко, в верхнем балкон с креслом-качалкой и труба с дымком. Птица в тапочках и халате поливает цветы на балконе, рядом почтовый ящик и садик.",
+   "1.3": "Исполинский мохнатый плод киви размером с гору стал многоквартирным домом для целого городка маленьких бурых птиц киви: его шкурка покрыта сотнями круглых окошек, деревянных дверей, балконов и дымящих труб. Птицы киви в тапочках поливают цветы у каждого окна, развешивают бельё между балконами и машут друг другу.",
+   "2.1": "Крошечная круглая, как игрушечная, машинка превращена в уютное жильё: из крыши торчит труба с дымком, на окнах занавески и горшки с цветами, у дверцы лежит коврик, рядом стоит почтовый ящик. Хозяин в пижаме и тапочках сидит на капоте с чашкой чая и котом на коленях.",
+   "2.2": "В крошечной круглой, как игрушечная, машинке живёт целая семья: на крыше надстроены второй этаж с балконом и чердак, дымит труба, на верёвке от зеркала сушится бельё, на капоте стоят горшки с цветами. Отец в тапочках читает в кресле-качалке на крыше, мать поливает цветы, трое детей машут из окон.",
+   "2.3": "Исполинская круглая, как игрушечная, машинка размером с многоэтажный дом стоит на городской площади и служит жильём сотням людей: её кузов покрыт окнами с занавесками, балконами с цветами и дымящими трубами, между зеркалами натянуты верёвки с бельём, на крыше растёт сад. Жильцы в тапочках машут из каждого окна, внутри горит свет.",
+   "3.1": "Старый библиотекарь в очках, кофте и тапочках живёт прямо в библиотеке: между высокими стеллажами висит его гамак, на верёвке от полки до полки сушатся носки, а сам он жарит яичницу на плитке, стоящей на стопке толстых книг. Кипит чайник, кот спит на раскрытом атласе.",
+   "3.2": "Старый библиотекарь в очках, тапочках и халате построил себе посреди библиотеки целый дом из книг: стены из толстых томов, крыша из раскрытых книг, труба из свёрнутых карт с дымком. Он поливает цветы у окошка. В проходе между стеллажами стоят ванна, гамак и висит бельё, там же живут кот и коза.",
+   "3.3": "Исполинский зал библиотеки со стеллажами высотой с небоскрёбы превратился в город: на каждой полке, между книгами, люди живут в крошечных квартирках с окнами, балконами, цветами и дымящими трубами. От полки к полке тянутся верёвки с бельём и верёвочные мосты, лестницы служат улицами. Старый библиотекарь в тапочках поливает цветы на своём балконе-полке."
+  }
+ },
+ "escribir": {
+  "_title": "escribir — писа́ть",
+  "_sound": "эскрибИр",
+  "_best": 1,
+  "_key": [
+   "скрипка",
+   "гриб",
+   "скрепка"
+  ],
+  "_assoc": [
+   "живая скрипка пишет смычком, как пером",
+   "гриб в шляпке пишет письмо гусиным пером",
+   "скрепка разогнула свой кончик и пишет им, как пером"
+  ],
+  "_why": [
+   "в середине слова эс-криб-Ир слышна «скрипка»",
+   "«с гриб(ом)» → эс-криб-Ир, только «г» вместо «к»",
+   "«скрепка» → эс-криб-Ир, те же согласные с, к, р и «п» вместо «б»"
+  ],
+  "1.1": "A living wooden violin with a cartoon face, thin arms and legs sits at a desk and writes on a long paper scroll, using its violin bow like a quill pen dipped into an inkwell. The scroll, covered with wavy ink scribbles, has rolled off the desk and across the floor. Candlelit study, the violin writes with great concentration.",
+  "1.2": "A living wooden violin with a cartoon face, thin arms and legs sits at a desk and writes with exactly two violin bows at once, one in each hand, like quill pens dipped into inkwells, on two long paper scrolls covered with wavy ink scribbles. The scrolls have rolled off the desk, across the floor and out of the door. Ink splashes, the candle has burned low.",
+  "1.3": "A gigantic living wooden violin with a cartoon face, as tall as a house, sits in a town square and writes on a paper scroll as wide as a road, using a violin bow as long as a ship's mast like a quill pen dipped into a fountain full of ink. The scroll, covered with wavy ink scribbles, unrolls through the streets to the horizon. Tiny citizens watch.",
+  "2.1": "A living forest mushroom with a brown cap, a cartoon face on its white stem, thin arms and legs sits at a flat stone that serves as a desk and writes a letter with a feather quill dipped into an acorn inkwell. The sheet is covered with wavy ink scribbles, its tongue sticks out with effort. A snail postman waits beside the stone. Mossy forest, soft light.",
+  "2.2": "A living forest mushroom with a brown cap and a cartoon face on its stem writes with exactly two feather quills at once, one in each hand, on two sheets covered with wavy scribbles. A pile of finished sheets towers beside it, taller than the mushroom, ink is spattered on its cap. A queue of snail postmen with bags waits. Mossy forest, soft light.",
+  "2.3": "A gigantic living mushroom with a brown cap as wide as a circus tent and a cartoon face on its stem sits in a forest clearing and writes on a sheet of paper as big as a meadow with a feather quill as tall as a pine tree, dipped into a pond of ink. Wavy ink scribbles cover the sheet. Tiny forest animals watch from under its cap.",
+  "3.1": "A living silver paper clip with a cartoon face, thin arms and legs sits at an office desk and writes in a notebook: it has unbent one of its own wire ends, dipped it into an inkwell and writes with it like a pen, covering the page with wavy ink scribbles. A cup of coffee steams nearby, stacks of paper wait. Office, evening lamp.",
+  "3.2": "A living silver paper clip with a cartoon face has unbent both of its wire ends and writes with them like two pens at once on two notebooks, so fast that finished pages with wavy ink scribbles fly up and pile to the ceiling. Ink drops spray around, the inkwell is almost empty. Office desk, evening lamp.",
+  "3.3": "A gigantic living silver paper clip with a cartoon face, as tall as an office tower, sits on a city square and writes on a sheet of paper that covers the whole square, using its own unbent wire end like a pen dipped into a fountain of ink. Wavy ink scribbles as wide as streets cover the sheet. Office workers watch from the windows around.",
+  "_ru": {
+   "1.1": "Живая скрипка обмакнула смычок в чернильницу и пишет им, как пером, на длинном свитке, который уже скатился со стола на пол.",
+   "1.2": "Живая деревянная скрипка с лицом, ручками и ножками сидит за столом и пишет сразу двумя смычками, по одному в каждой руке, макая их в чернильницы, как перья, на двух длинных свитках, покрытых волнистыми чернильными каракулями. Свитки скатились со стола, через весь пол и за дверь. Летят брызги чернил, свеча почти догорела.",
+   "1.3": "Живая скрипка-великан с лицом, высотой с дом, сидит на городской площади и пишет на свитке шириной с дорогу смычком длиной с корабельную мачту, макая его, как перо, в фонтан, полный чернил. Свиток, покрытый волнистыми чернильными каракулями, раскатывается по улицам до горизонта. Крошечные горожане смотрят.",
+   "2.1": "Живой лесной гриб с коричневой шляпкой, с лицом на белой ножке, с ручками и ножками сидит за плоским камнем, как за столом, и пишет письмо гусиным пером, макая его в чернильницу из жёлудя. Лист покрыт волнистыми чернильными каракулями, от усердия гриб высунул язык. Рядом ждёт улитка-почтальон.",
+   "2.2": "Живой лесной гриб с коричневой шляпкой и лицом на ножке пишет сразу двумя гусиными перьями, по одному в каждой руке, на двух листах, покрытых волнистыми каракулями. Рядом выросла стопка исписанных листов выше самого гриба, шляпка забрызгана чернилами. Ждёт очередь улиток-почтальонов с сумками.",
+   "2.3": "Живой гриб-великан с коричневой шляпкой шириной с цирковой шатёр и лицом на ножке сидит на лесной поляне и пишет на листе бумаги размером с луг гусиным пером высотой с сосну, макая его в пруд чернил. Лист покрыт волнистыми чернильными каракулями, крошечные лесные звери смотрят из-под шляпки.",
+   "3.1": "Живая серебристая скрепка с лицом, ручками и ножками сидит за офисным столом и пишет в блокноте: она разогнула один из своих проволочных кончиков, обмакнула его в чернильницу и пишет им, как пером, покрывая страницу волнистыми чернильными каракулями. Рядом дымится чашка кофе, ждут стопки бумаги.",
+   "3.2": "Живая серебристая скрепка с лицом разогнула оба своих проволочных кончика и пишет ими сразу в двух блокнотах, как двумя перьями, так быстро, что исписанные волнистыми каракулями страницы взлетают и громоздятся до потолка. Во все стороны летят брызги чернил, чернильница почти пуста.",
+   "3.3": "Живая скрепка-великан с лицом, высотой с офисную башню, сидит на городской площади и пишет на листе бумаги, закрывшем всю площадь, своим разогнутым проволочным кончиком, макая его, как перо, в фонтан чернил. Лист покрывают волнистые чернильные каракули шириной с улицу, из окон вокруг смотрят офисные служащие."
+  }
+ },
+ "recibir": {
+  "_title": "recibir — получать",
+  "_sound": "ресибИр",
+  "_best": 1,
+  "_key": [
+   "«ре-Сибирь»",
+   "ресепшн",
+   "ретривер"
+  ],
+  "_assoc": [
+   "медведь-почтальон вручает посылку из Сибири, человек её получает",
+   "гость получает на ресепшене огромный ключ",
+   "золотистый ретривер получает подарок"
+  ],
+  "_why": [
+   "в слове ре-сибИр слышна «Сибирь»",
+   "«ресепшн» → ресибИр, почти то же начало «ресеп-»; слова родственные",
+   "«ретривер» → ресибИр, тот же ритм и похожий конец «-ивер»"
+  ],
+  "1.1": "A big brown bear in a fur hat with ear flaps and a postman's bag stands at the door of a house and hands over a huge cardboard parcel covered with snow and icicles. A happy man in a sweater receives it with both arms, beaming with joy. Snowflakes still fall from the box. Warm porch, friendly mood.",
+  "1.2": "A big brown bear in a fur hat with ear flaps and a postman's bag stands at the door of a house and hands over a tower of exactly five huge cardboard parcels covered with snow and icicles. A happy man in a sweater receives the whole tower with both arms, his knees bending, his face beaming from behind the boxes. Snowflakes fall from them. Warm porch.",
+  "1.3": "A gigantic brown bear in a fur hat with ear flaps, as tall as a pine forest, bends over a small house and hands down a cardboard parcel as big as the house itself, covered with snow and icicles like a glacier. A tiny happy man on the porch stretches both arms up to receive it, beaming with joy. Snow slides off the box onto the roof.",
+  "2.1": "At a hotel reception desk with a brass bell and a board of keys, a smiling receptionist in a uniform hands a guest a golden room key as big as an oar. The guest, a traveler with a suitcase, receives it with both arms, beaming with joy. A bellboy stands by with a luggage cart. Elegant lobby, warm light.",
+  "2.2": "At a hotel reception desk with a brass bell a smiling receptionist piles gifts into the arms of a happy guest: a golden room key as big as an oar, a tower of fluffy towels, a bathrobe, slippers, a fruit basket and a bouquet. The guest receives it all with both arms, only his beaming eyes visible above the pile. Elegant lobby, a bellboy applauds.",
+  "2.3": "A gigantic hotel reception desk as long as a street fills a lobby as vast as a railway station, and a gigantic smiling receptionist behind it hands down a golden room key as big as a lamppost to a tiny guest with a suitcase. The guest stretches both arms up to receive it, beaming. Hundreds of other guests queue behind him with open arms.",
+  "3.1": "A golden retriever with long shiny fur sits on its hind legs on the doorstep of its house and receives a present: its owner hands it a big gift box tied with a red ribbon bow, and the dog takes it with both front paws, tail wagging, eyes shining with joy. A string of sausages peeks out from under the lid. Sunny porch.",
+  "3.2": "A golden retriever with long shiny fur sits on its hind legs and receives presents from a whole queue of guests: its front paws already hold a tower of exactly five gift boxes with ribbon bows, a sixth is being placed on top, and a seventh waits. Its tail wags so fast that it blurs, its eyes shine with joy. Garden party, balloons.",
+  "3.3": "A gigantic golden retriever with long shiny fur, as big as a house, sits on its hind legs in a town square and receives a gift box as large as a truck, tied with a ribbon bow, which a crane lowers into its front paws. Its wagging tail sweeps the square like a broom, its eyes shine with joy. The whole town applauds.",
+  "_ru": {
+   "1.1": "Медведь-почтальон в шапке-ушанке вручает человеку огромную посылку в снегу и сосульках, тот радостно принимает её обеими руками.",
+   "1.2": "Большой бурый медведь в шапке-ушанке и с сумкой почтальона стоит у двери дома и вручает башню из пяти огромных картонных посылок в снегу и сосульках. Счастливый человек в свитере принимает всю башню обеими руками: колени подгибаются, из-за коробок сияет лицо. С посылок сыплются снежинки.",
+   "1.3": "Бурый медведь-великан в шапке-ушанке, ростом с сосновый лес, наклонился над маленьким домом и протягивает сверху картонную посылку размером с сам дом, в снегу и сосульках, как ледник. Крошечный счастливый человек на крыльце тянет обе руки вверх, чтобы её получить, и сияет от радости. С коробки на крышу съезжает снег.",
+   "2.1": "У стойки ресепшена в отеле, с медным звонком и доской с ключами, улыбчивый портье в форме вручает гостю золотой ключ от номера размером с весло. Гость, путешественник с чемоданом, получает его обеими руками и сияет от радости. Рядом стоит коридорный с багажной тележкой.",
+   "2.2": "У стойки ресепшена с медным звонком улыбчивый портье накладывает подарки в руки счастливому гостю: золотой ключ от номера размером с весло, башню пушистых полотенец, халат, тапочки, корзину фруктов и букет. Гость получает всё это обеими руками, над грудой видны только его сияющие глаза. Коридорный хлопает в ладоши.",
+   "2.3": "Исполинская стойка ресепшена длиной с улицу занимает вестибюль, огромный, как вокзал, и портье-великан из-за неё протягивает вниз крошечному гостю с чемоданом золотой ключ от номера размером с фонарный столб. Гость тянет обе руки вверх, чтобы его получить, и сияет. За ним стоит очередь из сотен гостей с распахнутыми руками.",
+   "3.1": "Золотистый ретривер с длинной блестящей шерстью сидит на задних лапах на пороге дома и получает подарок: хозяин вручает ему большую коробку с красным бантом, и пёс берёт её обеими передними лапами, виляя хвостом, глаза сияют от радости. Из-под крышки выглядывает связка сосисок.",
+   "3.2": "Золотистый ретривер с длинной блестящей шерстью сидит на задних лапах и получает подарки от целой очереди гостей: в передних лапах уже башня из пяти коробок с бантами, шестую как раз ставят сверху, седьмая ждёт. Хвост виляет так быстро, что расплылся в воздухе, глаза сияют. Праздник в саду, воздушные шары.",
+   "3.3": "Золотистый ретривер-великан с длинной блестящей шерстью, размером с дом, сидит на задних лапах на городской площади и получает коробку с бантом величиной с грузовик, которую кран опускает ему в передние лапы. Виляющий хвост метёт площадь, как метла, глаза сияют от радости, весь город хлопает."
+  }
+ },
+ "cumplir": {
+  "_title": "cumplir — исполнять",
+  "_sound": "кумплИр",
+  "_best": 1,
+  "_key": [
+   "«ком пломбира»",
+   "кумир",
+   "клумба"
+  ],
+  "_assoc": [
+   "джинн исполнил желание: вырос ком пломбира размером с дом",
+   "кумир сошёл с портрета и исполнил мечту поклонницы",
+   "волшебный цветок на клумбе исполняет желание девочки"
+  ],
+  "_why": [
+   "«ком пломбира» → кумплИр, на слух похоже",
+   "«кумир» → кум-пл-Ир, все звуки слова стоят на своих местах",
+   "«клумба» → кумплИр, те же звуки к, л, у, м и «б» вместо «п»"
+  ],
+  "1.1": "A big blue genie rising in a swirl of smoke from a golden oil lamp snaps his fingers and grants a wish: in front of an amazed little boy a gigantic scoop of white vanilla ice cream in a waffle cone, as tall as a house, has just appeared with magic sparkles. The boy opens his arms in delight. Sunny yard, the genie smiles proudly.",
+  "1.2": "A big blue genie rising in a swirl of smoke from a golden oil lamp snaps his fingers and grants wish after wish: in front of an amazed little boy stand exactly three gigantic scoops of white vanilla ice cream in waffle cones, each as tall as a house, sparkling with magic. The boy jumps with delight, arms wide open. The genie bows proudly. Sunny yard.",
+  "1.3": "A gigantic blue genie, rising above the clouds in a swirl of smoke from a golden oil lamp, snaps his fingers and grants a wish: a scoop of white vanilla ice cream in a waffle cone, as high as a mountain, appears over a whole town in a burst of magic sparkles. A tiny amazed boy opens his arms, citizens run out with spoons. The genie smiles proudly.",
+  "2.1": "In a teenage girl's room, its walls covered with portraits of one and the same pop star, the star himself, in a glittering jacket and sunglasses, steps out of the biggest portrait with one leg and hands the stunned girl his microphone and a bouquet. Her dream comes true: her hands fly to her cheeks, her eyes shine, small hearts float around her head.",
+  "2.2": "A pop star in a glittering jacket and sunglasses stands on the edge of a stage and fulfils every wish of his adoring fans in the front row: he has already given away his microphone, his hat, his scarf and one shoe, and now hands down his glittering jacket and a bouquet. Fans hold out their arms, hearts float above them. He beams, wearing one sock.",
+  "2.3": "A gigantic pop star in a glittering jacket and sunglasses, as tall as a stadium, kneels beside it and fulfils the wishes of a hundred thousand adoring fans at once: with hands as big as trucks he lowers microphones, bouquets and teddy bears into the stands like rain. Hearts rise from the crowd in clouds. Spotlights cross the night sky, he beams.",
+  "3.1": "In the middle of a round flowerbed grows a magic flower with exactly seven petals, each of a different rainbow color. A little girl has just torn off one petal and let it fly, and her wish is granted at once: a white pony with a ribbon in its mane appears before her in a burst of sparkles. She claps her hands with delight. Sunny garden.",
+  "3.2": "A round flowerbed is full of magic flowers with rainbow petals of seven different colors, and a little girl tears off petal after petal and lets them fly: every wish is granted at once. Around her, in bursts of sparkles, appear a white pony, a bicycle, a carousel, a mountain of toys and a puppy. Petals whirl in the air, she laughs with delight.",
+  "3.3": "A gigantic round flowerbed as large as a stadium is crowned by a magic flower as tall as a tower, with rainbow petals of seven different colors, each as big as a sail. A little girl on a ladder lets one petal fly, and a wish is granted for the whole town: a fairground with carousels, a Ferris wheel and fireworks appears in a burst of sparkles.",
+  "_ru": {
+   "1.1": "Джинн из лампы взмахнул рукой и исполнил желание мальчика: перед ним вырос ком пломбира размером с дом в вафельном рожке.",
+   "1.2": "Большой синий джинн, поднявшись в клубах дыма из золотой лампы, щёлкает пальцами и исполняет желание за желанием: перед изумлённым мальчиком стоят три громадных кома белого пломбира в вафельных рожках, каждый высотой с дом, в волшебных искрах. Мальчик прыгает от восторга, раскинув руки, джинн гордо кланяется.",
+   "1.3": "Синий джинн-великан, поднявшись выше облаков в клубах дыма из золотой лампы, щёлкает пальцами и исполняет желание: над целым городком во вспышке волшебных искр вырастает ком белого пломбира в вафельном рожке высотой с гору. Крошечный изумлённый мальчик раскинул руки, горожане выбегают с ложками, джинн гордо улыбается.",
+   "2.1": "В комнате девочки-подростка, где все стены увешаны портретами одного и того же певца, сам кумир в блестящем пиджаке и тёмных очках одной ногой шагнул из самого большого портрета и вручает ошеломлённой девочке свой микрофон и букет. Её мечта исполнилась: руки прижаты к щекам, глаза сияют, вокруг головы летают сердечки.",
+   "2.2": "Певец-кумир в блестящем пиджаке и тёмных очках стоит на краю сцены и исполняет любое желание обожающих поклонников в первом ряду: он уже отдал микрофон, шляпу, шарф и один ботинок, а теперь протягивает вниз свой блестящий пиджак и букет. Поклонники тянут руки, над ними летают сердечки, а он сияет, оставшись в одном носке.",
+   "2.3": "Певец-кумир великанского роста в блестящем пиджаке и тёмных очках, высотой со стадион, стоит рядом с ним на коленях и разом исполняет желания ста тысяч обожающих поклонников: руками размером с грузовик он дождём опускает на трибуны микрофоны, букеты и плюшевых мишек. Сердечки тучами поднимаются над толпой, прожекторы чертят ночное небо.",
+   "3.1": "Посреди круглой клумбы растёт волшебный цветок с семью лепестками, каждый своего цвета радуги. Девочка только что оторвала один лепесток и пустила его по ветру, и её желание тут же исполнилось: перед ней во вспышке искр появился белый пони с лентой в гриве. Она хлопает в ладоши от восторга.",
+   "3.2": "Круглая клумба полна волшебных цветов с радужными лепестками семи цветов, и девочка отрывает лепесток за лепестком и пускает их по ветру: каждое желание исполняется тут же. Вокруг неё во вспышках искр появляются белый пони, велосипед, карусель, гора игрушек и щенок. Лепестки кружат в воздухе, девочка смеётся от восторга.",
+   "3.3": "Исполинскую круглую клумбу размером со стадион венчает волшебный цветок высотой с башню, с радужными лепестками семи цветов, каждый величиной с парус. Девочка на стремянке пускает по ветру один лепесток, и желание исполняется для всего города: во вспышке искр появляется ярмарка с каруселями, колесом обозрения и фейерверком."
+  }
+ },
+ "abrir": {
+  "_title": "abrir — открывать",
+  "_sound": "абрИр",
+  "_best": 1,
+  "_key": [
+   "абрикос",
+   "кабриолет",
+   "фабрика"
+  ],
+  "_assoc": [
+   "абрикос-швейцар распахивает огромные двери",
+   "кабриолет открывает крышу, как крышку шкатулки",
+   "директор режет ленточку и открывает ворота фабрики"
+  ],
+  "_why": [
+   "«абрикос» → абрИр, то же начало «абри-»",
+   "в слове к-абри-олет сидит «абри», и это машина с открывающимся верхом",
+   "в слове ф-абри-ка сидит «абри»"
+  ],
+  "1.1": "A living orange apricot with a small green leaf on top, a cheerful cartoon face, thin arms and legs, wearing a doorman's cap, flings open huge heavy double wooden doors with both hands. Bright golden light pours out from behind the doors. The apricot stands in the center between the opening doors. Grand palace entrance, welcoming mood.",
+  "1.2": "A living orange apricot with a small green leaf on top, a cheerful cartoon face, thin arms and legs, in a doorman's cap, flings open huge double wooden doors with both hands, and behind them exactly three more pairs of doors swing open one after another in a long row. Golden light pours through all of them. Grand palace entrance, the apricot beams.",
+  "1.3": "A gigantic living orange apricot with a green leaf on top, a cheerful cartoon face and a doorman's cap, as tall as a castle tower, pushes open castle gates as high as a mountain with both hands. A flood of golden light pours out over the whole valley. A crowd of tiny people with suitcases streams through the opening gates. Welcoming mood.",
+  "2.1": "A red convertible car with a cartoon face, its headlights as eyes, stands on a seaside road and opens its soft roof wide, lifting it up and folding it back like the lid of a jewelry box. Bright light and a few balloons escape from inside. The driver in sunglasses raises both arms to the sun. Blue sea, seagulls, summer day.",
+  "2.2": "A red convertible car with a cartoon face opens everything it has at once, like a flower in bloom: its soft roof folds back, all its doors swing wide, the hood and the trunk fly up, even the glove box and the fuel cap pop open. Suitcases, beach balls and balloons burst out in all directions. The driver laughs. Seaside road, summer day.",
+  "2.3": "A gigantic red convertible car with a cartoon face, as big as a stadium, stands in the middle of a city and opens its roof like a stadium dome, folding it back with a rumble. Thousands of tiny passengers on its seats raise their arms to the sun, balloons and fireworks rise from inside. Traffic stops, people on the roofs wave.",
+  "3.1": "A factory director in a suit and a white hard hat cuts a red ribbon with huge scissors in front of a new brick factory with tall chimneys, and at that very moment the big iron gates behind the ribbon swing wide open. Workers in overalls applaud and stream toward the gates. Confetti flies, smoke puffs from the chimneys. Sunny morning.",
+  "3.2": "A factory director in a suit and a white hard hat runs along a street of new brick factories and opens them one after another: with scissors as long as his own body he cuts exactly five red ribbons in a row, and behind each ribbon iron gates swing wide open. Crowds of workers pour in, confetti whirls, all the chimneys start smoking at once.",
+  "3.3": "A gigantic factory director in a suit and a white hard hat, as tall as a factory chimney, cuts a red ribbon as wide as a highway with scissors as big as a crane, and the iron gates of a brick factory as large as a whole city swing open before him. Thousands of tiny workers stream inside. Fireworks burst, hundreds of chimneys puff smoke.",
+  "_ru": {
+   "1.1": "Абрикос в фуражке швейцара обеими руками распахивает огромные двери, из них льётся свет.",
+   "1.2": "Живой оранжевый абрикос с зелёным листиком на макушке, с весёлым лицом, ручками и ножками, в фуражке швейцара обеими руками распахивает огромные двустворчатые двери, а за ними одна за другой длинной анфиладой распахиваются ещё три пары дверей. Через все двери льётся золотой свет, абрикос сияет.",
+   "1.3": "Живой абрикос-великан с зелёным листиком на макушке, с весёлым лицом и в фуражке швейцара, ростом с замковую башню, обеими руками распахивает ворота замка высотой с гору. На всю долину выливается поток золотого света, в открывающиеся ворота течёт толпа крошечных людей с чемоданами.",
+   "2.1": "Красный кабриолет с лицом, у которого фары служат глазами, стоит на дороге у моря и широко открывает мягкую крышу: поднимает её и откидывает назад, как крышку шкатулки. Изнутри вырываются яркий свет и несколько воздушных шаров. Водитель в тёмных очках поднял обе руки к солнцу. Синее море, чайки.",
+   "2.2": "Красный кабриолет с лицом открывает разом всё, что у него есть, как распустившийся цветок: мягкая крыша откинута, все дверцы настежь, капот и багажник взлетели вверх, открылись даже бардачок и лючок бензобака. Во все стороны вылетают чемоданы, пляжные мячи и воздушные шары, водитель смеётся.",
+   "2.3": "Красный кабриолет-великан с лицом, размером со стадион, стоит посреди города и с грохотом открывает крышу, откидывая её, как купол стадиона. Тысячи крошечных пассажиров на его сиденьях поднимают руки к солнцу, изнутри взлетают шары и фейерверки. Движение встало, люди на крышах машут.",
+   "3.1": "Директор в костюме и белой каске огромными ножницами режет красную ленточку перед новой кирпичной фабрикой с высокими трубами, и в тот же миг большие железные ворота за ленточкой распахиваются настежь. Рабочие в комбинезонах хлопают и текут к воротам, летит конфетти, из труб идёт дымок.",
+   "3.2": "Директор в костюме и белой каске бежит вдоль улицы новых кирпичных фабрик и открывает их одну за другой: ножницами длиной с него самого он подряд режет пять красных ленточек, и за каждой распахиваются железные ворота. Внутрь валят толпы рабочих, кружит конфетти, все трубы разом начинают дымить.",
+   "3.3": "Директор-великан в костюме и белой каске, ростом с заводскую трубу, ножницами размером с подъёмный кран режет красную ленту шириной с шоссе, и перед ним распахиваются железные ворота кирпичной фабрики величиной с целый город. Внутрь текут тысячи крошечных рабочих, гремит фейерверк, дымят сотни труб."
+  }
+ },
+ "permitir": {
+  "_title": "permitir — позволять",
+  "_sound": "пермитИр",
+  "_best": 1,
+  "_key": [
+   "термит",
+   "пирамида",
+   "«пир и метрдотель»"
+  ],
+  "_assoc": [
+   "термит-охранник поднял шлагбаум и машет зелёным флажком",
+   "живая пирамида поднимает шлагбаум и пускает туристов внутрь",
+   "метрдотель снимает бархатный шнур и пускает гостей на пир"
+  ],
+  "_why": [
+   "«термит» → пермитИр, другая только первая буква",
+   "«пирамида» → пермитИр, те же согласные п, р, м и «д» вместо «т»",
+   "«пир-метр» → пермитИр, все согласные стоят на своих местах"
+  ],
+  "1.1": "A pale yellow termite with a big brown head and strong jaws, wearing a guard's cap, stands by a small checkpoint booth made of gnawed wood. It has raised a wooden barrier and waves a green flag, kindly letting a small car with a happy driver pass through. A green traffic light glows beside the booth. Sunny road, friendly mood.",
+  "1.2": "A pale yellow termite with a big brown head, wearing a guard's cap, stands by a checkpoint booth made of gnawed wood. It has raised exactly three wooden barriers at once and waves two green flags, kindly letting a whole row of small cars with happy drivers pass through. Three green traffic lights glow above the lanes. Sunny road, friendly mood.",
+  "1.3": "A gigantic pale yellow termite with a big brown head, wearing a guard's cap, towers over a highway beside a checkpoint booth made of gnawed tree trunks. It lifts a barrier as long as a bridge high into the sky with one leg and waves a green flag as big as a sail, letting an endless stream of tiny cars pass. A huge green traffic light glows.",
+  "2.1": "A living sandstone pyramid with a friendly cartoon face and thin arms stands in a desert and lets visitors inside: with one hand it raises a striped barrier at its small entrance door, with the other it waves a green flag. A happy family of tourists with cameras walks in under the barrier. A green lamp glows above the door. Sunny dunes.",
+  "2.2": "A living sandstone pyramid with a friendly cartoon face and thin arms has opened exactly three entrance doors at once, raised a striped barrier at each and waves green flags with both hands. A long queue of tourists with cameras and children on scooters pours inside under the barriers. Green lamps glow above every door. Sunny desert, the pyramid smiles.",
+  "2.3": "A gigantic living sandstone pyramid as high as a mountain, with a friendly cartoon face, lifts a striped barrier as long as a bridge at its entrance, which is as tall as a tower, and waves a green flag as big as a sail. An endless stream of tiny tourists, cars and caravans flows inside. A green lamp like a small sun glows above the gate.",
+  "3.1": "At the doors of a banquet hall a head waiter in a black tailcoat with a white napkin over his arm unhooks a red velvet rope and, with a polite bow and an inviting gesture, lets a couple of guests in. Behind him a long feast table is laden with roast birds, fruit towers and goblets. Candles glow, the guests smile gratefully.",
+  "3.2": "At the doors of a banquet hall a head waiter in a black tailcoat has unhooked exactly three red velvet ropes at once and waves a whole crowd of guests in with both arms, bowing politely. Behind him an endless feast table is laden with roast birds, fruit towers, pies and goblets. Guests in evening dress hurry inside with grateful smiles. Candles glow.",
+  "3.3": "A gigantic head waiter in a black tailcoat, as tall as a palace, bends down at the palace gates, lifts a red velvet rope as thick as a tree trunk with two fingers and lets a whole city of tiny guests in with an inviting sweep of his hand. Inside, a feast table as long as an avenue is laden with roast birds and fruit towers.",
+  "_ru": {
+   "1.1": "Термит-охранник в фуражке сидит у будки из погрызенного дерева, поднял шлагбаум и машет зелёным флажком: проезд разрешён.",
+   "1.2": "Бледно-жёлтый термит с большой коричневой головой, в фуражке охранника, стоит у будки из погрызенного дерева. Он поднял сразу три шлагбаума и машет двумя зелёными флажками, пропуская целый ряд машинок с довольными водителями. Над полосами горят три зелёных светофора.",
+   "1.3": "Термит-великан, бледно-жёлтый, с большой коричневой головой, в фуражке охранника, возвышается над шоссе у будки из погрызенных стволов. Одной лапой он поднял в небо шлагбаум длиной с мост и машет зелёным флагом размером с парус, пропуская бесконечный поток крошечных машин. Горит огромный зелёный светофор.",
+   "2.1": "Живая каменная пирамида с добродушным лицом и тонкими ручками стоит в пустыне и пускает посетителей внутрь: одной рукой она поднимает полосатый шлагбаум у своей маленькой входной двери, другой машет зелёным флажком. Счастливая семья туристов с фотоаппаратами проходит под шлагбаумом, над дверью горит зелёная лампа.",
+   "2.2": "Живая каменная пирамида с добродушным лицом и тонкими ручками открыла сразу три входные двери, подняла у каждой полосатый шлагбаум и машет зелёными флажками обеими руками. Длинная очередь туристов с фотоаппаратами и детей на самокатах течёт внутрь под шлагбаумами, над каждой дверью горит зелёная лампа.",
+   "2.3": "Живая пирамида-великан высотой с гору, с добродушным лицом, поднимает полосатый шлагбаум длиной с мост у своего входа высотой с башню и машет зелёным флагом размером с парус. Внутрь течёт бесконечный поток крошечных туристов, машин и караванов, над воротами горит зелёная лампа, как маленькое солнце.",
+   "3.1": "У дверей пиршественного зала метрдотель в чёрном фраке, с белой салфеткой на руке, отстёгивает красный бархатный шнур и с вежливым поклоном, приглашающим жестом пропускает пару гостей. За его спиной длинный стол ломится от жареной дичи, башен из фруктов и кубков. Горят свечи, гости благодарно улыбаются.",
+   "3.2": "У дверей пиршественного зала метрдотель в чёрном фраке отстегнул сразу три красных бархатных шнура и обеими руками, с вежливым поклоном, зазывает внутрь целую толпу гостей. За его спиной бесконечный стол ломится от жареной дичи, башен из фруктов, пирогов и кубков. Гости в вечерних нарядах спешат внутрь с благодарными улыбками.",
+   "3.3": "Метрдотель-великан в чёрном фраке, ростом с дворец, наклонился у дворцовых ворот, двумя пальцами приподнял красный бархатный шнур толщиной со ствол дерева и широким приглашающим жестом пропускает целый город крошечных гостей. Внутри стол длиной с проспект ломится от жареной дичи и башен из фруктов."
+  }
+ }
+}
