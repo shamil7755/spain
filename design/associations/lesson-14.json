@@ -242,5 +242,245 @@
    "3.2": "В уютной комнате на стене рядом висят три больших календаря, и в каждом клеточка дня — маленький тканевый кармашек. Трое бережливых людей, девушка, мужчина и старик, опускают каждый по блестящей монетке в сегодняшний кармашек своего календаря, а все прошедшие кармашки набиты монетами. Тёплый вечерний свет.",
    "3.3": "На стене высокого здания висит гигантский календарь размером с дом, где каждая клеточка дня — большой тканевый карман. Крошечные горожане взбираются по лестницам и опускают блестящие монетки в сегодняшний карман; карманы прошедших дней набиты монетами, а пустые карманы будущих дней ждут своей очереди."
   }
+ },
+ "aprobar": {
+  "_title": "aprobar — cдать (экзамен)",
+  "_sound": "апробАр",
+  "_best": 1,
+  "_key": [
+   "«а в бар!»",
+   "прораб",
+   "пробор"
+  ],
+  "_assoc": [
+   "счастливый студент показывает зачётку с большой зелёной галочкой и чокается кружкой с барменом-барсом за стойкой",
+   "прораб в каске прямо на стройке сдаёт экзамен, и экзаменатор поднимает его зачётку с большой зелёной галочкой",
+   "студент с идеально ровным сверкающим пробором сдаёт экзамен, и строгий экзаменатор ставит ему зелёную галочку"
+  ],
+  "_why": [
+   "aprobar на слух это «а про бар»: сдал, а теперь в бар; сдать экзамен; родня в русском: «апробация»",
+   "«проРАБ» → aproBAR: почти то же «прораб/пробар» с ударением на последнем слоге",
+   "«проБОР» → aproBAR: почти то же «пробор/пробар» с ударением на последнем слоге"
+  ],
+  "1.1": "A happy male student in a graduation cap stands at a bar counter, holding up an open exam record book with one big green check mark on its page, and clinks a mug of juice with the bartender, a snow leopard in a vest and a bow tie, who congratulates him. Confetti falls. Cozy bar, joyful relief.",
+  "1.2": "Exactly three happy male students in graduation caps stand in a row at a bar counter, each holding up an open exam record book with one big green check mark on its page, and clink mugs of juice with the bartender, a snow leopard in a vest and a bow tie, who congratulates them. Confetti falls. Cozy bar, joyful relief.",
+  "1.3": "A gigantic open exam record book as big as a house stands upright behind a bar counter like a wall, with one huge green check mark on its page. In front of it a happy male student in a graduation cap clinks a mug of juice with the bartender, a snow leopard in a vest and a bow tie. Beside the gigantic book, they look tiny. Confetti falls.",
+  "2.1": "On a construction site with scaffolding and piles of bricks, a sturdy foreman in an orange hard hat and a work vest sits at a small school desk taking an exam. A strict elderly examiner in glasses holds up his open record book with one big green check mark: passed! The workers on the scaffolding cheer and wave their hard hats.",
+  "2.2": "On a construction site with scaffolding and piles of bricks, exactly three sturdy foremen in orange hard hats sit at three small school desks in a row taking an exam. A strict elderly examiner in glasses holds up three open record books, each with one big green check mark: all passed! The workers on the scaffolding cheer and wave their hard hats.",
+  "2.3": "On a construction site stands a gigantic sturdy foreman as tall as a tower in an orange hard hat, holding up an open record book as big as a house with one huge green check mark: passed! Tiny workers on the scaffolding around him cheer and wave their hard hats, and a tiny elderly examiner in glasses applauds from a small school desk.",
+  "3.1": "In a quiet exam room, a nervous young man with slicked hair and a perfectly straight side parting, as sharp as a line drawn with a ruler and gleaming with a little sparkle, sits before a strict examiner. The examiner stares at the flawless parting, smiles and puts one big green check mark in his open record book: passed!",
+  "3.2": "In a quiet exam room, exactly three nervous young men with slicked hair and identical perfectly straight side partings, as sharp as lines drawn with a ruler and gleaming, sit in a row before a strict examiner. The examiner stares at the three flawless partings, smiles and puts one big green check mark in each open record book: all passed!",
+  "3.3": "A gigantic young man as tall as a tower sits at a desk in a huge exam hall, his slicked hair split by a perfectly straight parting as wide as a road and gleaming like a river. Tiny examiners stand on a ladder beside him and hold up his open record book with one big green check mark: passed! Tiny students applaud.",
+  "_ru": {
+   "1.1": "Счастливый студент показывает зачётку с большой зелёной галочкой и чокается кружкой с барменом-барсом за стойкой.",
+   "1.2": "Три счастливых студента в академических шапочках стоят в ряд у барной стойки, каждый поднимает раскрытую зачётку с одной большой зелёной галочкой, и все чокаются кружками сока с барменом — снежным барсом в жилетке и галстуке-бабочке, который их поздравляет. Сыплется конфетти. Уютный бар, радостное облегчение.",
+   "1.3": "За барной стойкой, как стена, стоит гигантская раскрытая зачётка размером с дом, и на её странице одна огромная зелёная галочка. Перед ней счастливый студент в академической шапочке чокается кружкой сока с барменом — снежным барсом в жилетке и галстуке-бабочке. Рядом с гигантской зачёткой они кажутся крошечными. Сыплется конфетти.",
+   "2.1": "На стройке среди лесов и штабелей кирпича крепкий прораб в оранжевой каске и рабочем жилете сидит за маленькой школьной партой и сдаёт экзамен. Строгий пожилой экзаменатор в очках поднимает его раскрытую зачётку с одной большой зелёной галочкой: сдал! Рабочие на лесах ликуют и машут касками.",
+   "2.2": "На стройке среди лесов и штабелей кирпича три крепких прораба в оранжевых касках сидят в ряд за тремя маленькими школьными партами и сдают экзамен. Строгий пожилой экзаменатор в очках поднимает три раскрытые зачётки, в каждой одна большая зелёная галочка: все сдали! Рабочие на лесах ликуют и машут касками.",
+   "2.3": "На стройке стоит гигантский крепкий прораб ростом с башню в оранжевой каске и поднимает раскрытую зачётку размером с дом с одной огромной зелёной галочкой: сдал! Крошечные рабочие на лесах вокруг него ликуют и машут касками, а крошечный пожилой экзаменатор в очках аплодирует из-за маленькой школьной парты.",
+   "3.1": "В тихой экзаменационной аудитории взволнованный молодой человек с прилизанными волосами и идеально ровным боковым пробором, чётким, как линия по линейке, и сверкающим искоркой, сидит перед строгим экзаменатором. Экзаменатор смотрит на безупречный пробор, улыбается и ставит в его раскрытую зачётку одну большую зелёную галочку: сдал!",
+   "3.2": "В тихой экзаменационной аудитории трое взволнованных молодых людей с прилизанными волосами и одинаковыми идеально ровными проборами, чёткими, как линии по линейке, и сверкающими, сидят в ряд перед строгим экзаменатором. Экзаменатор смотрит на три безупречных пробора, улыбается и ставит в каждую раскрытую зачётку большую зелёную галочку: все сдали!",
+   "3.3": "В огромной экзаменационной аудитории за партой сидит гигантский молодой человек ростом с башню, и его прилизанные волосы делит идеально ровный пробор шириной с дорогу, сверкающий, как река. Крошечные экзаменаторы стоят рядом на лестнице и поднимают его раскрытую зачётку с одной большой зелёной галочкой: сдал! Крошечные студенты аплодируют."
+  }
+ },
+ "tocar": {
+  "_title": "tocar — играть на музыкальном инструменте",
+  "_sound": "токАр",
+  "_best": 1,
+  "_key": [
+   "токарь",
+   "пекарь",
+   "Карлсон"
+  ],
+  "_assoc": [
+   "токарь в спецовке и защитных очках стоит у токарного станка и самозабвенно играет на гитаре, стружка кружится под музыку",
+   "пекарь в белом колпаке выбивает зажигательную барабанную дробь скалками по круглым караваям, мука летит облаком",
+   "маленький весёлый человечек с пропеллером на спине летает над крышами и играет на трубе"
+  ],
+  "_why": [
+   "tocar звучит ровно как «токарь»; токарь играет: играть на музыкальном инструменте; второе значение: трогать",
+   "«пеКАРЬ» → toCAR: рифма «-карь/-кар»",
+   "«КАРлсон» → toCAR: то же ударное «кар»"
+  ],
+  "1.1": "A factory lathe operator in blue work overalls, a cap and safety goggles stands beside his big metal lathe machine in a workshop and plays an acoustic guitar with total passion, eyes closed, one foot on a toolbox. Curly metal shavings whirl in the air around him like dancing notes. Workshop light.",
+  "1.2": "Exactly three factory lathe operators in blue work overalls, caps and safety goggles stand in a row beside their big metal lathe machines in a workshop and play three acoustic guitars together with total passion, eyes closed, each with one foot on a toolbox. Curly metal shavings whirl in the air around them like dancing notes. Workshop light.",
+  "1.3": "A gigantic factory lathe operator as tall as a tower in blue work overalls, a cap and safety goggles stands beside a lathe machine as big as a house and plays a huge acoustic guitar with total passion, eyes closed. Curly metal shavings as big as wheels whirl around him like dancing notes, and tiny workers stare up in amazement.",
+  "2.1": "In a warm bakery, a cheerful baker in a tall white cap and an apron plays a fiery drum solo on a row of big round loaves of bread, drumming with two wooden rolling pins. Clouds of flour fly up like smoke at every beat, notes float in the air, and his apprentice dances with a tray of buns.",
+  "2.2": "In a warm bakery, exactly three cheerful bakers in tall white caps and aprons stand in a row and play a fiery drum solo together on round loaves of bread, drumming with wooden rolling pins. Clouds of flour fly up like smoke at every beat, notes float in the air, and customers at the counter clap along.",
+  "2.3": "A gigantic cheerful baker as tall as a tower, in a tall white cap and an apron, kneels in a town square and drums on a row of round loaves of bread as big as haystacks with two rolling pins as long as logs. Clouds of flour burst up like smoke at every beat, and tiny townspeople dance around him.",
+  "3.1": "A small cheerful man in a checked shirt and suspenders with a little propeller on his back flies over the tiled rooftops of an old town and plays a shiny trumpet with puffed cheeks, notes trailing behind him in a long wavy line. People on the balconies look up and smile. Sunny day, red chimneys.",
+  "3.2": "Exactly three small cheerful men in checked shirts and suspenders, each with a little propeller on his back, fly in a row over the tiled rooftops of an old town, playing three shiny trumpets with puffed cheeks, and notes trail behind them in long wavy lines. People on the balconies look up and smile. Sunny day, red chimneys.",
+  "3.3": "A gigantic cheerful man as tall as a tower, in a checked shirt and suspenders, with a propeller as big as a windmill on his back, hovers over an old town and plays a huge shiny trumpet with puffed cheeks. Notes as big as houses float over the rooftops, and tiny townspeople on the balconies cover their ears and laugh.",
+  "_ru": {
+   "1.1": "Токарь в спецовке и защитных очках стоит у токарного станка и самозабвенно играет на гитаре, стружка кружится под музыку.",
+   "1.2": "Три токаря в синих спецовках, кепках и защитных очках стоят в ряд у своих больших токарных станков в цеху и вместе самозабвенно играют на трёх акустических гитарах, закрыв глаза, каждый поставил ногу на ящик с инструментами. Вокруг них, как танцующие ноты, кружится витая металлическая стружка. Свет цеха.",
+   "1.3": "Гигантский токарь ростом с башню в синей спецовке, кепке и защитных очках стоит у токарного станка размером с дом и самозабвенно играет на огромной акустической гитаре, закрыв глаза. Вокруг него, как танцующие ноты, кружится витая металлическая стружка размером с колёса, а крошечные рабочие изумлённо смотрят вверх.",
+   "2.1": "В тёплой пекарне весёлый пекарь в высоком белом колпаке и фартуке выбивает зажигательное барабанное соло на ряде больших круглых караваев, стуча двумя деревянными скалками. При каждом ударе облака муки взлетают, как дым, в воздухе плывут ноты, а его ученик пританцовывает с подносом булочек.",
+   "2.2": "В тёплой пекарне три весёлых пекаря в высоких белых колпаках и фартуках стоят в ряд и вместе выбивают зажигательное барабанное соло на круглых караваях, стуча деревянными скалками. При каждом ударе облака муки взлетают, как дым, в воздухе плывут ноты, а покупатели у прилавка хлопают в такт.",
+   "2.3": "Гигантский весёлый пекарь ростом с башню, в высоком белом колпаке и фартуке, стоит на коленях посреди городской площади и выбивает дробь двумя скалками длиной с бревно по ряду круглых караваев размером со стог сена. При каждом ударе облака муки взлетают, как дым, а вокруг него пляшут крошечные горожане.",
+   "3.1": "Маленький весёлый человечек в клетчатой рубашке и подтяжках с пропеллером на спине летает над черепичными крышами старого города и играет на блестящей трубе, надув щёки, а за ним тянется длинная волнистая цепочка нот. Люди на балконах смотрят вверх и улыбаются. Солнечный день, красные трубы.",
+   "3.2": "Три маленьких весёлых человечка в клетчатых рубашках и подтяжках, у каждого пропеллер на спине, летят в ряд над черепичными крышами старого города и играют на трёх блестящих трубах, надув щёки, а за ними тянутся длинные волнистые цепочки нот. Люди на балконах смотрят вверх и улыбаются. Солнечный день, красные трубы.",
+   "3.3": "Гигантский весёлый человечек ростом с башню, в клетчатой рубашке и подтяжках, с пропеллером размером с ветряную мельницу на спине, парит над старым городом и играет на огромной блестящей трубе, надув щёки. Над крышами плывут ноты размером с дом, а крошечные горожане на балконах зажимают уши и смеются."
+  }
+ },
+ "nadar": {
+  "_title": "nadar — плавать",
+  "_sound": "надАр",
+  "_best": 1,
+  "_key": [
+   "надувной",
+   "нарвал",
+   "радар"
+  ],
+  "_assoc": [
+   "пловец в очках и шапочке плывёт кролем через океан в надувных нарукавниках и с надувным кругом-уточкой и обгоняет дельфинов",
+   "среди льдин нарвал с длинным витым бивнем плывёт наперегонки с пловцом в гидрокостюме",
+   "у пловца на шапочке крутится маленький радар, и он уверенно плывёт сквозь туман"
+  ],
+  "_why": [
+   "nadar начинается почти как слово «надувной»; плывёт весь в надувном: плавать",
+   "«НАРвал» → NAdaR: то же начало «на», а за ним «р/д»: «нар/над»",
+   "«раДАР» → naDAR: та же ударная концовка «-дар»"
+  ],
+  "1.1": "A male swimmer in goggles and a swim cap swims a fast crawl stroke across the open blue ocean, wearing bright orange inflatable armbands and a yellow inflatable duck swim ring around his waist, and overtakes a group of surprised dolphins. Splashes fly, his arms work like a windmill. Sunny sea, comic speed.",
+  "1.2": "Exactly three male swimmers in goggles and swim caps swim a fast crawl stroke side by side across the open blue ocean, all wearing bright orange inflatable armbands and yellow inflatable swim rings around their waists, and overtake a group of surprised seals. Splashes fly, their arms work like windmills. Sunny sea, comic speed.",
+  "1.3": "A gigantic male swimmer as tall as a tower in goggles and a swim cap swims a fast crawl across the open ocean, wearing bright orange inflatable armbands as big as barrels and a yellow inflatable swim ring as big as an island. He overtakes tiny ships, and tiny surprised seals pop out of the waves to watch. Splashes fly high.",
+  "2.1": "In the icy Arctic sea among white ice floes, a narwhal with a long spiral tusk swims fast through the dark water, and a swimmer in a full black wetsuit, goggles and a swim cap swims a crawl right beside it, trying hard to keep up. Splashes fly, and seals on an ice floe watch with interest.",
+  "2.2": "In the icy Arctic sea among white ice floes, exactly three narwhals with long spiral tusks swim fast in a row through the dark water, and a swimmer in a full black wetsuit, goggles and a swim cap swims a crawl among them, trying hard to keep up. Splashes fly, and seals on an ice floe watch with interest.",
+  "2.3": "In the icy Arctic sea, a gigantic narwhal as big as a ship swims among the ice floes, its spiral tusk as long as a tower, and a tiny swimmer in a black wetsuit, goggles and a swim cap swims a crawl beside its huge eye, trying hard to keep up. Tiny seals on the ice floes stare in amazement.",
+  "3.1": "Across a foggy lake, a swimmer in a full black wetsuit, goggles and a swim cap swims a confident crawl, and on top of his cap a small white radar dish spins round and round, scanning the fog ahead with green rays, so he glides safely between rocks and moored boats. A fisherman in a boat stares open-mouthed.",
+  "3.2": "Across a foggy lake, exactly three swimmers in full black wetsuits, goggles and swim caps swim a confident crawl in a row, and on top of each cap a small white radar dish spins round and round, scanning the fog with green rays, so they glide safely between rocks and moored boats. A fisherman in a boat stares open-mouthed.",
+  "3.3": "On the shore of a foggy bay stands a gigantic white radar dish as big as a house, spinning round and round and sweeping the fog with wide green rays, and guided by it a tiny swimmer in a black wetsuit, goggles and a swim cap swims a confident crawl across the bay between the rocks. Tiny fishermen on the pier watch.",
+  "_ru": {
+   "1.1": "Пловец в очках и шапочке плывёт кролем через океан в надувных нарукавниках и с надувным кругом-уточкой и при этом обгоняет дельфинов.",
+   "1.2": "Три пловца в очках и шапочках плывут рядом быстрым кролем через открытый синий океан, все в ярко-оранжевых надувных нарукавниках и с жёлтыми надувными кругами на поясе, и обгоняют стаю удивлённых тюленей. Летят брызги, руки работают, как мельницы. Солнечное море, комичная скорость.",
+   "1.3": "Гигантский пловец ростом с башню в очках и шапочке плывёт быстрым кролем через открытый океан в ярко-оранжевых надувных нарукавниках размером с бочки и с жёлтым надувным кругом размером с остров. Он обгоняет крошечные корабли, а крошечные удивлённые тюлени высовываются из волн посмотреть. Брызги летят высоко.",
+   "2.1": "В ледяном Арктическом море среди белых льдин быстро плывёт нарвал с длинным витым бивнем, а рядом с ним кролем плывёт пловец в чёрном гидрокостюме, очках и шапочке и изо всех сил старается не отстать. Летят брызги, тюлени на льдине с интересом наблюдают.",
+   "2.2": "В ледяном Арктическом море среди белых льдин быстро плывут в ряд три нарвала с длинными витыми бивнями, а среди них кролем плывёт пловец в чёрном гидрокостюме, очках и шапочке и изо всех сил старается не отстать. Летят брызги, тюлени на льдине с интересом наблюдают.",
+   "2.3": "В ледяном Арктическом море среди льдин плывёт гигантский нарвал размером с корабль, его витой бивень длиной с башню, а рядом с его огромным глазом кролем плывёт крошечный пловец в чёрном гидрокостюме, очках и шапочке и изо всех сил старается не отстать. Крошечные тюлени на льдинах изумлённо смотрят.",
+   "3.1": "По туманному озеру уверенным кролем плывёт пловец в чёрном гидрокостюме, очках и шапочке, а на макушке его шапочки без остановки крутится маленький белый радар и зелёными лучами прощупывает туман впереди, так что пловец уверенно скользит между камнями и лодками на якоре. Рыбак в лодке смотрит, разинув рот.",
+   "3.2": "По туманному озеру уверенным кролем плывут в ряд три пловца в чёрных гидрокостюмах, очках и шапочках, и на макушке каждой шапочки без остановки крутится маленький белый радар и зелёными лучами прощупывает туман, так что пловцы уверенно скользят между камнями и лодками на якоре. Рыбак в лодке смотрит, разинув рот.",
+   "3.3": "На берегу туманного залива стоит гигантский белый радар размером с дом: он без остановки крутится и широкими зелёными лучами прочёсывает туман, а по его подсказке крошечный пловец в чёрном гидрокостюме, очках и шапочке уверенным кролем пересекает залив между скал. Крошечные рыбаки на пирсе наблюдают."
+  }
+ },
+ "temprano": {
+  "_title": "temprano — рано",
+  "_sound": "тэмпрАно",
+  "_best": 1,
+  "_key": [
+   "«темно, рано»",
+   "ранчо",
+   "прялка"
+  ],
+  "_assoc": [
+   "сонный мужчина в пижаме встаёт с постели, а за окном ещё темно: луна, звёзды, и даже петух на заборе спит",
+   "задолго до рассвета на ранчо фермер при свете фонаря уже доит корову, а вокруг всё спит",
+   "ещё до рассвета, когда вся деревня спит, женщина уже сидит у окна за прялкой при одной свече"
+  ],
+  "_why": [
+   "temprano на слух складывается из «тем-но» и «ра-но»; темно, рано: рано",
+   "«РАНчо» → tempRAno: то же ударное «ран»",
+   "«ПРЯлка» → temPRAno: почти то же ударное «пря/пра»"
+  ],
+  "1.1": "A sleepy man in striped pajamas sits up in bed and stretches, switching off a ringing alarm clock with a plain face without numerals. It is still completely dark: through the window shine the moon and stars, the street lamps are on, and on the fence outside a rooster is still fast asleep with its head under its wing. Dim blue bedroom light.",
+  "1.2": "A sleepy man in striped pajamas and a dressing gown stands at the window with a cup of coffee, yawning and stretching, holding a ringing alarm clock with a plain face without numerals. Outside it is still completely dark: the moon and stars shine, the street lamps are on, and on the fence exactly three roosters are still fast asleep with their heads under their wings.",
+  "1.3": "In the middle of a dark sleeping village under the moon and stars stands a gigantic ringing alarm clock as big as a house, with a plain face without numerals. In front of it a tiny sleepy man in striped pajamas and a dressing gown stretches and yawns, and on a fence nearby a rooster is still fast asleep with its head under its wing.",
+  "2.1": "Long before dawn on a ranch, under the moon and stars, a farmer in a straw hat and a checked shirt already sits on a little stool by the light of a lantern and milks a cow beside a wooden ranch house with a corral fence. Everything else on the ranch is still asleep, and only one window glows.",
+  "2.2": "Long before dawn on a ranch, under the moon and stars, exactly three farmers in straw hats and checked shirts already sit in a row on little stools by the light of three lanterns, each milking a cow beside a wooden ranch house with a corral fence. Everything else on the ranch is still asleep, and only one window glows.",
+  "2.3": "Long before dawn, under the moon and stars, a gigantic farmer as tall as a tower in a straw hat and a checked shirt strides across his sleeping ranch carrying a lantern as big as a house, and its warm light falls on tiny cows, a tiny wooden ranch house and a tiny corral fence. Everything around is still asleep.",
+  "3.1": "Long before dawn, while the whole village sleeps under the moon and stars, a young woman in a long folk dress and a headscarf already sits by the window at a wooden spinning wheel, spinning soft white wool into yarn by the light of a single candle. Outside, every window in the village is still dark.",
+  "3.2": "Long before dawn, while the whole village sleeps under the moon and stars, exactly three young women in long folk dresses and headscarves already sit in a row by the window at three wooden spinning wheels, spinning soft white wool into yarn by the light of a single candle. Outside, every window in the village is still dark.",
+  "3.3": "Long before dawn, under the moon and stars, a gigantic wooden spinning wheel as big as a house turns slowly in the middle of a sleeping village, spinning a thread of white wool as thick as a rope, and a tiny young woman in a folk dress and a headscarf works it by the light of a lantern. Every window around is still dark.",
+  "_ru": {
+   "1.1": "Сонный мужчина в пижаме встаёт с постели, а за окном ещё темно: луна, звёзды, и даже петух на заборе спит.",
+   "1.2": "Сонный мужчина в полосатой пижаме и халате стоит у окна с чашкой кофе, зевает и потягивается, держа звенящий будильник с гладким циферблатом без цифр. За окном ещё совсем темно: светят луна и звёзды, горят фонари, а на заборе три петуха всё ещё крепко спят, спрятав головы под крыло.",
+   "1.3": "Посреди тёмной спящей деревни под луной и звёздами стоит гигантский звенящий будильник размером с дом, с гладким циферблатом без цифр. Перед ним крошечный сонный мужчина в полосатой пижаме и халате потягивается и зевает, а на заборе рядом петух всё ещё крепко спит, спрятав голову под крыло.",
+   "2.1": "Задолго до рассвета на ранчо, под луной и звёздами, фермер в соломенной шляпе и клетчатой рубашке уже сидит на маленькой табуретке при свете фонаря и доит корову у деревянного дома с изгородью загона. Всё остальное на ранчо ещё спит, светится только одно окно.",
+   "2.2": "Задолго до рассвета на ранчо, под луной и звёздами, три фермера в соломенных шляпах и клетчатых рубашках уже сидят в ряд на маленьких табуретках при свете трёх фонарей и доят каждый свою корову у деревянного дома с изгородью загона. Всё остальное на ранчо ещё спит, светится только одно окно.",
+   "2.3": "Задолго до рассвета, под луной и звёздами, гигантский фермер ростом с башню в соломенной шляпе и клетчатой рубашке шагает по своему спящему ранчо с фонарём размером с дом, и его тёплый свет падает на крошечных коров, крошечный деревянный дом и крошечную изгородь загона. Всё вокруг ещё спит.",
+   "3.1": "Задолго до рассвета, когда вся деревня спит под луной и звёздами, молодая женщина в длинном народном платье и платке уже сидит у окна за деревянной прялкой и при свете одной свечи прядёт мягкую белую шерсть. Во всей деревне за окном ещё не светится ни одно окно.",
+   "3.2": "Задолго до рассвета, когда вся деревня спит под луной и звёздами, три молодые женщины в длинных народных платьях и платках уже сидят в ряд у окна за тремя деревянными прялками и при свете одной свечи прядут мягкую белую шерсть. Во всей деревне за окном ещё не светится ни одно окно.",
+   "3.3": "Задолго до рассвета, под луной и звёздами, посреди спящей деревни медленно вращается гигантская деревянная прялка размером с дом и прядёт белую шерстяную нить толщиной с канат, а управляется с ней крошечная молодая женщина в народном платье и платке при свете фонаря. Все окна вокруг ещё темны."
+  }
+ },
+ "hacer daño": {
+  "_title": "hacer daño — причинять боль",
+  "_sound": "асЭр дАньо",
+  "_best": 1,
+  "_key": [
+   "оса, «да ноет»",
+   "осёл, «да ноет»",
+   "осётр, «да ноет»"
+  ],
+  "_assoc": [
+   "оса в строительной каске жалит мужчину прямо в кончик носа, нос распух и горит красным",
+   "осёл нечаянно наступил копытом фермеру на ногу, и нога распухла и ноет",
+   "рыбак обнимает пойманного осетра, а острые шипы на его спине колют руки, и они ноют"
+  ],
+  "_why": [
+   "hacer это наша «оса», а daño звучит «даньо», почти «да ноет»; оса сделала так, что ноет: причинять боль",
+   "«осЁл, ДА НОет» → haCER DAÑo: «осёл», как у слова hacer, а «да ноет» почти «даньо», как в карточке",
+   "«осЁтр, ДА НОет» → haCER DAÑo: «осётр», как у слова hacer, а «да ноет» почти «даньо», как в карточке"
+  ],
+  "1.1": "A striped yellow-and-black wasp in a construction hard hat hovers in the air and stings a man right on the tip of his nose. His nose is swollen huge and glows bright red, small pain sparks fly from it, tears spring from his eyes, and he clutches his face with both hands. Sunny garden, comic pain.",
+  "1.2": "Exactly three striped yellow-and-black wasps in construction hard hats hover in the air and sting a man at the same moment: one on the tip of his nose, one on his chin and one on his ear. All three spots swell up and glow bright red, small pain sparks fly, tears burst from his eyes, and he clutches his face with both hands. Sunny garden, comic pain.",
+  "1.3": "A gigantic striped yellow-and-black wasp as big as a house in a construction hard hat hovers over a sunny garden and stings a tiny man right on the tip of his nose. His nose swells up as big as a pumpkin and glows bright red, small pain sparks fly, and tiny neighbors peek out from behind the fence in surprise. Comic pain.",
+  "2.1": "In a sunny farmyard, a grey donkey with long ears accidentally steps with its hoof right on the foot of a farmer in a straw hat. The foot swells up huge and glows bright red, small pain sparks fly from it, and the farmer hops on one leg with tears in his eyes, while the donkey looks down in embarrassment. Comic pain.",
+  "2.2": "In a sunny farmyard, exactly three grey donkeys with long ears stand in a row, and each has accidentally stepped with its hoof on the foot of a farmer in a straw hat. Three swollen feet glow bright red, small pain sparks fly, and the three farmers hop on one leg with tears in their eyes, while the donkeys look down in embarrassment.",
+  "2.3": "In a village street stands a gigantic grey donkey as big as a house, carefully lifting one hoof and looking down in embarrassment: it has just stepped on the toe of a tiny farmer in a straw hat. His foot has swollen up and glows bright red, small pain sparks fly, and he hops on one leg while tiny villagers gasp.",
+  "3.1": "On a river bank, a proud fisherman in rubber boots hugs a huge grey sturgeon he has just caught, but the sharp bony spikes along its back prick his hands and chest. His fingers swell up and glow bright red, small pain sparks fly, and he grimaces with tears in his eyes, still holding the fish. Comic pain.",
+  "3.2": "On a river bank, a proud fisherman in rubber boots tries to hug exactly three huge grey sturgeons at once, but the sharp bony spikes along their backs prick his hands, arms and chest. His fingers swell up and glow bright red, small pain sparks fly, and he grimaces with tears in his eyes, still holding all three fish. Comic pain.",
+  "3.3": "On a river bank lies a gigantic grey sturgeon as long as a street, with a row of sharp bony spikes along its back. A tiny fisherman who tried to hug it jumps back shaking his pricked hands, his fingers swollen and glowing bright red, small pain sparks fly, and tiny villagers on the bank gasp. Comic pain.",
+  "_ru": {
+   "1.1": "Оса в строительной каске жалит мужчину прямо в кончик носа, нос распух и горит красным.",
+   "1.2": "Три полосатые жёлто-чёрные осы в строительных касках зависли в воздухе и разом жалят мужчину: одна в кончик носа, другая в подбородок, третья в ухо. Все три места распухли и горят красным, летят искорки боли, из глаз брызжут слёзы, а он хватается за лицо обеими руками. Солнечный сад, комичная боль.",
+   "1.3": "Гигантская полосатая жёлто-чёрная оса размером с дом в строительной каске зависла над солнечным садом и жалит крошечного мужчину прямо в кончик носа. Нос распухает до размеров тыквы и горит красным, летят искорки боли, а крошечные соседи изумлённо выглядывают из-за забора. Комичная боль.",
+   "2.1": "На солнечном дворе серый длинноухий осёл нечаянно наступает копытом прямо на ногу фермеру в соломенной шляпе. Нога распухла и горит красным, от неё летят искорки боли, фермер со слезами на глазах прыгает на одной ноге, а осёл смущённо смотрит вниз. Комичная боль.",
+   "2.2": "На солнечном дворе в ряд стоят три серых длинноухих осла, и каждый нечаянно наступил копытом на ногу фермеру в соломенной шляпе. Три распухшие ноги горят красным, летят искорки боли, три фермера со слезами на глазах прыгают на одной ноге, а ослы смущённо смотрят вниз.",
+   "2.3": "На деревенской улице стоит гигантский серый осёл размером с дом: он осторожно приподнял копыто и смущённо смотрит вниз — только что наступил на палец крошечному фермеру в соломенной шляпе. Нога распухла и горит красным, летят искорки боли, фермер прыгает на одной ноге, а крошечные селяне ахают.",
+   "3.1": "На берегу реки гордый рыбак в резиновых сапогах обнимает только что пойманного огромного серого осетра, но острые костяные шипы на его спине колют ему руки и грудь. Пальцы распухли и горят красным, летят искорки боли, рыбак морщится со слезами на глазах, но рыбу не выпускает. Комичная боль.",
+   "3.2": "На берегу реки гордый рыбак в резиновых сапогах пытается обнять сразу трёх огромных серых осетров, но острые костяные шипы на их спинах колют ему ладони, руки и грудь. Пальцы распухли и горят красным, летят искорки боли, рыбак морщится со слезами на глазах, но всех трёх не выпускает. Комичная боль.",
+   "3.3": "На берегу реки лежит гигантский серый осётр длиной с улицу, с рядом острых костяных шипов на спине. Крошечный рыбак, который попытался его обнять, отскакивает и трясёт уколотыми руками, пальцы распухли и горят красным, летят искорки боли, а крошечные селяне на берегу ахают. Комичная боль."
+  }
+ },
+ "poner la mesa": {
+  "_title": "poner la mesa — накрывать на стол",
+  "_sound": "понЭр ла мЭса",
+  "_best": 1,
+  "_key": [
+   "пони и стол",
+   "пинг-понг",
+   "панорама"
+  ],
+  "_assoc": [
+   "пони в белом фартуке стоит на задних ногах и расставляет тарелки, вилки и бокалы на живом столе с лицом",
+   "двое накрывают к праздничному ужину стол для пинг-понга: тарелки по обе стороны сетки, ваза прямо на сетке",
+   "официант накрывает стол на краю обрыва, а за ним раскинулась захватывающая панорама гор"
+  ],
+  "_why": [
+   "poner начинается как «пони», а la mesa это стол; пони накрывает на стол; дословно «класть стол»",
+   "«пинг-ПОНг» → PONer: то же «пон», а стол для пинг-понга и есть la mesa",
+   "«ПАНОРАМа» → PONER LA Mesa: почти та же цепочка звуков «панорам/понэрлам»"
+  ],
+  "1.1": "A small brown pony in a white apron stands on its hind legs and sets the table: it carefully places plates, forks and glasses on a living wooden dining table with a cartoon face on its side. The table holds still and smiles, a white tablecloth on its top, a vase of flowers in the center. Cozy dining room.",
+  "1.2": "Exactly three small brown ponies in white aprons stand on their hind legs around a table and set it together: they carefully place plates, forks and glasses on a living wooden dining table with a cartoon face on its side. The table holds still and smiles, a white tablecloth on its top and a vase of flowers in the center. Cozy dining room.",
+  "1.3": "A gigantic brown pony as big as a house in a white apron stands on its hind legs in a town square and sets a long living wooden table with a cartoon face, placing plates as big as wheels, forks as long as ladders and glasses as big as barrels. The table smiles, and tiny townspeople with napkins wait for dinner.",
+  "2.1": "In a cozy living room, a man and a woman set a green ping-pong table for a festive dinner: they lay plates, forks and glasses on both halves of the table on either side of the low net, put a vase of flowers right on the net, and place two ping-pong paddles beside the plates like cutlery. Candles glow, guests arrive.",
+  "2.2": "In a big hall, exactly three green ping-pong tables stand in a row, and a man and a woman set them for a festive dinner: plates, forks and glasses on both sides of each low net, vases of flowers right on the nets, and ping-pong paddles beside the plates like cutlery. Candles glow, and smiling guests take their seats.",
+  "2.3": "In a park stands a gigantic green ping-pong table as big as a football field, with a net as high as a fence, and tiny waiters set it for a festive dinner, carrying plates, forks, glasses and vases of flowers to both sides of the net. A ping-pong ball as big as a house rests in a corner, and tiny guests arrive.",
+  "3.1": "On a mountain top, a waiter in a white jacket sets a dinner table right at the edge of a cliff: he spreads a white tablecloth and lays plates, forks, glasses and a candle. Behind him opens a breathtaking wide panorama of snowy peaks, a green valley, a winding river and tiny villages, glowing in the evening sun.",
+  "3.2": "On a mountain ridge, exactly three waiters in white jackets set exactly three dinner tables in a row right at the edge of a cliff, spreading white tablecloths and laying plates, forks, glasses and candles. Behind them opens a breathtaking wide panorama of snowy peaks, a green valley, a winding river and tiny villages, glowing in the evening sun.",
+  "3.3": "Inside a round hall, a gigantic panoramic painting as big as a stadium wraps around the walls in a full circle, showing snowy mountains, a valley and a winding river so real that it seems endless. In the middle of the hall, tiny waiters in white jackets set a long dinner table with a white tablecloth, plates, forks, glasses and candles.",
+  "_ru": {
+   "1.1": "Пони в белом фартуке стоит на задних ногах и расставляет тарелки, вилки и бокалы на живом столе с лицом.",
+   "1.2": "Три маленьких гнедых пони в белых фартуках стоят на задних ногах вокруг стола и вместе накрывают его: аккуратно расставляют тарелки, вилки и бокалы на живом деревянном обеденном столе с мультяшным лицом сбоку. Стол замер и улыбается, на нём белая скатерть, а в центре ваза с цветами. Уютная столовая.",
+   "1.3": "Гигантский гнедой пони размером с дом в белом фартуке стоит на задних ногах посреди городской площади и накрывает длинный живой деревянный стол с мультяшным лицом: ставит тарелки размером с колесо, вилки длиной с лестницу и бокалы размером с бочку. Стол улыбается, а крошечные горожане с салфетками ждут ужина.",
+   "2.1": "В уютной гостиной мужчина и женщина накрывают к праздничному ужину зелёный стол для пинг-понга: раскладывают тарелки, вилки и бокалы на обеих половинах стола по обе стороны низкой сетки, ставят вазу с цветами прямо на сетку, а рядом с тарелками, как столовые приборы, кладут ракетки. Горят свечи, приходят гости.",
+   "2.2": "В большом зале в ряд стоят три зелёных стола для пинг-понга, и мужчина с женщиной накрывают их к праздничному ужину: тарелки, вилки и бокалы по обе стороны каждой низкой сетки, вазы с цветами прямо на сетках, а рядом с тарелками, как столовые приборы, ракетки. Горят свечи, улыбающиеся гости рассаживаются.",
+   "2.3": "В парке стоит гигантский зелёный стол для пинг-понга размером с футбольное поле, с сеткой высотой с забор, и крошечные официанты накрывают его к праздничному ужину, разнося тарелки, вилки, бокалы и вазы с цветами по обе стороны сетки. В углу лежит шарик для пинг-понга размером с дом, подходят крошечные гости.",
+   "3.1": "На вершине горы официант в белом пиджаке накрывает обеденный стол у самого края обрыва: стелет белую скатерть и расставляет тарелки, вилки, бокалы и свечу. За ним раскинулась захватывающая широкая панорама: снежные пики, зелёная долина, извилистая река и крошечные деревушки в лучах вечернего солнца.",
+   "3.2": "На горном хребте три официанта в белых пиджаках накрывают в ряд три обеденных стола у самого края обрыва: стелют белые скатерти и расставляют тарелки, вилки, бокалы и свечи. За ними раскинулась захватывающая широкая панорама: снежные пики, зелёная долина, извилистая река и крошечные деревушки в лучах вечернего солнца.",
+   "3.3": "Внутри круглого зала по стенам сплошным кольцом тянется гигантская панорамная картина размером со стадион: снежные горы, долина и извилистая река, такие настоящие, что кажутся бесконечными. Посреди зала крошечные официанты в белых пиджаках накрывают длинный обеденный стол: белая скатерть, тарелки, вилки, бокалы и свечи."
+  }
  }
 }
