@@ -242,5 +242,245 @@
    "3.2": "В солнечном внутреннем дворике испанского дома три статные сеньоры средних лет в чёрных кружевных мантильях с высокими гребнями и красными розами в волосах сидят рядом и терпеливо, стежок за стежком, вышивают одну белую кружевную скатерть. Она уже такая длинная, что накрыла двор, вытекла за ворота и тянется по всей улице.",
    "3.3": "Гигантская белая кружевная скатерть, как свежий снег, накрыла целый городок на холмах: свисает с крыш, мостов и апельсиновых рощ. На вершине холма у её края сидит статная сеньора в чёрной кружевной мантилье с высоким гребнем и красной розой, крошечная рядом со скатертью, и всё так же терпеливо, стежок за стежком, вышивает, а крошечные горожане с удивлением ходят по кружеву."
   }
+ },
+ "la atención": {
+  "_title": "la atención — внимание",
+  "_sound": "атэнсьОн",
+  "_best": 1,
+  "_key": [
+   "«атеншн», знак внимания",
+   "аукцион",
+   "бетон"
+  ],
+  "_assoc": [
+   "спасательница на вышке дует в свисток и поднимает большой красный восклицательный знак, и весь пляж замирает и поворачивает к ней головы",
+   "на аукционе весь зал замер в напряжённом внимании: все глаза прикованы к одному лоту, полосатой варежке на бархатной подушечке",
+   "женщина-строитель с красным восклицательным знаком кричит задумчивому прохожему: внимание, свежий бетон!"
+  ],
+  "_why": [
+   "atención родня английскому attention, нашему «атеншн»; все обратили внимание: внимание",
+   "«АукЦИОН» → AtenCIÓN: то же начало «а» и тот же ударный конец «-цион / -сьон»",
+   "«бетОН» → atenciÓN: тот же ударный конец «он», а перед ним, как и там, «т»"
+  ],
+  "1.1": "A woman lifeguard on a tall beach tower blows a whistle and holds up one big red exclamation mark sign high above her head. Everyone on the crowded beach has frozen in the middle of what they were doing and turned their heads to look at her: swimmers, children with buckets, a man with an ice cream, even a seagull. Sunny seaside.",
+  "1.2": "Exactly three women lifeguards on three tall beach towers in a row blow whistles at once and each holds up one big red exclamation mark sign high above her head. Everyone on the crowded beach has frozen mid-action and turned to look at them: swimmers, sunbathers, a man with an ice cream, a volleyball player in mid-jump, even the seagulls. Sunny seaside.",
+  "1.3": "A gigantic red exclamation mark sign as tall as a lighthouse rises above a crowded beach, held up from a tall tower by a woman lifeguard, tiny beside it, who blows her whistle. Everyone on the beach has frozen mid-action and turned to stare up at it: tiny swimmers, sunbathers, a man with an ice cream, even the seagulls. Sunny seaside.",
+  "2.1": "In a grand auction hall with red walls and chandeliers, a woman auctioneer in a dark suit stands at a wooden podium and points at the next lot on a pedestal: one single striped mitten on a velvet cushion. The whole hall of bidders has frozen in breathless attention, every head turned to it, a few blank paddles raised high.",
+  "2.2": "In a grand auction hall with red walls and chandeliers, a woman auctioneer at a wooden podium points at exactly three lots on three pedestals: three single striped mittens on velvet cushions. The whole packed hall of bidders has frozen in breathless attention, every head turned, eyes wide, and dozens of blank paddles shoot up at once.",
+  "2.3": "A gigantic striped mitten as big as a house stands on a pedestal in an auction hall as vast as a stadium, the main lot of the day. A woman auctioneer at her podium, tiny beside it, points up at it, and thousands of tiny bidders in endless rows freeze in breathless attention, every head turned to it, blank paddles raised.",
+  "3.1": "On a city sidewalk, a woman construction worker in a hard hat and an orange vest raises a big red exclamation mark sign and shouts a warning at a daydreaming man in a suit who is about to step into a square of freshly poured wet gray concrete. He freezes mid-step on one foot, all attention. Orange cones around, sunny street.",
+  "3.2": "On a city sidewalk, exactly three women construction workers in hard hats and orange vests raise big red exclamation mark signs and shout warnings at three daydreaming men in suits who are about to step into a long strip of freshly poured wet gray concrete. The men freeze mid-step on one foot, all attention. Orange cones around.",
+  "3.3": "A gigantic square of freshly poured wet gray concrete as wide as a lake fills a whole city square. At its edge a woman construction worker in a hard hat, tiny beside it, raises a red exclamation mark sign, and a crowd of tiny daydreaming passers-by freezes mid-step right at the edge, all attention.",
+  "_ru": {
+   "1.1": "Спасательница на вышке дует в свисток и поднимает большой красный восклицательный знак, и весь пляж замирает и поворачивает к ней головы.",
+   "1.2": "Три спасательницы на трёх высоких пляжных вышках в ряд разом дуют в свистки, и каждая высоко поднимает над головой большой красный восклицательный знак. Весь людный пляж замер на полуслове и повернулся к ним: пловцы, загорающие, мужчина с мороженым, волейболист в прыжке и даже чайки. Солнечное побережье.",
+   "1.3": "Над людным пляжем поднимается гигантский красный восклицательный знак высотой с маяк: его держит с высокой вышки спасательница, крошечная рядом с ним, и дует в свисток. Весь пляж замер на полуслове и смотрит на него снизу вверх: крошечные пловцы, загорающие, мужчина с мороженым и даже чайки. Солнечное побережье.",
+   "2.1": "В роскошном аукционном зале с красными стенами и люстрами женщина-аукционист в тёмном костюме стоит за деревянной трибуной и указывает на следующий лот на постаменте: одну полосатую варежку на бархатной подушечке. Весь зал покупателей замер в напряжённом внимании, все головы повёрнуты к лоту, несколько чистых табличек высоко подняты.",
+   "2.2": "В роскошном аукционном зале с красными стенами и люстрами женщина-аукционист за деревянной трибуной указывает на три лота на трёх постаментах: три полосатые варежки на бархатных подушечках. Весь битком набитый зал замер в напряжённом внимании, все головы повёрнуты, глаза широко раскрыты, и разом взлетают десятки чистых табличек.",
+   "2.3": "В аукционном зале размером со стадион на постаменте стоит гигантская полосатая варежка размером с дом — главный лот дня. Женщина-аукционист за трибуной, крошечная рядом с ней, показывает на неё снизу, а тысячи крошечных покупателей в бесконечных рядах замерли в напряжённом внимании, все головы повёрнуты к варежке, чистые таблички подняты.",
+   "3.1": "На городском тротуаре женщина-строитель в каске и оранжевом жилете поднимает большой красный восклицательный знак и кричит предупреждение задумчивому мужчине в костюме, который вот-вот шагнёт в квадрат только что залитого мокрого серого бетона. Он замирает на одной ноге, весь внимание. Вокруг оранжевые конусы, солнечная улица.",
+   "3.2": "На городском тротуаре три женщины-строителя в касках и оранжевых жилетах поднимают большие красные восклицательные знаки и кричат предупреждения трём задумчивым мужчинам в костюмах, которые вот-вот шагнут в длинную полосу только что залитого мокрого серого бетона. Мужчины замирают на одной ноге, все внимание. Вокруг оранжевые конусы.",
+   "3.3": "Гигантский квадрат только что залитого мокрого серого бетона шириной с озеро заполнил целую городскую площадь. У его края женщина-строитель в каске, крошечная рядом с ним, поднимает красный восклицательный знак, а толпа крошечных задумчивых прохожих замирает с занесённой ногой у самой кромки, все внимание."
+  }
+ },
+ "la paz": {
+  "_title": "la paz — покой, мир",
+  "_sound": "пас",
+  "_best": 1,
+  "_key": [
+   "пас",
+   "пастбище",
+   "пасть"
+  ],
+  "_assoc": [
+   "две воительницы из враждующих армий воткнули мечи в землю и дают друг другу пас футбольным мячом, а на мече сидит белый голубь",
+   "женщина сидит в траве на солнечном пастбище среди мирно пасущихся лошадей: полный покой",
+   "большой серый волк мирно лежит среди овец и лениво зевает, разинув пасть: между ними мир"
+  ],
+  "_why": [
+   "paz читается «пас», буква z звучит как «с»; пас вместо боя: мир, покой",
+   "«ПАСтбище» → PAZ: то же ударное «пас»",
+   "«ПАСТЬ» → PAZ: то же ударное «пас»"
+  ],
+  "1.1": "On a green battlefield between two armies, exactly two women knights in armor, one with a red cloak and one with a blue cloak, have stuck their swords into the ground and happily kick a soccer ball to each other. A white dove with an olive branch sits on the hilt of one sword. The soldiers behind them cheer. Sunny day.",
+  "1.2": "On a green battlefield between two armies, exactly two women knights in armor, one with a red cloak and one with a blue cloak, have stuck their swords into the ground and happily kick exactly three soccer balls to each other at once. Exactly three white doves with olive branches sit on the sword hilts. The soldiers of both armies cheer and wave. Sunny day.",
+  "1.3": "A gigantic soccer ball as big as a house rolls across a green battlefield between two armies, passed from one woman knight in a red cloak to another in a blue cloak, both tiny beside it, their swords stuck in the ground. A white dove with an olive branch sits on top of the ball, and tiny soldiers of both armies cheer. Sunny day.",
+  "2.1": "On a sunny green pasture by a quiet stream, a woman in a light summer dress sits in the soft grass and smiles with complete calm, watching the clouds. Around her, horses and foals graze peacefully, butterflies float over the flowers, and the wind barely stirs the grass. Perfect peace and quiet.",
+  "2.2": "On a sunny green pasture by a quiet stream, exactly three women in light summer dresses sit side by side in the soft grass and smile with complete calm, watching the clouds. Around them, whole herds of horses and foals graze peacefully, butterflies float over the flowers, and the wind barely stirs the grass. Perfect peace and quiet.",
+  "2.3": "A gigantic green pasture stretches to the horizon like a sea of grass, and endless herds of tiny horses graze peacefully across it. In its middle a woman in a light summer dress, tiny beside it, sits in the grass and smiles with complete calm, watching the clouds drift by. Perfect peace and quiet.",
+  "3.1": "In a sunny forest clearing full of flowers, a big gray wolf lies peacefully among a flock of fluffy white sheep and opens its huge mouth wide in a lazy yawn. A little lamb rests calmly against its side, and the other sheep graze around without any fear. Butterflies float above. Perfect peace.",
+  "3.2": "In a sunny forest clearing full of flowers, exactly three big gray wolves lie peacefully among a flock of fluffy white sheep and open their huge mouths wide in lazy yawns at the same time. Little lambs rest calmly against their sides, and the other sheep graze around without any fear. Butterflies float above. Perfect peace.",
+  "3.3": "A gigantic gray wolf as big as a hill lies peacefully in a green valley and opens its huge mouth in a lazy yawn, and on its back and paws tiny fluffy sheep graze and rest without any fear, as if on a grassy hillside. Tiny birds sit on its ears. Perfect peace.",
+  "_ru": {
+   "1.1": "Две воительницы из враждующих армий воткнули мечи в землю и дают друг другу пас футбольным мячом, а на мече сидит белый голубь.",
+   "1.2": "На зелёном поле боя между двумя армиями две воительницы в доспехах, одна в красном плаще, другая в синем, воткнули мечи в землю и весело пасуют друг другу сразу три футбольных мяча. На рукоятях мечей сидят три белых голубя с оливковыми ветвями. Солдаты обеих армий ликуют и машут. Солнечный день.",
+   "1.3": "По зелёному полю боя между двумя армиями катится гигантский футбольный мяч размером с дом: его пасуют друг другу воительница в красном плаще и воительница в синем, обе крошечные рядом с ним, а их мечи воткнуты в землю. На макушке мяча сидит белый голубь с оливковой ветвью, а крошечные солдаты обеих армий ликуют. Солнечный день.",
+   "2.1": "На солнечном зелёном пастбище у тихого ручья женщина в лёгком летнем платье сидит в мягкой траве и с полным спокойствием улыбается, глядя на облака. Вокруг неё мирно пасутся лошади с жеребятами, над цветами порхают бабочки, ветер едва колышет траву. Полный мир и покой.",
+   "2.2": "На солнечном зелёном пастбище у тихого ручья три женщины в лёгких летних платьях сидят рядом в мягкой траве и с полным спокойствием улыбаются, глядя на облака. Вокруг них мирно пасутся целые табуны лошадей с жеребятами, над цветами порхают бабочки, ветер едва колышет траву. Полный мир и покой.",
+   "2.3": "Гигантское зелёное пастбище тянется до горизонта, как море травы, и по нему мирно пасутся бесконечные табуны крошечных лошадей. Посередине женщина в лёгком летнем платье, крошечная рядом с этим простором, сидит в траве и с полным спокойствием улыбается, глядя на плывущие облака. Полный мир и покой.",
+   "3.1": "На солнечной лесной поляне, полной цветов, большой серый волк мирно лежит среди стада пушистых белых овец и лениво зевает, широко разинув огромную пасть. Маленький ягнёнок спокойно прислонился к его боку, а остальные овцы без всякого страха пасутся вокруг. Над ними порхают бабочки. Полный мир.",
+   "3.2": "На солнечной лесной поляне, полной цветов, три больших серых волка мирно лежат среди стада пушистых белых овец и разом лениво зевают, широко разинув огромные пасти. Маленькие ягнята спокойно прислонились к их бокам, а остальные овцы без всякого страха пасутся вокруг. Над ними порхают бабочки. Полный мир.",
+   "3.3": "Гигантский серый волк размером с холм мирно лежит в зелёной долине и лениво зевает, разинув огромную пасть, а у него на спине и лапах без всякого страха пасутся и отдыхают крошечные пушистые овцы, как на травянистом склоне. На его ушах сидят крошечные птички. Полный мир."
+  }
+ },
+ "la vez": {
+  "_title": "la vez — раз",
+  "_sound": "бэс",
+  "_best": 1,
+  "_key": [
+   "бейсбол",
+   "безе",
+   "бис"
+  ],
+  "_assoc": [
+   "бейсболистка одним ударом биты отправляет мяч на Луну и показывает один палец: с одного раза",
+   "женщина, не глядя, бросает безе через плечо, и оно с первого раза приземляется на макушку пирамиды из безе",
+   "зал стоя требует «бис!», и певица поёт ещё раз: «бис» и значит «ещё раз»"
+  ],
+  "_why": [
+   "v читается как «б», а z как «с»: vez звучит «бэс», почти как начало слова «бейсбол»; попала с первого раза: раз",
+   "«БЕЗе» → VEZ: «бэз» звучит почти как «бэс»",
+   "«БИС» → VEZ: почти то же короткое «бис / бэс»; а «otra vez» по-испански и есть «ещё раз»"
+  ],
+  "1.1": "A woman baseball player in a cap and a striped uniform has just hit the ball with one mighty swing of her bat, and the ball flies in a long glowing arc straight up to the moon in the evening sky. She proudly raises one index finger, showing one. The catcher behind her sits with his mouth open. Stadium lights.",
+  "1.2": "A woman baseball player in a cap and a striped uniform hits exactly three balls at once with one mighty swing of her bat, and all three fly in long glowing arcs straight up to the moon in the evening sky. She proudly raises one index finger, showing one. The catcher behind her sits with his mouth open. Stadium lights.",
+  "1.3": "A gigantic glowing baseball as big as a house flies in a long arc straight up to the moon over an evening stadium, just hit with one mighty swing by a woman baseball player in a cap and a striped uniform, tiny beside it, who proudly raises one index finger. Tiny spectators in the stands gape.",
+  "2.1": "In a cozy home kitchen, a young woman in a striped apron tosses one white swirled meringue over her shoulder without looking, and it lands exactly on the very top of a tall pyramid of meringues on the table, on the first try. She proudly raises one index finger: just once! Her women friends at the table gasp and clap.",
+  "2.2": "In a cozy home kitchen, a young woman in a striped apron tosses exactly three white swirled meringues over her shoulder at once without looking, and all three land exactly on the tops of three tall pyramids of meringues on the table, on the first try. She proudly raises one index finger: just once! Her women friends gasp and clap.",
+  "2.3": "A gigantic white swirled meringue as big as a house flies through the air over a village and lands exactly on the very top of a pyramid of meringues as high as a tower, on the first try. Below, a young woman in a striped apron, tiny beside it, who has just tossed it, proudly raises one index finger, and tiny neighbors gasp.",
+  "3.1": "On a bright concert stage, a woman singer in a long sparkling gown bows with an armful of roses after her song. The whole audience in the hall is on its feet, applauding wildly, many raising one index finger: once more! She smiles, steps back to the microphone and takes a breath to sing again. Spotlights, flying roses.",
+  "3.2": "On a bright concert stage, exactly three women singers in long sparkling gowns bow together with armfuls of roses after their song. The whole packed hall is on its feet, applauding wildly, many raising one index finger: once more! The three singers smile, step back to three microphones and take a breath to sing again. Spotlights, flying roses.",
+  "3.3": "A gigantic bouquet of red roses as tall as a tower lands on a bright concert stage, thrown by an audience that demands one more song. On the stage a woman singer in a long sparkling gown, tiny beside it, bows and smiles, ready to sing again, and thousands of tiny spectators on their feet applaud, many raising one index finger.",
+  "_ru": {
+   "1.1": "Бейсболистка одним ударом биты отправляет мяч на Луну и показывает один палец: с одного раза.",
+   "1.2": "Бейсболистка в кепке и полосатой форме одним мощным ударом биты отбивает сразу три мяча, и все три летят длинными светящимися дугами прямо на Луну в вечернем небе. Она гордо поднимает один указательный палец: с одного раза. Кэтчер позади неё сидит, разинув рот. Огни стадиона.",
+   "1.3": "Над вечерним стадионом длинной дугой прямо к Луне летит гигантский светящийся бейсбольный мяч размером с дом: его одним мощным ударом биты только что отправила бейсболистка в кепке и полосатой форме, крошечная рядом с ним, и гордо поднимает один указательный палец. Крошечные зрители на трибунах разевают рты.",
+   "2.1": "На уютной домашней кухне молодая женщина в полосатом фартуке, не глядя, бросает через плечо одно белое витое безе, и оно с первого раза приземляется точно на самую макушку высокой пирамиды из безе на столе. Она гордо поднимает один указательный палец: с одного раза! Подруги за столом ахают и хлопают.",
+   "2.2": "На уютной домашней кухне молодая женщина в полосатом фартуке, не глядя, разом бросает через плечо три белых витых безе, и все три с первого раза приземляются точно на макушки трёх высоких пирамид из безе на столе. Она гордо поднимает один указательный палец: с одного раза! Подруги ахают и хлопают.",
+   "2.3": "Над деревней летит гигантское белое витое безе размером с дом и с первого раза приземляется точно на макушку пирамиды из безе высотой с башню. Внизу молодая женщина в полосатом фартуке, крошечная рядом с ним, которая только что его бросила, гордо поднимает один указательный палец, а крошечные соседи ахают.",
+   "3.1": "На ярко освещённой концертной сцене певица в длинном сверкающем платье с охапкой роз кланяется после песни. Весь зал стоит и бурно аплодирует, многие поднимают один указательный палец: ещё раз! Она улыбается, возвращается к микрофону и набирает воздуха, чтобы спеть снова. Прожекторы, летящие розы.",
+   "3.2": "На ярко освещённой концертной сцене три певицы в длинных сверкающих платьях с охапками роз вместе кланяются после песни. Весь битком набитый зал стоит и бурно аплодирует, многие поднимают один указательный палец: ещё раз! Три певицы улыбаются, возвращаются к трём микрофонам и набирают воздуха, чтобы спеть снова. Прожекторы, летящие розы.",
+   "3.3": "На ярко освещённую концертную сцену падает гигантский букет красных роз высотой с башню: его бросили зрители, которые требуют ещё одну песню. Певица в длинном сверкающем платье, крошечная рядом с ним, кланяется и улыбается, готовая спеть снова, а тысячи крошечных зрителей стоя аплодируют, многие поднимают один указательный палец."
+  }
+ },
+ "la mano": {
+  "_title": "la mano — рука",
+  "_sound": "мАно",
+  "_best": 1,
+  "_key": [
+   "маникюр",
+   "манеж",
+   "манипулятор"
+  ],
+  "_assoc": [
+   "огромная женская рука лежит на столике, и пять крошечных мастериц на лесенках красят каждый ноготь в свой цвет",
+   "акробатка ходит на руках по цирковому манежу и оставляет в опилках отпечатки ладоней",
+   "женщина-инженер управляет огромной роботизированной рукой, и та бережно поднимает сырое яйцо"
+  ],
+  "_why": [
+   "mano начинается как «маникюр», и это родня: маникюр значит «уход за рукой»; слово женского рода, хотя кончается на -o: la mano",
+   "«МАНеж» → MANo: то же начало «ман»",
+   "«МАНипулятор» → MANo: то же начало «ман»; и это родня: манипулятор идёт от латинского manus, «рука»"
+  ],
+  "1.1": "One enormous elegant woman's hand, as big as a sofa, lies palm down on a manicure table in a beauty salon. Exactly five tiny women nail technicians stand on little ladders, one at each finger, and paint each fingernail a different bright color with small brushes. Bottles of nail polish stand around. Pink salon, bright light.",
+  "1.2": "One enormous hand, as big as a sofa, lies palm down on a manicure table in a beauty salon. At each finger, exactly three tiny women nail technicians stand on little ladders and paint the fingernail together in three bright stripes, a different color on every nail. Rows of nail polish bottles stand around. Pink salon, bright light.",
+  "1.3": "In a town square lies a gigantic marble hand of an ancient statue, as big as a house, palm down on a stone pedestal. Exactly five tiny women nail technicians on tall ladders, one at each finger, paint its fingernails in different bright colors with small brushes, and tiny passers-by stop and stare in amazement. Sunny day.",
+  "2.1": "Under a striped circus big top, a woman acrobat in a sparkly long-sleeved costume and leggings walks on her hands around the sawdust ring, legs pointing straight up, smiling. Her palms press firmly into the sawdust, leaving a trail of handprints. The audience in the stands applauds, spotlights shine. Festive circus.",
+  "2.2": "Under a striped circus big top, exactly three women acrobats in sparkly long-sleeved costumes and leggings walk on their hands in a line around the sawdust ring, legs pointing straight up, smiling. Their palms leave three long trails of handprints in the sawdust. The packed audience applauds, spotlights shine. Festive circus.",
+  "2.3": "A gigantic circus ring as wide as a lake lies under a striped big top as tall as a mountain. Across its sawdust a woman acrobat in a sparkly long-sleeved costume, tiny beside it, walks on her hands, leaving an endless trail of handprints, and thousands of tiny spectators in the towering stands applaud.",
+  "3.1": "In a bright factory hall, a woman engineer in a blue work jacket and safety glasses stands at a control panel and guides a huge yellow robotic arm. Its big metal hand with five jointed fingers gently picks up a single raw egg from a tray without breaking it. The women workers around hold their breath. Clean modern workshop.",
+  "3.2": "In a bright factory hall, a woman engineer in a blue work jacket and safety glasses stands at a control panel and guides exactly three huge yellow robotic arms in a row. Their big metal hands with five jointed fingers gently pick up three raw eggs at once and pass them from hand to hand without breaking them. The women workers around hold their breath.",
+  "3.3": "A gigantic yellow robotic arm as tall as a skyscraper rises over a factory yard, and its huge metal hand with five jointed fingers gently holds one ordinary raw egg between two fingertips. At its base a woman engineer at a control panel, tiny beside it, guides it, and tiny workers all around hold their breath.",
+  "_ru": {
+   "1.1": "Огромная женская рука лежит на столике, и пять крошечных мастериц на лесенках красят каждый ноготь в свой цвет.",
+   "1.2": "Огромная рука размером с диван лежит ладонью вниз на маникюрном столике в салоне красоты. У каждого пальца на маленьких лесенках стоят три крошечные мастерицы маникюра и вместе раскрашивают ноготь тремя яркими полосками, на каждом ногте свои цвета. Вокруг рядами стоят флакончики лака. Розовый салон, яркий свет.",
+   "1.3": "Посреди городской площади на каменном постаменте ладонью вниз лежит гигантская мраморная рука античной статуи размером с дом. Пять крошечных мастериц маникюра на высоких лестницах, по одной у каждого пальца, маленькими кисточками красят её ногти в разные яркие цвета, а крошечные прохожие останавливаются и изумлённо смотрят. Солнечный день.",
+   "2.1": "Под полосатым куполом цирка акробатка в сверкающем костюме с длинными рукавами и леггинсах ходит на руках по посыпанному опилками манежу, ноги вытянуты прямо вверх, она улыбается. Её ладони крепко упираются в опилки и оставляют цепочку отпечатков рук. Зрители на трибунах аплодируют, светят прожекторы. Праздничный цирк.",
+   "2.2": "Под полосатым куполом цирка три акробатки в сверкающих костюмах с длинными рукавами и леггинсах друг за другом ходят на руках по посыпанному опилками манежу, ноги вытянуты прямо вверх, они улыбаются. Их ладони оставляют в опилках три длинные цепочки отпечатков рук. Полный зал аплодирует, светят прожекторы. Праздничный цирк.",
+   "2.3": "Под полосатым куполом высотой с гору раскинулся гигантский цирковой манеж шириной с озеро. По его опилкам ходит на руках акробатка в сверкающем костюме с длинными рукавами, крошечная рядом с ним, оставляя бесконечную цепочку отпечатков рук, а тысячи крошечных зрителей на высоченных трибунах аплодируют.",
+   "3.1": "В светлом заводском цехе женщина-инженер в синей рабочей куртке и защитных очках стоит у пульта и управляет огромной жёлтой роботизированной рукой. Её большая металлическая кисть с пятью шарнирными пальцами бережно поднимает с подноса одно сырое яйцо, не разбив его. Работницы вокруг затаили дыхание. Чистый современный цех.",
+   "3.2": "В светлом заводском цехе женщина-инженер в синей рабочей куртке и защитных очках стоит у пульта и управляет тремя огромными жёлтыми роботизированными руками в ряд. Их большие металлические кисти с пятью шарнирными пальцами разом поднимают три сырых яйца и передают их из руки в руку, не разбив. Работницы вокруг затаили дыхание.",
+   "3.3": "Над заводским двором поднимается гигантская жёлтая роботизированная рука высотой с небоскрёб, и её огромная металлическая кисть с пятью шарнирными пальцами бережно держит кончиками двух пальцев одно обычное сырое яйцо. У её основания женщина-инженер за пультом, крошечная рядом с ней, управляет ею, а крошечные рабочие вокруг затаили дыхание."
+  }
+ },
+ "el tema": {
+  "_title": "el tema — тема",
+  "_sound": "тЭма",
+  "_best": 1,
+  "_key": [
+   "тема",
+   "теорема",
+   "система"
+  ],
+  "_assoc": [
+   "учитель показывает указкой на доску с одной большой морковью, и весь класс в костюмах морковок рисует морковь",
+   "двое мужчин в кафе горячо спорят над салфеткой с теоремой Пифагора: вот тема их спора",
+   "мужчина сделал Солнечную систему темой всей своей гостиной: лампа-солнце, планеты на кольцах, звёздный ковёр"
+  ],
+  "_why": [
+   "tema это наша «тема», слова родственные; слово мужского рода, хотя кончается на -a: el tema",
+   "«теорЕМА» → tEMA: тот же конец «-ема» с ударением на «е»",
+   "«сисТЕМА» → TEMA: в конце слышно целое «тема» с ударением на «е»"
+  ],
+  "1.1": "A male teacher in a classroom points with a pointer at a blackboard on which there is only one big chalk drawing of a carrot. All the pupils at their desks wear orange carrot costumes with green leafy hats, and every one of them draws a carrot in a notebook. A real carrot lies on the teacher's desk. Bright classroom.",
+  "1.2": "A male teacher in a classroom points with a pointer at a blackboard on which there are exactly three big chalk drawings of carrots. All the adult students at their desks wear orange carrot costumes with green leafy hats, and every one of them draws three carrots in a notebook. Exactly three real carrots lie on the desk of the teacher. Bright classroom.",
+  "1.3": "A gigantic orange carrot as tall as a house stands upright in a schoolyard beside an outdoor blackboard. A male teacher with a pointer, tiny beside it, points up at it, and rows of tiny adult students in carrot costumes with green leafy hats sit at desks on the grass, drawing it in their notebooks.",
+  "2.1": "In a cozy cafe, two men in sweaters argue passionately across a small round table, both jabbing their fingers at a paper napkin on which a right triangle with a square drawn on each of its three sides is sketched. Their speech bubbles show the same triangle with squares. Coffee cups tremble. Other guests turn to look.",
+  "2.2": "In a cozy cafe, exactly three men in sweaters argue passionately around a small round table, all jabbing their fingers at a paper napkin with a right triangle and a square drawn on each of its three sides. Above them float dozens of speech bubbles, each showing the same triangle with squares. Coffee cups tremble, other guests turn to look.",
+  "2.3": "Over a city square rises a gigantic right triangle with a square on each of its three sides, built of steel beams as tall as a skyscraper, like a monument. Under it, two men in sweaters, tiny beside it, still argue passionately, pointing up at it, and tiny passers-by stop to listen.",
+  "3.1": "A man has made the solar system the theme of his whole living room: a glowing sun lamp hangs in the center of the ceiling with planets on thin rings circling around it, the rug is a starry sky, the cushions are round planets, and he sits in an armchair in a sweater covered with little planets, beaming proudly. Cozy evening light.",
+  "3.2": "A man has made the solar system the theme of his whole house: in each of exactly three rooms a glowing sun lamp hangs from the ceiling with planets on thin rings circling it, starry rugs cover the floors, planet cushions lie everywhere, and he, in a sweater covered with little planets, proudly shows it all to his amazed friends.",
+  "3.3": "A gigantic model of the solar system as big as a whole town hangs over a village: a glowing sun as big as a hill and planets on enormous rings slowly circling above the roofs. Below, a man in a sweater covered with little planets, tiny beside it, proudly points up at his creation, and tiny villagers stare open-mouthed.",
+  "_ru": {
+   "1.1": "Учитель показывает указкой на доску, где нарисована одна большая морковь, и весь класс в костюмах морковок рисует морковь.",
+   "1.2": "Учитель в классе показывает указкой на доску, где мелом нарисованы три большие морковки. Все взрослые ученики за партами в оранжевых костюмах морковок с зелёными шапками-ботвой, и каждый рисует в тетради три морковки. На учительском столе лежат три настоящие морковки. Светлый класс.",
+   "1.3": "Во дворе школы рядом с уличной доской торчком стоит гигантская оранжевая морковь высотой с дом. Учитель с указкой, крошечный рядом с ней, показывает на неё, а ряды крошечных взрослых учеников в костюмах морковок с зелёными шапками-ботвой сидят за партами прямо на траве и рисуют её в тетрадях.",
+   "2.1": "В уютном кафе двое мужчин в свитерах горячо спорят за маленьким круглым столиком и оба тычут пальцами в бумажную салфетку, на которой нарисован прямоугольный треугольник с квадратом на каждой из трёх сторон. В их облачках реплик тот же треугольник с квадратами. Кофейные чашки дрожат. Другие посетители оборачиваются.",
+   "2.2": "В уютном кафе трое мужчин в свитерах горячо спорят за маленьким круглым столиком и все тычут пальцами в бумажную салфетку с прямоугольным треугольником и квадратом на каждой из трёх сторон. Над ними висят десятки облачков реплик, и в каждом тот же треугольник с квадратами. Кофейные чашки дрожат, другие посетители оборачиваются.",
+   "2.3": "Над городской площадью, как памятник, поднимается гигантский прямоугольный треугольник с квадратом на каждой из трёх сторон, сваренный из стальных балок высотой с небоскрёб. Под ним двое мужчин в свитерах, крошечные рядом с ним, всё так же горячо спорят, показывая на него вверх, а крошечные прохожие останавливаются послушать.",
+   "3.1": "Мужчина сделал Солнечную систему темой всей своей гостиной: в центре потолка висит светящийся шар-солнце, вокруг него на тонких кольцах кружат планеты, ковёр — звёздное небо, диванные подушки — круглые планеты, а сам он сидит в кресле в свитере с маленькими планетами и гордо сияет. Уютный вечерний свет.",
+   "3.2": "Мужчина сделал Солнечную систему темой всего дома: в каждой из трёх комнат под потолком висит светящийся шар-солнце, вокруг которого на тонких кольцах кружат планеты, полы покрыты звёздными коврами, повсюду лежат подушки-планеты, а сам он в свитере с маленькими планетами гордо показывает всё это изумлённым друзьям.",
+   "3.3": "Над деревней висит гигантская модель Солнечной системы размером с целый город: светящееся солнце размером с холм и планеты на огромных кольцах медленно кружат над крышами. Внизу мужчина в свитере с маленькими планетами, крошечный рядом с ней, гордо показывает вверх на своё творение, а крошечные жители смотрят, разинув рты."
+  }
+ },
+ "el diccionario": {
+  "_title": "el diccionario — словарь",
+  "_sound": "диксьонАрьо",
+  "_best": 1,
+  "_key": [
+   "дикобраз",
+   "гербарий",
+   "террариум"
+  ],
+  "_assoc": [
+   "дикобраз в очках листает толстенный словарь, а выписанные слова наколол листочками на свои иголки",
+   "ботаник раскрывает толстый словарь, а между страницами засушенные цветы, как в гербарии",
+   "мужчина сидит внутри стеклянного террариума и читает словарь, а лягушка снаружи разглядывает его, как питомца"
+  ],
+  "_why": [
+   "diccionario начинается как «дикобраз»: «дик-сьонарьо»; родня слову «дикция» и английскому dictionary",
+   "«гербАРИЙ» → diccionARIo: тот же конец «-арий / -арьо» с ударением на «а»",
+   "«террАРИум» → diccionARIo: та же середина «-ари-» с ударением на «а»"
+  ],
+  "1.1": "A porcupine in round glasses sits at a desk in front of one enormously thick open book with many colored ribbon bookmarks and index tabs on the edge of its pages. Dozens of small blank paper notes are pinned onto its long quills, and it pins on one more with its paw. Cozy study with a desk lamp, the porcupine is diligent.",
+  "1.2": "Exactly three porcupines in round glasses sit side by side at a long desk in front of exactly three enormously thick open books with many colored cloth bookmarks and index tabs on the edges of their pages. Dozens of small blank paper notes are pinned onto their long quills, and each pins on one more with its paw. Cozy study with desk lamps.",
+  "1.3": "A gigantic porcupine in round glasses, as big as a house, sits in a town square in front of an enormously thick open book as tall as a tower, with colored cloth bookmarks. Thousands of small blank paper notes are pinned onto its quills like leaves on a tree, and tiny townspeople on ladders stare up at them. Sunny day.",
+  "2.1": "A bearded man botanist in a tweed jacket opens an enormously thick old dictionary at his desk, and between all its pages lie pressed flowers, leaves and ferns, flattened and dried like in a herbarium. A pressed poppy slips out, and he catches it with a delighted smile. Cozy study, warm lamp light.",
+  "2.2": "A bearded man botanist in a tweed jacket stands at a long desk with exactly three enormously thick old dictionaries open side by side, and between all their pages lie pressed flowers, leaves and ferns, flattened and dried like in a herbarium. Pressed poppies and daisies flutter out of all three, and he tries to catch them with a delighted smile.",
+  "2.3": "A gigantic old dictionary as tall as a house stands open in a botanical garden, and between its huge pages lie whole pressed trees, giant sunflowers and ferns, flattened and dried like in a herbarium. A bearded man botanist in a tweed jacket, tiny beside it, climbs a ladder to the pages, and tiny visitors stare in amazement.",
+  "3.1": "A man in a cardigan sits inside a big glass terrarium among ferns, moss and stones, calmly reading an enormously thick dictionary. Outside the glass, a big green tree frog presses its face and sticky fingers to the wall of the terrarium and watches him with huge curious eyes, as if he were the pet. Cozy room.",
+  "3.2": "Exactly three men in cardigans sit inside a big glass terrarium among ferns, moss and stones, each calmly reading an enormously thick dictionary. Outside the glass, a whole family of big green tree frogs press their faces and sticky fingers to the walls and watch them with huge curious eyes, as if the men were the pets. Cozy room.",
+  "3.3": "A gigantic glass terrarium as big as a house stands in a park, full of ferns, moss and stones, and inside it a man in a cardigan, tiny beside it, calmly reads an enormously thick dictionary. Huge green tree frogs press their faces to the glass from outside, and tiny passers-by gather around and stare.",
+  "_ru": {
+   "1.1": "Дикобраз в очках листает толстенный словарь, а выписанные слова наколол листочками на свои иголки.",
+   "1.2": "Три дикобраза в круглых очках сидят рядом за длинным столом перед тремя толстенными раскрытыми словарями с множеством разноцветных тканевых закладок и выступов-указателей на обрезе страниц. На их длинные иголки наколоты десятки маленьких чистых бумажных листочков, и каждый лапой накалывает ещё один. Уютный кабинет с настольными лампами.",
+   "1.3": "Посреди городской площади сидит гигантский дикобраз в круглых очках размером с дом перед толстенным раскрытым словарём высотой с башню с разноцветными тканевыми закладками. На его иголки, как листья на дерево, наколоты тысячи маленьких чистых бумажных листочков, а крошечные горожане на лестницах смотрят на них снизу вверх. Солнечный день.",
+   "2.1": "Бородатый мужчина-ботаник в твидовом пиджаке раскрывает за столом толстенный старый словарь, а между всеми его страницами лежат засушенные цветы, листья и папоротники, расплющенные, как в гербарии. Выскальзывает засушенный мак, и ботаник с восторженной улыбкой ловит его. Уютный кабинет, тёплый свет лампы.",
+   "2.2": "Бородатый мужчина-ботаник в твидовом пиджаке стоит у длинного стола, на котором рядом раскрыты три толстенных старых словаря, а между всеми их страницами лежат засушенные цветы, листья и папоротники, расплющенные, как в гербарии. Из всех трёх вылетают засушенные маки и ромашки, и ботаник с восторженной улыбкой пытается их поймать.",
+   "2.3": "В ботаническом саду стоит раскрытый гигантский старый словарь высотой с дом, а между его огромными страницами лежат целые засушенные деревья, гигантские подсолнухи и папоротники, расплющенные, как в гербарии. Бородатый мужчина-ботаник в твидовом пиджаке, крошечный рядом с ним, взбирается к страницам по лестнице, а крошечные посетители смотрят в изумлении.",
+   "3.1": "Мужчина в кардигане сидит внутри большого стеклянного террариума среди папоротников, мха и камней и спокойно читает толстенный словарь. Снаружи большая зелёная квакша прижалась мордочкой и липкими пальчиками к стеклу террариума и с огромным любопытством смотрит на него, будто это он здесь питомец. Уютная комната.",
+   "3.2": "Трое мужчин в кардиганах сидят внутри большого стеклянного террариума среди папоротников, мха и камней, и каждый спокойно читает толстенный словарь. Снаружи целое семейство больших зелёных квакш прижалось мордочками и липкими пальчиками к стеклу и с огромным любопытством смотрит на них, будто это мужчины здесь питомцы. Уютная комната.",
+   "3.3": "В парке стоит гигантский стеклянный террариум размером с дом, полный папоротников, мха и камней, а внутри мужчина в кардигане, крошечный рядом с ним, спокойно читает толстенный словарь. Снаружи к стеклу прижались мордочками огромные зелёные квакши, а крошечные прохожие собираются вокруг и глазеют."
+  }
  }
 }
