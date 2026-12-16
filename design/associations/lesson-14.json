@@ -482,5 +482,245 @@
    "3.2": "На горном хребте три официанта в белых пиджаках накрывают в ряд три обеденных стола у самого края обрыва: стелют белые скатерти и расставляют тарелки, вилки, бокалы и свечи. За ними раскинулась захватывающая широкая панорама: снежные пики, зелёная долина, извилистая река и крошечные деревушки в лучах вечернего солнца.",
    "3.3": "Внутри круглого зала по стенам сплошным кольцом тянется гигантская панорамная картина размером со стадион: снежные горы, долина и извилистая река, такие настоящие, что кажутся бесконечными. Посреди зала крошечные официанты в белых пиджаках накрывают длинный обеденный стол: белая скатерть, тарелки, вилки, бокалы и свечи."
   }
+ },
+ "tener hambre": {
+  "_title": "tener hambre — быть голодным",
+  "_sound": "тэнЭр Амбрэ",
+  "_best": 1,
+  "_key": [
+   "тенор и гамбургер",
+   "тоннель и гамбургер",
+   "тенор в сомбреро"
+  ],
+  "_assoc": [
+   "тенор во фраке поёт на сцене и тянет руки к огромному гамбургеру, который висит над ним, а в животе у него урчит",
+   "голодный мужчина ползёт по тёмному тоннелю, а в конце вместо света сияет сочный гамбургер",
+   "голодный тенор протягивает повару перевёрнутое сомбреро вместо миски и жалобно поёт"
+  ],
+  "_why": [
+   "tener начинается как «тенор»; h не читается: hambre звучит «амбрэ», почти как «(г)амбургер»; дословно «иметь голод»: быть голодным",
+   "«тоННЕЛЬ» → teNER: почти то же «тонэль/тенэр», ударение на втором слоге; а «гАМБургер» → hAMBre, как в карточке",
+   "«ТЕНОР» → TENER, как в карточке; «сОМБРЕро» → hAMBRE: внутри то же «омбре/амбре»"
+  ],
+  "1.1": "A plump opera tenor in a black tailcoat and a white bow tie sings on stage with his mouth wide open and stretches both hands up toward one giant juicy hamburger that hangs just out of reach in the spotlight above him. His round belly rumbles, shown by small wavy lines, and drool drips from his lip. Opera stage, red curtain.",
+  "1.2": "Exactly three opera tenors in black tailcoats and white bow ties stand in a row on stage, sing with their mouths wide open and stretch their hands up toward three giant juicy hamburgers that hang just out of reach in three spotlights above them. Their bellies rumble, shown by small wavy lines, and drool drips from their lips. Opera stage, red curtain.",
+  "1.3": "A gigantic juicy hamburger as big as a house hangs in the spotlight high above an opera stage. Below it, a tiny opera tenor in a black tailcoat and a white bow tie sings with his mouth wide open and stretches both hands up toward it, his belly rumbling with small wavy lines and drool dripping from his lip. Tiny musicians in the orchestra pit stare up. Red curtain.",
+  "2.1": "A hungry man in a hard hat with a headlamp crawls on his knees through a long dark tunnel dug into a hill, his belly rumbling, shown by small wavy lines, and drool dripping from his lip. At the far end of the tunnel, instead of daylight, glows one juicy hamburger, and he stretches his hand toward it with longing eyes.",
+  "2.2": "Exactly three hungry men in hard hats with headlamps crawl one after another on their knees through a long dark tunnel dug into a hill, their bellies rumbling with small wavy lines and drool dripping from their lips. At the far end of the tunnel, instead of daylight, glow three juicy hamburgers, and the men stretch their hands toward them with longing eyes.",
+  "2.3": "A tiny hungry man in a hard hat with a headlamp crawls on his knees through a gigantic dark tunnel as wide as a river, cut through a whole mountain, his belly rumbling with small wavy lines. At the far end of the tunnel, instead of daylight, glows a juicy hamburger as big as a house, and tiny workers at the entrance stare after him.",
+  "3.1": "A hungry opera tenor in a black tailcoat and a white bow tie stands at a street stall with a big steaming pot and holds out his huge upturned sombrero with both hands like a giant bowl, begging the cook with a ladle in a pleading aria to fill it to the brim. His belly rumbles, shown by small wavy lines, and drool drips from his lip. Sunny square.",
+  "3.2": "Exactly three hungry opera tenors in black tailcoats and white bow ties stand in a row at a street stall with a big steaming pot and hold out three huge upturned sombreros like giant bowls, begging the cook with a ladle in a pleading aria to fill them to the brim. Their bellies rumble, shown by small wavy lines, and drool drips from their lips. Sunny square.",
+  "3.3": "In a sunny square lies a gigantic upturned sombrero as big as a pond, like a giant bowl. At its rim, a tiny hungry opera tenor in a black tailcoat and a white bow tie sings a pleading aria to a tiny cook with a ladle beside a tiny soup pot, his belly rumbling with small wavy lines, and tiny passers-by stop and stare.",
+  "_ru": {
+   "1.1": "Тенор во фраке поёт на сцене и тянет руки к огромному гамбургеру, который висит над ним, а в животе у него урчит.",
+   "1.2": "Три оперных тенора во фраках и белых галстуках-бабочках стоят в ряд на сцене, поют, широко открыв рты, и тянут руки к трём огромным сочным гамбургерам, которые висят прямо над ними в лучах трёх прожекторов, но до них не достать. В животах у них урчит — это видно по маленьким волнистым линиям, — а с губ капают слюнки. Оперная сцена, красный занавес.",
+   "1.3": "Гигантский сочный гамбургер размером с дом висит в луче прожектора высоко над оперной сценой. Под ним крошечный оперный тенор во фраке и белом галстуке-бабочке поёт, широко открыв рот, и тянет к нему обе руки; в животе у него урчит — видны маленькие волнистые линии, — а с губы капает слюнка. Крошечные музыканты в оркестровой яме смотрят вверх. Красный занавес.",
+   "2.1": "Голодный мужчина в каске с фонариком ползёт на коленях по длинному тёмному тоннелю, прорытому в холме; в животе у него урчит — видны маленькие волнистые линии, — а с губы капает слюнка. В дальнем конце тоннеля вместо дневного света сияет один сочный гамбургер, и мужчина с тоской тянет к нему руку.",
+   "2.2": "Трое голодных мужчин в касках с фонариками ползут друг за другом на коленях по длинному тёмному тоннелю, прорытому в холме; в животах у них урчит — видны маленькие волнистые линии, — а с губ капают слюнки. В дальнем конце тоннеля вместо дневного света сияют три сочных гамбургера, и мужчины с тоской тянут к ним руки.",
+   "2.3": "Крошечный голодный мужчина в каске с фонариком ползёт на коленях по гигантскому тёмному тоннелю шириной с реку, прорубленному сквозь целую гору; в животе у него урчит — видны маленькие волнистые линии. В дальнем конце тоннеля вместо дневного света сияет сочный гамбургер размером с дом, а крошечные рабочие у входа смотрят ему вслед.",
+   "3.1": "Голодный оперный тенор во фраке и белом галстуке-бабочке стоит у уличного прилавка с большой дымящейся кастрюлей и обеими руками протягивает своё огромное перевёрнутое сомбреро, как гигантскую миску, жалобной арией умоляя повара с половником наполнить его до краёв. В животе у него урчит — видны маленькие волнистые линии, — с губы капает слюнка. Солнечная площадь.",
+   "3.2": "Три голодных оперных тенора во фраках и белых галстуках-бабочках стоят в ряд у уличного прилавка с большой дымящейся кастрюлей и протягивают три огромных перевёрнутых сомбреро, как гигантские миски, жалобной арией умоляя повара с половником наполнить их до краёв. В животах у них урчит — видны маленькие волнистые линии, — с губ капают слюнки. Солнечная площадь.",
+   "3.3": "Посреди солнечной площади, как гигантская миска, лежит перевёрнутое сомбреро размером с пруд. У его края крошечный голодный оперный тенор во фраке и белом галстуке-бабочке жалобной арией умоляет крошечного повара с половником у крошечной кастрюльки супа; в животе у тенора урчит — видны маленькие волнистые линии, — а крошечные прохожие останавливаются и смотрят."
+  }
+ },
+ "probablemente": {
+  "_title": "probablemente — вероятно",
+  "_sound": "пробаблемЭнтэ",
+  "_best": 1,
+  "_key": [
+   "проба",
+   "Робинзон",
+   "пробка"
+  ],
+  "_assoc": [
+   "мужчина в плаще под тёмной тучей выставил ладонь вверх: пробует, пошёл ли дождь",
+   "бородатый отшельник на необитаемом острове разглядывает след босой ноги на песке: вероятно, тут есть кто-то ещё",
+   "у рыбака поплавок из бутылочной пробки ныряет в воду: вероятно, клюёт"
+  ],
+  "_why": [
+   "probablemente начинается как «проба»; проба показала: вероятно, будет дождь; окончание -mente это наше «-но»",
+   "«РОБинзон» → pROBablemente: то же «роб»",
+   "«ПРОБка» → PROBablemente: то же начало «проб»"
+  ],
+  "1.1": "A man in a raincoat stands outdoors under one huge dark storm cloud that hangs right above his head. He holds a closed umbrella in one hand and stretches the open palm of the other hand out and up, testing whether rain is falling, looking up doubtfully. One single first drop falls toward his palm. The rest of the sky is sunny.",
+  "1.2": "Exactly three men in raincoats stand in a row outdoors under exactly three huge dark storm clouds, one cloud right above each head. Each holds a closed umbrella in one hand and stretches the open palm of the other hand out and up, testing whether rain is falling, looking up doubtfully. One single first drop falls toward each palm. The rest of the sky is sunny.",
+  "1.3": "A gigantic dark storm cloud as big as a whole town hangs over a sunny park, and under it a tiny man in a raincoat holds a closed umbrella and stretches the open palm of his other hand up, testing whether rain is falling, looking up doubtfully. One single first drop as big as a melon falls toward his palm. Tiny passers-by look up too.",
+  "2.1": "On the sandy beach of a small uninhabited island, a bearded castaway in shaggy goatskin clothes and a pointed fur cap, with a homemade fur umbrella over his shoulder, crouches and stares at one big bare human footprint in the wet sand. He scratches his beard thoughtfully: probably someone else is on the island. A question mark floats above him. Palm trees, a hut of branches.",
+  "2.2": "On the sandy beach of a small uninhabited island, a bearded castaway in shaggy goatskin clothes and a pointed fur cap, with a homemade fur umbrella over his shoulder, crouches and stares at exactly three big bare human footprints in a row in the wet sand, leading into the jungle. He scratches his beard thoughtfully: probably someone else is on the island. Three question marks float above him.",
+  "2.3": "A gigantic bearded castaway as tall as a tower, in shaggy goatskin clothes and a pointed fur cap, bends low over the beach of a small uninhabited island and stares at one tiny bare human footprint in the wet sand, scratching his beard: probably someone else is on the island. Palm trees reach only to his knees, and tiny seagulls and crabs watch him.",
+  "3.1": "On a quiet misty lake at dawn, a fisherman in a cap sits on a wooden pier with a fishing rod. His float is a big brown bottle cork with a feather stuck in it, and it bobs and dips into the water with small ripples. The fisherman half rises, gripping the rod, eyes wide: probably a bite! A question mark floats above him.",
+  "3.2": "On a quiet misty lake at dawn, a fisherman in a cap sits on a wooden pier with exactly three fishing rods. Each float is a big brown bottle cork with a feather stuck in it, and all three corks bob and dip into the water at once with small ripples. The fisherman half rises, looking from one cork to another, eyes wide: probably a bite! Three question marks float above him.",
+  "3.3": "On a quiet misty lake floats a gigantic brown bottle cork as big as a hut, serving as a fishing float, with a feather as tall as a tree stuck in it. It bobs and dips into the water, sending out wide ripples. On the pier, a tiny fisherman in a cap grips his rod with wide eyes: probably a bite! Tiny frogs on the lily pads stare.",
+  "_ru": {
+   "1.1": "Мужчина в плаще стоит под тёмной тучей, зонт ещё закрыт, а ладонь выставил вверх: пробует, пошёл ли дождь.",
+   "1.2": "Трое мужчин в плащах стоят в ряд под открытым небом, и над головой у каждого висит своя огромная тёмная грозовая туча. Каждый держит в одной руке закрытый зонт, а ладонь другой выставил вверх: пробует, пошёл ли дождь, и с сомнением смотрит на небо. К каждой ладони летит одна-единственная первая капля. Остальное небо солнечное.",
+   "1.3": "Над солнечным парком висит гигантская тёмная грозовая туча размером с целый город, а под ней крошечный мужчина в плаще держит закрытый зонт и выставил вверх ладонь другой руки: пробует, пошёл ли дождь, и с сомнением смотрит на небо. К его ладони летит одна-единственная первая капля размером с дыню. Крошечные прохожие тоже смотрят вверх.",
+   "2.1": "На песчаном берегу маленького необитаемого острова бородатый отшельник в лохматой одежде из козьих шкур и остроконечной меховой шапке, с самодельным меховым зонтом на плече, присел на корточки и разглядывает один большой след босой человеческой ноги на мокром песке. Он задумчиво чешет бороду: вероятно, на острове есть кто-то ещё. Над ним висит вопросительный знак. Пальмы, шалаш из веток.",
+   "2.2": "На песчаном берегу маленького необитаемого острова бородатый отшельник в лохматой одежде из козьих шкур и остроконечной меховой шапке, с самодельным меховым зонтом на плече, присел на корточки и разглядывает три больших следа босых человеческих ног, которые цепочкой уходят по мокрому песку в джунгли. Он задумчиво чешет бороду: вероятно, на острове есть кто-то ещё. Над ним висят три вопросительных знака.",
+   "2.3": "Гигантский бородатый отшельник ростом с башню, в лохматой одежде из козьих шкур и остроконечной меховой шапке, низко склонился над берегом маленького необитаемого острова и разглядывает один крошечный след босой человеческой ноги на мокром песке, почёсывая бороду: вероятно, на острове есть кто-то ещё. Пальмы достают ему только до колен, а крошечные чайки и крабы смотрят на него.",
+   "3.1": "На тихом туманном озере на рассвете рыбак в кепке сидит на деревянных мостках с удочкой. Поплавком у него служит большая коричневая бутылочная пробка с воткнутым пёрышком, и она покачивается и ныряет в воду, расходятся мелкие круги. Рыбак привстал, вцепившись в удочку, глаза округлились: вероятно, клюёт! Над ним висит вопросительный знак.",
+   "3.2": "На тихом туманном озере на рассвете рыбак в кепке сидит на деревянных мостках с тремя удочками. Поплавок у каждой — большая коричневая бутылочная пробка с воткнутым пёрышком, и все три пробки разом покачиваются и ныряют, расходятся мелкие круги. Рыбак привстал и переводит взгляд с одной пробки на другую, глаза округлились: вероятно, клюёт! Над ним висят три вопросительных знака.",
+   "3.3": "На тихом туманном озере плавает гигантская коричневая бутылочная пробка размером с избушку — это поплавок, и в неё воткнуто перо высотой с дерево. Пробка покачивается и ныряет, по воде расходятся широкие круги. На мостках крошечный рыбак в кепке вцепился в удочку, глаза округлились: вероятно, клюёт! Крошечные лягушки на листьях кувшинок смотрят во все глаза."
+  }
+ },
+ "seguramente": {
+  "_title": "seguramente — непременно",
+  "_sound": "сэгурамЭнтэ",
+  "_best": 1,
+  "_key": [
+   "сёгун",
+   "сугроб",
+   "курица"
+  ],
+  "_assoc": [
+   "сёгун в доспехах стоит на холме в предрассветной темноте и уверенно указывает веером туда, где показывается край солнца",
+   "мужчина утром открывает дверь, уже держа лопату: за дверью, как каждое утро, непременно сугроб",
+   "фермер, не глядя, держит сковородку под курятником, и курица непременно сносит яйцо прямо в неё"
+  ],
+  "_why": [
+   "seguramente начинается как «сёгун»; сёгун знает: солнце взойдёт непременно",
+   "«СУГРоб» → SEGURamente: та же цепочка «с-г-р»: «сугр/сегур»",
+   "«КУРица» → seGURamente: «кур/гур», разница в одном звуке"
+  ],
+  "1.1": "A shogun in ornate samurai armor and a horned helmet stands on a hilltop in the dark before dawn and points confidently with a folded war fan at the horizon, exactly where the first bright edge of the rising sun appears. His other fist rests on his hip, his chin is raised, absolutely certain. Dark blue sky, golden glow.",
+  "1.2": "Exactly three shoguns in ornate samurai armor and horned helmets stand in a row on a hilltop in the dark before dawn and point confidently with folded fans at the horizon, exactly where the first bright edge of the rising sun appears. Each rests his other fist on his hip, chin raised, absolutely certain. Dark blue sky, warm glow.",
+  "1.3": "A gigantic shogun as tall as a mountain, in ornate samurai armor and a horned helmet, stands over a sleeping valley in the dark before dawn and points confidently with a folded fan as big as a bridge at the horizon, exactly where the first bright edge of the rising sun appears. Tiny villagers come out of their houses and look where he points.",
+  "2.1": "Early on a winter morning, a man in a knitted hat and a warm coat opens his front door, already holding a snow shovel, calm and unsurprised: as surely as every morning, a huge snowdrift fills the whole doorway up to the top. He calmly starts to dig, and a neighbor across the street does the same. Snowy village, soft light.",
+  "2.2": "Early on a winter morning, exactly three men in knitted hats and warm coats open the front doors of three houses in a row, each already holding a snow shovel, calm and unsurprised: as surely as every morning, a huge snowdrift fills each doorway up to the top. All three calmly start to dig at the same moment. Snowy village, soft light.",
+  "2.3": "Early on a winter morning, as surely as every morning, a gigantic snowdrift as big as a hill has piled up right in front of a small village house, higher than its roof. A tiny man in a knitted hat and a warm coat stands in his open front door facing the white wall of snow, calmly holding a snow shovel, not surprised at all, and tiny neighbors with shovels wave to him.",
+  "3.1": "In a farmyard at sunrise, a calm farmer in a straw hat holds out a frying pan under a wooden hen house, absolutely sure of what will happen, and exactly at that moment a plump white hen on the roost lays a fresh egg that drops right into his pan. The farmer does not even look, he just smiles. A wooden fence, soft morning light.",
+  "3.2": "Exactly three calm farmers in straw hats stand in a row under a wooden hen house, each holding out a frying pan, and exactly at that moment three plump white hens on the roost lay three fresh eggs that drop right into the pans, as surely as every morning. The farmers do not even look, they just smile. A wooden fence, soft morning light.",
+  "3.3": "In a farmyard at sunrise sits a gigantic plump white hen as big as a house on a nest of straw. Below her, a tiny calm farmer in a straw hat holds out a frying pan, absolutely sure, as every morning, and exactly then she lays a fresh egg as big as a boulder that rolls gently toward his pan. Tiny neighbors laugh behind the fence.",
+  "_ru": {
+   "1.1": "Сёгун в доспехах стоит на холме в предрассветной темноте и уверенно указывает веером туда, где показывается край солнца.",
+   "1.2": "Три сёгуна в богато украшенных самурайских доспехах и рогатых шлемах стоят в ряд на вершине холма в предрассветной темноте и уверенно указывают сложенными веерами на горизонт — точно туда, где показывается первый яркий край восходящего солнца. Каждый упёр другой кулак в бок и поднял подбородок: они абсолютно уверены. Тёмно-синее небо, тёплое сияние.",
+   "1.3": "Гигантский сёгун ростом с гору, в богато украшенных самурайских доспехах и рогатом шлеме, стоит над спящей долиной в предрассветной темноте и уверенно указывает сложенным веером размером с мост на горизонт — точно туда, где показывается первый яркий край восходящего солнца. Крошечные жители выходят из домов и смотрят туда, куда он указывает.",
+   "2.1": "Ранним зимним утром мужчина в вязаной шапке и тёплом пальто открывает входную дверь, уже держа в руках лопату для снега, спокойный и ничуть не удивлённый: как и каждое утро, весь дверной проём до самого верха непременно закрывает огромный сугроб. Он невозмутимо начинает копать, а сосед через улицу делает то же самое. Заснеженная деревня, мягкий свет.",
+   "2.2": "Ранним зимним утром трое мужчин в вязаных шапках и тёплых пальто открывают входные двери трёх домов, стоящих в ряд, и у каждого в руках уже лопата для снега; все спокойны и ничуть не удивлены: как и каждое утро, каждый дверной проём до самого верха непременно закрывает огромный сугроб. Все трое невозмутимо начинают копать в один и тот же миг. Заснеженная деревня, мягкий свет.",
+   "2.3": "Ранним зимним утром, как и каждое утро, прямо перед маленьким деревенским домом непременно вырос гигантский сугроб размером с холм, выше крыши. Крошечный мужчина в вязаной шапке и тёплом пальто стоит в открытой двери перед белой стеной снега и невозмутимо держит лопату, ничуть не удивлённый, а крошечные соседи с лопатами машут ему.",
+   "3.1": "На скотном дворе на рассвете спокойный фермер в соломенной шляпе держит сковородку под деревянным курятником, абсолютно уверенный в том, что сейчас будет, и именно в этот миг пухлая белая курица на насесте сносит свежее яйцо, и оно падает прямо к нему в сковородку. Фермер даже не смотрит, он просто улыбается. Деревянный забор, мягкий утренний свет.",
+   "3.2": "Три спокойных фермера в соломенных шляпах стоят в ряд под деревянным курятником, и каждый держит сковородку, и именно в этот миг три пухлые белые курицы на насесте сносят три свежих яйца, и те падают прямо в сковородки, как непременно бывает каждое утро. Фермеры даже не смотрят, они просто улыбаются. Деревянный забор, мягкий утренний свет.",
+   "3.3": "На скотном дворе на рассвете сидит на соломенном гнезде гигантская пухлая белая курица размером с дом. Под ней крошечный спокойный фермер в соломенной шляпе, как и каждое утро, абсолютно уверенно держит сковородку, и именно тогда курица сносит свежее яйцо размером с валун, которое мягко катится к его сковородке. Крошечные соседи смеются за забором."
+  }
+ },
+ "creer que": {
+  "_title": "creer que — думать, что…",
+  "_sound": "крээр кэ",
+  "_best": 1,
+  "_key": [
+   "банкир и кетчуп",
+   "крекер и кекс",
+   "крейсер и кейс"
+  ],
+  "_assoc": [
+   "доверчивый банкир с повязкой на глазах наливает в хрустальный бокал кетчуп и думает, что это вино",
+   "доверчивый крекер с закрытыми глазами обнимает кекс и думает, что обнимает друга-крекера",
+   "крейсер с повязкой на глазах бросил якорь у плавающего кейса и думает, что это остров"
+  ],
+  "_why": [
+   "это банкир из creer, «верить», где ключом был «кредит», а que это «кетчуп» из вопроса ¿qué?; думать, что…",
+   "«КРЕкер и КЕкс» → CREer QUE: «крекер», как у слова creer, а «кекс», как у вопроса ¿qué?",
+   "«КРЕЙсер и КЕЙс» → CREer QUE: «крейсер», как у слова creer, а «кейс», как у вопроса ¿qué?"
+  ],
+  "1.1": "A plump trusting banker in a suit with a blindfold over his eyes sits at a festive dinner table and smiles happily, pouring thick red ketchup from a ketchup bottle into an elegant crystal wine glass, convinced that it is fine wine. He raises his little finger like a connoisseur. A waiter behind him covers his face with his hand. Candlelight.",
+  "1.2": "Exactly three trusting bankers in suits with blindfolds over their eyes sit in a row at a festive dinner table and smile happily, pouring thick red ketchup from ketchup bottles into tall crystal wine glasses, convinced that it is fine wine. Each raises his little finger like a connoisseur. A waiter behind them covers his face with his hand. Candlelight.",
+  "1.3": "A gigantic trusting banker as tall as a tower, in a suit with a blindfold over his eyes, sits at a festive table in a town square and happily pours thick red ketchup from a bottle as big as a tree into a crystal wine glass as big as a well, convinced that it is fine wine. Tiny waiters around him cover their faces with their hands. Candlelight.",
+  "2.1": "On a kitchen table, a living square cracker with a cartoon face, thin arms and legs, its eyes closed in blissful trust, tightly hugs a big cupcake with a swirl of cream on top, convinced that it is hugging its best friend, another cracker. A thought bubble above it shows two square crackers hugging. Its real cracker friend waves from a plate nearby in confusion. Soft morning light.",
+  "2.2": "On a kitchen table, exactly three living square crackers with cartoon faces, thin arms and legs, their eyes closed in blissful trust, each tightly hug a big cupcake with a swirl of cream, convinced that they are hugging their best friends, other crackers. A thought bubble above each shows two crackers hugging. Their real cracker friends wave from a plate in confusion.",
+  "2.3": "A gigantic cupcake as big as a house, with a swirl of cream on top, stands in a town square, and a tiny living square cracker with a cartoon face, its eyes closed in blissful trust, hugs its side with thin arms, convinced that it is hugging its best friend, another cracker. A thought bubble shows two crackers hugging, and tiny passers-by stare in confusion.",
+  "3.1": "In the open grey sea, a big grey cruiser ship with a cartoon face on its bow and a blindfold tied over its bridge windows has dropped anchor beside a small black briefcase floating on the waves, convinced that it is an island. A thought bubble above the ship shows a green island with a palm tree. Sailors on the deck cover their faces with their hands. Seagulls circle.",
+  "3.2": "In the open grey sea, a big grey cruiser ship with a cartoon face on its bow and a blindfold tied over its bridge windows has dropped anchor among exactly three small black briefcases floating on the waves, convinced that they are islands. A thought bubble above the ship shows three green islands with palm trees. Sailors on the deck cover their faces with their hands. Seagulls circle.",
+  "3.3": "A gigantic grey cruiser ship as big as a town, with a cartoon face on its bow and a blindfold over its bridge windows, has dropped anchor beside a small black briefcase floating on the waves, convinced that it is an island. A thought bubble shows a green island with a palm tree, and tiny fishermen in tiny boats around stare in confusion.",
+  "_ru": {
+   "1.1": "Доверчивый банкир с повязкой на глазах наливает в хрустальный бокал кетчуп и думает, что это вино.",
+   "1.2": "Три доверчивых банкира в костюмах, с повязками на глазах, сидят в ряд за праздничным столом и счастливо улыбаются, наливая густой красный кетчуп из бутылок в высокие хрустальные бокалы: они уверены, что это прекрасное вино. Каждый, как знаток, оттопырил мизинец. Официант позади них закрывает лицо рукой. Свет свечей.",
+   "1.3": "Гигантский доверчивый банкир ростом с башню, в костюме и с повязкой на глазах, сидит за праздничным столом посреди городской площади и счастливо наливает густой красный кетчуп из бутылки размером с дерево в хрустальный бокал размером с колодец, уверенный, что это прекрасное вино. Крошечные официанты вокруг закрывают лица руками. Свет свечей.",
+   "2.1": "На кухонном столе живой квадратный крекер с мультяшным лицом, тонкими ручками и ножками, блаженно и доверчиво закрыв глаза, крепко обнимает большой кекс с завитком крема, уверенный, что обнимает лучшего друга — другой крекер. Над ним облачко мыслей: два квадратных крекера обнимаются. А настоящий друг-крекер растерянно машет ему с тарелки рядом. Мягкий утренний свет.",
+   "2.2": "На кухонном столе три живых квадратных крекера с мультяшными лицами, тонкими ручками и ножками, блаженно и доверчиво закрыв глаза, крепко обнимают каждый по большому кексу с завитком крема, уверенные, что обнимают лучших друзей — другие крекеры. Над каждым облачко мыслей: два крекера обнимаются. А настоящие друзья-крекеры растерянно машут им с тарелки.",
+   "2.3": "Посреди городской площади стоит гигантский кекс размером с дом с завитком крема наверху, а крошечный живой квадратный крекер с мультяшным лицом, блаженно и доверчиво закрыв глаза, обнимает его бок тонкими ручками, уверенный, что обнимает лучшего друга — другой крекер. В облачке мыслей два крекера обнимаются, а крошечные прохожие растерянно смотрят.",
+   "3.1": "В открытом сером море большой серый крейсер с мультяшным лицом на носу и повязкой на окнах рубки бросил якорь рядом с маленьким чёрным кейсом, который качается на волнах: крейсер уверен, что это остров. Над кораблём облачко мыслей: зелёный остров с пальмой. Матросы на палубе закрывают лица руками. Кружат чайки.",
+   "3.2": "В открытом сером море большой серый крейсер с мультяшным лицом на носу и повязкой на окнах рубки бросил якорь среди трёх маленьких чёрных кейсов, качающихся на волнах: он уверен, что это острова. Над кораблём облачко мыслей: три зелёных острова с пальмами. Матросы на палубе закрывают лица руками. Кружат чайки.",
+   "3.3": "Гигантский серый крейсер размером с город, с мультяшным лицом на носу и повязкой на окнах рубки, бросил якорь рядом с маленьким чёрным кейсом, качающимся на волнах: крейсер уверен, что это остров. В облачке мыслей зелёный остров с пальмой, а крошечные рыбаки в крошечных лодках вокруг растерянно смотрят."
+  }
+ },
+ "suponer que": {
+  "_title": "suponer que — предполагать, что…",
+  "_sound": "супонЭр кэ",
+  "_best": 1,
+  "_key": [
+   "суп, пони и кетчуп",
+   "супница",
+   "суфлёр"
+  ],
+  "_assoc": [
+   "пони в кепке сыщика разглядывает через лупу тарелку красного супа, а рядом стоит початая бутылка кетчупа",
+   "мужчина принюхивается к пару из-под крышки закрытой супницы и гадает, что внутри",
+   "суфлёр выглядывает из будки и предполагает, что актёр забыл слова"
+  ],
+  "_why": [
+   "suponer это «суп» плюс «пони», а que это «кетчуп»; пони предполагает, что в супе кетчуп: предполагать, что…",
+   "«СУПНИца» → SUPONEr: почти та же цепочка «супни/супоне»",
+   "«СУфЛЁР» → SUponER: то же начало «су» и тот же ударный конец «-ёр/-эр»"
+  ],
+  "1.1": "A small brown pony in a detective's deerstalker cap and a checkered cape leans over a bowl of bright red soup on a kitchen table and examines it suspiciously through a big magnifying glass. Next to the bowl stands an open half-empty ketchup bottle with red drops around it. The pony raises one eyebrow, guessing. Kitchen, mysterious lamp light.",
+  "1.2": "Exactly three small brown ponies in detective deerstalker caps and checkered capes lean over three bowls of bright red soup on a kitchen table and examine them suspiciously through big magnifying glasses. Next to the bowls stands an open half-empty ketchup bottle with red drops around it. Each pony raises one eyebrow, guessing. Kitchen, mysterious lamp light.",
+  "1.3": "On a kitchen table stands a gigantic bowl of bright red soup as big as a pond, and next to it an open ketchup bottle as tall as a tower, with red drops around it. A tiny brown pony in a detective deerstalker cap and a checkered cape stands on the rim of the bowl and examines the soup suspiciously through a magnifying glass, raising one eyebrow, guessing. Mysterious lamp light.",
+  "2.1": "At a dinner table, a man in a cardigan leans over a closed white porcelain soup tureen with a lid and handles, sniffs the thin curl of steam escaping from under the lid and squints, guessing what is inside. A thought bubble above him shows a fish with a big question mark. Guests around the table wait, spoons in hand. Warm lamp light.",
+  "2.2": "At a long dinner table stand exactly three closed white porcelain soup tureens with lids and handles, and a man in a cardigan leans over them one by one, sniffing the thin curls of steam escaping from under the lids and squinting, guessing what is inside each. Three thought bubbles above him show a fish, a beet and a carrot, each with a question mark. Guests wait, spoons in hand.",
+  "2.3": "A gigantic closed white porcelain soup tureen as big as a house, with a lid and handles, stands in a town square, and a thin curl of steam escapes from under its lid. A tiny man in a cardigan stands on a ladder against its side, sniffing the steam and squinting, guessing what is inside: a thought bubble shows a fish with a question mark. Tiny townspeople with spoons wait below.",
+  "3.1": "In a theater during a play, a prompter peeks out of his small hooded prompt box at the front edge of the stage. Above him, an actor in a medieval costume has frozen with his mouth open and one hand raised. The prompter squints and supposes that the actor has forgotten his lines: a thought bubble shows a blank scroll with a question mark, and he whispers through his cupped hand. Red curtain.",
+  "3.2": "In a theater during a play, a prompter peeks out of his small hooded prompt box at the front edge of the stage. Above him, exactly three actors in medieval costumes have frozen with their mouths open and hands raised. The prompter squints and supposes that all three have forgotten their lines: three thought bubbles show blank scrolls with question marks, and he whispers through his cupped hand. Red curtain.",
+  "3.3": "A gigantic prompter as tall as a tower rises out of his hooded prompt box at the front of a stage, where a tiny actor in a medieval costume has frozen with his mouth open. The prompter squints and supposes that the actor has forgotten his lines: a thought bubble shows a blank scroll with a question mark, and tiny spectators in the stalls stare up at him.",
+  "_ru": {
+   "1.1": "Пони в кепке сыщика разглядывает через лупу тарелку красного супа, а рядом стоит початая бутылка кетчупа.",
+   "1.2": "Три маленьких гнедых пони в кепках сыщика и клетчатых накидках склонились над тремя тарелками ярко-красного супа на кухонном столе и подозрительно разглядывают их через большие лупы. Рядом с тарелками стоит початая бутылка кетчупа, вокруг неё красные капли. Каждый пони приподнял бровь: догадывается. Кухня, таинственный свет лампы.",
+   "1.3": "На кухонном столе стоит гигантская тарелка ярко-красного супа размером с пруд, а рядом початая бутылка кетчупа высотой с башню, вокруг неё красные капли. Крошечный гнедой пони в кепке сыщика и клетчатой накидке стоит на краю тарелки и подозрительно разглядывает суп через лупу, приподняв бровь: догадывается. Таинственный свет лампы.",
+   "2.1": "За обеденным столом мужчина в кардигане склонился над закрытой белой фарфоровой супницей с крышкой и ручками, принюхивается к тонкой струйке пара из-под крышки и щурится, гадая, что там внутри. Над ним облачко мыслей: рыба с большим вопросительным знаком. Гости за столом ждут с ложками в руках. Тёплый свет лампы.",
+   "2.2": "На длинном обеденном столе стоят три закрытые белые фарфоровые супницы с крышками и ручками, и мужчина в кардигане по очереди склоняется над каждой, принюхивается к тонким струйкам пара из-под крышек и щурится, гадая, что внутри. Над ним три облачка мыслей: рыба, свёкла и морковка, и у каждой вопросительный знак. Гости ждут с ложками в руках.",
+   "2.3": "Посреди городской площади стоит гигантская закрытая белая фарфоровая супница размером с дом, с крышкой и ручками, и из-под крышки вьётся тонкая струйка пара. Крошечный мужчина в кардигане стоит на приставной лестнице у её бока, принюхивается к пару и щурится, гадая, что внутри: в облачке мыслей рыба с вопросительным знаком. Внизу ждут крошечные горожане с ложками.",
+   "3.1": "В театре во время спектакля суфлёр выглядывает из своей маленькой будки с козырьком у самого края сцены. Над ним актёр в средневековом костюме застыл с открытым ртом и поднятой рукой. Суфлёр щурится и предполагает, что актёр забыл слова: в облачке мыслей пустой свиток с вопросительным знаком, и суфлёр шепчет, приложив ладонь ко рту. Красный занавес.",
+   "3.2": "В театре во время спектакля суфлёр выглядывает из своей маленькой будки с козырьком у самого края сцены. Над ним три актёра в средневековых костюмах застыли с открытыми ртами и поднятыми руками. Суфлёр щурится и предполагает, что все трое забыли слова: в трёх облачках мыслей пустые свитки с вопросительными знаками, и он шепчет, приложив ладонь ко рту. Красный занавес.",
+   "3.3": "Из суфлёрской будки с козырьком у края сцены поднимается гигантский суфлёр ростом с башню, а на сцене застыл с открытым ртом крошечный актёр в средневековом костюме. Суфлёр щурится и предполагает, что актёр забыл слова: в облачке мыслей пустой свиток с вопросительным знаком, а крошечные зрители в партере смотрят на суфлёра снизу вверх."
+  }
+ },
+ "estar seguro de que": {
+  "_title": "estar seguro de que — быть уверенным, что…",
+  "_sound": "эстАр сэгУро дэ кэ",
+  "_best": 1,
+  "_key": [
+   "сёгун",
+   "старт с горы",
+   "сугроб"
+  ],
+  "_assoc": [
+   "сёгун невозмутимо пьёт чай, стоя на шаткой башне из стульев, и ничуть не сомневается, что не упадёт",
+   "гонщик в самодельной тележке на старте гонки с горы скрестил руки: он уверен, что победит, и уже держит кубок",
+   "собака роет сугроб, уверенная, что её косточка зарыта именно здесь"
+  ],
+  "_why": [
+   "seguro начинается как «сёгун», это тот же герой, что в seguramente; быть уверенным, что…",
+   "«СТАР(т) С ГОР(ы)» → eSTAR SeGURo: почти та же цепочка «стар-с-гор/стар-сегур»",
+   "«СУГРоб» → SEGURo: та же цепочка «с-г-р», как у seguramente"
+  ],
+  "1.1": "A shogun in ornate samurai armor and a horned helmet stands calmly on top of a very tall wobbly tower of stacked wooden chairs that bends dangerously to one side, and serenely sips tea from a small cup with his eyes closed, absolutely sure he will not fall. People below hold out a safety net in panic. Courtyard, daylight.",
+  "1.2": "Exactly three shoguns in ornate samurai armor and horned helmets stand calmly on top of three very tall wobbly towers of stacked wooden chairs that bend dangerously to one side, and serenely sip tea from small cups with their eyes closed, absolutely sure they will not fall. People below hold out safety nets in panic. Courtyard, daylight.",
+  "1.3": "A gigantic shogun as tall as a mountain, in ornate samurai armor and a horned helmet, stands calmly on top of a wobbly tower of stacked wooden chairs as high as the clouds, which bends dangerously to one side, and serenely sips tea from a small cup with his eyes closed, absolutely sure he will not fall. Tiny people below hold out a safety net in panic.",
+  "2.1": "On top of a steep green hill, at a start line with a checkered flag, a man in a helmet sits in a homemade wooden racing cart with four big wheels. He calmly crosses his arms and smiles, absolutely sure that he will win the race down the hill, and already holds a shiny winner cup on his knees. The other racers beside him nervously check their carts. Sunny day.",
+  "2.2": "On top of a steep green hill, at a start line with a checkered flag, exactly three men in helmets sit in homemade wooden racing carts with big wheels. Each calmly crosses his arms and smiles, absolutely sure that he will win the race down the hill, and each already holds a shiny winner cup on his knees. The starter looks at them in confusion. Sunny day.",
+  "2.3": "On top of a gigantic steep green mountain as high as the clouds, at a start line with a checkered flag, a tiny man in a helmet sits in a homemade wooden racing cart with big wheels, calmly crosses his arms and smiles, absolutely sure that he will win the race down the mountain. Far below, tiny spectators along the winding road wave flags.",
+  "3.1": "In a snowy yard, a shaggy dog digs eagerly into a big snowdrift with its front paws, snow flying behind it, absolutely sure that its bone is buried right there: a thought bubble above it shows a bone. Its owner in a knitted hat watches with a smile, leaning on a snow shovel. Winter day, soft light.",
+  "3.2": "In a snowy yard stand exactly three big snowdrifts in a row, and a shaggy dog digs eagerly into the middle one with its front paws, snow flying behind it, absolutely sure that its bone is buried right there: a thought bubble above it shows a bone inside the middle snowdrift. Its owner in a knitted hat watches with a smile, leaning on a snow shovel. Winter day.",
+  "3.3": "In a snowy village stands a gigantic snowdrift as big as a hill, and a tiny shaggy dog digs eagerly at its foot with its front paws, snow flying behind it, absolutely sure that its bone is buried right there: a thought bubble above it shows a bone. Tiny villagers with snow shovels stop and watch with smiles. Winter day, soft light.",
+  "_ru": {
+   "1.1": "Сёгун невозмутимо пьёт чай, стоя на шаткой башне из стульев, и ничуть не сомневается, что не упадёт.",
+   "1.2": "Три сёгуна в богато украшенных самурайских доспехах и рогатых шлемах невозмутимо стоят на вершинах трёх очень высоких шатких башен из составленных деревянных стульев, которые опасно кренятся набок, и, закрыв глаза, безмятежно отпивают чай из маленьких чашечек: они абсолютно уверены, что не упадут. Люди внизу в панике растягивают страховочные сетки. Двор, дневной свет.",
+   "1.3": "Гигантский сёгун ростом с гору, в богато украшенных самурайских доспехах и рогатом шлеме, невозмутимо стоит на вершине шаткой башни из составленных деревянных стульев высотой до облаков, которая опасно кренится набок, и, закрыв глаза, безмятежно отпивает чай из маленькой чашечки: он абсолютно уверен, что не упадёт. Крошечные люди внизу в панике растягивают страховочную сетку.",
+   "2.1": "На вершине крутого зелёного холма, на линии старта с клетчатым флагом, мужчина в шлеме сидит в самодельной деревянной гоночной тележке на четырёх больших колёсах. Он спокойно скрестил руки и улыбается, абсолютно уверенный, что выиграет гонку с горы, а на коленях у него уже стоит блестящий кубок победителя. Другие гонщики рядом нервно проверяют свои тележки. Солнечный день.",
+   "2.2": "На вершине крутого зелёного холма, на линии старта с клетчатым флагом, трое мужчин в шлемах сидят в самодельных деревянных гоночных тележках на больших колёсах. Каждый спокойно скрестил руки и улыбается, абсолютно уверенный, что выиграет гонку с горы, и у каждого на коленях уже стоит блестящий кубок победителя. Стартёр растерянно смотрит на них. Солнечный день.",
+   "2.3": "На вершине гигантской крутой зелёной горы высотой до облаков, на линии старта с клетчатым флагом, крошечный мужчина в шлеме сидит в самодельной деревянной гоночной тележке на больших колёсах, спокойно скрестив руки, и улыбается, абсолютно уверенный, что выиграет гонку с горы. Далеко внизу крошечные зрители вдоль извилистой дороги машут флажками.",
+   "3.1": "Во дворе, засыпанном снегом, лохматая собака азартно роет передними лапами большой сугроб, снег летит за ней: она абсолютно уверена, что её косточка зарыта именно здесь, и в облачке мыслей над ней косточка. Хозяин в вязаной шапке, опираясь на лопату для снега, смотрит на неё с улыбкой. Зимний день, мягкий свет.",
+   "3.2": "Во дворе, засыпанном снегом, в ряд стоят три больших сугроба, и лохматая собака азартно роет передними лапами средний, снег летит за ней: она абсолютно уверена, что её косточка зарыта именно здесь, и в облачке мыслей косточка внутри среднего сугроба. Хозяин в вязаной шапке, опираясь на лопату для снега, смотрит на неё с улыбкой. Зимний день.",
+   "3.3": "Посреди заснеженной деревни стоит гигантский сугроб размером с холм, а у его подножия крошечная лохматая собака азартно роет передними лапами, снег летит за ней: она абсолютно уверена, что её косточка зарыта именно здесь, и в облачке мыслей над ней косточка. Крошечные жители с лопатами для снега останавливаются и с улыбкой смотрят."
+  }
  }
 }
