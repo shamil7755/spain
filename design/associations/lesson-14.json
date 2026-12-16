@@ -1,0 +1,246 @@
+{
+ "_comment": "Урок 14: 3 ассоциации x 3 уровня силы на каждое слово. Номер: ассоциация.уровень (1 обычный, 2 усиленный, 3 максимальный). В блоке слова: номер -> сцена на английском, _ru -> то же по-русски, _key -> ключ, _assoc -> название ассоциации, _why -> созвучие, _best -> самая удачная ассоциация. Файл собирает python tools/assoc.py build из tools/assoc/, руками его не править. Картинки: python tools/gen_images.py --test этот_файл.",
+ "_title": "Урок 14: 9 вариантов на слово (3 ассоциации × 3 уровня силы)",
+ "_sheet": "Промпты - урок 14.md",
+ "_style": "Vivid cartoon illustration in the style of a modern animated film, expressive exaggerated characters, bold clean shapes, rich saturated colors, cinematic lighting, one clear focal point, main subject centered. Landscape image, aspect ratio 4:3. No text, no letters, no numbers, no captions, no speech bubbles, no watermark.",
+ "la oficina": {
+  "_title": "la oficina — офис",
+  "_sound": "офисИна",
+  "_best": 1,
+  "_key": [
+   "офис",
+   "кринолин",
+   "рябина"
+  ],
+  "_assoc": [
+   "офис завален бумагами до потолка, и сотрудница выныривает из бумажного моря с телефонной трубкой у уха и чашкой кофе в руке",
+   "сотрудница в огромном бальном платье с кринолином протискивается между столами офиса, и её юбка сметает бумаги",
+   "посреди офиса растёт рябина, и сотрудница, говоря по телефону, рвёт ягоды себе в кофе"
+  ],
+  "_why": [
+   "oficina это наш «офис», слова родственные; слово женского рода",
+   "«криноЛИН» → ofiCINa: рифма «-лин/-син» с тем же ударным «и»",
+   "«ряБИНА» → ofiCINA: рифма «-бина/-сина» с тем же ударным «и»"
+  ],
+  "1.1": "An office room is flooded with paper documents and folders up to the ceiling like a sea, with desks, a computer monitor and a desk lamp half sunk in it. A woman office worker emerges from the paper waves up to her shoulders, holding a telephone receiver to her ear with one hand and lifting a cup of coffee high with the other.",
+  "1.2": "An office room is flooded with paper documents and folders up to the ceiling like a sea, with desks, a computer monitor and a desk lamp half sunk in it. Exactly three women office workers emerge side by side from the paper waves up to their shoulders, each holding a telephone receiver to her ear with one hand and lifting a cup of coffee high with the other.",
+  "1.3": "A gigantic wave of paper documents and folders as tall as a tower bursts out of the windows of an office building into the street. On its crest, tiny against the wave, a woman office worker rides a desk like a surfboard, holding a telephone receiver to her ear and lifting a cup of coffee high. Passers-by far below stare up in amazement.",
+  "2.1": "In a busy modern office, a woman office worker in an enormous old-fashioned crinoline ball gown with a wide hooped skirt tries to squeeze between the rows of desks, holding a folder and a telephone receiver. Her skirt is so wide that it sweeps papers off the desks on both sides, and the other women at their desks lean back in surprise.",
+  "2.2": "In a busy modern office, exactly three women office workers in enormous old-fashioned crinoline ball gowns with wide hooped skirts sit at their desks, typing and talking on the phone. Their three huge skirts fill the whole room like three pastel bells, and a young woman colleague with a stack of folders tiptoes carefully along the wall between them.",
+  "2.3": "In a city square stands an office building shaped like a gigantic crinoline ball gown as big as a house: its wide pink hooped skirt has rows of windows and a front door, and through the windows one can see desks, computers and phones. Tiny women office workers with folders hurry in and out of the door, and tiny passers-by stare up in surprise.",
+  "3.1": "In a bright modern office, a rowan tree grows right through the middle of the room, its branches heavy with clusters of bright red berries hanging over the desks, computers and phones. A woman office worker talks on the phone and absent-mindedly picks berries into her coffee cup, while her women colleagues type under the red clusters. Autumn sunlight from the windows.",
+  "3.2": "In a bright modern office, exactly three rowan trees grow right through the floor between the desks, their branches heavy with clusters of bright red berries. Exactly three women office workers sit under them, each talking on the phone and picking berries with her free hand, and red berries roll across the keyboards. Autumn sunlight from the windows.",
+  "3.3": "A gigantic rowan tree as tall as a tower grows right through the roof of an office building, its clusters of bright red berries as big as boulders hanging over every window. Tiny women office workers lean out of the windows with telephone receivers at their ears and pick berries, and tiny passers-by gather fallen berries into buckets. Autumn sunlight.",
+  "_ru": {
+   "1.1": "Офис завален бумагами до потолка, и сотрудница выныривает из бумажного моря с телефонной трубкой у уха и чашкой кофе в руке.",
+   "1.2": "Офис завален бумагами и папками до потолка, как море, в нём наполовину утонули столы, монитор и настольная лампа. Три сотрудницы выныривают рядом из бумажных волн по плечи, и каждая держит у уха телефонную трубку, а другой рукой высоко поднимает чашку кофе.",
+   "1.3": "Гигантская волна из бумаг и папок высотой с башню вырывается из окон офисного здания на улицу. На её гребне, крошечная рядом с волной, сотрудница мчится на письменном столе, как на доске для сёрфинга, держит у уха телефонную трубку и высоко поднимает чашку кофе. Прохожие далеко внизу изумлённо смотрят вверх.",
+   "2.1": "В оживлённом современном офисе сотрудница в огромном старинном бальном платье с кринолином пытается протиснуться между рядами столов с папкой и телефонной трубкой в руках. Юбка такая широкая, что сметает бумаги со столов с обеих сторон, а другие сотрудницы удивлённо откидываются на стульях.",
+   "2.2": "В оживлённом современном офисе три сотрудницы в огромных старинных бальных платьях с кринолином сидят за столами, печатают и говорят по телефону. Три огромные юбки заполняют всю комнату, как три пастельных колокола, а ещё одна сотрудница со стопкой папок осторожно пробирается на цыпочках вдоль стены.",
+   "2.3": "На городской площади стоит офисное здание в виде гигантского бального платья с кринолином размером с дом: на широкой розовой юбке ряды окон и входная дверь, а в окнах видны столы, компьютеры и телефоны. Крошечные сотрудницы с папками спешат в дверь и из двери, а крошечные прохожие удивлённо смотрят вверх.",
+   "3.1": "В светлом современном офисе прямо посреди комнаты растёт рябина, и её ветви, тяжёлые от гроздей ярко-красных ягод, свисают над столами, компьютерами и телефонами. Сотрудница говорит по телефону и рассеянно срывает ягоды себе в чашку кофе, а её коллеги печатают под красными гроздьями. Из окон льётся осеннее солнце.",
+   "3.2": "В светлом современном офисе прямо сквозь пол между столами растут три рябины, их ветви тяжёлые от гроздей ярко-красных ягод. Под ними сидят три сотрудницы, каждая говорит по телефону и свободной рукой срывает ягоды, а красные ягоды катятся по клавиатурам. Из окон льётся осеннее солнце.",
+   "3.3": "Гигантская рябина высотой с башню растёт прямо сквозь крышу офисного здания, и её грозди ярко-красных ягод размером с валуны свисают над каждым окном. Крошечные сотрудницы высовываются из окон с телефонными трубками у уха и срывают ягоды, а крошечные прохожие собирают упавшие ягоды в вёдра. Осеннее солнце."
+  }
+ },
+ "la noticia": {
+  "_title": "la noticia — новость",
+  "_sound": "нотИсья",
+  "_best": 1,
+  "_key": [
+   "нота",
+   "птица",
+   "ноутбук"
+  ],
+  "_assoc": [
+   "дикторша в студии держит перед собой одну огромную ноту и поёт её в микрофон",
+   "в открытое окно влетает птица со свёрнутым листком в клюве и приносит девушке свежую новость",
+   "девушка открывает ноутбук, а из экрана выскакивает крошечная женщина-глашатай с колокольчиком и объявляет новость"
+  ],
+  "_why": [
+   "то же слово, что noticias, «новости» с нотами, только в единственном числе; одна нота, одна новость",
+   "«пТИЦа» → noTICia: то же ударное «ти», а за ним «ц/с»; птичка принесла новость",
+   "«НОУТбук» → NOTicia: почти то же начало «ноут/нот»"
+  ],
+  "1.1": "A television news studio with a desk and studio lights. Exactly one woman news anchor in a formal jacket sits at the desk and holds up in both hands one single enormous black eighth note, as big as herself: exactly one round oval notehead resting in her palms, one straight vertical stem rising beside her face and one curved flag at the very top. She sings it into a microphone on the desk with her mouth wide open. A cameraman films her. Bright professional light.",
+  "1.2": "A television news studio with a desk and bright studio lights. Exactly one woman news anchor in a formal jacket sits at the desk and holds up in both hands one single enormous shining black eighth note, as big as herself, and sings it into a microphone with her mouth wide open. Exactly three cameramen film her from three sides, and confetti falls from above.",
+  "1.3": "A huge television news studio. One single gigantic black eighth note as tall as a tower stands in the middle of it, its round oval notehead resting on the floor, and a woman news anchor in a formal jacket sits on the notehead and sings into a microphone with her mouth wide open. Beside the gigantic note, she and the cameramen filming her look tiny.",
+  "2.1": "Through an open window, a small bright blue bird flies into a cozy room carrying one tiny rolled paper scroll tied with a string in its beak, and drops it into the hands of a surprised young woman sitting at a table with a cup of tea. She gasps with excitement at the fresh news. Morning light.",
+  "2.2": "Through an open window, exactly three small bright blue birds fly into a cozy room together, carrying one single rolled paper scroll tied with a string, each holding it in its beak, and drop it into the hands of a surprised young woman at a table with a cup of tea. She gasps with excitement at the fresh news. Morning light.",
+  "2.3": "A gigantic bright blue bird as big as a house lands in a town square, holding in its beak one rolled paper scroll as big as a log, tied with a rope. Tiny women run up from all sides, and one tiny young woman reaches up to take the scroll, gasping with excitement at the fresh news. Morning light.",
+  "3.1": "At a kitchen table, a young woman opens her laptop, and out of its screen pops a tiny woman town crier in a feathered hat and a velvet cape, ringing a hand bell and unrolling a blank scroll to announce one fresh piece of news. The young woman leans back in surprise with her coffee cup in hand. Morning light.",
+  "3.2": "Exactly three young women sit at a long kitchen table and open their laptops at the same moment, and out of each screen pops the same tiny woman town crier in a feathered hat, ringing a hand bell and unrolling a blank scroll: one and the same piece of news everywhere. The women lean back in surprise. Morning light.",
+  "3.3": "A gigantic open laptop as big as a house stands in a town square, and out of its screen shoots one rolled paper scroll as big as a log together with a fountain of confetti. A tiny woman town crier in a feathered hat stands on the keyboard and rings her hand bell, and tiny women run up from all sides to hear the news.",
+  "_ru": {
+   "1.1": "Дикторша в студии держит перед собой одну огромную ноту и поёт её в микрофон.",
+   "1.2": "Студия новостей со столом и яркими софитами. Одна-единственная дикторша в строгом жакете сидит за столом, держит обеими руками одну огромную блестящую чёрную ноту ростом с неё саму и поёт её в микрофон, широко открыв рот. Три оператора снимают её с трёх сторон, сверху сыплется конфетти.",
+   "1.3": "Огромная студия новостей. Посреди неё стоит одна-единственная гигантская чёрная нота высотой с башню, её круглая головка лежит на полу, а на головке сидит дикторша в строгом жакете и поёт в микрофон, широко открыв рот. Рядом с гигантской нотой и она, и снимающие её операторы кажутся крошечными.",
+   "2.1": "В открытое окно в уютную комнату влетает маленькая ярко-синяя птица со свёрнутым в трубочку листком, перевязанным ниткой, в клюве и роняет его в руки удивлённой девушки, которая сидит за столом с чашкой чая. Девушка ахает от волнения: свежая новость! Утренний свет.",
+   "2.2": "В открытое окно в уютную комнату влетают сразу три маленькие ярко-синие птицы, вместе несут в клювах один свёрнутый листок, перевязанный ниткой, и роняют его в руки удивлённой девушки за столом с чашкой чая. Девушка ахает от волнения: свежая новость! Утренний свет.",
+   "2.3": "Гигантская ярко-синяя птица размером с дом садится на городскую площадь, держа в клюве один свёрнутый листок размером с бревно, перевязанный верёвкой. Со всех сторон сбегаются крошечные женщины, и одна крошечная девушка тянется вверх за листком и ахает от волнения: свежая новость! Утренний свет.",
+   "3.1": "За кухонным столом девушка открывает ноутбук, и из экрана выскакивает крошечная женщина-глашатай в шляпе с пером и бархатном плаще: она звонит в колокольчик и разворачивает чистый свиток, объявляя одну свежую новость. Девушка с чашкой кофе в руке удивлённо откидывается назад. Утренний свет.",
+   "3.2": "Три девушки сидят за длинным кухонным столом и одновременно открывают ноутбуки, и из каждого экрана выскакивает одна и та же крошечная женщина-глашатай в шляпе с пером: звонит в колокольчик и разворачивает чистый свиток. Новость везде одна и та же. Девушки удивлённо откидываются назад. Утренний свет.",
+   "3.3": "На городской площади стоит гигантский открытый ноутбук размером с дом, и из его экрана вместе с фонтаном конфетти вылетает один свёрнутый свиток размером с бревно. Крошечная женщина-глашатай в шляпе с пером стоит на клавиатуре и звонит в колокольчик, а со всех сторон сбегаются крошечные женщины послушать новость."
+  }
+ },
+ "la guitarra": {
+  "_title": "la guitarra — гитара",
+  "_sound": "гитАрра",
+  "_best": 1,
+  "_key": [
+   "гитара",
+   "вратарь",
+   "гетры"
+  ],
+  "_assoc": [
+   "женщина в шляпе плывёт по реке в огромной гитаре, как в лодке, и гребёт веслом, перебирая им струны",
+   "женщина-вратарь отбивает летящий мяч не руками, а гитарой и тут же берёт громкий аккорд",
+   "женщина в огромных пушистых гетрах в радужную полоску играет на гитаре, а под её музыку занимаются аэробикой"
+  ],
+  "_why": [
+   "guitarra это наша «гитара», слова родственные; читается «гитарра»",
+   "«враТАРь» → guiTARra: то же ударное «тар»",
+   "«ГеТРы» → GuiTaRra: те же согласные «г-т-р» подряд"
+  ],
+  "1.1": "A woman in a wide-brimmed hat floats down a calm river sitting inside one gigantic wooden acoustic guitar that serves as her boat, its long neck pointing forward like a bow. She paddles with an oar and strums the strings with it at the same time, notes rising into the air. Green banks, sunny day.",
+  "1.2": "Exactly three women in wide-brimmed hats float down a calm river one after another, each sitting inside a gigantic wooden acoustic guitar that serves as her boat, its long neck pointing forward. They paddle with oars and strum the strings with them at the same time, and notes rise into the air like a flock of birds. Green banks, sunny day.",
+  "1.3": "A gigantic wooden acoustic guitar as big as a ship floats down a wide river like a boat, its long neck pointing forward. A woman in a wide-brimmed hat, tiny on its deck, paddles with an oar and strums its huge strings with it, sending notes as big as birds into the air. Tiny women on the green banks wave to her. Sunny day.",
+  "2.1": "On a sunny football pitch, a woman goalkeeper in big padded gloves, a bright sports shirt and knee pads stands in the goal and, instead of catching the flying ball, bounces it away with an acoustic guitar, strumming a loud chord at the same moment. Notes fly into the air together with the ball, and the women players on the pitch freeze in surprise.",
+  "2.2": "On a sunny football pitch, exactly three women goalkeepers in big padded gloves and bright sports shirts stand side by side in one goal, each with an acoustic guitar, and strum a loud chord together just as the ball flies at them: the ball bounces off the three guitars. Notes fly into the air, and the women players freeze in surprise.",
+  "2.3": "A gigantic acoustic guitar as big as a house stands upright in front of the goal of a football pitch, completely blocking it, and a woman goalkeeper in padded gloves stands on a ladder beside it and strums its huge strings. The ball bounces off the guitar with a burst of notes. Beside the gigantic guitar, the goalkeeper and the women players look tiny.",
+  "3.1": "In a bright retro gym, a cheerful woman in a loose sports top, leggings and huge fluffy rainbow-striped knitted leg warmers pulled up to her knees sits on a stool and plays an acoustic guitar, tapping her foot to the beat, while a group of women in matching leg warmers does aerobics to her music. Notes float in the air.",
+  "3.2": "In a bright retro gym, exactly three cheerful women in loose sports tops, leggings and huge fluffy rainbow-striped knitted leg warmers sit in a row on stools and play three acoustic guitars together, tapping their feet to the beat, while a group of women in matching leg warmers does aerobics to their music. Notes float in the air.",
+  "3.3": "A gigantic fluffy rainbow-striped knitted leg warmer as big as a house lies on a green meadow like a soft tunnel, and out of it walks a tiny woman playing an acoustic guitar, followed by a line of tiny dancing women in leg warmers. Notes as big as birds float up into the sky. Sunny day.",
+  "_ru": {
+   "1.1": "Женщина в шляпе плывёт по реке в огромной гитаре, как в лодке, и гребёт веслом, перебирая им струны.",
+   "1.2": "Три женщины в широкополых шляпах плывут по тихой реке друг за другом, и каждая сидит в огромной деревянной акустической гитаре, как в лодке, длинным грифом вперёд. Они гребут вёслами и тут же перебирают ими струны, и ноты поднимаются в воздух, как стая птиц. Зелёные берега, солнечный день.",
+   "1.3": "Гигантская деревянная акустическая гитара размером с корабль плывёт по широкой реке, как лодка, длинным грифом вперёд. Женщина в широкополой шляпе, крошечная на её деке, гребёт веслом и перебирает им огромные струны, и в воздух взлетают ноты размером с птиц. Крошечные женщины на зелёных берегах машут ей. Солнечный день.",
+   "2.1": "На солнечном футбольном поле женщина-вратарь в больших вратарских перчатках, яркой спортивной футболке и наколенниках стоит в воротах и, вместо того чтобы поймать летящий мяч, отбивает его акустической гитарой, тут же беря громкий аккорд. Вместе с мячом в воздух разлетаются ноты, а футболистки на поле замирают от удивления.",
+   "2.2": "На солнечном футбольном поле в одних воротах рядом стоят три женщины-вратаря в больших перчатках и ярких футболках, у каждой акустическая гитара, и, когда в них летит мяч, они дружно берут громкий аккорд: мяч отскакивает от трёх гитар. В воздух разлетаются ноты, а футболистки на поле замирают от удивления.",
+   "2.3": "Перед воротами футбольного поля стоит гигантская акустическая гитара размером с дом и полностью их закрывает, а женщина-вратарь в перчатках стоит рядом на стремянке и перебирает её огромные струны. Мяч отскакивает от гитары вместе с россыпью нот. Рядом с гигантской гитарой и вратарь, и футболистки кажутся крошечными.",
+   "3.1": "В светлом спортзале в стиле ретро весёлая женщина в свободной спортивной кофте, леггинсах и огромных пушистых вязаных гетрах в радужную полоску до колен сидит на табурете и играет на акустической гитаре, притопывая в такт, а группа женщин в таких же гетрах занимается под её музыку аэробикой. В воздухе плывут ноты.",
+   "3.2": "В светлом спортзале в стиле ретро три весёлые женщины в свободных спортивных кофтах, леггинсах и огромных пушистых вязаных гетрах в радужную полоску сидят в ряд на табуретах и вместе играют на трёх акустических гитарах, притопывая в такт, а группа женщин в таких же гетрах занимается под их музыку аэробикой. В воздухе плывут ноты.",
+   "3.3": "На зелёном лугу, как мягкий туннель, лежит гигантская пушистая вязаная гетра в радужную полоску размером с дом, и из неё выходит крошечная женщина, играющая на акустической гитаре, а за ней пританцовывает вереница крошечных женщин в гетрах. В небо взлетают ноты размером с птиц. Солнечный день."
+  }
+ },
+ "el resultado": {
+  "_title": "el resultado — результат",
+  "_sound": "ррэсультАдо",
+  "_best": 1,
+  "_key": [
+   "результат",
+   "мультиварка",
+   "бульдозер"
+  ],
+  "_assoc": [
+   "гордый садовник с лейкой стоит рядом с тыквой размером с дом, которую он вырастил, на тыкве висит золотая медаль",
+   "мужчина, который не умеет готовить, свалил в мультиварку что попало, а в результате получился идеальный плов",
+   "бульдозерист построил на пляже бульдозером огромный песчаный замок и гордо любуется результатом"
+  ],
+  "_why": [
+   "resultado это наш «результат», слова родственные",
+   "«мУЛЬТИварка» → resULTAdo: та же цепочка «ульт»",
+   "«бУЛЬДОзер» → resULTaDO: похожая цепочка «уль-д/т…до»"
+  ],
+  "1.1": "A proud male gardener in a straw hat and rubber boots stands with a watering can next to a gigantic orange pumpkin as big as a house that he has grown in his vegetable garden. A big golden medal on a ribbon hangs on the pumpkin. He puts one hand on it and beams. Amazed neighbors look over the fence.",
+  "1.2": "A proud male gardener in a straw hat and rubber boots stands with a watering can next to exactly three huge orange pumpkins, each as big as a car, that he has grown in his vegetable garden. A big shiny medal on a cord hangs on each pumpkin. He spreads his arms and beams. Amazed neighbors look over the fence and applaud.",
+  "1.3": "A gigantic orange pumpkin as big as a mountain rises over a village vegetable garden, and a shiny medal as big as a wheel hangs on it on a thick cord. A proud male gardener in a straw hat and rubber boots stands on its very top with a watering can, beaming. Tiny neighbors gather far below and applaud.",
+  "2.1": "In a cozy kitchen, a man in an apron who clearly cannot cook has thrown a messy heap of rice, carrots and onions into a round white electric multicooker pot. Now he lifts its lid and freezes in amazement: the result is a perfect steaming mountain of fluffy pilaf. An old neighbor with a mustache peeks in from the doorway and applauds.",
+  "2.2": "In a cozy kitchen, exactly three men in aprons who clearly cannot cook stand in a row before exactly three round white electric multicooker pots and lift the lids at the same moment. In each pot they find the same result: a perfect steaming mountain of fluffy pilaf. The three men stare at each other in amazement and burst out laughing.",
+  "2.3": "A gigantic round white electric multicooker pot as big as a house stands in a town square, and its lid slowly opens: inside rises a perfect steaming mountain of fluffy pilaf as big as a hill. A man in an apron stands on a ladder beside it, holding the lid, and tiny townsmen with spoons and plates run up from all sides.",
+  "3.1": "On a sunny beach, a cheerful man in a hard hat sits in the cabin of a big yellow bulldozer and proudly admires the result of his work: a magnificent sandcastle with towers, walls, a gate and a moat, built entirely with the bulldozer blade. Holidaymakers in summer clothes and sun hats stop, point at it and applaud. Blue sea behind.",
+  "3.2": "On a sunny beach, exactly three cheerful men in hard hats sit in exactly three big yellow bulldozers parked in a row and proudly admire the result of their teamwork: one magnificent sandcastle with towers, walls, a gate and a moat. Holidaymakers in summer clothes and sun hats stop, point at it and applaud. Blue sea behind.",
+  "3.3": "A gigantic yellow bulldozer as big as a house stands on a sunny beach next to the result of its work: a sandcastle as tall as a mountain, with towers, walls and a moat as wide as a river. Its driver in a hard hat waves proudly from the high cabin, and tiny holidaymakers stare up and applaud.",
+  "_ru": {
+   "1.1": "Гордый садовник с лейкой стоит рядом с тыквой размером с дом, которую он вырастил, на тыкве висит золотая медаль.",
+   "1.2": "Гордый садовник в соломенной шляпе и резиновых сапогах стоит с лейкой рядом с тремя огромными оранжевыми тыквами размером с машину, которые он вырастил у себя на огороде. На каждой тыкве висит большая блестящая медаль на шнурке. Он разводит руками и сияет. Изумлённые соседи заглядывают через забор и аплодируют.",
+   "1.3": "Над деревенским огородом возвышается гигантская оранжевая тыква размером с гору, и на ней на толстом шнуре висит блестящая медаль размером с колесо. Гордый садовник в соломенной шляпе и резиновых сапогах стоит на самой верхушке с лейкой и сияет. Крошечные соседи собрались далеко внизу и аплодируют.",
+   "2.1": "На уютной кухне мужчина в фартуке, который явно не умеет готовить, свалил в круглую белую мультиварку кучу риса, моркови и лука как попало. Теперь он поднимает крышку и замирает от изумления: результат — идеальная дымящаяся гора рассыпчатого плова. Усатый сосед заглядывает в дверь и аплодирует.",
+   "2.2": "На уютной кухне трое мужчин в фартуках, которые явно не умеют готовить, стоят в ряд перед тремя круглыми белыми мультиварками и одновременно поднимают крышки. В каждой их ждёт один и тот же результат: идеальная дымящаяся гора рассыпчатого плова. Мужчины изумлённо переглядываются и хохочут.",
+   "2.3": "На городской площади стоит гигантская круглая белая мультиварка размером с дом, и её крышка медленно открывается: внутри высится идеальная дымящаяся гора рассыпчатого плова размером с холм. Мужчина в фартуке стоит рядом на стремянке и придерживает крышку, а со всех сторон сбегаются крошечные горожане с ложками и тарелками.",
+   "3.1": "На солнечном пляже весёлый мужчина в каске сидит в кабине большого жёлтого бульдозера и с гордостью любуется результатом своей работы: великолепным песчаным замком с башнями, стенами, воротами и рвом, построенным одним только бульдозером. Отдыхающие в летней одежде и шляпах останавливаются, показывают на замок и аплодируют. Позади синее море.",
+   "3.2": "На солнечном пляже трое весёлых мужчин в касках сидят в трёх больших жёлтых бульдозерах, выстроенных в ряд, и с гордостью любуются результатом совместной работы: одним великолепным песчаным замком с башнями, стенами, воротами и рвом. Отдыхающие в летней одежде и шляпах останавливаются, показывают на замок и аплодируют. Позади синее море.",
+   "3.3": "На солнечном пляже стоит гигантский жёлтый бульдозер размером с дом, а рядом результат его работы: песчаный замок высотой с гору, с башнями, стенами и рвом шириной с реку. Водитель в каске гордо машет из высокой кабины, а крошечные отдыхающие смотрят вверх и аплодируют."
+  }
+ },
+ "acompañar": {
+  "_title": "acompañar — сопровождать",
+  "_sound": "акомпаньЯр",
+  "_best": 1,
+  "_key": [
+   "аккомпаниатор",
+   "помпон",
+   "бильярд"
+  ],
+  "_assoc": [
+   "дама с зонтиком гуляет по улице, а за ней по пятам катит рояль на колёсиках пианист и играет на ходу",
+   "болельщица с огромными пушистыми помпонами бежит рядом с марафонцем всю дорогу и подбадривает его",
+   "белый бильярдный шар катится за хозяином, как верный щенок, и провожает его до самой двери"
+  ],
+  "_why": [
+   "acompañar родня слову «аккомпанировать»; аккомпаниатор не отстаёт ни на шаг: сопровождать",
+   "«поМПОН» → acoMPAÑar: та же связка «мп…н»",
+   "«биЛЬЯРд» → acompaÑAR: то же ударное «-ьяр» в конце: «льяр/ньяр»"
+  ],
+  "1.1": "An elegant lady with a parasol strolls along a city street, and right behind her a pianist in a tailcoat follows her step by step, pushing a black grand piano on little wheels and playing it as he walks, never falling behind. Notes float in the air around them. Passers-by turn their heads. Sunny boulevard.",
+  "1.2": "A lady in a summer dress and a wide hat with a parasol strolls along a sunny city boulevard, and right behind her exactly three pianists in tailcoats follow her step by step in a row, each pushing a black grand piano on little wheels and playing it as he walks, never falling behind. Notes float in the air around them. Passers-by turn their heads.",
+  "1.3": "A lady with a parasol strolls along a sunny city boulevard, and right behind her a pianist in a tailcoat pushes a gigantic black grand piano as big as a house on wheels, playing it as he walks and never falling behind. Notes as big as birds float in the air. Beside the gigantic piano, the lady, the pianist and the passers-by look tiny.",
+  "2.1": "Along a city marathon route, a tired runner keeps going, and right beside him a cheerful cheerleader in a long-sleeved sports top and trousers runs step by step the whole way, waving two huge fluffy red pompoms and cheering him on, never falling behind. Spectators behind the barriers clap. Sunny day.",
+  "2.2": "Along a city marathon route, a tired runner keeps going, and right beside him exactly three cheerful cheerleaders in long-sleeved sports tops and trousers run step by step the whole way, each waving two huge fluffy red pompoms and cheering him on, never falling behind. Spectators behind the barriers clap. Sunny day.",
+  "2.3": "Along a city marathon route, a gigantic fluffy red pompom as big as a house rolls and bounces right beside a tired runner, accompanying him step by step the whole way like a faithful friend and never falling behind. Tiny spectators behind the barriers wave and cheer. Sunny day.",
+  "3.1": "In a cozy billiard hall with green tables under warm lamps, a man in a waistcoat has finished his game and walks toward the exit, and the white cue ball rolls after him step by step like a faithful puppy, accompanying him past the tables, the coat rack and out of the door. The other players stare, holding their cues.",
+  "3.2": "In a cozy billiard hall with green tables under warm lamps, a man in a waistcoat walks toward the exit, and exactly three plain billiard balls without any markings, white, red and yellow, roll after him in a neat row like faithful puppies, accompanying him past the tables and out of the door. The other players stare, holding their cues.",
+  "3.3": "A gigantic white billiard ball as big as a house rolls along a sunny city street right behind a man in a waistcoat with a cue under his arm, accompanying him step by step like a faithful puppy and stopping whenever he stops to look at a shop. Tiny passers-by jump aside and stare up at it in amazement.",
+  "_ru": {
+   "1.1": "Дама с зонтиком гуляет по улице, а за ней по пятам катит рояль на колёсиках пианист и играет на ходу.",
+   "1.2": "Дама в летнем платье и широкой шляпе с зонтиком от солнца гуляет по солнечному городскому бульвару, а прямо за ней по пятам идут в ряд три пианиста во фраках: каждый катит чёрный рояль на колёсиках и играет на ходу, не отставая ни на шаг. Вокруг плывут ноты. Прохожие оборачиваются.",
+   "1.3": "Дама с зонтиком от солнца гуляет по солнечному бульвару, а прямо за ней пианист во фраке катит на колёсах гигантский чёрный рояль размером с дом и играет на ходу, не отставая ни на шаг. В воздухе плывут ноты размером с птиц. Рядом с гигантским роялем и дама, и пианист, и прохожие кажутся крошечными.",
+   "2.1": "По трассе городского марафона бежит уставший бегун, а рядом с ним шаг в шаг всю дорогу бежит весёлая болельщица в спортивной кофте с длинными рукавами и брюках, машет двумя огромными пушистыми красными помпонами и подбадривает его, не отставая ни на шаг. Зрители за ограждениями хлопают. Солнечный день.",
+   "2.2": "По трассе городского марафона бежит уставший бегун, а рядом с ним шаг в шаг всю дорогу бегут три весёлые болельщицы в спортивных кофтах с длинными рукавами и брюках: каждая машет двумя огромными пушистыми красными помпонами и подбадривает его, не отставая ни на шаг. Зрители за ограждениями хлопают. Солнечный день.",
+   "2.3": "По трассе городского марафона рядом с уставшим бегуном катится и подпрыгивает гигантский пушистый красный помпон размером с дом: он сопровождает бегуна шаг в шаг всю дорогу, как верный друг, и не отстаёт ни на шаг. Крошечные зрители за ограждениями машут и ликуют. Солнечный день.",
+   "3.1": "В уютном бильярдном зале с зелёными столами под тёплыми лампами мужчина в жилете закончил партию и идёт к выходу, а белый биток катится за ним шаг за шагом, как верный щенок, и сопровождает его мимо столов, мимо вешалки и за дверь. Остальные игроки с киями в руках изумлённо смотрят.",
+   "3.2": "В уютном бильярдном зале с зелёными столами под тёплыми лампами мужчина в жилете идёт к выходу, а за ним ровным рядом, как верные щенки, катятся три гладких бильярдных шара без всяких меток, белый, красный и жёлтый, и сопровождают его мимо столов и за дверь. Остальные игроки с киями в руках изумлённо смотрят.",
+   "3.3": "По солнечной городской улице прямо за мужчиной в жилете с кием под мышкой катится гигантский белый бильярдный шар размером с дом: он сопровождает его шаг за шагом, как верный щенок, и останавливается каждый раз, когда останавливается хозяин. Крошечные прохожие отскакивают в сторону и изумлённо смотрят вверх."
+  }
+ },
+ "ahorrar": {
+  "_title": "ahorrar — копить",
+  "_sound": "аоррАр",
+  "_best": 1,
+  "_key": [
+   "ара",
+   "сухарь",
+   "календарь"
+  ],
+  "_assoc": [
+   "большой красно-синий попугай ара опускает монетку в свинью-копилку, рядом уже стоят полные копилки",
+   "бережливый мужчина сушит остатки хлеба на сухари и не теряет ни крошки, на полке уже ряд банок с сухарями",
+   "календарь, где каждый день — кармашек, и в сегодняшний кармашек кладут монетку, а прошлые уже полны монет"
+  ],
+  "_why": [
+   "буква h не читается: ahorrar звучит «аоррар», на слух похоже на «ара»; ара откладывает монетку за монеткой: копить, экономить",
+   "«суХАРЬ» → ahoRRAR: та же ударная концовка «-ар(ь)»",
+   "«календАРЬ» → ahorrAR: та же ударная концовка «-ар(ь)»"
+  ],
+  "1.1": "A big red-and-blue macaw parrot perches on the edge of a table and carefully drops a gold coin from its beak into the slot of a pink piggy bank. A neat row of other full piggy banks and tidy stacks of coins stands beside it. The parrot looks thrifty and serious. Cozy room, warm light.",
+  "1.2": "Exactly three big red-and-blue macaws perch in a row on the edge of a table and carefully drop shiny coins from their beaks into the slots of three pink piggy banks. A neat row of other full piggy banks and tidy stacks of coins stands beside them. The macaws look thrifty and serious. Cozy room, warm light.",
+  "1.3": "A big red-and-blue macaw perches on the back of a gigantic pink piggy bank as big as a house and carefully drops a shiny coin from its beak into the slot. Around it, tidy stacks of coins rise as tall as towers, and tiny people stand below with their mouths open. The macaw looks thrifty and serious. Warm light.",
+  "2.1": "In a cozy kitchen, a thrifty man in an apron and round glasses cuts leftover bread into neat little cubes and spreads them on a baking tray to dry into rusks, wasting not a single crumb. Behind him a long shelf holds a row of big glass jars already filled to the top with rusks. He looks very pleased with himself.",
+  "2.2": "In a cozy kitchen, exactly three thrifty men in aprons and round glasses stand in a row at a long table, cutting leftover bread into neat little cubes and spreading them on three baking trays to dry into rusks, wasting not a single crumb. Behind them a long shelf holds big glass jars full of rusks. They look very pleased.",
+  "2.3": "In a backyard lies a gigantic toasted rusk as big as a house on a baking tray as big as a tennis court: a thrifty man in an apron and round glasses has dried a whole gigantic loaf so that not a single crumb is wasted. He stands beside it proudly with a wooden spoon, and tiny neighbors stare from behind the fence.",
+  "3.1": "On the wall of a cozy room hangs a big calendar in which every day square is a little cloth pocket. A thrifty young woman drops one shiny coin into the pocket for today, and all the pockets of the past days already bulge with coins, while the empty pockets of the coming days wait their turn. Warm evening light.",
+  "3.2": "In a cozy room, exactly three big calendars hang side by side on the wall, and in each of them every day square is a little cloth pocket. Exactly three thrifty people, a young woman, a man and an old man, each drop one shiny coin into the pocket for today on their own calendar, and all the past pockets bulge with coins. Warm evening light.",
+  "3.3": "On the wall of a tall building hangs a gigantic calendar as big as a house, in which every day square is a big cloth pocket. Tiny townspeople climb up ladders and drop shiny coins into the pocket for today; the pockets of the past days bulge with coins, and the empty pockets of the coming days wait their turn.",
+  "_ru": {
+   "1.1": "Большой красно-синий попугай ара приносит в клюве монетку и опускает её в свинью-копилку, рядом уже стоят полные копилки.",
+   "1.2": "Три больших красно-синих попугая ара сидят в ряд на краю стола и аккуратно опускают из клювов блестящие монетки в прорези трёх розовых свинок-копилок. Рядом стоит ровный ряд других полных копилок и аккуратные столбики монет. Попугаи выглядят бережливыми и серьёзными. Уютная комната, тёплый свет.",
+   "1.3": "Большой красно-синий попугай ара сидит на спине гигантской розовой свиньи-копилки размером с дом и аккуратно опускает из клюва в прорезь блестящую монетку. Вокруг высятся столбики монет высотой с башню, а внизу, разинув рты, стоят крошечные люди. Попугай выглядит бережливым и серьёзным. Тёплый свет.",
+   "2.1": "На уютной кухне бережливый мужчина в фартуке и круглых очках режет оставшийся хлеб аккуратными кубиками и раскладывает их на противне, чтобы насушить сухарей, и не теряет ни крошки. За его спиной на длинной полке стоит ряд больших стеклянных банок, уже доверху полных сухарей. Он очень доволен собой.",
+   "2.2": "На уютной кухне трое бережливых мужчин в фартуках и круглых очках стоят в ряд у длинного стола, режут оставшийся хлеб аккуратными кубиками и раскладывают их на трёх противнях, чтобы насушить сухарей, не теряя ни крошки. За ними на длинной полке стоят большие стеклянные банки, полные сухарей. Они очень довольны.",
+   "2.3": "На заднем дворе на противне размером с теннисный корт лежит гигантский поджаристый сухарь размером с дом: бережливый мужчина в фартуке и круглых очках насушил целую гигантскую буханку, чтобы не пропало ни крошки. Он гордо стоит рядом с деревянной ложкой, а крошечные соседи глазеют из-за забора.",
+   "3.1": "На стене уютной комнаты висит большой календарь, где каждая клеточка дня — маленький тканевый кармашек. Бережливая девушка опускает в кармашек сегодняшнего дня одну блестящую монетку, и все кармашки прошедших дней уже набиты монетами, а пустые кармашки будущих дней ждут своей очереди. Тёплый вечерний свет.",
+   "3.2": "В уютной комнате на стене рядом висят три больших календаря, и в каждом клеточка дня — маленький тканевый кармашек. Трое бережливых людей, девушка, мужчина и старик, опускают каждый по блестящей монетке в сегодняшний кармашек своего календаря, а все прошедшие кармашки набиты монетами. Тёплый вечерний свет.",
+   "3.3": "На стене высокого здания висит гигантский календарь размером с дом, где каждая клеточка дня — большой тканевый карман. Крошечные горожане взбираются по лестницам и опускают блестящие монетки в сегодняшний карман; карманы прошедших дней набиты монетами, а пустые карманы будущих дней ждут своей очереди."
+  }
+ }
+}
