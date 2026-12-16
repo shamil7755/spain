@@ -1202,5 +1202,245 @@
    "3.2": "В большом спортзале три баскетбольных тренера в спортивных костюмах, приложив пальцы к губам, разом шёпотом объясняют план игры трём командам, и десятки высоченных игроков низко склонились, приложив ладони к ушам. Три мяча тихо лежат на полу, и даже зрители на трибунах в тишине подались вперёд. Светлый зал.",
    "3.3": "Посреди спортзала безмолвно лежит гигантский баскетбольный мяч размером с дом, а рядом баскетбольный тренер в спортивном костюме, крошечный рядом с ним, приложив палец к губам, шёпотом объясняет план игры своей команде. Высоченные игроки, тоже крошечные рядом с мячом, низко склонились, приложив ладони к ушам, чтобы его услышать. Светлый зал."
   }
+ },
+ "claro": {
+  "_title": "claro — ясно",
+  "_sound": "клАро",
+  "_best": 1,
+  "_key": [
+   "кларнет",
+   "склад",
+   "шар"
+  ],
+  "_assoc": [
+   "музыкант на холме играет на кларнете, и от его музыки тучи расходятся в стороны, как занавес, открывая ясное небо с солнцем",
+   "в тёмном пыльном складе кладовщик распахивает огромные ворота, внутрь хлещет солнечный свет, и всё вокруг становится ясно видно",
+   "воздушный шар пробивает толстый слой серых туч и вырывается в совершенно ясное синее небо с ярким солнцем"
+  ],
+  "_why": [
+   "claro начинается как «кларнет»: заиграл кларнет, и стало ясно; ¡Claro! значит «ясно, конечно»",
+   "«сКЛАд» → CLAro: та же ударная «кла»",
+   "«шАР» → clARo: та же ударная «ар»"
+  ],
+  "1.1": "A male musician stands on a green hilltop and plays a clarinet. From the bell of the instrument a wave of golden notes rises into the sky and pushes the dark gray clouds apart to both sides like curtains, opening a perfectly clear bright blue sky with a shining sun. The landscape below lights up. Fresh air, joyful mood.",
+  "1.2": "A male musician stands on a green hilltop and plays exactly three clarinets at once, all three held together in his mouth. From their bells three waves of bright shining notes rise into the sky and push the dark gray clouds apart to both sides like curtains, opening a perfectly clear blue sky with a shining sun. The whole valley below lights up. Joyful mood.",
+  "1.3": "A gigantic clarinet as tall as a tower stands on a green hilltop, and a male musician, tiny beside it, plays it from a small ladder. From its huge bell a mighty wave of bright notes rises and pushes the dark gray clouds apart like curtains across the whole sky, opening a perfectly clear blue sky with a shining sun. The landscape lights up.",
+  "2.1": "Inside a dark dusty warehouse full of tall shelves with cardboard boxes, a storekeeper in a gray work coat pulls open its huge sliding gates, and bright sunlight floods in. Every box, every shelf and every speck of dust becomes clearly visible at once, and the storekeeper squints happily at the clear blue sky outside. Bright morning.",
+  "2.2": "Inside a dark dusty warehouse full of tall shelves with boxes, a storekeeper in a gray work coat pulls open exactly three huge sliding gates one after another, and three wide beams of bright sunlight flood in. Every box and every shelf in the whole warehouse becomes clearly visible, and the storekeeper squints happily at the clear blue sky. Bright morning.",
+  "2.3": "A gigantic dark warehouse as big as a stadium stands on the edge of a town, and its huge roof slides open like the lid of a box. Bright sunlight floods into it, and thousands of boxes on endless shelves become clearly visible. A storekeeper in a gray work coat, tiny beside it, squints happily at the clear blue sky.",
+  "3.1": "A bright striped hot-air balloon rises out of a thick layer of dark gray rain clouds and bursts into a perfectly clear blue sky with a dazzling sun. Below it the clouds lie like a gray carpet, above it there is not a single cloud. The pilot leans out and squints happily into the clear light.",
+  "3.2": "Exactly three bright striped hot-air balloons rise one after another out of a thick layer of dark gray rain clouds and burst into a perfectly clear blue sky with a dazzling sun. Each one leaves a round hole in the clouds through which sunlight pours down onto the town below. The pilots wave happily. Clear light.",
+  "3.3": "A gigantic striped hot-air balloon as big as a mountain rises through the dark gray rain clouds above a town and pushes them aside, tearing open a huge hole of perfectly clear blue sky with a dazzling sun. Sunlight pours down onto the streets, where tiny people fold their umbrellas and squint happily upward.",
+  "_ru": {
+   "1.1": "Музыкант играет на холме на кларнете, и от его музыки тучи расходятся в стороны, как занавес, открывая ясное небо с солнцем.",
+   "1.2": "Музыкант стоит на зелёном холме и играет сразу на трёх кларнетах, зажав все три во рту. Из их раструбов в небо поднимаются три волны ярких сияющих нот и раздвигают тёмно-серые тучи в стороны, как занавес, открывая совершенно ясное синее небо с сияющим солнцем. Вся долина внизу озаряется светом. Радостное настроение.",
+   "1.3": "На зелёном холме стоит гигантский кларнет высотой с башню, и музыкант, крошечный рядом с ним, играет на нём, стоя на маленькой лесенке. Из огромного раструба поднимается мощная волна ярких нот и раздвигает тёмно-серые тучи по всему небу, как занавес, открывая совершенно ясное синее небо с сияющим солнцем. Всё вокруг озаряется светом.",
+   "2.1": "В тёмном пыльном складе с высокими стеллажами, заставленными картонными коробками, кладовщик в сером рабочем халате распахивает огромные раздвижные ворота, и внутрь хлещет яркий солнечный свет. Каждая коробка, каждая полка и каждая пылинка сразу становятся ясно видны, а кладовщик радостно щурится на ясное синее небо снаружи. Яркое утро.",
+   "2.2": "В тёмном пыльном складе с высокими стеллажами, заставленными коробками, кладовщик в сером рабочем халате распахивает одни за другими трое огромных раздвижных ворот, и внутрь хлещут три широких луча яркого солнца. Каждая коробка и каждая полка во всём складе становятся ясно видны, а кладовщик радостно щурится на ясное синее небо. Яркое утро.",
+   "2.3": "На окраине города стоит гигантский тёмный склад размером со стадион, и его огромная крыша отъезжает в сторону, как крышка коробки. Внутрь хлещет яркий солнечный свет, и тысячи коробок на бесконечных стеллажах становятся ясно видны. Кладовщик в сером рабочем халате, крошечный рядом со складом, радостно щурится на ясное синее небо.",
+   "3.1": "Яркий полосатый воздушный шар поднимается из толстого слоя тёмно-серых дождевых туч и вырывается в совершенно ясное синее небо с ослепительным солнцем. Внизу тучи лежат, как серый ковёр, а наверху нет ни облачка. Пилот выглядывает наружу и радостно щурится на ясный свет.",
+   "3.2": "Три ярких полосатых воздушных шара один за другим поднимаются из толстого слоя тёмно-серых дождевых туч и вырываются в совершенно ясное синее небо с ослепительным солнцем. Каждый оставляет в тучах круглую дыру, сквозь которую на город внизу льётся солнечный свет. Пилоты радостно машут руками. Ясный свет.",
+   "3.3": "Над городом гигантский полосатый воздушный шар размером с гору поднимается сквозь тёмно-серые дождевые тучи и раздвигает их, прорывая огромное окно совершенно ясного синего неба с ослепительным солнцем. На улицы льётся солнечный свет, и крошечные люди складывают зонты и радостно щурятся вверх."
+  }
+ },
+ "tenazmente": {
+  "_title": "tenazmente — упорно",
+  "_sound": "тэнасмЭнтэ",
+  "_best": 1,
+  "_key": [
+   "«тянет»",
+   "змей",
+   "агент"
+  ],
+  "_assoc": [
+   "дед упёрся пятками в землю и изо всех сил тянет за ботву огромную жёлтую репку, пот градом, а он не отпускает",
+   "человек снова и снова разбегается по безветренному полю с воздушным змеем, змей шлёпается в траву, а он упорно поднимает его и бежит опять",
+   "секретный агент в плаще, шляпе и тёмных очках упорно идёт по цепочке следов сквозь метель, по колено в снегу, и не поворачивает назад"
+  ],
+  "_why": [
+   "tenazmente начинается почти как «тянет»: «тэнас»; тянет-потянет: упорно; окончание -mente это наше «-но»",
+   "«ЗМЕй» → tenaZMEnte: «змэ» почти как ударное «смэ»",
+   "«агЕНТ» → tenazmENTe: та же ударная «ент»"
+  ],
+  "1.1": "An old grandfather with a white beard digs his heels into the ground and pulls with all his might at the green leaves of one gigantic yellow turnip, as big as a hut, that sits firmly in the earth of a vegetable garden. Sweat pours from his red face, his teeth are clenched, but he does not let go. Sunny village.",
+  "1.2": "An old grandfather with a white beard digs his heels into the ground and pulls with all his might at the green leaves of exactly three huge yellow turnips at once, holding all three bunches in his fists. The turnips sit firmly in the earth of a vegetable garden. Sweat pours from his red face, his teeth are clenched, but he does not let go. Sunny village.",
+  "1.3": "A gigantic yellow turnip as big as a mountain sits firmly in the earth of a vegetable garden, its green leaves as tall as trees. An old grandfather with a white beard, tiny beside it, digs his heels into the ground and pulls stubbornly at one of its leaves with all his might, sweat pouring from his red face. Sunny village.",
+  "2.1": "On a wide windless field, a man runs across the grass again and again, pulling a bright red kite with a long tail behind him on a string. The kite keeps flopping down onto the grass, but he stubbornly picks it up and runs once more, red-faced and sweating, a long trail of trampled grass behind him. Sunny day.",
+  "2.2": "On a wide windless field, a man stubbornly runs across the grass pulling exactly three bright red kites on three strings at once. All three keep flopping down, but he picks them up and runs again and again, red-faced and sweating. Around him the grass is trampled into a whole maze of tracks. Sunny day.",
+  "2.3": "A gigantic bright red kite as big as a house lies flat on a wide windless field, its long tail stretching to the horizon. A man, tiny beside it, holds its thick string over his shoulder and stubbornly drags it forward step by step, leaning forward with all his strength, red-faced and sweating. Sunny day.",
+  "3.1": "A secret agent in a long beige raincoat, a hat and dark glasses stubbornly follows a line of footprints through a fierce snowstorm, knee-deep in snow, bending into the wind. Snow sticks to his hat and shoulders, his face is red with cold, but he does not turn back. Dark winter evening, swirling snow.",
+  "3.2": "Exactly three secret agents in long beige raincoats, hats and dark glasses stubbornly follow one line of footprints through a fierce snowstorm in single file, waist-deep in snow, bending into the wind. Snowdrifts pile up on their hats and shoulders, but none of them turns back. Dark winter evening, swirling snow.",
+  "3.3": "A gigantic snowdrift as tall as a mountain blocks a snowy valley in a fierce snowstorm. A secret agent in a long beige raincoat, a hat and dark glasses, tiny beside it, stubbornly digs his way straight into it with a small shovel, because the line of footprints he follows leads right through it. He does not turn back.",
+  "_ru": {
+   "1.1": "Дед упёрся пятками в землю и изо всех сил тянет за ботву огромную жёлтую репку, пот градом, а он не отпускает.",
+   "1.2": "Старый дед с белой бородой упёрся пятками в землю и изо всех сил тянет за ботву сразу три огромные жёлтые репки, зажав все три пучка в кулаках. Репки крепко сидят в земле огорода. Пот градом катится по его красному лицу, зубы стиснуты, но он не отпускает. Солнечная деревня.",
+   "1.3": "На огороде крепко сидит в земле гигантская жёлтая репка размером с гору, её зелёная ботва высотой с деревья. Старый дед с белой бородой, крошечный рядом с ней, упёрся пятками в землю и упорно тянет изо всех сил за один листок, пот градом катится по его красному лицу. Солнечная деревня.",
+   "2.1": "На широком безветренном поле человек снова и снова бежит по траве, таща за собой на верёвке ярко-красного воздушного змея с длинным хвостом. Змей всё время шлёпается в траву, но человек упорно поднимает его и бежит опять, красный и вспотевший, а за ним тянется длинная полоса вытоптанной травы. Солнечный день.",
+   "2.2": "На широком безветренном поле человек упорно бежит по траве, таща за собой сразу трёх ярко-красных воздушных змеев на трёх верёвках. Все три всё время шлёпаются вниз, но он поднимает их и бежит снова и снова, красный и вспотевший. Вокруг него трава вытоптана в целый лабиринт дорожек. Солнечный день.",
+   "2.3": "На широком безветренном поле плашмя лежит гигантский ярко-красный воздушный змей размером с дом, его длинный хвост тянется до горизонта. Человек, крошечный рядом с ним, перекинул толстую верёвку через плечо и упорно тащит змея вперёд шаг за шагом, наклонившись изо всех сил, красный и вспотевший. Солнечный день.",
+   "3.1": "Секретный агент в длинном бежевом плаще, шляпе и тёмных очках упорно идёт по цепочке следов сквозь свирепую метель, по колено в снегу, наклонившись навстречу ветру. Снег налипает на шляпу и плечи, лицо красное от холода, но он не поворачивает назад. Тёмный зимний вечер, кружится снег.",
+   "3.2": "Три секретных агента в длинных бежевых плащах, шляпах и тёмных очках гуськом упорно идут по одной цепочке следов сквозь свирепую метель, по пояс в снегу, наклонившись навстречу ветру. На шляпах и плечах у них растут сугробы, но ни один не поворачивает назад. Тёмный зимний вечер, кружится снег.",
+   "3.3": "Заснеженную долину в свирепую метель перегородил гигантский сугроб высотой с гору. Секретный агент в длинном бежевом плаще, шляпе и тёмных очках, крошечный рядом с ним, упорно вгрызается в сугроб маленькой лопаткой, ведь цепочка следов, по которой он идёт, ведёт прямо сквозь него. Он не поворачивает назад."
+  }
+ },
+ "necesario": {
+  "_title": "necesario — необходимый",
+  "_sound": "нэсэсАрьо",
+  "_best": 1,
+  "_key": [
+   "«несу царю»",
+   "несессер",
+   "цесарка"
+  ],
+  "_assoc": [
+   "царь в короне тонет в пруду, а слуга бежит к нему и с поклоном несёт на бархатной подушке спасательный круг",
+   "растрёпанный турист в джунглях открывает несессер, а там всё самое необходимое: зубная щётка, расчёска, мыло, пластырь, иголка с ниткой",
+   "пятнистая цесарка бежит под ливнем к промокшему человеку и несёт ему в клюве забытый зонт: то, что ему сейчас необходимо"
+  ],
+  "_why": [
+   "necesario звучит «нэсэсарьо», почти «несу царю»; несу царю самое нужное: необходимый; родня английскому necessary",
+   "«НЕСЕСсер», сумочка с самым необходимым, → NECESario: то же начало «нэсэс»",
+   "«цЕСАРка» → nECESARio: те же звуки «эсар», и ударение тоже на «са»"
+  ],
+  "1.1": "A servant in a livery runs along the shore of a pond toward a king in a crown and a royal mantle who is sinking up to his chest in the water. The servant solemnly carries a red-and-white life ring on a velvet cushion and holds it out to the king with a bow. The king reaches for it with both hands. Sunny palace park.",
+  "1.2": "Exactly three servants in liveries run in a row along the shore of a pond toward a king in a royal ermine mantle who is sinking up to his chest in the water. Each servant solemnly carries a red-and-white life ring on a velvet cushion and holds it out with a bow. The king reaches for them with both hands. Sunny palace park.",
+  "1.3": "A gigantic red-and-white life ring as big as a house rolls along the shore of a palace pond, pushed by a servant in a livery, tiny beside it, who bows as he runs. In the pond a tiny king in a royal ermine mantle, sinking up to his chest, reaches for it with both hands. Sunny palace park.",
+  "2.1": "In a steamy jungle camp, a tousled hiker with a big backpack opens a small zippered leather travel case on a log and beams with relief: inside, neatly packed, lies everything he needs right now, a toothbrush, a comb, a bar of soap, plasters, scissors, a needle and thread. Vines hang all around. Warm light.",
+  "2.2": "In a steamy jungle camp, a tousled hiker with a big backpack opens exactly three small zippered leather travel cases on a log, one after another, and beams with relief: each is packed with everything he needs, toothbrushes, combs, soap, plasters, scissors, needles and thread. Vines hang all around. Warm light.",
+  "2.3": "A gigantic zippered leather travel case as big as a house lies open in a jungle clearing, packed with a toothbrush as long as a log, a comb as big as a fence, a bar of soap as big as a car and a huge roll of plasters. A tousled hiker, tiny beside it, climbs inside and beams with relief.",
+  "3.1": "On a village street in a sudden downpour, a man without an umbrella stands soaked to the skin, rain pouring down on him. Behind him a gray guinea fowl speckled with white dots, with a small bare blue head, runs through the puddles holding his forgotten umbrella in its beak, the one thing he needs right now. Wet cobbles.",
+  "3.2": "On a village street in a sudden downpour, exactly three men without umbrellas stand soaked to the skin, and exactly three gray guinea fowl speckled with white dots run through the puddles toward them, each holding a forgotten umbrella in its beak, the one thing they need right now. Wet cobbles, relief on every face.",
+  "3.3": "A gigantic gray guinea fowl speckled with white dots, as big as a house, strides down a village street in a sudden downpour and holds a huge open umbrella in its beak over a man, tiny beside it, who was soaked to the skin a moment ago and now looks up with enormous relief. Wet cobbles.",
+  "_ru": {
+   "1.1": "Царь в короне тонет в пруду, а слуга бежит к нему и с поклоном несёт на бархатной подушке спасательный круг.",
+   "1.2": "Трое слуг в ливреях бегут друг за другом по берегу пруда к царю в горностаевой мантии, который тонет в воде по грудь. Каждый слуга торжественно несёт на бархатной подушке красно-белый спасательный круг и с поклоном протягивает его. Царь тянется к ним обеими руками. Солнечный дворцовый парк.",
+   "1.3": "По берегу дворцового пруда катится гигантский красно-белый спасательный круг размером с дом, его толкает слуга в ливрее, крошечный рядом с ним, и на бегу кланяется. В пруду крошечный царь в горностаевой мантии, тонущий по грудь, тянется к кругу обеими руками. Солнечный дворцовый парк.",
+   "2.1": "В душном лагере в джунглях растрёпанный турист с большим рюкзаком открывает на бревне маленький кожаный несессер на молнии и сияет от облегчения: внутри аккуратно уложено всё, что ему сейчас необходимо, — зубная щётка, расчёска, кусок мыла, пластырь, ножницы, иголка с ниткой. Вокруг свисают лианы. Тёплый свет.",
+   "2.2": "В душном лагере в джунглях растрёпанный турист с большим рюкзаком один за другим открывает на бревне три маленьких кожаных несессера на молнии и сияет от облегчения: каждый набит всем необходимым — зубными щётками, расчёсками, мылом, пластырем, ножницами, иголками с нитками. Вокруг свисают лианы. Тёплый свет.",
+   "2.3": "На поляне в джунглях раскрыт гигантский кожаный несессер на молнии размером с дом, а в нём зубная щётка длиной с бревно, расчёска размером с забор, кусок мыла размером с машину и огромный рулон пластыря. Растрёпанный турист, крошечный рядом с несессером, забирается внутрь и сияет от облегчения.",
+   "3.1": "На деревенской улице внезапный ливень, и человек без зонта стоит, промокший до нитки, а на него хлещет дождь. Сзади к нему по лужам бежит серая цесарка в белую крапинку, с маленькой голой синей головой, и несёт в клюве его забытый зонт — то единственное, что ему сейчас необходимо. Мокрая брусчатка.",
+   "3.2": "На деревенской улице внезапный ливень, трое мужчин без зонтов стоят, промокшие до нитки, а к ним по лужам бегут три серые цесарки в белую крапинку, и каждая несёт в клюве забытый зонт — то, что им сейчас необходимо. Мокрая брусчатка, облегчение на каждом лице.",
+   "3.3": "По деревенской улице под внезапным ливнем шагает гигантская серая цесарка в белую крапинку размером с дом и держит в клюве огромный раскрытый зонт над человеком, крошечным рядом с ней, который только что промок до нитки, а теперь смотрит вверх с огромным облегчением. Мокрая брусчатка."
+  }
+ },
+ "viejo": {
+  "_title": "viejo — старый",
+  "_sound": "бьЕхо",
+  "_best": 1,
+  "_key": [
+   "«въехал»",
+   "«ветхий»",
+   "«дряхлый»"
+  ],
+  "_assoc": [
+   "древний старик с бородой до колен на таком же старом ржавом автомобиле въехал прямо в стог сена",
+   "ветхая-преветхая мельница, вся в заплатах и подпорках, с дырявыми крыльями, скрипит и кренится на холме",
+   "дряхлый-предряхлый дуб, дуплистый и потрескавшийся, ветви на подпорках и перевязаны верёвками, скрипит и вздыхает на ветру"
+  ],
+  "_why": [
+   "viejo звучит «бьехо», буква j читается как «х», на слух почти «въехал»; въехал старый: старый",
+   "«ВЕтХий» → VIEJo: ударная «ве» и «х» почти как в «бьЕхо», и значит то же самое: ветхий, то есть старый",
+   "«дрЯХлый» → viEJo: ударная «ях» почти как «ех», и значит то же самое: дряхлый, то есть очень старый"
+  ],
+  "1.1": "A very old man with a white beard down to his knees, in a patched coat, sits at the wheel of an ancient rusty rattling open car with patches, a cracked lamp and a horn with a rubber bulb. He has just driven straight into a big haystack: the front of the car is buried in hay, straw on his hat. Village road.",
+  "1.2": "A very old man with a white beard down to his knees, in a patched coat, sits at the wheel of an ancient rusty rattling open car with a cracked lamp and patched seats. He has just driven straight through exactly three haystacks in a row: hay flies everywhere, straw sticks out of his beard and hat. Village road.",
+  "1.3": "A gigantic ancient rusty open car as big as a house, with a cracked lamp and patched seats, has driven straight into a huge haystack by a village road and buried its front in the hay. A very old man with a white beard down to his knees, tiny beside it, climbs down a ladder from its seat, straw on his hat.",
+  "2.1": "On a windy hill stands an ancient rickety windmill, patched all over with mismatched boards, propped up on one side with crooked logs. Its torn sails are full of holes, its roof sags, moss and cobwebs cover it, and it creaks and leans as it slowly turns. Gray evening sky.",
+  "2.2": "On a windy hill stand exactly three ancient rickety windmills leaning on one another for support, patched all over with mismatched boards and propped up with crooked logs. Their torn sails are full of holes, their roofs sag, moss and cobwebs cover them, and all three creak loudly as they slowly turn. Gray evening sky.",
+  "2.3": "A gigantic ancient rickety windmill as tall as a tower stands on a windy hill, patched all over with mismatched boards and propped up with whole tree trunks. Its torn sails are full of holes, its roof sags, moss and cobwebs cover it, and it creaks and leans. Tiny villagers below look up and hold their breath.",
+  "3.1": "In a meadow stands a decrepit ancient oak, hollow and cracked, its bark peeling, its bent heavy branches held up by wooden props and tied with old ropes. A few last leaves cling to it, and the old tree creaks and sighs in the wind, its trunk bent like the back of a very old man. Autumn evening light.",
+  "3.2": "In a meadow stand exactly three decrepit ancient oaks leaning on one another, hollow and cracked, their bark peeling, their bent heavy branches held up by wooden props and tied with old ropes. Only a few last leaves cling to them, and all three creak and sigh together in the wind. Autumn evening light.",
+  "3.3": "A gigantic decrepit ancient oak as tall as a mountain stands in a meadow, hollow and cracked, its bark peeling, its bent branches held up by props made of whole tree trunks and tied with ropes as thick as logs. It creaks and sighs in the wind, and tiny villagers below look up in awe. Autumn evening light.",
+  "_ru": {
+   "1.1": "Древний старик с бородой до колен на таком же старом ржавом автомобиле въехал прямо в стог сена.",
+   "1.2": "Древний старик с белой бородой до колен, в залатанном пальто, сидит за рулём старинного ржавого дребезжащего открытого автомобиля с треснувшей фарой и залатанными сиденьями. Он только что пролетел насквозь три стога сена подряд: сено летит во все стороны, солома торчит из его бороды и шляпы. Деревенская дорога.",
+   "1.3": "Гигантский старинный ржавый открытый автомобиль размером с дом, с треснувшей фарой и залатанными сиденьями, въехал прямо в огромный стог сена у деревенской дороги и зарылся в него передом. Древний старик с белой бородой до колен, крошечный рядом с машиной, спускается с её сиденья по лесенке, солома на шляпе.",
+   "2.1": "На ветреном холме стоит ветхая-преветхая мельница, вся залатанная разномастными досками и подпёртая с одного бока кривыми брёвнами. Её рваные крылья в дырах, крыша провисла, всё заросло мхом и паутиной, и она скрипит и кренится, медленно поворачиваясь. Серое вечернее небо.",
+   "2.2": "На ветреном холме стоят три ветхие-преветхие мельницы, опираясь друг на друга, все залатанные разномастными досками и подпёртые кривыми брёвнами. Их рваные крылья в дырах, крыши провисли, всё заросло мхом и паутиной, и все три громко скрипят, медленно поворачиваясь. Серое вечернее небо.",
+   "2.3": "На ветреном холме стоит гигантская ветхая мельница высотой с башню, вся залатанная разномастными досками и подпёртая целыми стволами деревьев. Её рваные крылья в дырах, крыша провисла, всё заросло мхом и паутиной, и она скрипит и кренится. Крошечные жители деревни внизу смотрят вверх, затаив дыхание.",
+   "3.1": "На лугу стоит дряхлый-предряхлый дуб, дуплистый и потрескавшийся, кора облезает, тяжёлые согнутые ветви держатся на деревянных подпорках и перевязаны старыми верёвками. На нём держатся последние листочки, старое дерево скрипит и вздыхает на ветру, а его ствол согнулся, как спина древнего старика. Осенний вечерний свет.",
+   "3.2": "На лугу стоят три дряхлых-предряхлых дуба, опираясь друг на друга, дуплистые и потрескавшиеся, кора облезает, тяжёлые согнутые ветви держатся на деревянных подпорках и перевязаны старыми верёвками. На них держатся лишь последние листочки, и все три вместе скрипят и вздыхают на ветру. Осенний вечерний свет.",
+   "3.3": "На лугу стоит гигантский дряхлый дуб высотой с гору, дуплистый и потрескавшийся, кора облезает, согнутые ветви держатся на подпорках из целых стволов и перевязаны канатами толщиной с бревно. Он скрипит и вздыхает на ветру, а крошечные жители деревни внизу с трепетом смотрят вверх. Осенний вечерний свет."
+  }
+ },
+ "frecuente": {
+  "_title": "frecuente — часто",
+  "_sound": "фрэкуЭнтэ",
+  "_best": 1,
+  "_key": [
+   "фрак",
+   "фрукты",
+   "фрикадельки"
+  ],
+  "_assoc": [
+   "дятел во фраке с бабочкой долбит дерево так часто, что голова его расплывается, а весь ствол в ровных рядах дырочек",
+   "под фруктовым деревом человек раскрыл зонт, а на него часто-часто, как град, сыплются яблоки, груши, сливы и апельсины",
+   "живые фрикадельки часто-часто, одна за другой, ныряют в тарелку супа с ложки, как с вышки"
+  ],
+  "_why": [
+   "frecuente начинается почти как «фрак»: «фрэк»; дятел во фраке стучит часто: частый, часто; родня английскому frequent",
+   "«ФРУКты» → FRECuente: почти то же начало «фрук/фрэк»",
+   "«ФРИКАдельки» → FRECUente: почти то же начало «фрика/фрэку»"
+  ],
+  "1.1": "A woodpecker dressed in a tiny black tailcoat with a white bow tie clings to a tree trunk and pecks it at incredible speed: its head is a blur of repeated motion, wood chips fly like sparks, and the whole trunk is covered with long neat rows of small round holes from top to bottom. A squirrel covers its ears. Forest.",
+  "1.2": "Exactly three woodpeckers dressed in tiny black tailcoats with white bow ties cling to one tree trunk and peck it at incredible speed: their heads are blurs of repeated motion, wood chips fly like sparks, and the whole trunk is covered with long neat rows of small round holes from top to bottom. Exactly three squirrels cover their ears. Forest.",
+  "1.3": "A gigantic woodpecker as big as a house, dressed in a black tailcoat with a white bow tie, clings to a tree trunk as tall as a tower and pecks it at incredible speed: its head is a blur, wood chips fly like sparks, and long neat rows of holes cover the trunk. Tiny forest animals below cover their ears. Forest.",
+  "2.1": "Under a big fruit tree in a garden, a man holds up an open umbrella, and fruits fall on it thick and fast like hail: apples, pears, plums and oranges drum on the umbrella one after another without a pause, bouncing off in all directions. Fruit already covers the grass around him. Sunny garden.",
+  "2.2": "Under a big fruit tree in a garden, a man holds an open umbrella in each hand and wears a third one on his head, and fruits pour down on all three thick and fast like hail: apples, pears, plums and oranges drum without a pause. The fruit around him is piled up to his knees. Sunny garden.",
+  "2.3": "A gigantic fruit tree as tall as a tower stands in a garden, and fruits as big as barrels fall from it thick and fast like hail: apples, pears, plums and oranges thud onto the ground one after another without a pause. A man with an umbrella, tiny beside it, dodges them nimbly. Sunny garden.",
+  "3.1": "On a dining table stands a big bowl of hot soup, and tiny living meatballs with cartoon faces dive into it from a spoon laid across the rim like a diving board, one after another without a pause, so often that the soup splashes nonstop. A long queue of meatballs waits on the plate. Warm light.",
+  "3.2": "On a dining table stand exactly three big bowls of hot soup, and tiny living meatballs with cartoon faces dive into all three from three spoons laid across the rims like diving boards, one after another without a pause, so often that the soup splashes nonstop. Three long queues of meatballs wait on the plates. Warm light.",
+  "3.3": "A gigantic bowl of hot soup as big as a swimming pool stands in a town square, and living meatballs with cartoon faces, each as big as a beach ball, dive into it from a spoon as long as a bridge, one after another without a pause. Tiny townspeople around get splashed nonstop and laugh. Warm light.",
+  "_ru": {
+   "1.1": "Дятел во фраке с бабочкой долбит дерево так часто, что голова его расплывается, а весь ствол в ровных рядах дырочек.",
+   "1.2": "Три дятла во фраках с белыми бабочками вцепились в один ствол и долбят его с невероятной скоростью: их головы расплываются от частых ударов, щепки летят, как искры, а весь ствол сверху донизу покрыт длинными ровными рядами круглых дырочек. Три белки зажимают уши. Лес.",
+   "1.3": "Гигантский дятел размером с дом, во фраке с белой бабочкой, вцепился в ствол высотой с башню и долбит его с невероятной скоростью: голова расплывается, щепки летят, как искры, а ствол покрыт длинными ровными рядами дырочек. Крошечные лесные звери внизу зажимают уши. Лес.",
+   "2.1": "В саду под большим фруктовым деревом человек держит раскрытый зонт, а на него часто-часто, как град, сыплются фрукты: яблоки, груши, сливы и апельсины без перерыва барабанят по зонту и отскакивают во все стороны. Трава вокруг уже усыпана фруктами. Солнечный сад.",
+   "2.2": "В саду под большим фруктовым деревом человек держит по раскрытому зонту в каждой руке, а третий надел на голову, и на все три часто-часто, как град, сыплются фрукты: яблоки, груши, сливы и апельсины барабанят без перерыва. Фрукты вокруг него навалены ему по колено. Солнечный сад.",
+   "2.3": "В саду стоит гигантское фруктовое дерево высотой с башню, и с него часто-часто, как град, падают фрукты размером с бочку: яблоки, груши, сливы и апельсины без перерыва бухаются на землю один за другим. Человек с зонтом, крошечный рядом с деревом, ловко уворачивается от них. Солнечный сад.",
+   "3.1": "На обеденном столе стоит большая тарелка горячего супа, и крошечные живые фрикадельки с мультяшными лицами ныряют в неё с ложки, положенной поперёк края, как с вышки, одна за другой без перерыва, так часто, что суп брызгает не переставая. На блюде ждёт длинная очередь фрикаделек. Тёплый свет.",
+   "3.2": "На обеденном столе стоят три большие тарелки горячего супа, и крошечные живые фрикадельки с мультяшными лицами ныряют во все три с трёх ложек, положенных поперёк краёв, как с вышек, одна за другой без перерыва, так часто, что суп брызгает не переставая. На блюдах ждут три длинные очереди фрикаделек. Тёплый свет.",
+   "3.3": "На городской площади стоит гигантская тарелка горячего супа размером с бассейн, и живые фрикадельки с мультяшными лицами, каждая размером с пляжный мяч, ныряют в неё с ложки длиной с мост, одна за другой без перерыва. Крошечных горожан вокруг то и дело окатывает брызгами, и они смеются. Тёплый свет."
+  }
+ },
+ "cortés": {
+  "_title": "cortés — вежливый",
+  "_sound": "кортЭс",
+  "_best": 1,
+  "_key": [
+   "кортеж",
+   "корова",
+   "кораблик"
+  ],
+  "_assoc": [
+   "кортеж чёрных лимузинов остановился посреди улицы, шофёр снял фуражку и с поклоном пропускает через дорогу утку с утятами",
+   "на узком мостике корова отходит к краю, приподнимает соломенную шляпку и с поклоном пропускает вперёд фермера с тачкой дров",
+   "игрушечный кораблик в пруду останавливается, склоняет парус, как в поклоне, и вежливо пропускает вперёд лягушку на листе кувшинки"
+  ],
+  "_why": [
+   "cortés начинается как «кортеж»; вежливый кортеж: вежливый; ударение на конце",
+   "«КОРова» → CORtés: то же начало «кор»",
+   "«КОРаблик» → CORtés: то же начало «кор»"
+  ],
+  "1.1": "A motorcade of exactly three long black limousines with small plain flags on their hoods and two motorcycle escorts has stopped in the middle of a city street. The chauffeur of the first car has stepped out, taken off his cap and bows politely, letting a mother duck with a row of ducklings cross the road in front of the cars.",
+  "1.2": "A motorcade of exactly three long black limousines with small plain flags and two motorcycle escorts has stopped in the middle of a city street. All three chauffeurs have stepped out, taken off their caps and bow politely in a row, letting exactly three rows of fluffy yellow chicks cross the road in front of the cars.",
+  "1.3": "A gigantic black limousine as long as a street, with small plain flags, has stopped in the middle of a city, and its chauffeur, tiny beside it, has stepped out, taken off his cap and bows politely, letting a row of fluffy yellow chicks cross the road in front of its huge wheels. Tiny motorcycle escorts wait patiently.",
+  "2.1": "On a narrow wooden bridge over a village stream, a brown-and-white cow in a little straw hat steps aside to the very edge, raises her hat with one hoof and bows politely, letting a farmer with a heavy wheelbarrow of firewood pass first. The farmer nods gratefully. Sunny countryside, green meadows.",
+  "2.2": "On a narrow wooden bridge over a village stream, exactly three brown-and-white cows in little straw hats stand aside in a row at the very edge, raise their hats and bow politely, letting a farmer with a heavy wheelbarrow of firewood pass first. The farmer nods gratefully to each of them. Sunny countryside.",
+  "2.3": "A gigantic brown-and-white cow as big as a hill, in a straw hat as wide as a field, lies down beside a village road and bows her huge head politely to the ground, letting a tiny farmer with a wheelbarrow of firewood pass first along the road. Tiny villagers stare in surprise. Sunny countryside.",
+  "3.1": "On a sunny park pond, a little toy sailboat with a cartoon face on its bow stops, tilts its white sail forward in a polite bow and lets a little green frog sitting on a floating lily pad pass first. The frog raises a grateful little hand. Ripples, reeds, soft summer light.",
+  "3.2": "On a sunny park pond, exactly three little toy sailboats with cartoon faces stop in a row, tilt their white sails forward in polite bows and let a little green frog on a floating lily pad pass first. The frog raises a grateful little hand to each of them. Ripples, reeds, soft summer light.",
+  "3.3": "A gigantic toy sailboat with a cartoon face, as big as a house, stops in the middle of a park pond, tilts its huge white sail forward in a polite bow and lets a tiny green frog on a floating lily pad pass first. Tiny people on the shore smile and wave. Ripples, reeds, soft summer light.",
+  "_ru": {
+   "1.1": "Кортеж чёрных лимузинов остановился посреди улицы, шофёр снял фуражку и с поклоном пропускает через дорогу утку с утятами.",
+   "1.2": "Кортеж из трёх длинных чёрных лимузинов с маленькими однотонными флажками и двумя мотоциклистами сопровождения остановился посреди городской улицы. Все три шофёра вышли, сняли фуражки и вежливо кланяются в ряд, пропуская через дорогу перед машинами три вереницы пушистых жёлтых цыплят.",
+   "1.3": "Посреди города остановился гигантский чёрный лимузин длиной с улицу, с маленькими однотонными флажками, и его шофёр, крошечный рядом с ним, вышел, снял фуражку и вежливо кланяется, пропуская перед огромными колёсами вереницу пушистых жёлтых цыплят. Крошечные мотоциклисты сопровождения терпеливо ждут.",
+   "2.1": "На узком деревянном мостике через деревенский ручей бело-рыжая корова в маленькой соломенной шляпке отходит к самому краю, приподнимает шляпку копытом и вежливо кланяется, пропуская вперёд фермера с тяжёлой тачкой дров. Фермер благодарно кивает. Солнечная деревня, зелёные луга.",
+   "2.2": "На узком деревянном мостике через деревенский ручей три бело-рыжие коровы в маленьких соломенных шляпках выстроились у самого края, приподнимают шляпки и вежливо кланяются, пропуская вперёд фермера с тяжёлой тачкой дров. Фермер благодарно кивает каждой. Солнечная деревня.",
+   "2.3": "Гигантская бело-рыжая корова размером с холм, в соломенной шляпе шириной с поле, прилегла у деревенской дороги и вежливо склонила огромную голову до земли, пропуская вперёд крошечного фермера с тачкой дров. Крошечные жители деревни удивлённо смотрят. Солнечная деревня.",
+   "3.1": "В пруду солнечного парка маленький игрушечный парусный кораблик с мультяшным лицом на носу останавливается, вежливо склоняет вперёд белый парус, как в поклоне, и пропускает вперёд маленькую зелёную лягушку, сидящую на плавучем листе кувшинки. Лягушка благодарно поднимает лапку. Рябь, камыши, мягкий летний свет.",
+   "3.2": "В пруду солнечного парка три маленьких игрушечных парусных кораблика с мультяшными лицами останавливаются в ряд, вежливо склоняют вперёд белые паруса, как в поклоне, и пропускают вперёд маленькую зелёную лягушку на плавучем листе кувшинки. Лягушка благодарно поднимает лапку перед каждым. Рябь, камыши, мягкий летний свет.",
+   "3.3": "Гигантский игрушечный парусный кораблик с мультяшным лицом, размером с дом, останавливается посреди паркового пруда, вежливо склоняет огромный белый парус, как в поклоне, и пропускает вперёд крошечную зелёную лягушку на плавучем листе кувшинки. Крошечные люди на берегу улыбаются и машут руками. Рябь, камыши, мягкий летний свет."
+  }
  }
 }
