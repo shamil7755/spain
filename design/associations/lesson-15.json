@@ -1,0 +1,246 @@
+{
+ "_comment": "Урок 15: 3 ассоциации x 3 уровня силы на каждое слово. Номер: ассоциация.уровень (1 обычный, 2 усиленный, 3 максимальный). В блоке слова: номер -> сцена на английском, _ru -> то же по-русски, _key -> ключ, _assoc -> название ассоциации, _why -> созвучие, _best -> самая удачная ассоциация. Файл собирает python tools/assoc.py build из tools/assoc/, руками его не править. Картинки: python tools/gen_images.py --test этот_файл.",
+ "_title": "Урок 15: 9 вариантов на слово (3 ассоциации × 3 уровня силы)",
+ "_sheet": "Промпты - урок 15.md",
+ "_style": "Vivid cartoon illustration in the style of a modern animated film, expressive exaggerated characters, bold clean shapes, rich saturated colors, cinematic lighting, one clear focal point, main subject centered. Landscape image, aspect ratio 4:3. No text, no letters, no numbers, no captions, no speech bubbles, no watermark.",
+ "la pastilla": {
+  "_title": "la pastilla — таблетка",
+  "_sound": "пастИйя",
+  "_best": 1,
+  "_key": [
+   "паста",
+   "пастила",
+   "капуста"
+  ],
+  "_assoc": [
+   "женщина выдавливает из тюбика зубной пасты на щётку не пасту, а ровный ряд круглых белых таблеток",
+   "женщина заворачивает горькую белую таблетку в ломтик розовой пастилы, чтобы подсластить пилюлю",
+   "огородница раздвигает листья кочана, а в серединке лежит белая таблетка, как жемчужина: таблетки находят в капусте"
+  ],
+  "_why": [
+   "pastilla начинается как «паста», а ll читается как «й»: «пастийя»; из пасты лезут таблетки: таблетка",
+   "«ПАСТИла» → PASTIlla: то же начало «пасти»; а «подсластить пилюлю» и значит сделать горькое лекарство приятнее",
+   "«каПУСТа» → PAStilla: те же согласные «п-с-т»"
+  ],
+  "1.1": "A woman in a bathrobe stands at a bathroom mirror and squeezes a big tube of toothpaste onto her toothbrush, but instead of paste a neat row of round white medicine pills comes out of the tube, one after another, and piles up on the brush. She stares at them in surprise. Bright bathroom, morning light.",
+  "1.2": "A woman in a bathrobe stands at a bathroom mirror and squeezes a big tube of toothpaste onto exactly three toothbrushes held fanned out in her other hand, but instead of paste a neat row of round white medicine pills comes out of the tube and piles up on all three brushes, and more pills spill into the sink. She stares in surprise. Bright bathroom, morning light.",
+  "1.3": "A gigantic tube of toothpaste as big as a house lies in a town square, and from its open mouth, instead of paste, a long neat row of round white medicine pills as big as millstones rolls out one after another across the square. A woman in a long bathrobe, tiny beside it, holds up her toothbrush and stares in surprise, and tiny passers-by stop and gape.",
+  "2.1": "A woman in a cozy cardigan sits at a kitchen table with a glass of water and, frowning at one bitter white pill, carefully wraps it in a slice of soft airy pink apple confection with thin layers, like a little sweet parcel, to sweeten it before swallowing. An open box of these rectangular pink layered bars stands beside her. Cozy kitchen, warm light.",
+  "2.2": "A woman in a cozy cardigan sits at a kitchen table with a glass of water and carefully wraps exactly three bitter white pills, each in its own slice of soft airy pink apple confection with thin layers, like three little sweet parcels lined up on a saucer, to sweeten them before swallowing. An open box of rectangular pink layered bars stands beside her. Cozy kitchen.",
+  "2.3": "In a sunny park stands a gigantic rectangular bar of soft airy pink apple confection with thin layers, as tall as a house. A woman in a cozy cardigan, tiny beside it, pushes one bitter white pill into its side with both hands to sweeten it, and tiny passers-by stop and stare, licking their lips.",
+  "3.1": "In a sunny vegetable garden a young woman gardener in a straw sun hat and a green apron kneels and peels back the leaves of a big green cabbage, and in its heart, among the crisp leaves, lies one big round white medicine pill, like a pearl in a shell. She gasps in surprise. Rows of cabbages around, a watering can, morning light.",
+  "3.2": "In a sunny vegetable garden a young woman gardener in a straw sun hat and a green apron kneels before exactly three big green cabbages in a row and peels back their leaves, and in the heart of each, among the crisp leaves, lies one big round white medicine pill, like a pearl in a shell. She looks from one to another, gasping in surprise. Morning light.",
+  "3.3": "In a vegetable garden grows a gigantic green cabbage as big as a house, its huge outer leaves opening like the petals of a flower, and in its heart lies a round white medicine pill as big as a round table. A young woman gardener in a straw sun hat, tiny beside it, gasps and drops her watering can, and tiny neighbors peer out from behind the bushes.",
+  "_ru": {
+   "1.1": "Женщина выдавливает из тюбика зубной пасты на щётку не пасту, а ровный ряд круглых белых таблеток.",
+   "1.2": "Женщина в халате стоит у зеркала в ванной и выдавливает большой тюбик зубной пасты сразу на три зубные щётки, которые держит веером в другой руке, но вместо пасты из тюбика лезет ровный ряд круглых белых таблеток: они горкой ложатся на все три щётки и сыплются в раковину. Женщина удивлённо смотрит на них. Светлая ванная, утренний свет.",
+   "1.3": "Посреди городской площади лежит гигантский тюбик зубной пасты размером с дом, и из его открытого горлышка вместо пасты одна за другой выкатываются ровным длинным рядом круглые белые таблетки размером с жернов. Женщина в длинном халате, крошечная рядом с ним, подняла зубную щётку и удивлённо смотрит, а крошечные прохожие останавливаются и разевают рты.",
+   "2.1": "Женщина в уютной кофте сидит за кухонным столом со стаканом воды и, морщась от одной горькой белой таблетки, бережно заворачивает её в ломтик нежной воздушной розовой пастилы с тонкими слоями, как в сладкий свёрток, чтобы подсластить пилюлю перед тем, как проглотить. Рядом стоит открытая коробка прямоугольных розовых слоистых брусочков пастилы. Уютная кухня, тёплый свет.",
+   "2.2": "Женщина в уютной кофте сидит за кухонным столом со стаканом воды и бережно заворачивает три горькие белые таблетки, каждую в свой ломтик нежной воздушной розовой пастилы с тонкими слоями: три сладких свёртка выстроились в ряд на блюдце, чтобы подсластить пилюли перед тем, как проглотить. Рядом стоит открытая коробка прямоугольных розовых слоистых брусочков пастилы. Уютная кухня.",
+   "2.3": "В солнечном парке стоит гигантский прямоугольный брусок нежной воздушной розовой пастилы с тонкими слоями, высотой с дом. Женщина в уютной кофте, крошечная рядом с ним, обеими руками вдавливает в его бок одну горькую белую таблетку, чтобы подсластить пилюлю, а крошечные прохожие останавливаются, смотрят и облизываются.",
+   "3.1": "На солнечном огороде молодая огородница в соломенной шляпе и зелёном фартуке опустилась на колени и раздвигает листья большого зелёного кочана капусты, а в самой серединке, среди хрустящих листьев, лежит одна большая круглая белая таблетка, как жемчужина в раковине. Огородница ахает от удивления. Вокруг грядки с капустой, лейка, утренний свет.",
+   "3.2": "На солнечном огороде молодая огородница в соломенной шляпе и зелёном фартуке опустилась на колени перед тремя большими зелёными кочанами капусты в ряд и раздвигает их листья, а в серединке каждого, среди хрустящих листьев, лежит одна большая круглая белая таблетка, как жемчужина в раковине. Огородница переводит взгляд с одного кочана на другой и ахает от удивления. Утренний свет.",
+   "3.3": "На огороде растёт гигантский зелёный кочан капусты размером с дом, его огромные внешние листья раскрываются, как лепестки цветка, а в серединке лежит круглая белая таблетка размером с круглый стол. Молодая огородница в соломенной шляпе, крошечная рядом с кочаном, ахает и роняет лейку, а крошечные соседи выглядывают из-за кустов."
+  }
+ },
+ "la información": {
+  "_title": "la información — информация",
+  "_sound": "информасьОн",
+  "_best": 1,
+  "_key": [
+   "информация",
+   "платформа",
+   "гармонь"
+  ],
+  "_assoc": [
+   "женщина в синей униформе в справочной будке со знаком вопроса на крыше кричит ответы в мегафон и показывает туристам руками в обе стороны",
+   "на перроне сломалось табло, и дежурная по станции сама работает табло: стоит на стремянке и поднимает перед пассажирами карточки с картинками",
+   "гармонистка на крыльце поёт под гармонь свежие деревенские новости, а над ней плывут облачка с картинками"
+  ],
+  "_why": [
+   "información это наша «информация», слова родственные; слово женского рода, ударение на конце",
+   "«платФОРМа» → inFORMación: внутри то же «форм»",
+   "«гаРМОНЬ» → infoRMaciÓN: то же «рм» в середине и ударное «он» на конце"
+  ],
+  "1.1": "A woman in a blue uniform sits inside a small round information booth with one big red question mark sign on its roof, in a sunny town square. A big megaphone is fixed on a short metal pole on the counter in front of her mouth, and she shouts answers into it. She has exactly two arms, both free: the right arm stretches out to her right, the left arm to her left, each hand pointing. About eight confused tourists with suitcases and maps surround the booth. Shop fronts behind show plain awnings and blank colored panels.",
+  "1.2": "In a sunny town square stand exactly three small round information booths in a row, each with one big red question mark sign on its roof. In each sits a woman in a blue uniform shouting answers into a megaphone fixed on a short pole in front of her mouth. Each has exactly two free arms stretched out left and right, pointing. A big crowd of confused tourists with suitcases and maps swirls around.",
+  "1.3": "In a sunny town square a gigantic red question mark sign as tall as a tower rises from the roof of a small round information booth. Inside the booth, tiny beside it, a woman in a blue uniform shouts answers into a megaphone on a short pole, her two free arms pointing left and right, and a crowd of tiny confused tourists with suitcases and maps stares up at the sign.",
+  "2.1": "On a railway platform under a glass roof, the big departure board is broken and blank, so a woman station attendant in a red cap and a navy uniform stands on a tall stepladder in front of it and serves as the board herself: she holds up big picture cards, a clock face without numbers and an arrow pointing left. Passengers with suitcases below watch and nod. Empty rails beside.",
+  "2.2": "On a long railway platform under a glass roof, exactly three big departure boards are broken and blank, so exactly three women station attendants in red caps and navy uniforms stand on three tall stepladders in front of them and serve as the boards themselves, holding up big picture cards: clock faces without numbers and arrows pointing left and right. A crowd of passengers with suitcases below watches and nods.",
+  "2.3": "On a gigantic railway platform that stretches to the horizon under a glass roof, a broken blank departure board as big as a stadium wall hangs overhead. On a towering stepladder in front of it, a woman station attendant in a red cap, tiny beside it, holds up a big picture card with an arrow pointing left, and crowds of tiny passengers with suitcases look up and nod.",
+  "3.1": "On a village street a cheerful woman in a bright embroidered blouse and a long skirt stands on a wooden porch, plays a red accordion and sings the latest village news. Above her float round speech bubbles with pictures only: a rain cloud, a giant pumpkin, a lost goat, a wedding ring. Villagers crowd around the porch and listen eagerly, mouths open. Sunny summer evening.",
+  "3.2": "On a village street exactly three cheerful women in bright embroidered blouses stand in a row on a wooden porch, each playing a red accordion and singing the latest village news. Above them float dozens of round speech bubbles with pictures only: rain clouds, giant pumpkins, lost goats, wedding rings. The whole village crowds around and listens eagerly, mouths open.",
+  "3.3": "In the middle of a village stands a gigantic red accordion as big as a house, its bellows stretched wide. A cheerful woman in a bright embroidered blouse, tiny beside it, presses its huge buttons and sings, and from its bellows fly speech bubbles with pictures only: a rain cloud, a giant pumpkin, a lost goat. Tiny villagers crowd around and listen, mouths open.",
+  "_ru": {
+   "1.1": "Женщина сидит в справочной будке с большим знаком вопроса на крыше и отвечает сразу всей толпе туристов, показывая руками во все стороны.",
+   "1.2": "Посреди солнечной городской площади в ряд стоят три маленькие круглые справочные будки, у каждой на крыше один большой красный знак вопроса. В каждой сидит женщина в синей униформе и кричит ответы в мегафон, закреплённый на короткой стойке перед её ртом. У каждой ровно две свободные руки, вытянутые влево и вправо: она показывает направления. Вокруг кружит большая толпа растерянных туристов с чемоданами и картами.",
+   "1.3": "Посреди солнечной городской площади с крыши маленькой круглой справочной будки поднимается гигантский красный знак вопроса высотой с башню. В будке, крошечная рядом с ним, женщина в синей униформе кричит ответы в мегафон на короткой стойке и двумя свободными руками показывает влево и вправо, а толпа крошечных растерянных туристов с чемоданами и картами смотрит на знак снизу вверх.",
+   "2.1": "На железнодорожной платформе под стеклянной крышей сломалось и погасло большое табло отправления, поэтому дежурная по станции в красной фуражке и тёмно-синей форме стоит на высокой стремянке перед ним и сама работает табло: поднимает большие карточки с картинками — циферблат без цифр и стрелку влево. Пассажиры с чемоданами внизу смотрят и кивают. Рядом пустые рельсы.",
+   "2.2": "На длинной железнодорожной платформе под стеклянной крышей сломались и погасли три больших табло отправления, поэтому три дежурные по станции в красных фуражках и тёмно-синей форме стоят на трёх высоких стремянках перед ними и сами работают табло: поднимают большие карточки с картинками — циферблаты без цифр и стрелки влево и вправо. Толпа пассажиров с чемоданами внизу смотрит и кивает.",
+   "2.3": "Гигантская железнодорожная платформа под стеклянной крышей тянется до самого горизонта, а над ней висит сломанное погасшее табло размером со стену стадиона. На высоченной стремянке перед ним дежурная по станции в красной фуражке, крошечная рядом с табло, поднимает большую карточку со стрелкой влево, а толпы крошечных пассажиров с чемоданами смотрят вверх и кивают.",
+   "3.1": "На деревенской улице весёлая женщина в яркой вышитой блузке и длинной юбке стоит на деревянном крыльце, играет на красной гармони и поёт свежие деревенские новости. Над ней плывут круглые облачка с одними картинками: дождевая туча, огромная тыква, потерявшаяся коза, обручальное кольцо. Сельчане столпились у крыльца и жадно слушают, раскрыв рты. Солнечный летний вечер.",
+   "3.2": "На деревенской улице три весёлые женщины в ярких вышитых блузках стоят в ряд на деревянном крыльце, каждая играет на красной гармони и поёт свежие деревенские новости. Над ними плывут десятки круглых облачков с одними картинками: дождевые тучи, огромные тыквы, потерявшиеся козы, обручальные кольца. Вся деревня столпилась вокруг и жадно слушает, раскрыв рты.",
+   "3.3": "Посреди деревни стоит гигантская красная гармонь размером с дом, её меха широко растянуты. Весёлая женщина в яркой вышитой блузке, крошечная рядом с ней, нажимает на огромные кнопки и поёт, а из мехов вылетают облачка с одними картинками: дождевая туча, огромная тыква, потерявшаяся коза. Крошечные сельчане столпились вокруг и слушают, раскрыв рты."
+  }
+ },
+ "la dirección": {
+  "_title": "la dirección — адрес",
+  "_sound": "дирэксьОн",
+  "_best": 1,
+  "_key": [
+   "дирижабль",
+   "чёрная дыра",
+   "река"
+  ],
+  "_assoc": [
+   "почтальонша на дирижабле опускает конверт в почтовый ящик одинокого домика на вершине скалы",
+   "почтальонша в скафандре опускает письмо в почтовый ящик на краю чёрной дыры: вот такой адрес",
+   "почтальонша прыгает по камням через бурную реку к домику на скале посреди воды, высоко подняв конверт"
+  ],
+  "_why": [
+   "dirección начинается как «дирижабль»; дирижабль нашёл адрес; у слова есть второе значение: направление",
+   "«ДЫРа» → DIRección: «дыр» звучит почти как «дир»",
+   "«РЕКа» → diRECción: внутри то же «рек»"
+  ],
+  "1.1": "A woman letter carrier with a mail bag leans out of the gondola of a small silver airship that hovers above a steep rocky peak. On the very top of the peak stands one lonely little house, and she reaches down and drops an envelope into its red mailbox. Clouds float below, a road winds far down. Clear sky.",
+  "1.2": "A woman letter carrier with a mail bag leans out of the gondola of a small silver airship that hovers above exactly three steep rocky peaks. On the top of each peak stands one lonely little house with a red mailbox. She reaches down and drops an envelope into the first mailbox, holding two more envelopes ready for the other houses. Clouds float below, a road winds far down. Clear sky.",
+  "1.3": "A gigantic silver airship as big as a whole town floats in the clear sky above a steep rocky peak, its shadow covering the valley. From its gondola a woman letter carrier, tiny beside it, leans out and drops an envelope into the red mailbox of one lonely little house on the very top of the peak. Tiny birds circle around, and tiny villagers far below stare up.",
+  "2.1": "In open space among stars and planets, a woman letter carrier in a white spacesuit with a mail bag over her shoulder floats beside a swirling black hole with a glowing orange rim. At its very edge floats a little red mailbox on a post, and she calmly drops an envelope into it: this is the address. Distant galaxies sparkle.",
+  "2.2": "In open space among stars and planets, a woman letter carrier in a white spacesuit with a bulging mail bag floats between exactly three swirling black holes with glowing orange rims. At the edge of each floats a little red mailbox on a post, and she drops envelopes into them one after another, checking a star map. Distant galaxies sparkle.",
+  "2.3": "A gigantic swirling black hole with a glowing orange rim fills half of the starry sky, slowly swallowing a whole spiral galaxy. At its edge floats a little red mailbox on a post, and a woman letter carrier in a white spacesuit, tiny beside it, drops an envelope into it. Tiny astronauts on a tiny moon nearby stare in amazement.",
+  "3.1": "A woman letter carrier with a mail bag hops across a line of flat stepping stones over a wide rushing river, holding an envelope high above the splashing water. In the very middle of the river, on a big rock, stands one little house with a red mailbox, the address she is heading for. Green banks with willows, sunny day.",
+  "3.2": "A woman letter carrier with a bulging mail bag hops across a long line of flat stepping stones over a wide rushing river, holding exactly three envelopes high above the splashing water. In the middle of the river, on exactly three big rocks, stand three little houses with red mailboxes, the addresses she is heading for. Green banks with willows.",
+  "3.3": "A gigantic rushing river as wide as a sea cuts through a green valley, and in its very middle, on a lonely rock, stands one little house with a red mailbox. A woman letter carrier with a mail bag, tiny beside it, hops across an endless line of stepping stones toward the house, holding an envelope high, and tiny people on the far banks stare.",
+  "_ru": {
+   "1.1": "Почтальонша прилетела на дирижабле и опускает конверт в почтовый ящик одинокого домика на вершине скалы.",
+   "1.2": "Почтальонша с сумкой высунулась из гондолы маленького серебристого дирижабля, который парит над тремя крутыми скалистыми вершинами. На макушке каждой стоит по одинокому домику с красным почтовым ящиком. Она опускает конверт в первый ящик, а в руке наготове держит ещё два конверта для остальных домиков. Внизу плывут облака, далеко вьётся дорога. Ясное небо.",
+   "1.3": "В ясном небе над крутой скалистой вершиной плывёт гигантский серебристый дирижабль размером с целый город, его тень накрыла всю долину. Из его гондолы высунулась почтальонша, крошечная рядом с ним, и опускает конверт в красный почтовый ящик одинокого домика на самой макушке скалы. Вокруг кружат крошечные птицы, а крошечные жители далеко внизу смотрят вверх.",
+   "2.1": "В открытом космосе среди звёзд и планет почтальонша в белом скафандре с почтовой сумкой через плечо парит рядом с закрученной чёрной дырой со светящимся оранжевым ободком. У самого её края плавает маленький красный почтовый ящик на столбике, и почтальонша спокойно опускает в него конверт: вот такой адрес. Вдали мерцают галактики.",
+   "2.2": "В открытом космосе среди звёзд и планет почтальонша в белом скафандре с раздутой почтовой сумкой парит между тремя закрученными чёрными дырами со светящимися оранжевыми ободками. У края каждой плавает маленький красный почтовый ящик на столбике, и она по очереди опускает в них конверты, сверяясь со звёздной картой. Вдали мерцают галактики.",
+   "2.3": "Гигантская закрученная чёрная дыра со светящимся оранжевым ободком заполнила полнеба и медленно затягивает в себя целую спиральную галактику. У её края плавает маленький красный почтовый ящик на столбике, и почтальонша в белом скафандре, крошечная рядом с ней, опускает в него конверт. Крошечные космонавты на крошечной луне неподалёку смотрят в изумлении.",
+   "3.1": "Почтальонша с сумкой прыгает по цепочке плоских камней через широкую бурную реку, высоко подняв конверт над брызгами. Посреди реки на большом камне стоит один маленький домик с красным почтовым ящиком: это и есть адрес, куда она спешит. Зелёные берега с ивами, солнечный день.",
+   "3.2": "Почтальонша с раздутой сумкой прыгает по длинной цепочке плоских камней через широкую бурную реку, высоко подняв три конверта над брызгами. Посреди реки на трёх больших камнях стоят три маленьких домика с красными почтовыми ящиками: это адреса, куда она спешит. Зелёные берега с ивами.",
+   "3.3": "Гигантская бурная река шириной с море рассекает зелёную долину, и в самой её середине на одиноком камне стоит один маленький домик с красным почтовым ящиком. Почтальонша с сумкой, крошечная рядом с рекой, прыгает к домику по бесконечной цепочке камней, высоко подняв конверт, а крошечные люди на дальних берегах смотрят ей вслед."
+  }
+ },
+ "la exposición": {
+  "_title": "la exposición — выставка",
+  "_sound": "экспосисьОн",
+  "_best": 1,
+  "_key": [
+   "экспозиция",
+   "экспедиция",
+   "посуда"
+  ],
+  "_assoc": [
+   "в выставочном зале в золотых рамах висят одни носки, а женщина-экскурсовод с гордостью показывает их восхищённой толпе",
+   "исследовательница в походной одежде вернулась из экспедиции и устроила выставку находок: окаменелая раковина, метеорит, каменная маска",
+   "гордая хозяйка устроила на кухне выставку своей сияющей посуды, а соседки ходят мимо, как по музею"
+  ],
+  "_why": [
+   "exposición это наша «экспозиция», слова родственные; выставка носков: выставка",
+   "«ЭКСПЕдиция» → EXPOsición: почти то же начало «экспе/экспо»",
+   "«ПОСуда» → exPOSición: внутри то же «пос»"
+  ],
+  "1.1": "An elegant art gallery hall with white walls and a red velvet rope. In luxurious golden frames on the walls hang nothing but single colorful socks, each lit by its own spotlight. A woman guide proudly points at the biggest striped sock, and a crowd of visitors admires it, gasping and taking photos. Polished floor, solemn museum mood.",
+  "1.2": "A stylish art gallery hall with white walls and a red velvet rope. In ornate carved frames hang nothing but single colorful socks, each lit by its own spotlight. In the middle hang exactly three enormous striped socks in the biggest frames, and a woman guide proudly points at them with a long pointer, while a crowd of visitors gasps and takes photos. Polished floor, solemn museum mood.",
+  "1.3": "In a vast art gallery hall hangs a gigantic striped sock as big as a house in an ornate carved frame as tall as the hall, lit by spotlights. A woman guide, tiny beside it, proudly points up at it, and a crowd of tiny visitors behind a red velvet rope gasps and takes photos. Polished floor, solemn museum mood.",
+  "2.1": "In a bright exhibition hall, a woman explorer in a dusty khaki field outfit, hiking boots and a wide canvas hat, with binoculars on her chest and a big backpack, proudly presents the finds of her expedition on white pedestals: a huge spiral fossil shell, a glowing blue meteorite and a carved stone mask. Visitors behind a velvet rope gasp and lean closer.",
+  "2.2": "In a bright exhibition hall, exactly three women explorers in dusty khaki field outfits, hiking boots and wide canvas hats, with binoculars and big backpacks, proudly present the finds of their expedition on rows of white pedestals: huge spiral fossil shells, glowing blue meteorites, carved stone masks and ancient clay jugs. A crowd of visitors behind a velvet rope gasps and takes photos.",
+  "2.3": "In the middle of a vast exhibition hall stands a gigantic dusty expedition backpack as tall as a house, with a coiled rope and a canteen hanging on it, its flap open and its pockets bulging with finds: spiral fossil shells, a glowing blue meteorite and a carved stone mask spill out onto pedestals. A woman explorer in a khaki field outfit, tiny beside it, proudly presents them, and tiny visitors gasp.",
+  "3.1": "A proud woman in an apron has turned her kitchen into an exhibition of her dishes: shining pots, pans, ladles and stacks of plates stand on little white pedestals under spotlights behind a red velvet rope. Neighbor women walk slowly past in a line like museum visitors, admiring each sparkling pot, one with an audio guide at her ear. Cozy kitchen, solemn mood.",
+  "3.2": "A proud woman in an apron has turned her whole house into an exhibition of her dishes: shining pots, pans and ladles stand on pedestals under spotlights in every room, and in the center rise exactly three towering stacks of sparkling plates up to the ceiling. Neighbor women walk past in a long line like museum visitors, gasping and taking photos. Solemn mood.",
+  "3.3": "In the middle of a town square rises a gigantic sparkling tower of dishes as tall as a house: pots, pans, plates, bowls and ladles stacked up on a pedestal behind a red velvet rope, the main exhibit of an exhibition. A proud woman in an apron, tiny beside it, points up at it, and a long line of tiny visitors gasps and takes photos.",
+  "_ru": {
+   "1.1": "В выставочном зале в золотых рамах висят одни носки, а женщина-экскурсовод с гордостью показывает их восхищённой толпе.",
+   "1.2": "Стильный зал картинной галереи с белыми стенами и красным бархатным ограждением. В богатых резных рамах висят одни разноцветные носки, каждый в луче своего прожектора. Посередине в самых больших рамах висят три огромных полосатых носка, и женщина-экскурсовод с гордостью показывает на них длинной указкой, а толпа посетителей ахает и фотографирует. Блестящий пол, торжественная музейная атмосфера.",
+   "1.3": "В огромном зале картинной галереи в резной раме высотой во весь зал висит гигантский полосатый носок размером с дом, освещённый прожекторами. Женщина-экскурсовод, крошечная рядом с ним, с гордостью показывает на него снизу, а толпа крошечных посетителей за красным бархатным ограждением ахает и фотографирует. Блестящий пол, торжественная музейная атмосфера.",
+   "2.1": "В светлом выставочном зале исследовательница в пыльной походной одежде цвета хаки, походных ботинках и широкополой парусиновой шляпе, с биноклем на груди и большим рюкзаком, с гордостью показывает находки своей экспедиции на белых постаментах: огромную спиральную окаменелую раковину, светящийся голубой метеорит и резную каменную маску. Посетители за бархатным ограждением ахают и наклоняются ближе.",
+   "2.2": "В светлом выставочном зале три исследовательницы в пыльной походной одежде цвета хаки, походных ботинках и широкополых парусиновых шляпах, с биноклями и большими рюкзаками, с гордостью показывают находки своей экспедиции на рядах белых постаментов: огромные спиральные окаменелые раковины, светящиеся голубые метеориты, резные каменные маски и древние глиняные кувшины. Толпа посетителей за бархатным ограждением ахает и фотографирует.",
+   "2.3": "Посреди огромного выставочного зала стоит гигантский пыльный экспедиционный рюкзак высотой с дом, на нём висят смотанная верёвка и фляга, клапан откинут, карманы раздуты от находок: на постаменты высыпаются спиральные окаменелые раковины, светящийся голубой метеорит и резная каменная маска. Исследовательница в походной одежде цвета хаки, крошечная рядом с ним, с гордостью их показывает, а крошечные посетители ахают.",
+   "3.1": "Гордая хозяйка в фартуке превратила свою кухню в выставку посуды: сияющие кастрюли, сковородки, половники и стопки тарелок стоят на маленьких белых постаментах в лучах ламп за красным бархатным ограждением. Соседки медленно проходят мимо цепочкой, как посетители музея, любуясь каждой сверкающей кастрюлей, одна прижала к уху аудиогид. Уютная кухня, торжественная атмосфера.",
+   "3.2": "Гордая хозяйка в фартуке превратила весь дом в выставку посуды: сияющие кастрюли, сковородки и половники стоят на постаментах в лучах ламп в каждой комнате, а посередине до самого потолка поднимаются три высоченные стопки сверкающих тарелок. Соседки длинной цепочкой идут мимо, как посетители музея, ахают и фотографируют. Торжественная атмосфера.",
+   "3.3": "Посреди городской площади на постаменте за красным бархатным ограждением поднимается гигантская сверкающая башня из посуды высотой с дом: кастрюли, сковородки, тарелки, миски и половники, сложенные друг на друга, — главный экспонат выставки. Гордая хозяйка в фартуке, крошечная рядом с ней, показывает на неё снизу, а длинная очередь крошечных посетителей ахает и фотографирует."
+  }
+ },
+ "la pregunta": {
+  "_title": "la pregunta — вопрос",
+  "_sound": "прэгУнта",
+  "_best": 1,
+  "_key": [
+   "прыгунья",
+   "бегунья",
+   "пергамент"
+  ],
+  "_assoc": [
+   "прыгунья в купальнике летит с вышки в бассейн верхом на огромном красном вопросительном знаке",
+   "бегунья-марафонка бежит, высоко подняв над головой большой красный вопросительный знак, как факел",
+   "глашатайша разворачивает на площади длинный пергамент, а на нём один-единственный вопросительный знак: один вопрос"
+  ],
+  "_why": [
+   "это родня глагола preguntar, «спрашивать», где был прыгун над пустым бассейном; прыгунья с вопросом: вопрос",
+   "«беГУНья» → preGUNta: ударное «гун» в обоих словах; это родня бегуна из preguntar",
+   "«ПЕРГамент» → PREGunta: те же звуки «п-р-г», почти как «прег»; это родня пергамента из preguntar"
+  ],
+  "1.1": "A woman diver in a swimsuit and a swim cap has just jumped from a high diving board and flies through the air above a blue swimming pool, sitting astride one huge red question mark as big as herself and holding on to it like a rider. The lifeguard on the poolside watches with an open mouth. Bright indoor pool.",
+  "1.2": "Exactly three women divers in swimsuits and swim caps have just jumped one after another from a high diving board and fly through the air above a blue swimming pool, each sitting astride her own huge red question mark as big as herself and holding on to it like a rider. The lifeguard on the poolside watches with an open mouth. Bright indoor pool.",
+  "1.3": "A gigantic red question mark as tall as a tower flies through the air above a blue swimming pool, and a woman diver in a swimsuit and a swim cap, tiny beside it, sits astride it like a rider, having just jumped from the high diving board. Tiny lifeguards on the poolside watch with open mouths, and the water below ripples. Bright open-air pool.",
+  "2.1": "A woman marathon runner in running leggings, a loose sports shirt and a headband runs along a city street, holding one big red question mark high above her head like a torch. Spectators behind barriers along the route look up at it and scratch their heads, puzzled. Sunny morning, marathon day.",
+  "2.2": "Exactly three women marathon runners in running leggings, loose sports shirts and headbands run side by side along a city street, each holding one big red question mark high above her head like a torch. Spectators behind barriers along the route look up at the three question marks and scratch their heads, puzzled, and question marks pop up above their heads too. Sunny morning.",
+  "2.3": "A gigantic red question mark as tall as a skyscraper glides along a marathon route through a city, held up from below by a woman marathon runner in running leggings and a headband, tiny beside it, who runs with both arms raised like a torchbearer. Tiny spectators behind barriers look up and scratch their heads, puzzled. Sunny morning.",
+  "3.1": "On a medieval town square, a woman herald in a velvet tabard and a feathered cap stands on a wooden stage and solemnly unrolls a long yellowed parchment scroll that reaches down to the cobblestones. The whole parchment is empty except for one big red question mark in its center. The crowd of townspeople leans in, puzzled. Stone houses, sunny day.",
+  "3.2": "On a medieval town square, exactly three women heralds in velvet tabards and feathered caps stand in a row on a wooden stage and solemnly unroll three long yellowed parchment scrolls that reach down to the cobblestones. Each parchment is empty except for one big red question mark in its center. The crowd of townspeople leans in, scratching their heads. Stone houses.",
+  "3.3": "A gigantic yellowed parchment scroll as tall as a castle tower unrolls down the wall of a medieval castle all the way to the square, empty except for one enormous red question mark in its center. On the battlements a woman herald in a velvet tabard, tiny beside it, holds its top edge, and a crowd of tiny townspeople below stares up, puzzled.",
+  "_ru": {
+   "1.1": "Прыгунья в купальнике летит с вышки в бассейн верхом на огромном красном вопросительном знаке.",
+   "1.2": "Три прыгуньи в купальниках и шапочках одна за другой только что прыгнули с высокой вышки и летят над голубым бассейном, каждая верхом на своём огромном красном вопросительном знаке размером с неё саму, держась за него, как наездница. Спасатель у бортика смотрит, разинув рот. Светлый крытый бассейн.",
+   "1.3": "Над голубым бассейном летит гигантский красный вопросительный знак высотой с башню, а на нём верхом, как наездница, сидит прыгунья в купальнике и шапочке, крошечная рядом с ним: она только что прыгнула с высокой вышки. Крошечные спасатели у бортика смотрят, разинув рты, вода внизу идёт рябью. Светлый открытый бассейн.",
+   "2.1": "Бегунья-марафонка в беговых леггинсах, свободной спортивной футболке и повязке на голове бежит по городской улице, высоко подняв над головой один большой красный вопросительный знак, как факел. Зрители за ограждениями вдоль трассы смотрят на него и озадаченно чешут затылки. Солнечное утро, день марафона.",
+   "2.2": "Три бегуньи-марафонки в беговых леггинсах, свободных спортивных футболках и повязках бегут бок о бок по городской улице, и каждая высоко держит над головой большой красный вопросительный знак, как факел. Зрители за ограждениями вдоль трассы смотрят на три вопросительных знака и озадаченно чешут затылки, и над их головами тоже выскакивают вопросительные знаки. Солнечное утро.",
+   "2.3": "По трассе марафона через город плывёт гигантский красный вопросительный знак высотой с небоскрёб: снизу его держит бегунья-марафонка в беговых леггинсах и повязке, крошечная рядом с ним, и бежит, подняв обе руки, как факелоносица. Крошечные зрители за ограждениями смотрят вверх и озадаченно чешут затылки. Солнечное утро.",
+   "3.1": "На средневековой городской площади глашатайша в бархатной накидке-табарде и шапочке с пером стоит на деревянном помосте и торжественно разворачивает длинный пожелтевший пергаментный свиток, который спускается до самой брусчатки. Весь пергамент пуст, только посередине один большой красный вопросительный знак. Толпа горожан озадаченно подаётся вперёд. Каменные дома, солнечный день.",
+   "3.2": "На средневековой городской площади три глашатайши в бархатных накидках-табардах и шапочках с перьями стоят в ряд на деревянном помосте и торжественно разворачивают три длинных пожелтевших пергаментных свитка до самой брусчатки. Каждый пергамент пуст, только посередине один большой красный вопросительный знак. Толпа горожан подаётся вперёд и чешет затылки. Каменные дома.",
+   "3.3": "По стене средневекового замка до самой площади разворачивается гигантский пожелтевший пергаментный свиток высотой с замковую башню, совершенно пустой, только посередине один огромный красный вопросительный знак. На зубчатой стене глашатайша в бархатной накидке-табарде, крошечная рядом с ним, держит его верхний край, а толпа крошечных горожан внизу озадаченно смотрит вверх."
+  }
+ },
+ "la paciencia": {
+  "_title": "la paciencia — терпение",
+  "_sound": "пасьЕнсья",
+  "_best": 1,
+  "_key": [
+   "пасьянс",
+   "пациентка",
+   "сеньора"
+  ],
+  "_assoc": [
+   "женщина так долго и спокойно раскладывает пасьянс, что её оплела паутина, а вокруг стула выросли цветы",
+   "спокойная пациентка в больничном халате читает толстую книгу, пока регистраторша ищет её карточку в стене из тысяч папок",
+   "статная испанская сеньора в кружевной мантилье терпеливо вышивает скатерть, которая уже накрыла весь двор"
+  ],
+  "_why": [
+   "paciencia звучит почти как «пасьянс», и это не случайно: пасьянс и значит «терпение»",
+   "«ПАЦИЕНтка» → PACIENcia: то же «пациен» с ударением на «е»; а «пациент» по-латыни и значит «терпящий»",
+   "«СЕНЬора» → paCIENcia: «сень» звучит почти как «сьен»"
+  ],
+  "1.1": "A calm woman sits at a small table and patiently lays out a game of solitaire with playing cards that show only hearts and spades, no numbers. She has been sitting so long that cobwebs stretch from her elbow to the table, a snail crawls across the cards, and flowers and grass have grown around her chair. Quiet room, soft light.",
+  "1.2": "A calm woman sits at a small table and patiently lays out exactly three games of solitaire at once with playing cards that show only hearts and spades, no numbers. She has been sitting so long that cobwebs stretch from both elbows to the table, three snails crawl across the cards, and flowers and grass have grown all around her chair. Quiet room, soft light.",
+  "1.3": "A gigantic game of solitaire is laid out across a whole meadow, with playing cards as big as carpets that show only hearts and spades, no numbers. At a small table at its edge sits a calm woman, tiny beside it, patiently studying the layout; cobwebs stretch from her elbow, flowers have grown around her chair, and snails crawl over the cards.",
+  "2.1": "A calm woman patient in a long striped hospital robe and slippers sits on a chair in a clinic office, reading a very thick book with a serene smile. Across the room a flustered woman clerk in a white coat searches for her medical card in a wall of shelves crammed with thousands of identical paper folders, standing on a ladder as papers fly. A plain wall clock without numbers.",
+  "2.2": "A calm woman patient in a long striped hospital robe and slippers sits on a chair in a clinic office and serenely reads a very thick book; one finished thick book already lies on her lap. Exactly three flustered women clerks in white coats on three ladders search for her medical card in a towering wall of folders up to the ceiling, papers raining down.",
+  "2.3": "A gigantic mountain of paper folders as tall as a real mountain fills a whole valley, and tiny women clerks in white coats climb its slopes with ropes and lanterns, searching for one medical card. At its foot a calm woman patient in a long striped hospital robe and slippers, tiny beside it, sits on a folding chair reading a thick book with a serene smile.",
+  "3.1": "In a sunny courtyard of a Spanish house with orange trees and a stone fountain, a dignified middle-aged Spanish lady in a black lace mantilla with a tall comb and a red rose in her hair sits on a chair and patiently embroiders a white lace tablecloth, stitch after stitch. It is already so long that it covers the whole courtyard floor and climbs over the fountain.",
+  "3.2": "In a sunny courtyard of a Spanish house, exactly three dignified middle-aged Spanish ladies in black lace mantillas with tall combs and red roses in their hair sit side by side and patiently embroider one white lace tablecloth, stitch after stitch. It is already so long that it covers the courtyard, flows out of the gate and runs down the whole street.",
+  "3.3": "A gigantic white lace tablecloth covers a whole hillside town like fresh snow, draped over the roofs, the bridges and the orange groves. On a hilltop at its edge sits a dignified Spanish lady in a black lace mantilla with a tall comb and a red rose, tiny beside it, still patiently embroidering, stitch after stitch, and tiny townspeople walk across the lace in wonder.",
+  "_ru": {
+   "1.1": "Женщина так долго и спокойно раскладывает пасьянс, что её оплела паутина, а вокруг стула выросли цветы.",
+   "1.2": "Спокойная женщина сидит за маленьким столиком и терпеливо раскладывает сразу три пасьянса картами, на которых только червы и пики, без цифр. Она сидит так долго, что от обоих её локтей к столу тянется паутина, по картам ползут три улитки, а вокруг стула всё заросло цветами и травой. Тихая комната, мягкий свет.",
+   "1.3": "На целом лугу разложен гигантский пасьянс: игральные карты размером с ковёр, на них только червы и пики, без цифр. За маленьким столиком на краю сидит спокойная женщина, крошечная рядом с ним, и терпеливо изучает расклад; от её локтя тянется паутина, вокруг стула выросли цветы, а по картам ползут улитки.",
+   "2.1": "Спокойная пациентка в длинном полосатом больничном халате и тапочках сидит на стуле в кабинете поликлиники и с безмятежной улыбкой читает очень толстую книгу. Напротив растерянная регистраторша в белом халате ищет её медицинскую карточку в стене из полок, забитых тысячами одинаковых бумажных папок: она стоит на стремянке, вокруг летят бумаги. Простые настенные часы без цифр.",
+   "2.2": "Спокойная пациентка в длинном полосатом больничном халате и тапочках сидит на стуле в кабинете поликлиники и безмятежно читает очень толстую книгу; одна прочитанная толстая книга уже лежит у неё на коленях. Три растерянные регистраторши в белых халатах на трёх стремянках ищут её медицинскую карточку в стене папок до самого потолка, сверху сыплются бумаги.",
+   "2.3": "Гигантская гора бумажных папок высотой с настоящую гору заполнила целую долину, и крошечные регистраторши в белых халатах карабкаются по её склонам с верёвками и фонарями в поисках одной медицинской карточки. У её подножия спокойная пациентка в длинном полосатом больничном халате и тапочках, крошечная рядом с горой, сидит на раскладном стуле и с безмятежной улыбкой читает толстую книгу.",
+   "3.1": "В солнечном внутреннем дворике испанского дома с апельсиновыми деревьями и каменным фонтаном сидит на стуле статная сеньора средних лет в чёрной кружевной мантилье с высоким гребнем и красной розой в волосах и терпеливо, стежок за стежком, вышивает белую кружевную скатерть. Скатерть уже такая длинная, что накрыла весь двор и перебралась через фонтан.",
+   "3.2": "В солнечном внутреннем дворике испанского дома три статные сеньоры средних лет в чёрных кружевных мантильях с высокими гребнями и красными розами в волосах сидят рядом и терпеливо, стежок за стежком, вышивают одну белую кружевную скатерть. Она уже такая длинная, что накрыла двор, вытекла за ворота и тянется по всей улице.",
+   "3.3": "Гигантская белая кружевная скатерть, как свежий снег, накрыла целый городок на холмах: свисает с крыш, мостов и апельсиновых рощ. На вершине холма у её края сидит статная сеньора в чёрной кружевной мантилье с высоким гребнем и красной розой, крошечная рядом со скатертью, и всё так же терпеливо, стежок за стежком, вышивает, а крошечные горожане с удивлением ходят по кружеву."
+  }
+ }
+}
