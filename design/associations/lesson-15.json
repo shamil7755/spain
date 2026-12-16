@@ -1442,5 +1442,245 @@
    "3.2": "В пруду солнечного парка три маленьких игрушечных парусных кораблика с мультяшными лицами останавливаются в ряд, вежливо склоняют вперёд белые паруса, как в поклоне, и пропускают вперёд маленькую зелёную лягушку на плавучем листе кувшинки. Лягушка благодарно поднимает лапку перед каждым. Рябь, камыши, мягкий летний свет.",
    "3.3": "Гигантский игрушечный парусный кораблик с мультяшным лицом, размером с дом, останавливается посреди паркового пруда, вежливо склоняет огромный белый парус, как в поклоне, и пропускает вперёд крошечную зелёную лягушку на плавучем листе кувшинки. Крошечные люди на берегу улыбаются и машут руками. Рябь, камыши, мягкий летний свет."
   }
+ },
+ "sincero": {
+  "_title": "sincero — откровенный",
+  "_sound": "синсЭро",
+  "_best": 1,
+  "_key": [
+   "сенсей",
+   "сердце",
+   "синоптик"
+  ],
+  "_assoc": [
+   "сенсей в белом кимоно с чёрным поясом распахнул на груди дверцу и показывает ученикам своё большое светящееся сердце",
+   "человек протягивает другу на раскрытых ладонях своё большое светящееся сердце и смотрит ему прямо в глаза: ничего не скрывает",
+   "синоптик у карты погоды честно разводит руками: над картой висит большой вопросительный знак, он не прячет, что не знает"
+  ],
+  "_why": [
+   "sincero звучит «синсэро», похоже на «сенсей»; сенсей ничего не скрывает: откровенный, искренний; родня английскому sincere",
+   "«сЕРдце» → sincEro: ударное «сер» почти как «сэр»; от всего сердца: искренний",
+   "«СИНоптик» → SINcero: то же начало «син»"
+  ],
+  "1.1": "A karate master in a white kimono with a black belt sits on his knees in a training hall in front of his pupils. He has opened a little door in his own chest like a cupboard, and inside glows a big warm red heart, which he shows them with an open honest smile. The pupils look at it in awe. Soft light.",
+  "1.2": "A karate master in a white kimono with a black belt sits on his knees in a training hall in front of his students. He has opened exactly three little doors in his own chest like a cupboard, and behind each one glows a big warm red heart, which he shows them with an open honest smile. The students look on in awe. Soft light.",
+  "1.3": "A gigantic warm red glowing heart as big as a house hangs in a training hall, shown through a wide open little door in the chest of a karate master in a white kimono with a black belt, who smiles openly and honestly. His students, tiny beside the heart, look up at it in awe. Soft light.",
+  "2.1": "In a quiet park, a man holds out a big glowing red heart on his open palms to his friend and looks him straight in the eyes with an open, honest face. Nothing is hidden: his coat is unbuttoned, his pockets are turned out and empty. The friend listens, moved. Warm evening light.",
+  "2.2": "In a quiet park, a man holds out exactly three big glowing red hearts on his open palms and his forearms to exactly three friends and looks each of them straight in the eyes with an open, honest face. His coat is unbuttoned, his pockets are turned out. The friends listen, moved. Warm evening light.",
+  "2.3": "A gigantic glowing red heart as big as a house stands in a quiet park, and a man, tiny beside it, rests both open palms on it and looks straight at his friend with an open, honest face, his coat unbuttoned and pockets turned out. The friend listens, moved. Warm evening light.",
+  "3.1": "A weather forecaster in a neat suit stands in front of a big painted weather map with clouds, suns and raindrops, and honestly spreads his hands with an open, sincere smile: above the map hangs one big question mark. He does not pretend, he hides nothing. Bright studio light.",
+  "3.2": "A weather forecaster in a neat suit stands in front of exactly three big painted weather maps with clouds, suns and raindrops, and honestly spreads his hands with an open, sincere smile: above each map hangs a big question mark. He does not pretend, he hides nothing. Bright studio light.",
+  "3.3": "A gigantic painted weather map as big as a building wall covers a whole city square, full of clouds, suns and raindrops, with one huge question mark above it. A weather forecaster in a neat suit, tiny beside it, spreads his hands with an open, sincere smile, hiding nothing. Tiny passers-by nod kindly.",
+  "_ru": {
+   "1.1": "Сенсей в белом кимоно с чёрным поясом распахнул на груди дверцу и показывает ученикам своё большое светящееся сердце.",
+   "1.2": "Мастер каратэ в белом кимоно с чёрным поясом сидит на коленях в зале перед учениками. Он открыл на груди три маленькие дверцы, как у шкафчика, и за каждой светится большое тёплое красное сердце, которое он показывает им с открытой честной улыбкой. Ученики смотрят с благоговением. Мягкий свет.",
+   "1.3": "В тренировочном зале висит гигантское тёплое красное светящееся сердце размером с дом, оно видно через распахнутую дверцу в груди мастера каратэ в белом кимоно с чёрным поясом, который открыто и честно улыбается. Ученики, крошечные рядом с сердцем, смотрят на него с благоговением. Мягкий свет.",
+   "2.1": "В тихом парке человек протягивает другу на раскрытых ладонях большое светящееся красное сердце и смотрит ему прямо в глаза с открытым честным лицом. Ничего не спрятано: пальто расстёгнуто, карманы вывернуты и пусты. Друг слушает, растроганный. Тёплый вечерний свет.",
+   "2.2": "В тихом парке человек протягивает трём друзьям три больших светящихся красных сердца на раскрытых ладонях и предплечьях и смотрит каждому прямо в глаза с открытым честным лицом. Пальто расстёгнуто, карманы вывернуты. Друзья слушают, растроганные. Тёплый вечерний свет.",
+   "2.3": "В тихом парке стоит гигантское светящееся красное сердце размером с дом, а человек, крошечный рядом с ним, положил на него обе раскрытые ладони и смотрит прямо на друга с открытым честным лицом, пальто расстёгнуто, карманы вывернуты. Друг слушает, растроганный. Тёплый вечерний свет.",
+   "3.1": "Синоптик в аккуратном костюме стоит перед большой нарисованной картой погоды с тучками, солнышками и каплями дождя и честно разводит руками с открытой искренней улыбкой: над картой висит один большой вопросительный знак. Он не притворяется и ничего не скрывает. Яркий свет студии.",
+   "3.2": "Синоптик в аккуратном костюме стоит перед тремя большими нарисованными картами погоды с тучками, солнышками и каплями и честно разводит руками с открытой искренней улыбкой: над каждой картой висит большой вопросительный знак. Он не притворяется и ничего не скрывает. Яркий свет студии.",
+   "3.3": "Гигантская нарисованная карта погоды размером со стену дома закрывает целую городскую площадь, на ней тучки, солнышки и капли, а над ней огромный вопросительный знак. Синоптик в аккуратном костюме, крошечный рядом с ней, разводит руками с открытой искренней улыбкой и ничего не скрывает. Крошечные прохожие добродушно кивают."
+  }
+ },
+ "inmediatamente": {
+  "_title": "inmediatamente — немедленно",
+  "_sound": "инмэдьятамЭнтэ",
+  "_best": 1,
+  "_key": [
+   "«немедля»",
+   "медовик",
+   "мята"
+  ],
+  "_assoc": [
+   "из крана упала первая капля, хозяин только поднял руку, а сантехник с ракетой на спине уже влетает сквозь потолок с гаечным ключом",
+   "медовик только поставили на стол, а гости в ту же секунду уже сидят вокруг с вилками и тарелками",
+   "человек только положил в рот листик мяты, и изо рта мгновенно вырвался морозный пар, а на усах тут же выросли сосульки"
+  ],
+  "_why": [
+   "inmediatamente на слух перекликается с «немедля»: «инмедьята»; родня английскому immediately; немедленно",
+   "«МЕДовик» → inMEDiatamente: то же «мед/мэд»",
+   "«МЯТА» → inmediATAmente: «-дьята» звучит почти как «мята»"
+  ],
+  "1.1": "A man in his kitchen has only just raised his hand toward a tap from which the very first tiny drop of water is falling. At this very instant a plumber in overalls with a big wrench and a rocket pack on his back bursts through the ceiling, plaster and bricks flying, already reaching for the pipe. The man jumps in surprise.",
+  "1.2": "A man in his kitchen has only just raised his hand toward a tap from which the very first tiny drop of water is falling. At this very instant exactly three plumbers in overalls with big wrenches and rocket packs on their backs burst through the ceiling, plaster and bricks flying, all already reaching for the pipe. The man jumps in surprise.",
+  "1.3": "A gigantic tap as big as a house stands in a courtyard, and the very first drop of water, as big as a barrel, is just falling from it. At this very instant a plumber in overalls with a big wrench and a rocket pack on his back, tiny beside it, zooms in from the sky, already reaching for the pipe. Tiny neighbors gasp.",
+  "2.1": "A round honey cake with many thin honey-brown layers has only just been set on a dining table, and at that very instant all the guests are already seated around it with forks raised and plates ready, as if they appeared out of thin air. A cat on the chair blinks in surprise. Warm light.",
+  "2.2": "Exactly three round honey cakes with many thin layers have only just been set on a long dining table, and at that very instant all the guests are already seated around them with forks raised and plates ready, as if they appeared out of thin air. Steam still rises from the cakes. Warm light.",
+  "2.3": "A gigantic round honey cake as big as a house, with many thin layers, has only just been set down in a town square, and at that very instant crowds of tiny townspeople are already sitting around it with forks raised and plates ready, as if they appeared out of thin air. Warm festive light.",
+  "3.1": "A man in a summer garden has only just put a single fresh green mint leaf into his mouth, and at that very instant a cloud of frosty white breath bursts from his lips, little icicles grow on his moustache and frost covers his eyebrows. He stares in surprise. A mint bush beside him. Sunny day.",
+  "3.2": "A man in a summer garden has only just put exactly three fresh mint leaves into his mouth, and at that very instant three clouds of frosty breath burst from his lips, long icicles grow on his moustache and his whole hat is covered with frost. He stares in surprise. Sunny day.",
+  "3.3": "A gigantic fresh mint leaf as big as a house lies in a summer garden, and a man, tiny beside it, has only just nibbled its very edge: at that very instant a frosty white storm bursts from his lips, icicles grow on his moustache and the grass around him turns white with frost. Sunny day.",
+  "_ru": {
+   "1.1": "Из крана упала первая капля, хозяин только поднял руку, а сантехник с ракетой на спине уже влетает сквозь потолок с гаечным ключом.",
+   "1.2": "Человек на кухне только поднял руку к крану, из которого падает самая первая крошечная капля. В тот же миг сквозь потолок влетают три сантехника в комбинезонах с большими гаечными ключами и ракетами на спинах, летят штукатурка и кирпичи, и все уже тянутся к трубе. Человек подпрыгивает от неожиданности.",
+   "1.3": "Во дворе стоит гигантский кран размером с дом, и из него только падает самая первая капля размером с бочку. В тот же миг с неба влетает сантехник в комбинезоне с большим гаечным ключом и ракетой на спине, крошечный рядом с краном, и уже тянется к трубе. Крошечные соседи ахают.",
+   "2.1": "Круглый медовик из множества тонких румяных коржей только поставили на обеденный стол, а в ту же секунду все гости уже сидят вокруг с поднятыми вилками и тарелками наготове, будто появились из воздуха. Кот на стуле удивлённо моргает. Тёплый свет.",
+   "2.2": "Три круглых медовика из множества тонких коржей только поставили на длинный обеденный стол, а в ту же секунду все гости уже сидят вокруг с поднятыми вилками и тарелками наготове, будто появились из воздуха. От медовиков ещё идёт пар. Тёплый свет.",
+   "2.3": "Гигантский круглый медовик размером с дом, из множества тонких коржей, только поставили на городской площади, а в ту же секунду вокруг уже сидят толпы крошечных горожан с поднятыми вилками и тарелками наготове, будто появились из воздуха. Тёплый праздничный свет.",
+   "3.1": "Человек в летнем саду только положил в рот один свежий зелёный листик мяты, и в то же мгновение с его губ вырывается облако морозного пара, на усах вырастают сосульки, а брови покрываются инеем. Он удивлённо таращит глаза. Рядом куст мяты. Солнечный день.",
+   "3.2": "Человек в летнем саду только положил в рот три свежих листика мяты, и в то же мгновение с его губ вырываются три облака морозного пара, на усах вырастают длинные сосульки, а вся шляпа покрывается инеем. Он удивлённо таращит глаза. Солнечный день.",
+   "3.3": "В летнем саду лежит гигантский свежий листик мяты размером с дом, а человек, крошечный рядом с ним, только откусил самый краешек: в то же мгновение с его губ вырывается морозная белая метель, на усах вырастают сосульки, а трава вокруг белеет от инея. Солнечный день."
+  }
+ },
+ "abierto": {
+  "_title": "abierto — открытый",
+  "_sound": "абьЕрто",
+  "_best": 1,
+  "_key": [
+   "абрикос",
+   "кабриолет",
+   "фабрика"
+  ],
+  "_assoc": [
+   "абрикос-швейцар сам раскрылся пополам, так что видна косточка, и стоит в распахнутых настежь дверях с раскрытым зонтом, у ног раскрытые чемодан и книга",
+   "у кабриолета откинута крыша, распахнуты все двери, капот и багажник, а внутри раскрытые книги и раскрытый зонт",
+   "у фабрики настежь распахнуты все ворота, окна и даже крыша, и всё внутри видно как на ладони"
+  ],
+  "_why": [
+   "abierto это форма глагола abrir, «открывать», с тем же абрикосом; всё раскрыто: открытый",
+   "«кАБРИолет» → ABIErto: тот же кабриолет, что и в abrir, «открывать»; машина с открытым верхом",
+   "«фАБРИка» → ABIErto: та же фабрика, что и в abrir, «открывать»"
+  ],
+  "1.1": "A living orange apricot with a green leaf on top, thin arms and legs, in a doorman's cap has itself split open into two halves, showing the brown stone inside, and smiles. It stands in a doorway whose double doors are flung wide open and holds an open umbrella. An open suitcase and an open book lie at its feet. Palace entrance, golden light.",
+  "1.2": "Exactly three living orange apricots with green leaves on top, thin arms and legs, in doormen caps have each split open into two halves, showing the brown stones inside, and smile. They stand in a doorway whose double doors are flung wide open and hold three open umbrellas. Open suitcases and open books lie at their feet. Palace entrance, warm light.",
+  "1.3": "A gigantic living orange apricot as big as a house, split open into two halves with its brown stone showing, stands in the wide open double doors of a palace in a doorman cap and holds an open umbrella. Tiny guests walk in past open suitcases and open books. Warm light.",
+  "2.1": "A shiny red convertible stands in a sunny street with its roof folded back, all its doors, its hood and its trunk flung wide open. Inside on the seats lie open books, an open umbrella and an open box of chocolates. A smiling driver in sunglasses waves passers-by to look. Bright day.",
+  "2.2": "Exactly three shiny red convertibles stand in a row in a sunny street with their roofs folded back, all their doors, hoods and trunks flung wide open. Inside lie open books, open umbrellas and open boxes of chocolates. A smiling driver in sunglasses waves passers-by to look. Bright day.",
+  "2.3": "A gigantic shiny red convertible as big as a house stands in a city square with its roof folded back, all its doors, its hood and its trunk flung wide open, so that tiny people can walk right through it. Inside lie open books as big as tables. A tiny driver in sunglasses waves happily. Bright day.",
+  "3.1": "An old brick factory stands with all its gates, doors and windows flung wide open, and even its roof is folded back like the lid of a box, so that every machine and every worker inside is clearly visible. The director in a suit stands at the open gates and waves visitors in. Sunny morning.",
+  "3.2": "Exactly three old brick factories stand side by side with all their gates, doors and windows flung wide open and their roofs folded back like box lids, so that every machine inside is clearly visible. The director in a suit stands at the open gates and waves visitors in. Sunny morning.",
+  "3.3": "A gigantic old brick factory as big as a mountain stands with all its gates, doors and windows flung wide open and its roof folded back, so that its huge machines are visible from far away. A director in a suit, tiny beside the gates, waves crowds of tiny visitors in. Sunny morning.",
+  "_ru": {
+   "1.1": "Абрикос-швейцар сам раскрылся пополам, так что видна косточка, и стоит в распахнутых настежь дверях с раскрытым зонтом, у ног раскрытые чемодан и книга.",
+   "1.2": "Три живых оранжевых абрикоса с зелёными листиками на макушке, тонкими ручками и ножками, в фуражках швейцаров, каждый раскрылся пополам, показывая коричневую косточку, и улыбаются. Они стоят в дверях, распахнутых настежь, и держат три раскрытых зонта. У ног лежат раскрытые чемоданы и книги. Вход во дворец, тёплый свет.",
+   "1.3": "Гигантский живой оранжевый абрикос размером с дом, раскрывшийся пополам так, что видна коричневая косточка, стоит в распахнутых настежь дверях дворца в фуражке швейцара и держит раскрытый зонт. Крошечные гости входят мимо раскрытых чемоданов и книг. Тёплый свет.",
+   "2.1": "На солнечной улице стоит блестящий красный кабриолет со сложенной крышей, у него распахнуты все двери, капот и багажник. Внутри на сиденьях лежат раскрытые книги, раскрытый зонт и открытая коробка конфет. Улыбающийся водитель в тёмных очках приглашает прохожих заглянуть. Яркий день.",
+   "2.2": "На солнечной улице в ряд стоят три блестящих красных кабриолета со сложенными крышами, у всех распахнуты двери, капоты и багажники. Внутри лежат раскрытые книги, раскрытые зонты и открытые коробки конфет. Улыбающийся водитель в тёмных очках приглашает прохожих заглянуть. Яркий день.",
+   "2.3": "На городской площади стоит гигантский блестящий красный кабриолет размером с дом со сложенной крышей, у него распахнуты все двери, капот и багажник, так что крошечные люди проходят прямо сквозь него. Внутри лежат раскрытые книги размером со стол. Крошечный водитель в тёмных очках радостно машет. Яркий день.",
+   "3.1": "Старая кирпичная фабрика стоит с распахнутыми настежь воротами, дверями и окнами, и даже её крыша откинута, как крышка коробки, так что каждый станок и каждый рабочий внутри видны как на ладони. Директор в костюме стоит у открытых ворот и машет посетителям: заходите. Солнечное утро.",
+   "3.2": "Рядом стоят три старые кирпичные фабрики с распахнутыми настежь воротами, дверями и окнами и откинутыми, как крышки коробок, крышами, так что каждый станок внутри виден как на ладони. Директор в костюме стоит у открытых ворот и машет посетителям: заходите. Солнечное утро.",
+   "3.3": "Гигантская старая кирпичная фабрика размером с гору стоит с распахнутыми настежь воротами, дверями и окнами и откинутой крышей, так что её огромные станки видны издалека. Директор в костюме, крошечный у ворот, машет толпам крошечных посетителей: заходите. Солнечное утро."
+  }
+ },
+ "bueno": {
+  "_title": "bueno — хороший",
+  "_sound": "буЭно",
+  "_best": 1,
+  "_key": [
+   "бубен",
+   "буй",
+   "бублик"
+  ],
+  "_assoc": [
+   "усатый бубен в цилиндре и с нимбом над головой перевёл бабушку через дорогу, дарит ей букет и показывает большой палец",
+   "добрый полосатый буй с нимбом подставляет спину уставшему пловцу, чтобы тот отдохнул, и показывает большой палец",
+   "добрый румяный бублик с нимбом над дыркой переводит улитку через тропинку и показывает большой палец"
+  ],
+  "_why": [
+   "это бубен из приветствия Buenos días, «добрый день»: bueno и значит «хороший, добрый»",
+   "«БУЙ» → BUEno: тот же буй, что и в Buenos días; «буэ» почти «буй»",
+   "«БУблик» → BUeno: то же начало «бу»"
+  ],
+  "1.1": "A living round tambourine with a cartoon face, a curled moustache, thin arms and legs, in a top hat, with a glowing golden halo above it, gives a thumbs up with one hand and with the other hands a bouquet of flowers to a happy old lady whom it has just helped across the street. Birds sit on its hat. Behind them stretch a zebra crossing, green trees and plain pastel house walls with only windows and flower boxes. Sunny town.",
+  "1.2": "Exactly three living round tambourines with cartoon faces, curled moustaches, thin arms and legs, in top hats, with glowing halos above them, give a thumbs up and hand bouquets of flowers to a happy old lady whom they have just helped across the street. Birds sit on their hats. Behind them a striped crossing and green trees. Sunny town.",
+  "1.3": "A gigantic living round tambourine as big as a house, with a curled moustache, a top hat and a glowing halo, gives a huge thumbs up after helping a happy old lady, tiny beside it, across the street, and hands her a bouquet. Tiny townspeople applaud from the sidewalks. Sunny town.",
+  "2.1": "In a calm blue sea, a kind red-and-white striped buoy with a cartoon face and a glowing halo above it lets a tired swimmer rest leaning on it, and gives a cheerful thumbs up with a little hand. A seagull on top smiles too. Gentle waves, sunny day.",
+  "2.2": "In a calm blue sea, exactly three kind red-and-white striped buoys with cartoon faces and glowing halos let three tired swimmers rest leaning on them, and all give cheerful thumbs up with their little hands. Seagulls on top smile too. Gentle waves, sunny day.",
+  "2.3": "A gigantic kind red-and-white striped buoy as big as a house, with a cartoon face and a glowing halo, floats in a calm sea and lets a whole crowd of tiny tired swimmers rest on its wide sides, giving a huge cheerful thumbs up. Seagulls circle around. Sunny day.",
+  "3.1": "On a forest path, a kind living bagel with a rosy crust, a cartoon face, thin arms and legs and a glowing halo above its hole carefully carries a little snail across the path, out of the way of a rolling cart, and gives a cheerful thumbs up. Sunny forest.",
+  "3.2": "On a forest path, exactly three kind living bagels with rosy crusts, cartoon faces and glowing halos carefully carry three little snails across the path, out of the way of a rolling cart, and all give cheerful thumbs up. Sunny forest.",
+  "3.3": "A gigantic kind living bagel as big as a house, with a rosy crust, a cartoon face and a glowing halo, bends down over a forest path and gently lifts a tiny snail to safety, giving a huge thumbs up. Tiny forest animals cheer. Sunny forest.",
+  "_ru": {
+   "1.1": "Усатый бубен в цилиндре и с нимбом над головой перевёл бабушку через дорогу, дарит ей букет и показывает большой палец.",
+   "1.2": "Три живых круглых бубна с мультяшными лицами, закрученными усами, тонкими ручками и ножками, в цилиндрах и со светящимися нимбами над головой показывают большой палец и дарят букеты счастливой бабушке, которую только что перевели через дорогу. На их цилиндрах сидят птички. Позади полосатый переход и зелёные деревья. Солнечный город.",
+   "1.3": "Гигантский живой круглый бубен размером с дом, с закрученными усами, в цилиндре и со светящимся нимбом показывает огромный большой палец: он только что перевёл через дорогу счастливую бабушку, крошечную рядом с ним, и дарит ей букет. Крошечные горожане хлопают с тротуаров. Солнечный город.",
+   "2.1": "В спокойном синем море добрый красно-белый полосатый буй с мультяшным лицом и светящимся нимбом даёт уставшему пловцу отдохнуть, опершись на него, и бодро показывает ручкой большой палец. Чайка на макушке тоже улыбается. Мягкие волны, солнечный день.",
+   "2.2": "В спокойном синем море три добрых красно-белых полосатых буя с мультяшными лицами и светящимися нимбами дают трём уставшим пловцам отдохнуть, опершись на них, и бодро показывают ручками большой палец. Чайки на макушках тоже улыбаются. Мягкие волны, солнечный день.",
+   "2.3": "В спокойном море плавает гигантский добрый красно-белый полосатый буй размером с дом, с мультяшным лицом и светящимся нимбом, и даёт целой толпе крошечных уставших пловцов отдохнуть на своих широких боках, бодро показывая огромный большой палец. Вокруг кружат чайки. Солнечный день.",
+   "3.1": "На лесной тропинке добрый живой бублик с румяной корочкой, мультяшным лицом, тонкими ручками и ножками и светящимся нимбом над дыркой бережно переносит маленькую улитку через тропинку, подальше от катящейся тележки, и бодро показывает большой палец. Солнечный лес.",
+   "3.2": "На лесной тропинке три добрых живых бублика с румяными корочками, мультяшными лицами и светящимися нимбами бережно переносят трёх маленьких улиток через тропинку, подальше от катящейся тележки, и бодро показывают большой палец. Солнечный лес.",
+   "3.3": "Гигантский добрый живой бублик размером с дом, с румяной корочкой, мультяшным лицом и светящимся нимбом, наклоняется над лесной тропинкой и бережно переносит крошечную улитку в безопасное место, показывая огромный большой палец. Крошечные лесные звери радуются. Солнечный лес."
+  }
+ },
+ "trabaja": {
+  "_title": "trabaja — работай",
+  "_sound": "трабАха",
+  "_best": 1,
+  "_key": [
+   "«раб пахал» и тукан",
+   "«трах-бабах» и тукан",
+   "«краб пахал» и тукан"
+  ],
+  "_assoc": [
+   "клерк в кандалах рывком впрягается в плуг, а тукан с забора показывает на него двумя перьями-пальцами: работай!",
+   "рабочий с кувалдой бьёт по старой стене, трах-бабах, а тукан с забора показывает на него двумя перьями-пальцами: работай!",
+   "краб, впряжённый в плуг, пашет поле, а тукан с забора показывает на него двумя перьями-пальцами: работай!"
+  ],
+  "_why": [
+   "это форма глагола trabajar, «работать», с тем же «рабом, который пахал»; тукан это tú, «ты»: приказ на «ты» кончается на -a",
+   "«трах-бабах» как в trabajar; тукан это tú, приказ на «ты» кончается на -a",
+   "«краб пахал» как в trabajar; тукан это tú, приказ на «ты» кончается на -a"
+  ],
+  "1.1": "An office clerk in a white shirt and tie, with iron shackles and a ball and chain on his ankle, harnessed to an old wooden plough, starts ploughing a field with a jerk. In the foreground a big toucan with a huge orange beak sits on a fence post and points at him commandingly with exactly two feather fingers of its outstretched wing. Morning countryside.",
+  "1.2": "Exactly three office clerks in white shirts and ties, with iron shackles and balls and chains on their ankles, harnessed to old wooden ploughs, start ploughing a field with a jerk. In the foreground a big tropical bird with a huge orange beak sits on a fence post and points at them commandingly with exactly two feather fingers of its wing. Morning countryside.",
+  "1.3": "A gigantic old wooden plough as big as a house stands in a field, and an office clerk in a white shirt and tie, with shackles on his ankles, tiny beside it, is harnessed to it and starts pulling with a jerk. On a fence post a big tropical bird with a huge orange beak points at him commandingly with two feather fingers. Morning countryside.",
+  "2.1": "A worker in a hard hat and overalls swings a big sledgehammer at an old crumbling brick wall, and bricks fly apart with a crash. On a fence post nearby a big tropical bird with a huge orange beak points at him commandingly with exactly two feather fingers of its wing. Dusty sunny yard.",
+  "2.2": "Exactly three workers in hard hats and overalls swing big sledgehammers at an old crumbling brick wall in turn, and bricks fly apart with a crash. On a fence post nearby a big tropical bird with a huge orange beak points at them commandingly with exactly two feather fingers of its wing. Dusty sunny yard.",
+  "2.3": "A gigantic sledgehammer as big as a house leans against an old crumbling brick wall, and a worker in a hard hat, tiny beside it, strains to lift it with a crash of falling bricks. On a fence post a big tropical bird with a huge orange beak points at him commandingly with two feather fingers. Dusty sunny yard.",
+  "3.1": "A big red crab in little sandals is harnessed to an old wooden plough and pulls it across a field with all its legs, leaving a neat furrow. On a fence post a big tropical bird with a huge orange beak points at the crab commandingly with exactly two feather fingers of its wing. Morning countryside.",
+  "3.2": "Exactly three big red crabs in little sandals are harnessed to old wooden ploughs and pull them across a field with all their legs, leaving three neat furrows. On a fence post a big tropical bird with a huge orange beak points at them commandingly with exactly two feather fingers of its wing. Morning countryside.",
+  "3.3": "A gigantic red crab as big as a house, in sandals, is harnessed to a huge wooden plough and drags it across a field, leaving a furrow as deep as a ditch. On a tiny fence post a big tropical bird with a huge orange beak points at it commandingly with two feather fingers. Tiny farmers stare. Morning countryside.",
+  "_ru": {
+   "1.1": "Клерк в кандалах рывком впрягается в плуг, а тукан с забора показывает на него двумя перьями-пальцами: работай!",
+   "1.2": "Три офисных клерка в белых рубашках и галстуках, с железными кандалами и гирями на ногах, впряжённые в старые деревянные плуги, рывком начинают пахать поле. На переднем плане на столбе забора сидит большая тропическая птица с огромным оранжевым клювом и повелительно показывает на них двумя перьями-пальцами крыла. Утро в деревне.",
+   "1.3": "В поле стоит гигантский старый деревянный плуг размером с дом, а офисный клерк в белой рубашке и галстуке, с кандалами на ногах, крошечный рядом с ним, впрягается в него и рывком начинает тянуть. На столбе забора большая тропическая птица с огромным оранжевым клювом повелительно показывает на него двумя перьями-пальцами. Утро в деревне.",
+   "2.1": "Рабочий в каске и комбинезоне бьёт большой кувалдой по старой осыпающейся кирпичной стене, и кирпичи с грохотом разлетаются. Рядом на столбе забора большая тропическая птица с огромным оранжевым клювом повелительно показывает на него двумя перьями-пальцами крыла. Пыльный солнечный двор.",
+   "2.2": "Три рабочих в касках и комбинезонах по очереди бьют большими кувалдами по старой осыпающейся кирпичной стене, и кирпичи с грохотом разлетаются. Рядом на столбе забора большая тропическая птица с огромным оранжевым клювом повелительно показывает на них двумя перьями-пальцами крыла. Пыльный солнечный двор.",
+   "2.3": "К старой осыпающейся кирпичной стене прислонена гигантская кувалда размером с дом, а рабочий в каске, крошечный рядом с ней, изо всех сил поднимает её под грохот падающих кирпичей. На столбе забора большая тропическая птица с огромным оранжевым клювом повелительно показывает на него двумя перьями-пальцами. Пыльный солнечный двор.",
+   "3.1": "Большой красный краб в маленьких сандалиях впряжён в старый деревянный плуг и тянет его через поле всеми лапами, оставляя ровную борозду. На столбе забора большая тропическая птица с огромным оранжевым клювом повелительно показывает на краба двумя перьями-пальцами крыла. Утро в деревне.",
+   "3.2": "Три больших красных краба в маленьких сандалиях впряжены в старые деревянные плуги и тянут их через поле всеми лапами, оставляя три ровные борозды. На столбе забора большая тропическая птица с огромным оранжевым клювом повелительно показывает на них двумя перьями-пальцами крыла. Утро в деревне.",
+   "3.3": "Гигантский красный краб размером с дом, в сандалиях, впряжён в огромный деревянный плуг и тащит его через поле, оставляя борозду глубиной с канаву. На крошечном столбе забора большая тропическая птица с огромным оранжевым клювом повелительно показывает на него двумя перьями-пальцами. Крошечные фермеры таращатся. Утро в деревне."
+  }
+ },
+ "trabaje": {
+  "_title": "trabaje — работайте",
+  "_sound": "трабАхэ",
+  "_best": 1,
+  "_key": [
+   "«раб пахал» и устав",
+   "«трах-бабах» и устав",
+   "«краб пахал» и устав"
+  ],
+  "_assoc": [
+   "тот же клерк с плугом, но рядом солдат отдаёт ему честь и держит книгу устава со звездой: просят вежливо, по уставу",
+   "рабочий с кувалдой бьёт по старой стене, трах-бабах, а рядом солдат отдаёт ему честь и держит книгу устава со звездой",
+   "краб, впряжённый в плуг, пашет поле, а рядом солдат отдаёт ему честь и держит книгу устава со звездой"
+  ],
+  "_why": [
+   "устав это usted, «вы»: в приказе на «вы» конец слова меняется на -e; буква j читается «х»: «трабахэ»; работайте",
+   "«трах-бабах» как в trabajar; устав это usted, приказ на «вы» кончается на -e",
+   "«краб пахал» как в trabajar; устав это usted, приказ на «вы» кончается на -e"
+  ],
+  "1.1": "An office clerk in a white shirt and tie, with iron shackles and a ball and chain on his ankle, harnessed to an old wooden plough, ploughs a field with dignity. Beside him a young soldier stands at attention, salutes him respectfully and holds under his arm a thick green military rulebook with a gold star on the cover. Morning countryside.",
+  "1.2": "Exactly three office clerks in white shirts and ties, with iron shackles and balls and chains on their ankles, harnessed to old wooden ploughs, plough a field with dignity. Beside them a young soldier stands at attention, salutes them respectfully and holds under his arm a thick green military rulebook with a yellow star on the cover. Morning countryside.",
+  "1.3": "A gigantic thick green military rulebook as big as a house, with a yellow star on the cover, stands in a field, and beside it a young soldier, tiny next to it, salutes respectfully an office clerk in a white shirt and tie with shackles on his ankles, who ploughs the field with dignity. Morning countryside.",
+  "2.1": "A worker in a hard hat and overalls swings a big sledgehammer at an old crumbling brick wall, and bricks fly apart with a crash. Beside him a young soldier stands at attention, salutes him respectfully and holds under his arm a thick green military rulebook with a yellow star on the cover. Dusty sunny yard.",
+  "2.2": "Exactly three workers in hard hats and overalls swing big sledgehammers at an old crumbling brick wall in turn, and bricks fly apart with a crash. Beside them a young soldier stands at attention, salutes them respectfully and holds a thick green military rulebook with a yellow star on the cover. Dusty sunny yard.",
+  "2.3": "A gigantic sledgehammer as big as a house leans against an old crumbling brick wall, and a worker in a hard hat, tiny beside it, strains to lift it with a crash of falling bricks. A tiny young soldier stands at attention nearby, saluting him respectfully, a thick green rulebook with a yellow star under his arm. Dusty sunny yard.",
+  "3.1": "A big red crab in little sandals is harnessed to an old wooden plough and pulls it across a field with all its legs, leaving a neat furrow. Beside it a young soldier stands at attention, salutes the crab respectfully and holds under his arm a thick green military rulebook with a yellow star on the cover. Morning countryside.",
+  "3.2": "Exactly three big red crabs in little sandals are harnessed to old wooden ploughs and pull them across a field, leaving three neat furrows. Beside them a young soldier stands at attention, salutes them respectfully and holds under his arm a thick green military rulebook with a yellow star on the cover. Morning countryside.",
+  "3.3": "A gigantic red crab as big as a house, in sandals, is harnessed to a huge wooden plough and drags it across a field, leaving a furrow as deep as a ditch. A young soldier, tiny beside it, stands at attention and salutes it respectfully, a thick green rulebook with a yellow star under his arm. Morning countryside.",
+  "_ru": {
+   "1.1": "Тот же клерк с плугом, но рядом солдат отдаёт ему честь и держит книгу устава со звездой: просят вежливо, по уставу.",
+   "1.2": "Три офисных клерка в белых рубашках и галстуках, с железными кандалами и гирями на ногах, впряжённые в старые деревянные плуги, с достоинством пашут поле. Рядом молодой солдат стоит по стойке смирно, почтительно отдаёт им честь и держит под мышкой толстую зелёную книгу устава с жёлтой звездой на обложке. Утро в деревне.",
+   "1.3": "В поле стоит гигантская толстая зелёная книга устава размером с дом с жёлтой звездой на обложке, а рядом молодой солдат, крошечный рядом с ней, почтительно отдаёт честь офисному клерку в белой рубашке и галстуке с кандалами на ногах, который с достоинством пашет поле. Утро в деревне.",
+   "2.1": "Рабочий в каске и комбинезоне бьёт большой кувалдой по старой осыпающейся кирпичной стене, и кирпичи с грохотом разлетаются. Рядом молодой солдат стоит по стойке смирно, почтительно отдаёт ему честь и держит под мышкой толстую зелёную книгу устава с жёлтой звездой на обложке. Пыльный солнечный двор.",
+   "2.2": "Три рабочих в касках и комбинезонах по очереди бьют большими кувалдами по старой осыпающейся кирпичной стене, и кирпичи с грохотом разлетаются. Рядом молодой солдат стоит по стойке смирно, почтительно отдаёт им честь и держит толстую зелёную книгу устава с жёлтой звездой на обложке. Пыльный солнечный двор.",
+   "2.3": "К старой осыпающейся кирпичной стене прислонена гигантская кувалда размером с дом, а рабочий в каске, крошечный рядом с ней, изо всех сил поднимает её под грохот падающих кирпичей. Рядом крошечный молодой солдат стоит по стойке смирно и почтительно отдаёт ему честь, держа под мышкой толстую зелёную книгу устава с жёлтой звездой. Пыльный солнечный двор.",
+   "3.1": "Большой красный краб в маленьких сандалиях впряжён в старый деревянный плуг и тянет его через поле всеми лапами, оставляя ровную борозду. Рядом молодой солдат стоит по стойке смирно, почтительно отдаёт крабу честь и держит под мышкой толстую зелёную книгу устава с жёлтой звездой на обложке. Утро в деревне.",
+   "3.2": "Три больших красных краба в маленьких сандалиях впряжены в старые деревянные плуги и тянут их через поле, оставляя три ровные борозды. Рядом молодой солдат стоит по стойке смирно, почтительно отдаёт им честь и держит под мышкой толстую зелёную книгу устава с жёлтой звездой на обложке. Утро в деревне.",
+   "3.3": "Гигантский красный краб размером с дом, в сандалиях, впряжён в огромный деревянный плуг и тащит его через поле, оставляя борозду глубиной с канаву. Молодой солдат, крошечный рядом с ним, стоит по стойке смирно и почтительно отдаёт ему честь, держа под мышкой толстую зелёную книгу устава с жёлтой звездой. Утро в деревне."
+  }
  }
 }
