@@ -32,7 +32,7 @@ export type LessonStudyOptions = {
     lessonNumber: number,
     es: string
   ) => { consecutiveKnow: number; mastered: boolean } | void
-  /** via — чем ответили: кнопкой или голосом (голосовое «учить» ещё кладёт слово в список «Учить»). */
+  /** via — чем ответили: кнопкой или голосом. */
   onWordAction?: (
     lessonNumber: number,
     es: string,

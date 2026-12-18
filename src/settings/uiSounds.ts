@@ -4,8 +4,11 @@
  * выбирает в «Настройках» вариант 1–3 или «без звука», общую громкость и общий выключатель.
  *
  * Играем через `<audio>`, а не Web Audio: из файла на диске (file://) fetch к соседним
- * файлам браузер запрещает, а `<audio>` работает везде.
+ * файлам браузер запрещает, а `<audio>` работает везде. Исключение — пока открыт микрофон
+ * голосового режима: тогда через его звук, иначе iPhone не включит звук после ответа голосом.
  */
+import { playThroughVoice } from '../voice/playback'
+
 const files = import.meta.glob('../assets/ui-sounds/*.mp3', {
   eager: true,
   import: 'default',
@@ -91,6 +94,7 @@ function srcFor(action: UiSoundAction, variant: number): string | undefined {
 const pool = new Map<string, HTMLAudioElement[]>()
 
 function playSrc(src: string, volume: number): void {
+  if (playThroughVoice(src, volume)) return
   let list = pool.get(src)
   if (!list) {
     list = []

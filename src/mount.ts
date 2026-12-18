@@ -9,7 +9,7 @@ import { playUiSound } from './settings/uiSounds'
 import { pulse } from './settings/motion'
 import { getLessonWords } from './section1'
 import { flattenLessonWords } from './section1/flattenLessonWords'
-import { createLessonStudyView, type AnswerVia, type StudyCard } from './section1/lessonStudyView'
+import { createLessonStudyView, type StudyCard } from './section1/lessonStudyView'
 import { getLessonPasses, recordLessonPass } from './section1/lessonPasses'
 import {
   getLessonMasteredCount,
@@ -21,10 +21,10 @@ import {
   type WordCategoryItem,
 } from './section3/progress'
 
-/** Ответ на карточку. Голосом «учить» (две ошибки подряд) — слово ещё и в список «Учить» в «Наборах». */
-function answerWord(lessonNumber: number, es: string, action: 'learn' | 'know', via: AnswerVia) {
+/** Ответ на карточку. «Учить» (кнопкой или голосом) — слово ещё и в список «Учить» в «Наборах». */
+function answerWord(lessonNumber: number, es: string, action: 'learn' | 'know') {
   const state = recordWordAttempt(lessonNumber, es, action)
-  if (via === 'voice' && action === 'learn') setWordToLearn(lessonNumber, es, true)
+  if (action === 'learn') setWordToLearn(lessonNumber, es, true)
   return state
 }
 

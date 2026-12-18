@@ -308,6 +308,15 @@ export function isVoiceListening(): boolean {
   return handlers !== null
 }
 
+/**
+ * AudioContext голосового режима, пока открыт микрофон (иначе null). Через него в это время
+ * играют записи слов и звуки интерфейса (src/voice/playback.ts): его запустили касанием по 🎙,
+ * а `<audio>` iPhone без касания не включит — голосовой ответ касанием не считается.
+ */
+export function voicePlaybackContext(): AudioContext | null {
+  return micStream && ctx && ctx.state === 'running' ? ctx : null
+}
+
 /*
  * Запуски идут строго по очереди: распознаватель один, и два одновременных пересоздания
  * заняли бы единственный рабочий поток навсегда. `session` отменяет запуск, который

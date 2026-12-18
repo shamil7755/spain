@@ -1,4 +1,5 @@
 import { assetKey, lessonFolderKey } from '../shared/wordKey'
+import { playThroughVoice, type VoicePlayback } from '../voice/playback'
 
 const modules = import.meta.glob('../assets/audio/**/*.{mp3,wav,ogg,m4a,aac,webm}', {
   eager: true,
@@ -34,24 +35,37 @@ export function getCardAudioSrc(lessonNumber: number, es: string, asset?: string
 }
 
 let player: HTMLAudioElement | null = null
+/** Запись, которая играет через голосовой режим (см. src/voice/playback.ts); null — нет такой. */
+let voicePlayback: VoicePlayback | null = null
 
 /** Звучит ли сейчас слово карточки — голосовой режим в это время не слушает, иначе «услышит» запись. */
 export function isCardAudioPlaying(): boolean {
-  return Boolean(player && !player.paused && !player.ended)
+  return Boolean(voicePlayback) || Boolean(player && !player.paused && !player.ended)
 }
 
 /**
- * @returns проигрываемый `<audio>`-элемент (чтобы вызывающий мог подписаться на `ended`),
- *   либо `null`, если для слова нет звукового файла — тогда ничего не проигрывается.
+ * Пока открыт микрофон голосового режима, запись играет через его звук (иначе iPhone её
+ * не включит — ответ голосом не касание); в остальное время — обычным `<audio>`.
+ *
+ * @returns то, на чём ждать `ended` / `error`, либо `null`, если для слова нет звукового
+ *   файла — тогда ничего не проигрывается.
  */
-export function playCardAudio(lessonNumber: number, es: string, asset?: string): HTMLAudioElement | null {
+export function playCardAudio(lessonNumber: number, es: string, asset?: string): EventTarget | null {
   const src = getCardAudioSrc(lessonNumber, es, asset)
   if (!src) return null
+  voicePlayback?.stop()
+  player?.pause()
+  const viaVoice = playThroughVoice(src, 1, () => {
+    if (voicePlayback === viaVoice) voicePlayback = null
+  })
+  if (viaVoice) {
+    voicePlayback = viaVoice
+    return viaVoice.events
+  }
   if (!player) {
     player = new Audio()
     player.preload = 'auto'
   }
-  player.pause()
   player.src = src
   player.currentTime = 0
   void player.play().catch(() => {})
