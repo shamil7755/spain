@@ -17,6 +17,8 @@ export type AuthUser = {
 export type ProgressPayload = {
   progress: Record<string, unknown>
   prefs: Record<string, unknown>
+  /** Сколько раз пройден каждый урок (src/section1/lessonPasses.ts); у старых записей нет. */
+  passes?: Record<string, unknown>
 }
 
 /** На file:// нет ни сервера, ни смысла в авторизации — приложение работает локально. */

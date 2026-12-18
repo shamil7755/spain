@@ -172,7 +172,10 @@ async function handle(req, res) {
 
     if (method === 'PUT') {
       const body = await readBody(req)
-      writeProgress(session.userId, { progress: body.progress ?? {}, prefs: body.prefs ?? {} })
+      // passes — сколько раз пройден каждый урок. Клиент старой версии (открытый до обновления)
+      // их не присылает — тогда оставляем записанные, а не затираем.
+      const passes = body.passes ?? readProgress(session.userId)?.passes ?? {}
+      writeProgress(session.userId, { progress: body.progress ?? {}, prefs: body.prefs ?? {}, passes })
       json(res, 200, { ok: true })
       return
     }

@@ -6,7 +6,7 @@ import { normalizeWord } from '../shared/wordKey'
 import { playUiSound } from '../settings/uiSounds'
 import { burstConfetti, pulse } from '../settings/motion'
 import { getVisibilityPrefs, toggleGlobalFieldVisible, type VisibleField } from './visibilityPrefs'
-import { createVoiceMode } from './voiceMode'
+import { createVoiceMode } from '../voice/voiceMode'
 
 /** Слово карточки + свой номер урока — нужен на каждом слове, а не один на всю сессию,
  *  чтобы можно было прогонять подборку из нескольких уроков сразу (блок 3). */
@@ -32,13 +32,22 @@ export type LessonStudyOptions = {
     lessonNumber: number,
     es: string
   ) => { consecutiveKnow: number; mastered: boolean } | void
+  /** via — чем ответили: кнопкой или голосом (голосовое «учить» ещё кладёт слово в список «Учить»). */
   onWordAction?: (
     lessonNumber: number,
     es: string,
-    action: 'learn' | 'know'
+    action: 'learn' | 'know',
+    via: AnswerVia
   ) => { consecutiveKnow: number; mastered: boolean } | void
+  /** Урок пройден целиком прямо сейчас (не открыт уже пройденным) — для счётчика в списке уроков. */
+  onComplete?: () => void
   onBack: () => void
 }
+
+export type AnswerVia = 'button' | 'voice'
+
+/** После верного ответа голосом следующая карточка — через столько (запись слова не играем). */
+const VOICE_NEXT_MS = 700
 
 export function createLessonStudyView(options: LessonStudyOptions): HTMLElement {
   const {
@@ -55,6 +64,7 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
     onRestart,
     onWordSeen,
     onWordAction,
+    onComplete,
     onBack,
   } = options
   const isReview = mode === 'review'
@@ -146,16 +156,23 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
   }
   syncVisToggleButtons()
 
-  // Голосовой режим: кнопка 🎙 сразу после переключателей показа (см. voiceMode.ts).
-  const voice = createVoiceMode({
-    root,
-    currentCard: () => (hasCurrentWord() && currentEs ? { es: currentEs, ru: currentRu } : null),
-    allCards: () => words.map((w) => ({ es: w.es, ru: w.ru })),
-    isBusy: () => swipeAnimating,
-    answer: (action) => {
-      if (!swipeAnimating && hasCurrentWord()) submitCurrentAnswer(action)
+  // Голосовой режим: кнопка 🎙 сразу после переключателей показа (см. src/voice/voiceMode.ts).
+  const voice = createVoiceMode(
+    {
+      root,
+      currentCard: () => (hasCurrentWord() && currentEs ? { es: currentEs, ru: currentRu } : null),
+      allCards: () => words.map((w) => ({ es: w.es, ru: w.ru })),
+      isBusy: () => swipeAnimating,
+      answer: (action) => {
+        if (!swipeAnimating && hasCurrentWord()) submitCurrentAnswer(action, 'voice')
+      },
     },
-  })
+    {
+      buttonClass: 'lesson-study-vis-toggle lesson-study-voice-toggle voice-toggle',
+      statusClass: 'voice-status lesson-study-voice',
+      holdOkMs: VOICE_NEXT_MS,
+    }
+  )
 
   const lessonLabel = document.createElement('p')
   lessonLabel.className = 'lesson-study-lesson-label'
@@ -501,7 +518,7 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
     onRestart?.()
   })
 
-  function submitCurrentAnswer(action: 'learn' | 'know'): void {
+  function submitCurrentAnswer(action: 'learn' | 'know', via: AnswerVia = 'button'): void {
     if (!hasCurrentWord()) {
       resetSwipeVisual(false)
       return
@@ -520,7 +537,7 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
 
     const idx = timeline[cursor]!
     const current = words[idx]!
-    const state = onWordAction?.(current.lessonNumber, current.es, action)
+    const state = onWordAction?.(current.lessonNumber, current.es, action, via)
     answeredThisSession = true
     if (state?.mastered && action === 'know') {
       playUiSound('mastered')
@@ -539,7 +556,8 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
         appendRandomReview(idx)
       }
     }
-    revealBeforeAdvancing()
+    // Верно голосом — быстро дальше: человек уже сказал слово сам, ждать запись не нужно.
+    revealBeforeAdvancing(via === 'voice' && action === 'know')
   }
 
   /**
@@ -550,8 +568,9 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
    *   пауза = длительность звука + 0.4с, но не короче 1.8с.
    * - Если звук уже звучал (или файла нет) — просто раскрываем скрытое, пауза ровно 1.8с.
    * - Если раскрывать нечего и звук уже звучал — переходим сразу, без искусственной паузы.
+   * - quick (верный ответ голосом): раскрываем скрытое, звук не играем, дальше через 0,7с.
    */
-  function revealBeforeAdvancing(): void {
+  function revealBeforeAdvancing(quick = false): void {
     const minPauseMs = 1800
     /** Тишина после произношения перед следующей карточкой (было 0.1с — слово не успевало «осесть»). */
     const afterAudioMs = 400
@@ -562,6 +581,11 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
     renderEs()
     renderRu()
     renderImage()
+
+    if (quick) {
+      window.setTimeout(nextCard, VOICE_NEXT_MS)
+      return
+    }
 
     const hasAudioSrc = Boolean(currentEs && getCardAudioSrc(currentLessonNumber, currentEs, currentAsset))
     const needsAudio = !audioPlayedThisCard && hasAudioSrc
@@ -619,6 +643,7 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
         completionCelebrated = true
         playUiSound('complete')
         burstConfetti()
+        if (!isReview) onComplete?.()
       }
       esEl.classList.remove('lesson-study-es--hidden')
       esEl.lang = 'ru'

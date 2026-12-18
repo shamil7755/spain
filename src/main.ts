@@ -28,6 +28,8 @@ import { ALL_LESSON_WORDS } from './section1'
 import { mountApp } from './mount'
 import { displayName, ensureAuthorized } from './auth/gate'
 import { hydrateFromServer, startProgressSync } from './auth/sync'
+import { seedLessonPasses } from './section1/lessonPasses'
+import { getLessonMasteredCount } from './section3/progress'
 import { hydrateFeedbackFromServer } from './section1/cardFeedback'
 import { setupTelegramUi } from './auth/telegramUi'
 
@@ -56,6 +58,14 @@ async function start(host: HTMLElement): Promise<void> {
   // и кнопки на карточках были сразу верные.
   await Promise.all([hydrateFromServer(), hydrateFeedbackFromServer()])
   startProgressSync()
+  // Счётчик прохождений появился в 0.4.24: уже пройденным урокам — по одному прохождению.
+  seedLessonPasses(
+    ALL_LESSON_WORDS.map((l) => l.lessonNumber),
+    (n) => {
+      const { mastered, total } = getLessonMasteredCount(n)
+      return total > 0 && mastered >= total
+    }
+  )
 
   host.replaceChildren()
   mountApp(host, { userName: displayName(session) })

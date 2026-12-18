@@ -9,15 +9,24 @@ import { playUiSound } from './settings/uiSounds'
 import { pulse } from './settings/motion'
 import { getLessonWords } from './section1'
 import { flattenLessonWords } from './section1/flattenLessonWords'
-import { createLessonStudyView, type StudyCard } from './section1/lessonStudyView'
+import { createLessonStudyView, type AnswerVia, type StudyCard } from './section1/lessonStudyView'
+import { getLessonPasses, recordLessonPass } from './section1/lessonPasses'
 import {
   getLessonMasteredCount,
   isWordMastered,
   markWordSeen,
   recordWordAttempt,
   resetLessonProgress,
+  setWordToLearn,
   type WordCategoryItem,
 } from './section3/progress'
+
+/** Ответ на карточку. Голосом «учить» (две ошибки подряд) — слово ещё и в список «Учить» в «Наборах». */
+function answerWord(lessonNumber: number, es: string, action: 'learn' | 'know', via: AnswerVia) {
+  const state = recordWordAttempt(lessonNumber, es, action)
+  if (via === 'voice' && action === 'learn') setWordToLearn(lessonNumber, es, true)
+  return state
+}
 
 function el<K extends keyof HTMLElementTagNameMap>(
   tag: K,
@@ -177,7 +186,8 @@ export function mountApp(root: HTMLElement, options: MountOptions = {}): void {
         openLesson(lessonNumber)
       },
       onWordSeen: (ln, es) => markWordSeen(ln, es),
-      onWordAction: (ln, es, action) => recordWordAttempt(ln, es, action),
+      onWordAction: answerWord,
+      onComplete: () => recordLessonPass(lessonNumber),
       onBack: closeLesson,
     })
     showStudyOverlay(view)
@@ -204,7 +214,7 @@ export function mountApp(root: HTMLElement, options: MountOptions = {}): void {
       emptySubtitle: 'В этом списке пока нет карточек.',
       onRestart: () => openReview(items, 0),
       onWordSeen: (ln, es) => markWordSeen(ln, es),
-      onWordAction: (ln, es, action) => recordWordAttempt(ln, es, action),
+      onWordAction: answerWord,
       onBack: closeLesson,
     })
     showStudyOverlay(view)
@@ -218,8 +228,22 @@ export function mountApp(root: HTMLElement, options: MountOptions = {}): void {
     nav.classList.remove('is-hidden')
     document.documentElement.classList.remove('lesson-open')
     document.removeEventListener('keydown', onLessonKeydown)
+    // Список уроков — заново, с новыми счётчиками: урок могли пройти или начать.
+    if (store.get() === '1') {
+      const lesson = elementToRefocusOnClose?.dataset.lesson
+      body.replaceChildren(lessonList())
+      if (lesson) elementToRefocusOnClose = body.querySelector<HTMLElement>(`.section1-card[data-lesson="${lesson}"]`)
+    }
     elementToRefocusOnClose?.focus()
     elementToRefocusOnClose = null
+  }
+
+  function lessonList(): HTMLElement {
+    return createSection1TopicList({
+      onLessonSelect: openLesson,
+      getLessonProgress: (lessonNumber) => getLessonMasteredCount(lessonNumber),
+      getLessonPasses: (lessonNumber) => getLessonPasses(lessonNumber),
+    })
   }
 
   function syncUi(tab: TabId): void {
@@ -236,12 +260,7 @@ export function mountApp(root: HTMLElement, options: MountOptions = {}): void {
 
     body.replaceChildren()
     if (tab === '1') {
-      body.appendChild(
-        createSection1TopicList({
-          onLessonSelect: openLesson,
-          getLessonProgress: (lessonNumber) => getLessonMasteredCount(lessonNumber),
-        })
-      )
+      body.appendChild(lessonList())
     } else if (tab === '2') {
       body.appendChild(createSetsPanel())
     } else if (tab === '3') {

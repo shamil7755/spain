@@ -225,3 +225,109 @@
 .sets-order-btn:active {
   transform: scale(0.97);
 }
+
+/* ---- Голосовой режим: кнопка 🎙, подсветка проверяемого слова, строка состояния внизу ---- */
+
+.sets-voice-toggle {
+  flex: 0 0 auto;
+  min-width: 3.4rem;
+  padding: 0 0.6rem;
+}
+/* У столбцов «выключено» = зачёркнуто; у микрофона «выключено» — обычная кнопка. */
+.sets-voice-toggle[aria-pressed='false'] {
+  color: var(--color-text);
+  text-decoration: none;
+  opacity: 1;
+}
+.sets-voice-toggle[aria-pressed='true'] {
+  color: var(--color-accent);
+  background: var(--color-accent-soft);
+  border-color: var(--color-accent);
+}
+
+/* Строка состояния висит над нижним меню — снизу таблице нужен запас, чтобы последние слова
+   не прятались под ней. */
+.sets-root.is-voice {
+  padding-bottom: 4.5rem;
+}
+
+.sets-voice {
+  position: fixed;
+  z-index: 50;
+  left: 0;
+  right: 0;
+  bottom: calc(var(--nav-height) + var(--inset-bottom) + 10px);
+  width: min(448px, calc(100% - 1.5rem));
+  margin: 0 auto;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  /* Текст слева, «Стоп» справа; полоска загрузки — во всю ширину. */
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.15rem 0.6rem;
+  align-items: center;
+  justify-items: start;
+  text-align: left;
+  /* Фон сплошной: строка висит поверх таблицы (у темы «Фиеста» поверхность полупрозрачная). */
+  background: linear-gradient(var(--color-surface), var(--color-surface)), var(--color-bg);
+}
+.sets-voice .voice-status__text {
+  grid-area: 1 / 1;
+}
+.sets-voice .voice-status__heard {
+  grid-area: 2 / 1;
+}
+.sets-voice .voice-status__progress {
+  grid-area: 3 / 1 / 4 / 3;
+  justify-self: stretch;
+}
+.sets-voice .voice-status__stop {
+  grid-area: 1 / 2 / 3 / 3;
+}
+.sets-voice[data-tone='ok'] {
+  background:
+    linear-gradient(rgba(30, 159, 87, 0.16), rgba(30, 159, 87, 0.16)),
+    linear-gradient(var(--color-surface), var(--color-surface)),
+    var(--color-bg);
+}
+.sets-voice[data-tone='bad'] {
+  background:
+    linear-gradient(rgba(217, 74, 74, 0.14), rgba(217, 74, 74, 0.14)),
+    linear-gradient(var(--color-surface), var(--color-surface)),
+    var(--color-bg);
+}
+
+/* Слово, которое сейчас проверяем. */
+.sets-row.is-active {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 2px var(--color-accent);
+}
+.sets-row.is-active.is-hit {
+  border-color: #22c55e;
+  box-shadow: 0 0 0 2px #22c55e;
+}
+.sets-row.is-active.is-fail {
+  border-color: #ef4444;
+  box-shadow: 0 0 0 2px #ef4444;
+}
+/* Первая ошибка — строка вздрагивает. */
+.sets-row.is-miss {
+  animation: sets-miss 0.35s ease;
+}
+@keyframes sets-miss {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-5px);
+  }
+  75% {
+    transform: translateX(5px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sets-row.is-miss {
+    animation: none;
+  }
+}

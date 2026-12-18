@@ -5,6 +5,7 @@ import {
   hydrateVisibilityPrefs,
   onPrefsSaved,
 } from '../section1/visibilityPrefs'
+import { hydrateLessonPasses, onLessonPassesSaved, snapshotLessonPasses } from '../section1/lessonPasses'
 
 /** Пауза перед отправкой: во время урока ответы идут пачками, шлём один раз в конце. */
 const PUSH_DELAY_MS = 1500
@@ -29,6 +30,7 @@ async function flush(): Promise<void> {
   await pushProgress({
     progress: snapshotProgress() as unknown as Record<string, unknown>,
     prefs: getVisibilityPrefs() as unknown as Record<string, unknown>,
+    passes: snapshotLessonPasses() as unknown as Record<string, unknown>,
   })
 }
 
@@ -41,6 +43,7 @@ export async function hydrateFromServer(): Promise<void> {
 
   hydrateProgress(res.data.data.progress)
   hydrateVisibilityPrefs(res.data.data.prefs)
+  hydrateLessonPasses(res.data.data.passes)
 }
 
 export function startProgressSync(): void {
@@ -48,6 +51,7 @@ export function startProgressSync(): void {
 
   onProgressSaved(schedulePush)
   onPrefsSaved(schedulePush)
+  onLessonPassesSaved(schedulePush)
 
   // Уход со страницы — досылаем то, что не успело уйти по таймеру.
   document.addEventListener('visibilitychange', () => {

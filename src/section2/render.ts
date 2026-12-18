@@ -5,6 +5,7 @@ import { getCardImageSrc } from '../section1/cardImages'
 import { playUiSound } from '../settings/uiSounds'
 import { pulse } from '../settings/motion'
 import { getToLearnWords, isWordToLearn, setWordToLearn } from '../section3/progress'
+import { createVoiceMode, type VoiceAction } from '../voice/voiceMode'
 
 type Field = 'image' | 'es' | 'ru'
 type Row = { lessonNumber: number; es: string; ru: string; asset?: string }
@@ -34,6 +35,13 @@ function shuffledOrder(list: Row[], previous: Map<string, number> | null): Map<s
 }
 
 const LESSONS = ALL_LESSON_WORDS.filter((l) => l.groups.some((g) => g.entries.length > 0))
+
+const FIELDS: Field[] = ['image', 'es', 'ru']
+
+/** Голосом: после верного ответа — пауза до следующего слова (видно зелёную рамку). */
+const VOICE_NEXT_OK_MS = 450
+/** После второй ошибки — дольше: успеть прочитать правильный ответ. */
+const VOICE_NEXT_BAD_MS = 1300
 
 function loadCols(): Record<Field, boolean> {
   const def = { image: true, es: true, ru: true }
@@ -106,6 +114,8 @@ export function createSetsPanel(): HTMLElement {
       playUiSound('tap')
       syncToggles()
       renderTable()
+      // Таблицу перестроили — проверяемое слово не должно потеряться за краем экрана.
+      if (voice.state() !== 'off') paintActive(true)
     })
     toggleBtns.set(c.field, b)
     toggles.append(b)
@@ -139,6 +149,7 @@ export function createSetsPanel(): HTMLElement {
     syncOrderBtns()
     renderTable()
     pulse(table, 'fx-fade-in')
+    restartPassIfListening()
   })
   inOrderBtn.addEventListener('click', () => {
     shuffleOn = false
@@ -148,7 +159,15 @@ export function createSetsPanel(): HTMLElement {
     syncOrderBtns()
     renderTable()
     pulse(table, 'fx-fade-in')
+    restartPassIfListening()
   })
+
+  /** Порядок слов поменялся — голосом начинаем снова с верхнего. */
+  function restartPassIfListening(): void {
+    if (voice.state() === 'off') return
+    startPass()
+    voice.onCardShown()
+  }
 
   function syncOrderBtns(): void {
     shuffleBtn.textContent = shuffleOn ? '🔀 Перемешать ещё' : '🔀 Перемешать'
@@ -167,7 +186,188 @@ export function createSetsPanel(): HTMLElement {
 
   const summary = make('p', 'sets-summary')
   const table = make('div', 'sets-table')
-  root.append(picker, toggles, orderRow, summary, table)
+
+  // ---- Голосовой режим: таблицу проговаривают сверху вниз ----
+  // Проход начинается с верхнего слова при каждом включении (и заново при смене списка или
+  // порядка). Слово, которое сейчас проверяем, подсвечено. Нажатие на другую строку — проверить
+  // её (подсказка не открывается, откроет второе нажатие). После ответа на выбранное слово
+  // проход продолжается с того места, где остановился, перепрыгивая уже отвеченные.
+  /** Порядок прохода (ключи строк) и сами слова — запоминаются при старте прохода. */
+  let passKeys: string[] = []
+  let passRows = new Map<string, Row>()
+  /** До какого слова прохода дошли (индекс в passKeys). */
+  let passAt = 0
+  /** Отвеченные в этом проходе — проход их перепрыгивает. */
+  const passResult = new Map<string, VoiceAction>()
+  /** Слово, которое сейчас проверяем; null — режим выключен или слова кончились. */
+  let activeKey: string | null = null
+  /** Ответ принят, через миг подсветка переедет на следующее слово. */
+  let advancing = false
+  let advanceTimer = 0
+  /** Строки таблицы по ключу — заполняет renderTable. */
+  const rowEls = new Map<string, HTMLElement>()
+
+  const voice = createVoiceMode(
+    {
+      root,
+      currentCard: () => {
+        const r = activeKey ? passRows.get(activeKey) : undefined
+        return r ? { es: r.es, ru: r.ru } : null
+      },
+      allCards: () => orderedRows().map((r) => ({ es: r.es, ru: r.ru })),
+      isBusy: () => advancing,
+      answer: (action) => {
+        const r = activeKey ? passRows.get(activeKey) : undefined
+        if (!r || advancing) return
+        markRow(r, action)
+        finishActive(action)
+      },
+      onModeChange: (state) => (state === 'off' ? endPass() : startPass()),
+      onMiss: () => {
+        const el = activeKey ? rowEls.get(activeKey) : undefined
+        if (!el) return
+        el.classList.remove('is-miss')
+        void el.offsetWidth // перезапуск анимации
+        el.classList.add('is-miss')
+      },
+      finishedText: () => {
+        if (passKeys.length === 0) return 'В этом списке нет слов'
+        let know = 0
+        let learn = 0
+        for (const v of passResult.values()) {
+          if (v === 'know') know++
+          else learn++
+        }
+        return `Список пройден: знаю ${know}, в «Учить» ${learn}`
+      },
+      learnText: (what, card, lang) => `✕ ${what} — правильно «${lang === 'es' ? card.es : card.ru}», слово в «Учить»`,
+    },
+    {
+      buttonClass: 'sets-col-toggle sets-voice-toggle voice-toggle',
+      statusClass: 'voice-status sets-voice',
+      stopInStatus: true,
+      holdOkMs: VOICE_NEXT_OK_MS + 50,
+      holdBadMs: VOICE_NEXT_BAD_MS + 500,
+    }
+  )
+  toggles.append(voice.button)
+
+  function startPass(): void {
+    window.clearTimeout(advanceTimer)
+    advancing = false
+    const list = orderedRows()
+    passKeys = list.map(rowKey)
+    passRows = new Map(list.map((r) => [rowKey(r), r]))
+    passAt = 0
+    passResult.clear()
+    activeKey = nextInPass()
+    root.classList.add('is-voice')
+    paintActive(true)
+  }
+
+  function endPass(): void {
+    window.clearTimeout(advanceTimer)
+    advancing = false
+    activeKey = null
+    passKeys = []
+    passRows = new Map()
+    passResult.clear()
+    root.classList.remove('is-voice')
+    paintActive(false)
+  }
+
+  /** Первое неотвеченное слово прохода, начиная с того, где остановились. */
+  function nextInPass(): string | null {
+    while (passAt < passKeys.length) {
+      const k = passKeys[passAt]!
+      if (!passResult.has(k) && rowEls.has(k)) return k
+      passAt++
+    }
+    return null
+  }
+
+  /** Слово ответили (голосом или кнопкой) — подсветка переезжает дальше. */
+  function finishActive(action: VoiceAction): void {
+    const key = activeKey
+    if (!key) return
+    passResult.set(key, action)
+    rowEls.get(key)?.classList.add(action === 'know' ? 'is-hit' : 'is-fail')
+    advancing = true
+    window.clearTimeout(advanceTimer)
+    advanceTimer = window.setTimeout(
+      () => {
+        advancing = false
+        activeKey = nextInPass()
+        paintActive(true)
+        voice.onCardShown()
+      },
+      action === 'know' ? VOICE_NEXT_OK_MS : VOICE_NEXT_BAD_MS
+    )
+  }
+
+  /** Нажали на строку, пока слушаем: проверять это слово, потом — обратно к проходу. */
+  function pickRow(key: string): void {
+    window.clearTimeout(advanceTimer)
+    advancing = false
+    activeKey = key
+    playUiSound('tap')
+    paintActive(false)
+    voice.onCardShown()
+  }
+
+  function paintActive(scroll: boolean): void {
+    for (const [k, el] of rowEls) {
+      const on = k === activeKey
+      el.classList.toggle('is-active', on)
+      if (!on) el.classList.remove('is-hit', 'is-fail', 'is-miss')
+    }
+    if (scroll && activeKey) scrollToRow(rowEls.get(activeKey))
+  }
+
+  /** Держим подсвеченное слово на виду: не под строкой состояния и не под нижним меню. */
+  function scrollToRow(el: HTMLElement | undefined): void {
+    if (!el) return
+    const box = el.getBoundingClientRect()
+    const nav = document.querySelector<HTMLElement>('.app-bottom-nav')
+    const bottomGap = (nav?.offsetHeight ?? 0) + (voice.status.hidden ? 0 : voice.status.offsetHeight) + 24
+    if (box.top >= 70 && box.bottom <= window.innerHeight - bottomGap) return
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    el.scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' })
+  }
+
+  /** Отметка «знаю» / «не знаю» — одна для кнопок ✓ ✕ и для ответа голосом. */
+  function markRow(r: Row, action: VoiceAction): void {
+    const row = rowEls.get(rowKey(r))
+    setWordToLearn(r.lessonNumber, r.es, action === 'learn')
+    playUiSound(action)
+    if (action === 'know' && view === 'learn') {
+      // Из списка «Учить» знакомое слово уходит.
+      row?.classList.add('is-leaving')
+      setTimeout(() => {
+        syncPicker()
+        renderTable()
+      }, 220)
+      return
+    }
+    row?.classList.toggle('is-known', action === 'know')
+    row?.classList.toggle('is-learn', action === 'learn')
+    syncPicker()
+    refreshSummary()
+  }
+
+  function onMarkButton(r: Row, action: VoiceAction): void {
+    markRow(r, action)
+    if (voice.state() === 'off') return
+    const key = rowKey(r)
+    if (key === activeKey && !advancing) {
+      voice.onAnswered()
+      finishActive(action)
+    } else {
+      passResult.set(key, action)
+    }
+  }
+
+  root.append(picker, toggles, orderRow, summary, table, voice.status)
 
   function syncToggles(): void {
     for (const [f, b] of toggleBtns) b.setAttribute('aria-pressed', String(cols[f]))
@@ -187,6 +387,10 @@ export function createSetsPanel(): HTMLElement {
     playUiSound('tab')
     syncPicker()
     renderTable()
+    if (voice.state() !== 'off') {
+      startPass()
+      voice.reload()
+    }
   }
 
   function rows(): Row[] {
@@ -221,6 +425,7 @@ export function createSetsPanel(): HTMLElement {
   function renderTable(): void {
     const list = orderedRows()
     table.replaceChildren()
+    rowEls.clear()
     if (view === 'learn') {
       summary.textContent = list.length
         ? `Слов к изучению: ${list.length}. «Знаю» убирает слово из списка.`
@@ -241,8 +446,12 @@ export function createSetsPanel(): HTMLElement {
     }
 
     for (const r of list) {
+      const key = rowKey(r)
       const row = make('div', 'sets-row')
       if (view !== 'learn' && isWordToLearn(r.lessonNumber, r.es)) row.classList.add('is-learn')
+      if (passResult.get(key) === 'know') row.classList.add('is-known')
+      if (key === activeKey) row.classList.add('is-active')
+      rowEls.set(key, row)
 
       const know = make('button', 'sets-mark sets-mark--know', '✓')
       know.type = 'button'
@@ -251,9 +460,9 @@ export function createSetsPanel(): HTMLElement {
       dunno.type = 'button'
       dunno.setAttribute('aria-label', `Не знаю: ${r.es}`)
 
-      const content = make('div', 'sets-content')
+      const content = make('div', 'sets-content is-clickable')
       const cells: Partial<Record<Field, HTMLElement>> = {}
-      for (const f of ['image', 'es', 'ru'] as Field[]) {
+      for (const f of FIELDS) {
         const c = cell(f, r)
         if (!cols[f]) c.classList.add('is-hidden')
         cells[f] = c
@@ -261,41 +470,22 @@ export function createSetsPanel(): HTMLElement {
       }
 
       // Клик по строке открывает скрытые столбцы в ней, повторный — снова прячет.
-      const anyHidden = (['image', 'es', 'ru'] as Field[]).some((f) => !cols[f])
-      if (anyHidden) {
-        content.classList.add('is-clickable')
-        content.addEventListener('click', () => {
-          const open = row.classList.toggle('is-revealed')
-          for (const f of ['image', 'es', 'ru'] as Field[]) {
-            if (!cols[f]) cells[f]!.classList.toggle('is-hidden', !open)
-          }
-        })
-      }
-
-      know.addEventListener('click', () => {
-        setWordToLearn(r.lessonNumber, r.es, false)
-        playUiSound('know')
-        if (view === 'learn') {
-          row.classList.add('is-leaving')
-          setTimeout(() => {
-            syncPicker()
-            renderTable()
-          }, 220)
-        } else {
-          row.classList.remove('is-learn')
-          row.classList.add('is-known')
-          syncPicker()
-          refreshSummary()
+      // Пока слушаем голос, первый клик по другой строке только выбирает её для проверки.
+      const anyHidden = FIELDS.some((f) => !cols[f])
+      content.addEventListener('click', () => {
+        if (voice.state() !== 'off' && key !== activeKey) {
+          pickRow(key)
+          return
+        }
+        if (!anyHidden) return
+        const open = row.classList.toggle('is-revealed')
+        for (const f of FIELDS) {
+          if (!cols[f]) cells[f]!.classList.toggle('is-hidden', !open)
         }
       })
-      dunno.addEventListener('click', () => {
-        setWordToLearn(r.lessonNumber, r.es, true)
-        playUiSound('learn')
-        row.classList.remove('is-known')
-        row.classList.add('is-learn')
-        syncPicker()
-        refreshSummary()
-      })
+
+      know.addEventListener('click', () => onMarkButton(r, 'know'))
+      dunno.addEventListener('click', () => onMarkButton(r, 'learn'))
 
       row.append(know, content, dunno)
       table.append(row)

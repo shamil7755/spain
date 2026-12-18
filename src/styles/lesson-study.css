@@ -798,122 +798,15 @@ html.lesson-open {
   }
 }
 
-/* --- Голосовой режим: кнопка 🎙 в верхнем ряду и строка состояния над кнопками --- */
+/* --- Голосовой режим: кнопка 🎙 в верхнем ряду и строка состояния над кнопками.
+   Общий вид кнопки и строки — в voice.css, здесь только место в карточке. --- */
 
 .lesson-study-voice-toggle {
-  position: relative;
   min-width: 2.2rem;
-  white-space: nowrap;
-}
-
-/* Красная точка — микрофон слушает. */
-.lesson-study-voice-toggle.is-listening::after {
-  content: '';
-  position: absolute;
-  top: -3px;
-  right: -3px;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: #ef4444;
-  box-shadow: 0 0 0 2px var(--color-bg);
-  animation: lesson-voice-dot 1.2s ease-in-out infinite;
-}
-
-@keyframes lesson-voice-dot {
-  0%,
-  100% {
-    opacity: 1;
-  }
-  50% {
-    opacity: 0.35;
-  }
 }
 
 .lesson-study-voice {
   flex-shrink: 0;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 0.15rem 0.45rem;
   min-height: 2.4rem;
   margin-top: 0.35rem;
-  padding: 0.45rem 0.75rem;
-  border-radius: 12px;
-  font-size: 0.88rem;
-  font-weight: 600;
-  line-height: 1.3;
-  text-align: center;
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  color: var(--color-text-muted);
-}
-
-.lesson-study-voice[hidden] {
-  display: none;
-}
-
-.lesson-study-voice[data-tone='listen'] {
-  border-color: #22c55e;
-  color: var(--color-text);
-}
-
-.lesson-study-voice[data-tone='listen'] .lesson-study-voice__text::before {
-  content: '●';
-  margin-right: 0.35rem;
-  color: #ef4444;
-  animation: lesson-voice-dot 1.2s ease-in-out infinite;
-}
-
-.lesson-study-voice[data-tone='ok'] {
-  border-color: #1e9f57;
-  background: rgba(30, 159, 87, 0.14);
-  color: #1e9f57;
-}
-
-.lesson-study-voice[data-tone='bad'] {
-  border-color: #d94a4a;
-  background: rgba(217, 74, 74, 0.12);
-  color: #d94a4a;
-}
-
-.lesson-study-voice[data-tone='warn'] {
-  color: var(--color-text);
-}
-
-.lesson-study-voice__heard {
-  font-weight: 500;
-  color: var(--color-text-muted);
-}
-
-.lesson-study-voice__heard:empty {
-  display: none;
-}
-
-.lesson-study-voice__progress {
-  flex-basis: 100%;
-  height: 6px;
-  border-radius: 3px;
-  background: var(--color-border);
-  overflow: hidden;
-}
-
-.lesson-study-voice__progress[hidden] {
-  display: none;
-}
-
-.lesson-study-voice__progress i {
-  display: block;
-  height: 100%;
-  width: 0;
-  background: var(--color-accent);
-  transition: width 0.2s linear;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .lesson-study-voice-toggle.is-listening::after,
-  .lesson-study-voice[data-tone='listen'] .lesson-study-voice__text::before {
-    animation: none;
-  }
 }

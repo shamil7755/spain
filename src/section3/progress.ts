@@ -289,6 +289,10 @@ export function resetLessonProgress(lessonNumber: number): void {
   for (const [key, value] of Object.entries(state)) {
     if (!key.startsWith(prefix)) {
       next[key] = value
+    } else if (value.toLearn) {
+      // Список «Учить» из «Наборов» — не прогресс урока: проход заново его не стирает.
+      const fresh = ensureWord(next, key)
+      fresh.toLearn = true
     }
   }
   saveState(next)

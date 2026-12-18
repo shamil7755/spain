@@ -4,6 +4,8 @@ import { lessonNumberFromId } from '../shared/wordKey'
 export type Section1ListOptions = {
   onLessonSelect: (lessonNumber: number) => void
   getLessonProgress?: (lessonNumber: number) => { mastered: number; total: number }
+  /** Сколько раз урок пройден целиком. */
+  getLessonPasses?: (lessonNumber: number) => number
 }
 
 function span(className: string, text = ''): HTMLSpanElement {
@@ -11,6 +13,15 @@ function span(className: string, text = ''): HTMLSpanElement {
   s.className = className
   s.textContent = text
   return s
+}
+
+/** «(пройден 5 раз)», «(пройден 2 раза)»; ни разу — ничего. */
+function passesText(passes: number): string {
+  if (passes < 1) return ''
+  const mod10 = passes % 10
+  const mod100 = passes % 100
+  const word = mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14) ? 'раза' : 'раз'
+  return ` (пройден ${passes} ${word})`
 }
 
 function statusText(mastered: number, total: number): string {
@@ -22,7 +33,7 @@ function statusText(mastered: number, total: number): string {
 
 /** Список карточек тем (раздел 1): номер, название, подпись и полоска прогресса. */
 export function createSection1TopicList(options: Section1ListOptions): HTMLElement {
-  const { onLessonSelect, getLessonProgress } = options
+  const { onLessonSelect, getLessonProgress, getLessonPasses } = options
   const list = document.createElement('div')
   list.className = 'section1-list'
 
@@ -35,12 +46,14 @@ export function createSection1TopicList(options: Section1ListOptions): HTMLEleme
     const card = document.createElement('button')
     card.type = 'button'
     card.className = 'section1-card'
+    card.dataset.lesson = String(lessonNum)
     if (isDone) card.classList.add('section1-card--done')
 
     const num = span('section1-card-num', lessonNum > 0 ? String(lessonNum) : '•')
     const body = span('section1-card-body')
     const title = span('section1-card-title', topic.title)
-    const status = span('section1-card-status', statusText(progress.mastered, progress.total))
+    const passes = lessonNum > 0 && !isEmpty ? (getLessonPasses?.(lessonNum) ?? 0) : 0
+    const status = span('section1-card-status', statusText(progress.mastered, progress.total) + passesText(passes))
     const bar = span('section1-card-bar')
     const fill = document.createElement('i')
     fill.style.width = isEmpty ? '0' : `${Math.round((progress.mastered / progress.total) * 100)}%`

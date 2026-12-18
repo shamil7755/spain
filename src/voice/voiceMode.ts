@@ -1,14 +1,15 @@
 /**
- * Голосовой режим урока: кнопка 🎙 в верхнем ряду карточки.
+ * Голосовой режим: кнопка 🎙 и строка состояния. Общий для урока (карточки) и «Наборов» (таблица).
  *
  * Первое нажатие — отвечать по-испански, второе — по-русски, третье — выключить.
- * Пока режим включён, микрофон слушает без остановок: правильное слово — как кнопка «знаю»
- * (карточка сама листается дальше), неправильное — подсказка «не то», вторая ошибка подряд —
- * как кнопка «учить». Режим выключается кнопкой, выходом из урока или уходом из приложения.
+ * Пока режим включён, микрофон слушает без остановок: правильное слово — как «знаю»,
+ * неправильное — «не то, попробуй ещё раз», вторая ошибка подряд — как «учить». Что значат
+ * «знаю» и «учить» и какое слово проверять дальше, решает хозяин — урок или таблица.
+ * Режим выключается кнопкой, уходом с экрана (хозяина убрали со страницы) или из приложения.
  *
- * Распознавание — прямо в телефоне (src/voice/engine.ts); слушает только слова этого урока.
+ * Распознавание — прямо в телефоне (engine.ts); слушает только слова текущего урока или списка.
  */
-import { answerVariants, heardOneOf, normVoice } from '../voice/answers'
+import { answerVariants, heardOneOf, normVoice } from './answers'
 import {
   flushVoice,
   hasOpenPhrase,
@@ -18,33 +19,55 @@ import {
   voiceUnsupportedReason,
   type LoadProgress,
   type VoiceLang,
-} from '../voice/engine'
-import { isCardAudioPlaying } from './cardAudio'
+} from './engine'
+import { isCardAudioPlaying } from '../section1/cardAudio'
 
 export type VoiceCard = { es: string; ru: string }
+export type VoiceAction = 'know' | 'learn'
+export type VoiceState = 'off' | VoiceLang
 
 export type VoiceModeHost = {
+  /** Экран режима: его убрали со страницы — микрофон выключается. */
   root: HTMLElement
-  /** Карточка, на которую сейчас можно ответить; null — экран «урок завершён» или пусто. */
+  /** Слово, которое сейчас проверяем; null — слова кончились (режим выключится сам). */
   currentCard(): VoiceCard | null
-  /** Все карточки сессии — из них собирается словарь распознавателя. */
+  /** Все слова экрана — из них собирается словарь распознавателя. */
   allCards(): VoiceCard[]
-  /** Ответ уже дан и карточка меняется — в это время не слушаем. */
+  /** Ответ уже принят и слово меняется — в это время не слушаем. */
   isBusy(): boolean
-  answer(action: 'know' | 'learn'): void
+  answer(action: VoiceAction): void
+  /** Режим включили (язык) или выключили. */
+  onModeChange?(state: VoiceState): void
+  /** Первая ошибка на слове (вторая сразу приходит как answer('learn')). */
+  onMiss?(): void
+  /** Что написать, когда слова кончились; null — просто выключиться. */
+  finishedText?(): string | null
+  /** Текст второй ошибки; what — «услышанное» в кавычках или «не то слово». */
+  learnText?(what: string, card: VoiceCard, lang: VoiceLang): string
+}
+
+export type VoiceModeOptions = {
+  buttonClass: string
+  statusClass: string
+  /** Кнопка «Стоп» в строке состояния — в длинной таблице кнопка 🎙 уезжает вверх. */
+  stopInStatus?: boolean
+  /** Сколько держать «✓ …» и «✕ … вторая ошибка», если следующее слово открылось раньше. */
+  holdOkMs?: number
+  holdBadMs?: number
 }
 
 export type VoiceMode = {
   button: HTMLButtonElement
   status: HTMLElement
-  /** Показана новая карточка (или экран без карточки). */
+  state(): VoiceState
+  /** Показано новое слово (или экран без слов). */
   onCardShown(): void
-  /** На карточку ответили (кнопкой или голосом): закрываем фразу, до следующей карточки не слушаем. */
+  /** На слово ответили кнопкой: закрываем фразу, до следующего слова не слушаем. */
   onAnswered(): void
+  /** Слова экрана поменялись (другой урок) — пересобрать словарь распознавателя. */
+  reload(): void
   stop(): void
 }
-
-type Mode = 'off' | VoiceLang
 
 /** Сколько ошибок подряд — и слово уходит в «учить». */
 const MAX_WRONG = 2
@@ -52,49 +75,64 @@ const MAX_WRONG = 2
 const MIN_VOICE_MS = 250
 /** После записи слова ещё немного не слушаем — хвост эха. */
 const AFTER_AUDIO_MS = 300
-/** Сколько держать «✓ …» / «✕ …», если следующая карточка открылась сразу. */
-const RESULT_HOLD_MS = 1100
+/** Сообщение при выключенном режиме (готово, ошибка) само прячется через это время. */
+const IDLE_MESSAGE_MS = 8000
 
 const LANG_NAME: Record<VoiceLang, string> = { es: 'испанская', ru: 'русская' }
 const SAY: Record<VoiceLang, string> = { es: 'Говори по-испански', ru: 'Говори по-русски' }
 
-export function createVoiceMode(host: VoiceModeHost): VoiceMode {
-  let mode: Mode = 'off'
+function span(className: string): HTMLSpanElement {
+  const s = document.createElement('span')
+  s.className = className
+  return s
+}
+
+export function createVoiceMode(host: VoiceModeHost, options: VoiceModeOptions): VoiceMode {
+  const holdOkMs = options.holdOkMs ?? 700
+  const holdBadMs = options.holdBadMs ?? 1100
+  let mode: VoiceState = 'off'
   let ready = false
   /** Номер запуска: ответы от прежнего запуска (до смены языка) отбрасываются. */
   let gen = 0
   /** Фразы, которые знает модель (нормализованные). */
   let known = new Set<string>()
-  /** Правильные ответы на текущую карточку (нормализованные). */
+  /** Правильные ответы на текущее слово (нормализованные). */
   let targets: string[] = []
   let wrong = 0
   let answered = false
   let lastAudioAt = 0
-  /** Итог прошлой фразы ещё не пришёл — он к этой карточке не относится. */
+  /** Итог прошлой фразы ещё не пришёл — он к этому слову не относится. */
   let skipTail = false
-  /** До какого времени показываем результат прошлой карточки. */
+  /** До какого времени показываем результат прошлого слова. */
   let resultUntil = 0
   /** Номер последнего сообщения — отложенная подсказка не затрёт более новое. */
   let msgSeq = 0
 
   const button = document.createElement('button')
   button.type = 'button'
-  button.className = 'lesson-study-vis-toggle lesson-study-voice-toggle'
+  button.className = options.buttonClass
 
   const status = document.createElement('div')
-  status.className = 'lesson-study-voice'
+  status.className = options.statusClass
   status.hidden = true
   status.setAttribute('aria-live', 'polite')
-  const statusText = document.createElement('span')
-  statusText.className = 'lesson-study-voice__text'
-  const statusHeard = document.createElement('span')
-  statusHeard.className = 'lesson-study-voice__heard'
-  const progress = document.createElement('span')
-  progress.className = 'lesson-study-voice__progress'
+  const statusText = span('voice-status__text')
+  const statusHeard = span('voice-status__heard')
+  const progress = span('voice-status__progress')
   progress.hidden = true
   const progressFill = document.createElement('i')
   progress.appendChild(progressFill)
   status.append(statusText, statusHeard, progress)
+
+  let stopBtn: HTMLButtonElement | null = null
+  if (options.stopInStatus) {
+    stopBtn = document.createElement('button')
+    stopBtn.type = 'button'
+    stopBtn.className = 'voice-status__stop'
+    stopBtn.textContent = 'Стоп'
+    stopBtn.addEventListener('click', () => stop())
+    status.append(stopBtn)
+  }
 
   function syncButton(): void {
     button.textContent = mode === 'off' ? '🎙' : mode === 'es' ? '🎙 ES' : '🎙 RU'
@@ -108,6 +146,7 @@ export function createVoiceMode(host: VoiceModeHost): VoiceMode {
           : 'Голосовой режим по-русски: нажми — выключить'
     )
     button.classList.toggle('is-listening', mode !== 'off' && ready)
+    if (stopBtn) stopBtn.hidden = mode === 'off'
   }
   syncButton()
 
@@ -119,6 +158,15 @@ export function createVoiceMode(host: VoiceModeHost): VoiceMode {
     statusText.textContent = text
     statusHeard.textContent = heard
     if (tone !== 'wait') progress.hidden = true
+  }
+
+  /** Сообщение, когда режим уже выключен: висит недолго и прячется само. */
+  function showIdle(text: string, tone: Tone): void {
+    show(text, tone)
+    const seq = msgSeq
+    setTimeout(() => {
+      if (seq === msgSeq && mode === 'off') status.hidden = true
+    }, IDLE_MESSAGE_MS)
   }
 
   function showProgress(lang: VoiceLang, p: LoadProgress): void {
@@ -143,7 +191,7 @@ export function createVoiceMode(host: VoiceModeHost): VoiceMode {
 
   function canListenNow(): boolean {
     if (!host.root.isConnected) {
-      // Урок закрыли (или открыли заново) — микрофон больше не нужен.
+      // Экран закрыли (вышли из урока, сменили вкладку) — микрофон больше не нужен.
       queueMicrotask(stop)
       return false
     }
@@ -162,8 +210,10 @@ export function createVoiceMode(host: VoiceModeHost): VoiceMode {
     if (mode === 'off') return
     const card = host.currentCard()
     if (!card) {
-      // Урок закончился — слушать больше нечего.
+      // Слова кончились — слушать больше нечего.
+      const text = host.finishedText?.() ?? null
       stop()
+      if (text) showIdle(text, 'ok')
       return
     }
     targets = answerVariants(mode === 'es' ? card.es : card.ru, mode)
@@ -191,17 +241,17 @@ export function createVoiceMode(host: VoiceModeHost): VoiceMode {
       answered = true
       flushVoice()
       show('✓ ' + shown, 'ok')
-      resultUntil = performance.now() + RESULT_HOLD_MS
+      resultUntil = performance.now() + holdOkMs
       host.answer('know')
       return
     }
     if (skipTail) {
-      // Конец фразы, начатой ещё на прошлой карточке: не показываем и ошибкой не считаем.
+      // Конец фразы, начатой ещё на прошлом слове: не показываем и ошибкой не считаем.
       if (final) skipTail = false
       return
     }
     if (!final) {
-      if (shown) show(SAY[mode as VoiceLang], 'listen', '… ' + shown)
+      if (shown) show(SAY[mode], 'listen', '… ' + shown)
       return
     }
     if (voicedMs < MIN_VOICE_MS) return
@@ -210,20 +260,25 @@ export function createVoiceMode(host: VoiceModeHost): VoiceMode {
     if (wrong >= MAX_WRONG) {
       answered = true
       flushVoice()
-      show(`✕ ${what} — вторая ошибка, слово в «учить»`, 'bad')
-      resultUntil = performance.now() + RESULT_HOLD_MS
+      const card = host.currentCard()
+      show(
+        card && host.learnText ? host.learnText(what, card, mode) : `✕ ${what} — вторая ошибка, слово в «учить»`,
+        'bad'
+      )
+      resultUntil = performance.now() + holdBadMs
       host.answer('learn')
       return
     }
+    host.onMiss?.()
     show(`✕ Услышал ${what} — попробуй ещё раз`, 'bad')
   }
 
-  function start(lang: VoiceLang): void {
+  function start(lang: VoiceLang, reloading = false): void {
     mode = lang
     ready = false
     const my = ++gen
     syncButton()
-    show('Включаю микрофон…', 'wait')
+    show(reloading ? 'Готовлю слова…' : 'Включаю микрофон…', 'wait')
     startVoice(
       lang,
       collectPhrases(lang),
@@ -246,12 +301,15 @@ export function createVoiceMode(host: VoiceModeHost): VoiceMode {
         stop()
         const msg = e instanceof Error ? e.message : String(e)
         const denied = /denied|not allowed|permission/i.test(msg)
-        show(denied ? 'Нет доступа к микрофону — разреши его в настройках' : 'Не получилось включить голосовой режим: ' + msg, 'warn')
+        showIdle(
+          denied ? 'Нет доступа к микрофону — разреши его в настройках' : 'Не получилось включить голосовой режим: ' + msg,
+          'warn'
+        )
       })
   }
 
   function stop(): void {
-    if (mode === 'off' && !ready) return
+    if (mode === 'off') return
     mode = 'off'
     ready = false
     gen++
@@ -260,6 +318,7 @@ export function createVoiceMode(host: VoiceModeHost): VoiceMode {
     syncButton()
     status.hidden = true
     document.removeEventListener('visibilitychange', onVisibility)
+    host.onModeChange?.('off')
   }
 
   // Ушли из приложения (свернули, заблокировали экран) — iOS всё равно отберёт микрофон.
@@ -268,29 +327,34 @@ export function createVoiceMode(host: VoiceModeHost): VoiceMode {
   }
 
   button.addEventListener('click', () => {
-    const next: Mode = mode === 'off' ? 'es' : mode === 'es' ? 'ru' : 'off'
+    const next: VoiceState = mode === 'off' ? 'es' : mode === 'es' ? 'ru' : 'off'
     if (next === 'off') {
       stop()
       return
     }
     const why = voiceUnsupportedReason()
     if (why) {
-      show(why, 'warn')
+      showIdle(why, 'warn')
       return
     }
     unlockVoiceAudio() // строго до первого await — иначе iOS не даст звук
     document.addEventListener('visibilitychange', onVisibility)
     start(next)
+    host.onModeChange?.(next)
   })
 
   return {
     button,
     status,
+    state: () => mode,
     onCardShown: prepareCard,
     onAnswered(): void {
       if (answered || mode === 'off') return
       answered = true
       flushVoice()
+    },
+    reload(): void {
+      if (mode !== 'off') start(mode, true)
     },
     stop,
   }
