@@ -5,15 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Проверка голоса</title>
     <!--
-      Временная страница: работает ли на телефоне голосовой ответ. Без входа, ничего не
-      сохраняет и никуда не отправляет. Убрать, когда способ будет выбран.
+      Временная страница: распознавание речи прямо на телефоне, без интернета и без встроенного
+      распознавания iOS (оно на iOS 27 глохнет после первого сеанса, WebKit 321436).
 
-      v3. На iOS 27 встроенное распознавание после первого сеанса «глохнет» (WebKit 321436):
-      все следующие сеансы и даже запись с микрофона слышат тишину до перезапуска приложения.
-      Обход из обсуждения ошибки: перед каждым сеансом телефон произносит короткую фразу
-      (speechSynthesis), сеанс запускается сразу после её конца, continuous=false, и сеанс
-      никогда не обрывается через stop() или abort() — заканчивается сам после ответа.
-      Эта страница проверяет обход сериями по три слова.
+      v4. Движок Vosk (сборка Vosklet 1.2.1, лицензия MIT — vosk/LICENSE-Vosklet.txt) и маленькие
+      модели языка: испанская 40 МБ и русская 46 МБ. Модель скачивается один раз и лежит в памяти
+      телефона (Cache Storage). Распознаватель слушает только слова урока 1 — так он точнее и быстрее.
+
+      Чтобы движок заработал, сервер отдаёт эту страницу с заголовками COOP/COEP (изоляция страницы,
+      без неё нет SharedArrayBuffer) — см. настройки nginx. Ничего не сохраняет и никуда не отправляет,
+      кроме скачивания модели. Убрать, когда голосовой режим будет готов.
     -->
     <style>
       :root {
@@ -44,27 +45,89 @@
         color: #9aa3b2;
         font-size: 0.88rem;
       }
+      .note ol {
+        margin: 4px 0 0;
+        padding-left: 1.2rem;
+      }
       .env {
         color: #cfd5e1;
       }
-      #prompt {
+      #stage {
         margin: 0 0 12px;
-        padding: 16px 12px;
+        padding: 14px 12px 12px;
         border-radius: 14px;
         background: #171a21;
         border: 1px solid #2a2f3a;
         text-align: center;
-        font-size: 1.35rem;
-        font-weight: 800;
-        min-height: 4.2rem;
       }
-      #prompt.listen {
+      #stage.listen {
         border-color: #22c55e;
-        color: #4ade80;
       }
-      #prompt.speak {
+      #stage.play {
         border-color: #8b7cf6;
-        color: #c4b8ff;
+      }
+      #stage.good {
+        border-color: #22c55e;
+        background: rgba(34, 197, 94, 0.12);
+      }
+      #stage.bad {
+        border-color: #ef4444;
+        background: rgba(239, 68, 68, 0.1);
+      }
+      #task {
+        color: #9aa3b2;
+        font-size: 0.9rem;
+        min-height: 1.3rem;
+      }
+      #word {
+        margin: 2px 0;
+        font-size: 2rem;
+        font-weight: 800;
+        letter-spacing: 0.02em;
+        min-height: 2.9rem;
+        word-break: break-word;
+      }
+      #hint {
+        color: #9aa3b2;
+        min-height: 1.3rem;
+      }
+      #heard {
+        margin-top: 8px;
+        min-height: 1.4rem;
+        color: #cfd5e1;
+        font-weight: 600;
+      }
+      #heard .partial {
+        color: #7d8595;
+        font-weight: 500;
+      }
+      #meter {
+        margin: 10px auto 0;
+        height: 6px;
+        border-radius: 3px;
+        background: #232833;
+        overflow: hidden;
+      }
+      #meter i {
+        display: block;
+        height: 100%;
+        width: 0;
+        background: #22c55e;
+        transition: width 60ms linear;
+      }
+      #progress {
+        margin: 10px auto 0;
+        height: 8px;
+        border-radius: 4px;
+        background: #232833;
+        overflow: hidden;
+        display: none;
+      }
+      #progress i {
+        display: block;
+        height: 100%;
+        width: 0;
+        background: #8b7cf6;
       }
       button {
         display: block;
@@ -81,6 +144,10 @@
       }
       button:disabled {
         opacity: 0.45;
+      }
+      button.done {
+        border-color: #22c55e;
+        background: rgba(34, 197, 94, 0.12);
       }
       button.secondary {
         border-color: #2a2f3a;
@@ -113,398 +180,787 @@
         word-break: break-word;
       }
     </style>
+    <script src="vosk/Vosklet.js" defer></script>
   </head>
   <body>
     <a class="back" href="index.html">← В приложение</a>
     <h1>🎙 Проверка голоса</h1>
-    <p class="note">
-      1) Включи звук на телефоне (переключатель сбоку). 2) Закрой приложение полностью — смахни вверх — и открой заново,
-      сразу зайди сюда. 3) Нажимай кнопки строго по порядку: телефон скажет слово, а когда рамка станет зелёной
-      («Говори»), повтори его вслух. 4) В конце нажми «Скопировать отчёт» и вставь в чат.
-    </p>
+    <div class="note">
+      Распознавание теперь работает прямо в телефоне. Нажимай кнопки по порядку:
+      <ol>
+        <li>Включи Wi-Fi: модели скачаются один раз (40 и 46 МБ).</li>
+        <li>Когда рамка зелёная, говори слово вслух обычным голосом.</li>
+        <li>Если попросят «скажи НЕ то слово», назови любое другое.</li>
+        <li>В конце нажми «Скопировать отчёт» и вставь в чат. Напиши, громко ли было слышно слова в шаге 3.</li>
+        <li>По желанию: закрой приложение, открой снова и нажми 1 — модель должна взяться из памяти, без скачивания.</li>
+      </ol>
+    </div>
     <p class="env" id="env"></p>
-    <div id="prompt">Нажми кнопку 1</div>
-    <button type="button" id="b1">1. По-испански: повторяй за телефоном (3 слова)</button>
-    <button type="button" id="b2">2. По-русски: повторяй за телефоном (3 слова)</button>
-    <button type="button" id="b3">3. Запись голоса 3 раза подряд</button>
-    <button type="button" id="b4">4. По-испански с беззвучной подсказкой (3 слова)</button>
+    <div id="stage">
+      <div id="task">Нажми кнопку 1</div>
+      <div id="word"></div>
+      <div id="hint"></div>
+      <div id="heard"></div>
+      <div id="progress"><i></i></div>
+      <div id="meter"><i></i></div>
+    </div>
+    <button type="button" id="b1">1. Скачать испанскую модель (40 МБ)</button>
+    <button type="button" id="b2">2. Говорить по-испански (10 слов)</button>
+    <button type="button" id="b3">3. Слушать и повторять (4 слова)</button>
+    <button type="button" id="b4">4. Скачать русскую модель (46 МБ)</button>
+    <button type="button" id="b5">5. Говорить по-русски (8 слов)</button>
+    <button type="button" class="secondary" id="stop" disabled>⏹ Стоп</button>
     <div id="verdicts"></div>
     <button type="button" class="secondary" id="copy">📋 Скопировать отчёт</button>
     <pre id="log"></pre>
     <script>
       ;(function () {
         'use strict'
-        var PAGE = 'voice-test v3'
-        var t0 = Date.now()
-        var lines = []
-        var logEl = el('log')
-        var verdictsEl = el('verdicts')
-        var promptEl = el('prompt')
-        var buttons = [el('b1'), el('b2'), el('b3'), el('b4')]
+        const PAGE = 'voice-test v4 (Vosk)'
+        // Кусок звука для распознавателя: 2048 отсчётов ≈ 43 мс при 48 кГц. Меньше — быстрее ответ.
+        const CHUNK = 2048
+        const MAX_TRIES = 3
 
-        function el(id) {
-          return document.getElementById(id)
+        const MODELS = {
+          es: {
+            name: 'испанская',
+            url: 'models/vosk-model-small-es-0.42.tar.gz',
+            path: 'vosk-es',
+            id: 'vosk-model-small-es-0.42',
+            mb: 39.9,
+          },
+          ru: {
+            name: 'русская',
+            url: 'models/vosk-model-small-ru-0.22.tar.gz',
+            path: 'vosk-ru',
+            id: 'vosk-model-small-ru-0.22',
+            mb: 46.2,
+          },
         }
+
+        // Все слова урока 1 — распознаватель выбирает только из них (плюс «[unk]» — «что-то другое»).
+        const GRAMMAR = {
+          es: [
+            'tomar', 'hablar', 'trabajar', 'descansar', 'cantar', 'bailar', 'ayudar', 'llamar', 'estudiar',
+            'llegar', 'terminar', 'buscar', 'pasear', 'usar', 'preguntar', 'contestar', 'escuchar', 'pagar',
+            'comprar', 'esperar', 'viajar', 'dejar', 'cambiar', 'amar', 'enviar', 'tratar', 'continuar',
+            'guardar', 'andar', 'alquilar', 'entrar', 'mandar', 'practicar',
+            'hola', 'buenos días', 'buenas tardes', 'buenas noches', 'adiós', 'hasta la vista', 'gracias',
+            'por favor', 'de nada', 'cómo te llamas', 'mucho gusto', 'encantado', 'encantada',
+            'yo', 'tú', 'él', 'ella', 'usted', 'nosotros', 'nosotras', 'vosotros', 'vosotras', 'ellos',
+            'ellas', 'ustedes',
+          ],
+          ru: [
+            'брать', 'говорить', 'работать', 'отдыхать', 'петь', 'танцевать', 'помогать', 'называть', 'звать',
+            'звонить', 'учиться', 'учить', 'изучать', 'приходить', 'прибывать', 'заканчивать', 'искать',
+            'гулять', 'использовать', 'спрашивать', 'отвечать', 'слушать', 'платить', 'покупать', 'ждать',
+            'путешествовать', 'оставлять', 'менять', 'любить', 'отправлять', 'пытаться', 'продолжать',
+            'хранить', 'ходить', 'арендовать', 'входить', 'требовать', 'практиковать',
+            'привет', 'здравствуйте', 'добрый день', 'доброе утро', 'добрый вечер', 'доброй ночи', 'пока',
+            'до свидания', 'до встречи', 'спасибо', 'пожалуйста', 'не за что', 'как тебя зовут',
+            'очень приятно', 'я', 'ты', 'он', 'она', 'вы', 'мы', 'они',
+          ],
+        }
+
+        const ES_STEPS = [
+          { say: 'hablar', hint: 'говорить' },
+          { say: 'trabajar', hint: 'работать' },
+          { say: 'cantar', hint: 'петь' },
+          { say: 'bailar', hint: 'танцевать' },
+          { wrong: true, say: 'estudiar', hint: 'учиться' },
+          { say: 'llegar', hint: 'приходить' },
+          { say: 'buscar', hint: 'искать' },
+          { say: 'terminar', hint: 'заканчивать' },
+          { wrong: true, say: 'pasear', hint: 'гулять' },
+          { say: 'ayudar', hint: 'помогать' },
+        ]
+        const LISTEN_STEPS = [
+          { say: 'tomar', hint: 'брать', audio: 'vosk/samples/tomar.mp3' },
+          { say: 'llamar', hint: 'звать', audio: 'vosk/samples/llamar.mp3' },
+          { say: 'descansar', hint: 'отдыхать', audio: 'vosk/samples/descansar.mp3' },
+          { say: 'usar', hint: 'использовать', audio: 'vosk/samples/usar.mp3' },
+        ]
+        const RU_STEPS = [
+          { show: 'hablar', accept: ['говорить'] },
+          { show: 'trabajar', accept: ['работать'] },
+          { show: 'cantar', accept: ['петь'] },
+          { show: 'buscar', accept: ['искать'] },
+          { wrong: true, show: 'bailar', accept: ['танцевать'] },
+          { show: 'llamar', accept: ['называть', 'звать', 'звонить'] },
+          { show: 'esperar', accept: ['ждать'] },
+          { show: 'comprar', accept: ['покупать'] },
+        ]
+
+        const $ = (id) => document.getElementById(id)
+        const stageEl = $('stage')
+        const taskEl = $('task')
+        const wordEl = $('word')
+        const hintEl = $('hint')
+        const heardEl = $('heard')
+        const meterEl = $('meter').firstElementChild
+        const progressBox = $('progress')
+        const progressEl = progressBox.firstElementChild
+        const logEl = $('log')
+        const verdictsEl = $('verdicts')
+        const stepButtons = [$('b1'), $('b2'), $('b3'), $('b4'), $('b5')]
+        const stopBtn = $('stop')
+
+        const t0 = performance.now()
+        const lines = []
+        const now = () => performance.now()
+        const sec = (ms) => (ms / 1000).toFixed(2) + ' с'
+        const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
+
         function show() {
           logEl.textContent = lines.join('\n')
         }
         function log(s) {
-          lines.push(((Date.now() - t0) / 1000).toFixed(1) + ' с — ' + s)
+          lines.push(((now() - t0) / 1000).toFixed(1) + ' с — ' + s)
           show()
         }
         function verdict(ok, s) {
-          var d = document.createElement('div')
+          const d = document.createElement('div')
           d.className = 'verdict ' + (ok ? 'ok' : 'fail')
           d.textContent = (ok ? '✅ ' : '❌ ') + s
           verdictsEl.appendChild(d)
           lines.push('ИТОГ ' + (ok ? '✅' : '❌') + ' ' + s)
           show()
         }
-        function prompt(text, kind) {
-          promptEl.textContent = text
-          promptEl.className = kind || ''
+        function stage(task, word, hint, kind) {
+          taskEl.textContent = task || ''
+          wordEl.textContent = word || ''
+          hintEl.textContent = hint || ''
+          stageEl.className = kind || ''
         }
-        function sleep(ms) {
-          return new Promise(function (r) {
-            setTimeout(r, ms)
-          })
+        function heard(text, final) {
+          heardEl.textContent = ''
+          if (!text) return
+          const span = document.createElement('span')
+          if (!final) span.className = 'partial'
+          span.textContent = (final ? 'Услышал: ' : '… ') + (text === '[unk]' ? '(непонятно)' : text)
+          heardEl.appendChild(span)
         }
+        function progress(frac) {
+          progressBox.style.display = frac == null ? 'none' : 'block'
+          progressEl.style.width = Math.round((frac || 0) * 100) + '%'
+        }
+        // Сравнение без регистра, ударений, «ё» и знаков препинания.
         function norm(s) {
           return String(s || '')
             .toLowerCase()
+            .replace(/ё/g, 'е')
             .normalize('NFD')
             .replace(/[\u0300-\u036f]/g, '')
             .replace(/[¡!¿?.,…"«»]/g, '')
+            .replace(/\s+/g, ' ')
             .trim()
+        }
+        function contains(text, targets) {
+          const hay = ' ' + norm(text) + ' '
+          return targets.some((t) => hay.includes(' ' + norm(t) + ' '))
         }
 
         // ---------- окружение ----------
-        // С iOS 26 Safari замораживает версию системы в UA («iPhone OS 18_7»); настоящая — в Version/xx.
-        var ua = navigator.userAgent
-        var isIOS = /iPhone|iPad|iPod/.test(ua)
-        var sv = ua.match(/Version\/(\d+)\.(\d+)/)
-        var ios = isIOS ? (sv ? 'iOS ' + sv[1] + '.' + sv[2] : 'iOS ?') : 'не iOS'
-        var standalone = navigator.standalone === true || window.matchMedia('(display-mode: standalone)').matches
-        var SR = window.SpeechRecognition || window.webkitSpeechRecognition
-        var env = [
-          ios,
-          standalone ? 'открыто с ярлыка (как приложение)' : 'открыто во вкладке браузера',
-          'распознавание: ' + (SR ? 'есть' : 'нет'),
-          'озвучка: ' + (window.speechSynthesis ? 'есть' : 'нет'),
-          'запись: ' + (window.MediaRecorder ? 'есть' : 'нет'),
-        ].join(' · ')
-        el('env').textContent = env
+        const ua = navigator.userAgent
+        const isIOS = /iPhone|iPad|iPod/.test(ua)
+        const sv = ua.match(/Version\/(\d+)\.(\d+)/)
+        const ios = isIOS ? (sv ? 'iOS ' + sv[1] + '.' + sv[2] : 'iOS ?') : 'не iOS'
+        const standalone = navigator.standalone === true || matchMedia('(display-mode: standalone)').matches
+        const isolated = window.crossOriginIsolated === true
+        const caps = {
+          'изоляция страницы': isolated,
+          SharedArrayBuffer: typeof SharedArrayBuffer === 'function',
+          AudioWorklet: typeof AudioWorkletNode === 'function',
+          'распаковка gzip': typeof DecompressionStream === 'function',
+          'хранилище': typeof caches === 'object',
+        }
+        const env =
+          ios +
+          ' · ' +
+          (standalone ? 'с ярлыка' : 'во вкладке') +
+          ' · ' +
+          Object.keys(caps)
+            .map((k) => k + (caps[k] ? ' ✓' : ' ✗'))
+            .join(' · ')
+        $('env').textContent = env
         lines.push(PAGE + ' · ' + new Date().toLocaleString('ru-RU'))
         lines.push('Окружение: ' + env)
         lines.push('UA: ' + ua)
         show()
 
-        // ---------- одна проверка за раз ----------
-        var busy = false
-        function run(fn) {
-          return function () {
-            if (busy) return
-            busy = true
-            buttons.forEach(function (x) {
-              x.disabled = true
+        // ---------- движок ----------
+        let modulePromise = null
+        const models = {} // es / ru → Model
+        const recognizers = {} // es / ru → { rec, sampleRate }
+        const modelLoad = {} // es / ru → Promise
+
+        function getModule() {
+          if (!modulePromise) {
+            if (typeof window.loadVosklet !== 'function') throw new Error('библиотека Vosklet не загрузилась')
+            const t = now()
+            modulePromise = window.loadVosklet().then((M) => {
+              log('движок загружен за ' + sec(now() - t))
+              return M
             })
-            // fn вызывается прямо в нажатии: iOS разрешает озвучку и микрофон только так.
-            var p
-            try {
-              p = Promise.resolve(fn())
-            } catch (e) {
-              p = Promise.reject(e)
+            modulePromise.catch(() => (modulePromise = null))
+          }
+          return modulePromise
+        }
+
+        /*
+         * Vosklet сам умеет качать модель и класть её в Cache Storage, но в версии 1.2.1 при
+         * повторном открытии распаковывает её не тем числом раз — модель из памяти не грузится.
+         * Поэтому качаем сами (с полосой загрузки) и кладём файл в его хранилище ровно под тем
+         * ключом, который он проверяет (`путь?id`). Тогда он всегда идёт по пути «уже в памяти».
+         */
+        async function ensureModelFile(lang) {
+          const m = MODELS[lang]
+          const cache = await caches.open('Vosklet')
+          const key = m.path + '?' + m.id
+          if (await cache.match(key)) {
+            log(m.name + ' модель уже в памяти телефона — скачивать не нужно')
+            return
+          }
+          for (const old of await cache.keys(m.path, { ignoreSearch: true })) await cache.delete(old)
+          stage('Скачиваю модель', m.name, '0 из ' + m.mb + ' МБ')
+          progress(0)
+          const t = now()
+          const res = await fetch(m.url, { cache: 'no-store' })
+          if (!res.ok) throw new Error('сервер ответил ' + res.status + ' на ' + m.url)
+          const total = Number(res.headers.get('Content-Length')) || m.mb * 1e6
+          const reader = res.body.getReader()
+          const parts = []
+          let got = 0
+          for (;;) {
+            const { done, value } = await reader.read()
+            if (done) break
+            if (stopped) {
+              reader.cancel()
+              throw new Error('остановлено')
             }
-            p.catch(function (e) {
-                log('сбой проверки: ' + (e && e.message))
-              }).then(function () {
-                busy = false
-                buttons.forEach(function (x) {
-                  x.disabled = false
-                })
-              })
+            parts.push(value)
+            got += value.byteLength
+            progress(got / total)
+            hintEl.textContent = (got / 1e6).toFixed(1) + ' из ' + (total / 1e6).toFixed(1) + ' МБ'
+          }
+          const dt = now() - t
+          log('скачано ' + (got / 1e6).toFixed(1) + ' МБ за ' + sec(dt) + ' (' + ((got * 8) / 1e6 / (dt / 1000)).toFixed(0) + ' Мбит/с)')
+          await cache.put(
+            key,
+            new Response(new Blob(parts), { headers: { 'Content-Type': 'application/gzip' } })
+          )
+          progress(null)
+        }
+
+        function loadModel(lang) {
+          if (models[lang]) return Promise.resolve(models[lang])
+          if (!modelLoad[lang]) {
+            modelLoad[lang] = (async () => {
+              const m = MODELS[lang]
+              const M = await getModule()
+              await ensureModelFile(lang)
+              await freeWorker()
+              stage('Загружаю модель в память', m.name, 'несколько секунд…')
+              const t = now()
+              const model = await M.createModel(m.url, m.path, m.id)
+              log(m.name + ' модель загружена в память за ' + sec(now() - t) + ' (это время будет уходить на каждый запуск)')
+              models[lang] = model
+              return model
+            })()
+            modelLoad[lang].catch(() => delete modelLoad[lang])
+          }
+          return modelLoad[lang]
+        }
+
+        /*
+         * Движок собран с одним рабочим потоком, и живой распознаватель занимает его целиком:
+         * пока он жив, ни модель не загрузится, ни второй распознаватель не запустится —
+         * их задачи просто ждут в очереди. Поэтому перед ними старый распознаватель удаляем.
+         */
+        async function freeWorker() {
+          for (const lang of Object.keys(recognizers)) {
+            const r = recognizers[lang]
+            delete recognizers[lang]
+            r.dead = true // после удаления текст события указывает на освобождённую память
+            await r.rec.delete()
           }
         }
 
-        // ---------- телефон произносит фразу ----------
-        function speak(text, lang, volume) {
-          return new Promise(function (resolve) {
-            if (!window.speechSynthesis) {
-              log('озвучки нет')
-              resolve(false)
+        // Слово из грамматики → форма, которую знает модель (с ударением или без). null — не знает.
+        function vocabPhrase(model, phrase) {
+          const out = []
+          for (const w of phrase.split(' ')) {
+            const variants = [w, norm(w)]
+            const known = variants.find((v) => model.findWord(v) > 0)
+            if (!known) return null
+            out.push(known)
+          }
+          return out.join(' ')
+        }
+
+        async function getRecognizer(lang, sampleRate) {
+          const have = recognizers[lang]
+          if (have && have.sampleRate === sampleRate) return have.rec
+          const M = await getModule()
+          const model = await loadModel(lang)
+          await freeWorker()
+          const words = []
+          const missing = []
+          for (const p of GRAMMAR[lang]) {
+            const v = vocabPhrase(model, p)
+            if (v) words.push(v)
+            else missing.push(p)
+          }
+          log(
+            'словарь урока: модель знает ' + words.length + ' из ' + GRAMMAR[lang].length +
+              (missing.length ? '; не знает: ' + missing.join(', ') : '')
+          )
+          const t = now()
+          const rec = await M.createRecognizerWithGrm(model, sampleRate, JSON.stringify(words.concat(['[unk]'])))
+          if (M.EpMode && typeof rec.setEndpointerMode === 'function') rec.setEndpointerMode(M.EpMode.ANSWER_SHORT)
+          log('распознаватель (' + lang + ', ' + sampleRate + ' Гц) готов за ' + sec(now() - t))
+          const entry = { rec, sampleRate, dead: false }
+          rec.addEventListener('partialResult', (ev) => entry.dead || onResult(ev.detail, false))
+          rec.addEventListener('result', (ev) => entry.dead || onResult(ev.detail, true))
+          recognizers[lang] = entry
+          return rec
+        }
+
+        // ---------- микрофон ----------
+        let ctx = null
+        let captureReady = null
+        let captureNode = null
+        let micStream = null
+        let micSource = null
+        let activeRec = null // кому сейчас отдаём звук; null — звук не идёт в распознаватель
+        let noise = [] // громкость первых кусков — уровень тишины
+        let threshold = 0.02
+        let loudAt = 0 // когда последний раз был голос
+        let playPeak = 0 // громкость в микрофоне, пока играет запись (эхо)
+        let playing = false
+
+        // Вызывать прямо в обработчике нажатия: iOS запускает звук только от касания.
+        function touchAudio() {
+          if (!ctx) {
+            ctx = new (window.AudioContext || window.webkitAudioContext)()
+            log('звук: ' + ctx.sampleRate + ' Гц, состояние ' + ctx.state)
+          }
+          if (ctx.state !== 'running') ctx.resume()
+        }
+
+        /*
+         * Когда открывается микрофон, iOS перестраивает звук телефона и может приостановить
+         * AudioContext. Без касания он сам не всегда возвращается — тогда просим нажать на рамку.
+         */
+        async function ensureRunning() {
+          if (ctx.state === 'running') return
+          try {
+            await Promise.race([ctx.resume(), sleep(600)])
+          } catch (e) {
+            // ниже попросим касание
+          }
+          if (ctx.state === 'running') return
+          log('звук не запустился сам (' + ctx.state + ') — жду касания')
+          stage('Нажми сюда, чтобы включить звук', '👆', '', 'bad')
+          await new Promise((ok) => {
+            const tap = () => {
+              stageEl.removeEventListener('click', tap)
+              ctx.resume().then(ok, ok)
+              setTimeout(ok, 800)
+            }
+            stageEl.addEventListener('click', tap)
+          })
+          log('после касания звук: ' + ctx.state)
+        }
+
+        async function openMic() {
+          if (!captureReady) captureReady = ctx.audioWorklet.addModule('vosk/capture-worklet.js')
+          await captureReady
+          const t = now()
+          micStream = await navigator.mediaDevices.getUserMedia({
+            audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true, channelCount: 1 },
+            video: false,
+          })
+          const track = micStream.getAudioTracks()[0]
+          const s = track.getSettings ? track.getSettings() : {}
+          log(
+            'микрофон открыт за ' + sec(now() - t) + ' · ' + (track.label || 'без имени') +
+              (s.sampleRate ? ' · ' + s.sampleRate + ' Гц' : '') +
+              ' · эхоподавление ' + (s.echoCancellation === true ? 'вкл' : s.echoCancellation === false ? 'выкл' : '?')
+          )
+          await ensureRunning()
+          if (!captureNode) {
+            captureNode = new AudioWorkletNode(ctx, 'mnemo-capture', {
+              numberOfInputs: 1,
+              numberOfOutputs: 1,
+              outputChannelCount: [1],
+              channelCount: 1,
+              channelCountMode: 'explicit',
+              processorOptions: { size: CHUNK },
+            })
+            captureNode.port.onmessage = (ev) => onChunk(ev.data)
+            captureNode.connect(ctx.destination) // выход — тишина; нужен, чтобы Safari крутил узел
+          }
+          micSource = ctx.createMediaStreamSource(micStream)
+          micSource.connect(captureNode)
+          noise = []
+          loudAt = 0
+        }
+
+        function closeMic() {
+          activeRec = null
+          if (micSource) micSource.disconnect()
+          micSource = null
+          if (micStream) micStream.getTracks().forEach((tr) => tr.stop())
+          micStream = null
+          meterEl.style.width = '0'
+        }
+
+        function onChunk(buf) {
+          let sum = 0
+          for (let i = 0; i < buf.length; i++) sum += buf[i] * buf[i]
+          const rms = Math.sqrt(sum / buf.length)
+          meterEl.style.width = Math.min(100, (rms / 0.15) * 100) + '%'
+          if (noise.length < 12) {
+            noise.push(rms)
+            if (noise.length === 12) {
+              const sorted = noise.slice().sort((a, b) => a - b)
+              threshold = Math.max(0.012, sorted[6] * 3)
+              log('уровень тишины ' + sorted[6].toFixed(4) + ', голос считаю от ' + threshold.toFixed(4))
+            }
+          }
+          if (playing) {
+            if (rms > playPeak) playPeak = rms
+            return // пока играет запись, распознавателю звук не отдаём — иначе он «услышит» её
+          }
+          if (rms > threshold) {
+            const t = now()
+            if (cur && !cur.voiceAt) cur.voiceAt = t
+            loudAt = t
+          }
+          if (activeRec) activeRec.acceptWaveform(buf)
+        }
+
+        // ---------- вопросы ----------
+        let cur = null // текущий вопрос
+        let tailOfHit = false // слово узнано по ходу речи — следующий итог будет «хвостом» этой фразы
+        let stopped = false
+
+        function ask(q) {
+          // q: { targets, wrong, title, word, hint }
+          return new Promise((resolve) => {
+            cur = Object.assign({ tries: 0, heardList: [], shownAt: now(), voiceAt: 0, done: false, resolve }, q)
+            cur.timer = setTimeout(() => finish('timeout'), 12000)
+            stage(q.title, q.word, q.hint, 'listen')
+            heard('')
+          })
+        }
+
+        function finish(kind, text, viaPartial) {
+          const q = cur
+          if (!q || q.done) return
+          q.done = true
+          clearTimeout(q.timer)
+          const t = now()
+          const r = { kind, text: text || '', tries: q.tries, heard: q.heardList }
+          if (kind === 'hit') {
+            r.fromVoice = q.voiceAt ? t - q.voiceAt : null
+            // голос ещё звучит (последний громкий кусок совсем недавно) — значит узнал прямо по ходу слова
+            r.afterEnd = loudAt && t - loudAt > 120 ? t - loudAt : 0
+            r.viaPartial = !!viaPartial
+            if (viaPartial) tailOfHit = true
+          }
+          cur = null
+          q.resolve(r)
+        }
+
+        /*
+         * Vosklet передаёт в событие не сам текст, а адрес строки внутри распознавателя, и читает
+         * её чуть позже. Если за это время распознаватель успел обработать следующий кусок звука,
+         * строку уже переписал новый промежуточный результат: итог фразы приходит как
+         * {"partial": ""} (так было в WebKit). Тип события при этом верный, поэтому итогом
+         * считаем последнюю непустую промежуточную догадку этой фразы.
+         */
+        let lastPartial = ''
+        function onResult(detail, final) {
+          let text = ''
+          let isText = false
+          try {
+            const j = typeof detail === 'string' ? JSON.parse(detail) : detail || {}
+            isText = typeof j.text === 'string'
+            text = (isText ? j.text : j.partial) || ''
+          } catch (e) {
+            text = ''
+          }
+          text = text.trim()
+          if (final) {
+            if (!isText) {
+              if (lastPartial) log('итог фразы затёрт — беру последнюю догадку «' + lastPartial + '»')
+              text = lastPartial
+            }
+            lastPartial = ''
+          } else if (text) lastPartial = text
+          if (final && text) log('распознал: «' + text + '»' + (cur ? '' : ' (вне вопроса)'))
+          if (!cur) {
+            if (final) tailOfHit = false
+            return
+          }
+          if (!text) return
+          if (contains(text, cur.targets)) {
+            heard(text, final)
+            return finish('hit', text, !final)
+          }
+          if (tailOfHit) {
+            if (final) tailOfHit = false // конец прошлой фразы, к этому вопросу не относится
+            return
+          }
+          heard(text, final)
+          if (!final) return
+          cur.heardList.push(text)
+          if (cur.wrong) return finish('caught', text)
+          cur.tries++
+          if (cur.tries >= MAX_TRIES) return finish('miss', text)
+          stageEl.className = 'bad'
+          taskEl.textContent = 'Не то — попробуй ещё (' + (cur.tries + 1) + ' из ' + MAX_TRIES + ')'
+          setTimeout(() => {
+            if (cur && !cur.done) stageEl.className = 'listen'
+          }, 500)
+        }
+
+        function describeHit(r) {
+          if (r.afterEnd) return 'через ' + sec(r.afterEnd) + ' после конца слова'
+          return 'ещё до конца слова' + (r.fromVoice != null ? ' (через ' + sec(r.fromVoice) + ' от начала)' : '')
+        }
+
+        // Серия вопросов. stepsData → [{ q, label }]
+        async function series(name, lang, items, opts) {
+          opts = opts || {}
+          const sr = ctx.sampleRate
+          stage('Готовлю распознаватель…', '', '')
+          const rec = await getRecognizer(lang, sr)
+          await openMic()
+          stage('Секунду тишины…', '', 'меряю уровень шума')
+          activeRec = rec
+          await sleep(700)
+          const stats = { right: 0, total: 0, caught: 0, wrongTotal: 0, lat: [], falseOk: 0 }
+          for (let i = 0; i < items.length; i++) {
+            if (stopped) break
+            const it = items[i]
+            if (it.audio) {
+              stage('🔊 Слушай', it.word, '', 'play')
+              await playSample(it.audio)
+              await sleep(150)
+              if (stopped) break
+            }
+            const r = await ask({
+              targets: it.targets,
+              wrong: !!it.wrong,
+              title: (i + 1) + ' из ' + items.length + ' · ' + (it.wrong ? 'скажи НЕ то слово — любое другое' : it.title),
+              word: it.word,
+              hint: it.wrong ? 'проверка: ошибка должна поймать' : it.hint,
+            })
+            const label = it.label
+            if (it.wrong) {
+              stats.wrongTotal++
+              if (r.kind === 'caught') {
+                stats.caught++
+                stageEl.className = 'good'
+                taskEl.textContent = 'Ошибку поймал ✓'
+                log(label + ': ✓ ошибку поймал — услышал «' + r.text + '»')
+              } else if (r.kind === 'hit') {
+                stats.falseOk++
+                stageEl.className = 'bad'
+                taskEl.textContent = 'Принял неправильное за правильное'
+                log(label + ': ✗ принял за правильное — услышал «' + r.text + '»')
+              } else {
+                log(label + ': ⏳ ничего не услышал за 12 с')
+              }
+            } else {
+              stats.total++
+              if (r.kind === 'hit') {
+                stats.right++
+                if (r.afterEnd != null) stats.lat.push(r.afterEnd)
+                stageEl.className = 'good'
+                taskEl.textContent = '✓ ' + describeHit(r)
+                log(
+                  label + ': ✓ «' + r.text + '» ' + describeHit(r) +
+                    (r.tries ? ' · с попытки ' + (r.tries + 1) + ', до этого: ' + r.heard.join(' / ') : '') +
+                    (r.viaPartial ? '' : ' · по итогу фразы')
+                )
+              } else if (r.kind === 'miss') {
+                stageEl.className = 'bad'
+                taskEl.textContent = '3 ошибки → в «Учить»'
+                log(label + ': ✗ 3 ошибки — слышал: ' + r.heard.join(' / '))
+              } else {
+                stageEl.className = 'bad'
+                taskEl.textContent = 'Не услышал'
+                log(label + ': ⏳ не узнал за 12 с' + (r.heard.length ? ' — слышал: ' + r.heard.join(' / ') : ''))
+              }
+            }
+            await sleep(650)
+          }
+          activeRec = null
+          // Догоняем распознаватель тишиной, чтобы он закрыл последнюю фразу.
+          rec.acceptWaveform(new Float32Array(Math.round(sr * 0.8)))
+          closeMic()
+          const avg = stats.lat.length ? stats.lat.reduce((a, b) => a + b, 0) / stats.lat.length : 0
+          const max = stats.lat.length ? Math.max.apply(null, stats.lat) : 0
+          const parts = [
+            name + ': узнал ' + stats.right + ' из ' + stats.total,
+            stats.lat.length ? 'после конца слова в среднем ' + sec(avg) + ', самое долгое ' + sec(max) : '',
+            stats.wrongTotal ? 'ошибок поймал ' + stats.caught + ' из ' + stats.wrongTotal : '',
+            stopped ? 'остановлено кнопкой' : '',
+          ].filter(Boolean)
+          verdict(stats.right >= stats.total - 1 && stats.falseOk === 0 && !stopped, parts.join(' · '))
+          stage(stopped ? 'Остановлено' : 'Готово', '', '')
+          heard('')
+        }
+
+        async function playSample(url) {
+          const res = await fetch(url)
+          const data = await res.arrayBuffer()
+          const buf = await new Promise((ok, fail) => ctx.decodeAudioData(data, ok, fail))
+          const src = ctx.createBufferSource()
+          src.buffer = buf
+          src.connect(ctx.destination)
+          playPeak = 0
+          playing = true
+          await new Promise((ok) => {
+            src.onended = ok
+            src.start()
+            setTimeout(ok, buf.duration * 1000 + 1500)
+          })
+          playing = false
+          log('проиграл ' + url.split('/').pop() + ' (' + sec(buf.duration * 1000) + '), в микрофоне при этом громкость до ' + playPeak.toFixed(3))
+        }
+
+        // ---------- шаги ----------
+        function stepModel(lang, btn) {
+          return async () => {
+            const t = now()
+            await loadModel(lang)
+            const persisted = navigator.storage && navigator.storage.persist ? await navigator.storage.persist() : null
+            const est = navigator.storage && navigator.storage.estimate ? await navigator.storage.estimate() : null
+            log(
+              'хранилище: ' + (persisted === true ? 'постоянное' : persisted === false ? 'может очищаться системой' : '?') +
+                (est ? ' · занято ' + (est.usage / 1e6).toFixed(0) + ' МБ из ' + (est.quota / 1e6).toFixed(0) + ' МБ' : '')
+            )
+            verdict(true, MODELS[lang].name + ' модель готова (всего ' + sec(now() - t) + ')')
+            btn.classList.add('done')
+            stage('Модель готова', '', 'нажми следующую кнопку')
+          }
+        }
+
+        const stepEs = () =>
+          series(
+            'По-испански',
+            'es',
+            ES_STEPS.map((s) => ({
+              targets: [s.say],
+              wrong: s.wrong,
+              title: 'скажи по-испански',
+              word: s.say.toUpperCase(),
+              hint: s.hint,
+              label: s.say,
+            }))
+          )
+        const stepListen = () =>
+          series(
+            'Слушать и повторять',
+            'es',
+            LISTEN_STEPS.map((s) => ({
+              targets: [s.say],
+              title: 'повтори',
+              word: s.say.toUpperCase(),
+              hint: s.hint,
+              audio: s.audio,
+              label: s.say + ' (после записи)',
+            }))
+          )
+        const stepRu = () =>
+          series(
+            'По-русски',
+            'ru',
+            RU_STEPS.map((s) => ({
+              targets: s.accept,
+              wrong: s.wrong,
+              title: 'скажи по-русски',
+              word: s.show.toUpperCase(),
+              hint: 'ответ: ' + s.accept.join(' / '),
+              label: s.show + ' → ' + s.accept[0],
+            }))
+          )
+
+        let running = false
+        function bind(btn, fn, needsAudio) {
+          btn.addEventListener('click', () => {
+            if (running) return
+            if (!isolated) {
+              verdict(false, 'Страница без изоляции (COOP/COEP) — движок не запустится. Это настройка сервера.')
               return
             }
-            var u = new SpeechSynthesisUtterance(text)
-            u.lang = lang
-            u.volume = volume
-            var started = Date.now()
-            var finished = false
-            function end(ok, why) {
-              if (finished) return
-              finished = true
-              log('фраза «' + text + '»' + (volume === 0 ? ' (беззвучно)' : '') + ': ' + why + ', ' + ((Date.now() - started) / 1000).toFixed(1) + ' с')
-              resolve(ok)
-            }
-            u.onend = function () {
-              end(true, 'сказана')
-            }
-            u.onerror = function (e) {
-              end(false, 'ошибка ' + e.error)
-            }
-            window.speechSynthesis.speak(u)
-            setTimeout(function () {
-              end(false, 'нет события конца за 6 с')
-            }, 6000)
-          })
-        }
-
-        // ---------- один сеанс распознавания, без stop()/abort() ----------
-        function listenOnce(lang, title) {
-          return new Promise(function (resolve) {
-            var rec = new SR()
-            rec.lang = lang
-            rec.continuous = false
-            rec.interimResults = true
-            rec.maxAlternatives = 1
-            var heard = ''
-            var err = ''
-            var t = Date.now()
-            var speechAt = 0
-            var resultAt = 0
-            var hang = setTimeout(function () {
-              // Не обрываем: обрыв «глушит» все следующие сеансы. Просто сообщаем и выходим.
-              log(title + ': 15 с без конца сеанса — завис (не обрываю)')
-              resolve({ heard: heard, err: err, hung: true })
-            }, 15000)
-            function at() {
-              return ((Date.now() - t) / 1000).toFixed(1) + ' с'
-            }
-            rec.onstart = function () {
-              log(title + ': запущено (' + at() + ')')
-            }
-            rec.onaudiostart = function () {
-              prompt(promptEl.dataset.word ? '🎙 Говори: ' + promptEl.dataset.word : '🎙 Говори', 'listen')
-              log(title + ': микрофон открыт (' + at() + ')')
-            }
-            rec.onspeechstart = function () {
-              speechAt = Date.now()
-              log(title + ': слышу речь (' + at() + ')')
-            }
-            rec.onresult = function (e) {
-              var text = ''
-              for (var i = 0; i < e.results.length; i++) text += e.results[i][0].transcript
-              var fin = e.results[e.results.length - 1].isFinal
-              if (text.trim()) {
-                heard = text.trim()
-                if (!resultAt) resultAt = Date.now()
+            if (needsAudio) {
+              try {
+                touchAudio() // строго до первого await — иначе iOS не даст звук
+              } catch (e) {
+                verdict(false, 'звук не запустился: ' + (e && e.message ? e.message : e))
+                return
               }
-              log(title + ': ' + (fin ? 'итог' : 'на лету') + ' «' + text + '» (' + at() + ')')
             }
-            rec.onerror = function (e) {
-              err = e.error + (e.message ? ' — ' + e.message : '')
-              log(title + ': ошибка ' + err + ' (' + at() + ')')
-            }
-            rec.onend = function () {
-              clearTimeout(hang)
-              log(title + ': сеанс закончился сам (' + at() + ')' + (speechAt && resultAt ? ', слово распознано через ' + ((resultAt - speechAt) / 1000).toFixed(1) + ' с после начала речи' : ''))
-              resolve({ heard: heard, err: err, hung: false })
-            }
-            try {
-              rec.start()
-            } catch (e) {
-              clearTimeout(hang)
-              log(title + ': не запустилось — ' + e.message)
-              resolve({ heard: '', err: e.message, hung: false })
-            }
-          })
-        }
-
-        // ---------- серия: фраза → сеанс → фраза → сеанс … ----------
-        function series(lang, words, volume, title) {
-          if (!SR) {
-            verdict(false, title + ': встроенного распознавания здесь нет')
-            return Promise.resolve()
-          }
-          var i = 0
-          var okCount = 0
-          function next() {
-            if (i >= words.length) {
-              prompt(okCount === words.length ? '✅ Серия прошла' : 'Серия закончена', '')
-              verdict(okCount === words.length, title + ': распознано ' + okCount + ' из ' + words.length)
-              return Promise.resolve()
-            }
-            var word = words[i]
-            var n = i + 1
-            i++
-            promptEl.dataset.word = word.toUpperCase()
-            prompt((volume === 0 ? 'Сейчас скажешь: ' : '🔊 Слушай: ') + word.toUpperCase(), 'speak')
-            // Первая фраза запускается прямо в нажатии — iOS разрешает озвучку только так.
-            return speak(word, lang, volume)
-              .then(function () {
-                return listenOnce(lang, title + ' ' + n)
+            running = true
+            stopped = false
+            stepButtons.forEach((b) => (b.disabled = true))
+            stopBtn.disabled = false
+            log('— ' + btn.textContent + ' —')
+            Promise.resolve()
+              .then(fn)
+              .catch((e) => {
+                const msg = e && e.message ? e.message : String(e)
+                log('ОШИБКА: ' + msg)
+                verdict(false, btn.textContent.replace(/\s*\(.*\)$/, '') + ': ' + msg)
+                stage('Ошибка', '', msg, 'bad')
+                progress(null)
               })
-              .then(function (r) {
-                var ok = !!r.heard && norm(r.heard).indexOf(norm(word)) >= 0
-                if (ok) okCount++
-                log(title + ' ' + n + ': ждали «' + word + '», услышал «' + (r.heard || '—') + '» → ' + (ok ? 'верно' : 'нет'))
-                if (r.hung) {
-                  verdict(false, title + ': сеанс ' + n + ' завис — серию остановил')
-                  prompt('Серия остановлена', '')
-                  return
-                }
-                return sleep(300).then(next)
+              .finally(() => {
+                closeMic()
+                if (cur) finish('timeout')
+                running = false
+                stepButtons.forEach((b) => (b.disabled = false))
+                stopBtn.disabled = true
               })
-          }
-          return next()
+          })
         }
+        bind($('b1'), stepModel('es', $('b1')), false)
+        bind($('b2'), stepEs, true)
+        bind($('b3'), stepListen, true)
+        bind($('b4'), stepModel('ru', $('b4')), false)
+        bind($('b5'), stepRu, true)
 
-        // ---------- запись 3 раза подряд на одном микрофоне ----------
-        function recordSeries() {
-          if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder) {
-            verdict(false, 'Запись: в этом режиме недоступна')
-            return Promise.resolve()
-          }
-          var Ctx = window.AudioContext || window.webkitAudioContext
-          var ctx = null
-          try {
-            ctx = Ctx ? new Ctx() : null // в нажатии: созданный позже iOS держит на паузе
-            if (ctx && ctx.resume) ctx.resume().catch(function () {})
-          } catch (e) {
-            log('измеритель громкости не создался: ' + e.message)
-          }
-          var words = ['uno', 'dos', 'tres']
-          var good = 0
-          prompt('Прошу микрофон…', '')
-          return navigator.mediaDevices
-            .getUserMedia({ audio: true })
-            .then(function (stream) {
-              var track = stream.getAudioTracks()[0]
-              log('микрофон дан: «' + (track ? track.label : '?') + '», muted=' + (track && track.muted))
-              var an = null
-              var buf = null
-              if (ctx) {
-                try {
-                  var src = ctx.createMediaStreamSource(stream)
-                  an = ctx.createAnalyser()
-                  an.fftSize = 2048
-                  var silent = ctx.createGain()
-                  silent.gain.value = 0
-                  src.connect(an)
-                  an.connect(silent)
-                  silent.connect(ctx.destination)
-                  buf = new Float32Array(an.fftSize)
-                } catch (e) {
-                  log('измеритель не подключился: ' + e.message)
-                  an = null
-                }
-              }
-              var type = ''
-              if (MediaRecorder.isTypeSupported) {
-                ;['audio/mp4', 'audio/webm;codecs=opus', 'audio/webm'].some(function (t) {
-                  if (MediaRecorder.isTypeSupported(t)) {
-                    type = t
-                    return true
-                  }
-                  return false
-                })
-              }
-              function recordOne(k) {
-                return new Promise(function (resolve) {
-                  var rec = type ? new MediaRecorder(stream, { mimeType: type }) : new MediaRecorder(stream)
-                  var chunks = []
-                  var peak = 0
-                  var timer = an
-                    ? setInterval(function () {
-                        an.getFloatTimeDomainData(buf)
-                        for (var j = 0; j < buf.length; j++) peak = Math.max(peak, Math.abs(buf[j]))
-                      }, 100)
-                    : null
-                  rec.ondataavailable = function (e) {
-                    if (e.data && e.data.size) chunks.push(e.data)
-                  }
-                  rec.onstop = function () {
-                    if (timer) clearInterval(timer)
-                    var kb = new Blob(chunks).size / 1024
-                    var heard = an ? peak > 0.02 : kb > 4
-                    if (heard) good++
-                    log('запись ' + (k + 1) + ': ' + kb.toFixed(1) + ' КБ, громкость ' + Math.round(peak * 100) + '%, muted=' + track.muted + ' → ' + (heard ? 'звук есть' : 'тишина'))
-                    resolve()
-                  }
-                  prompt('🎙 Говори: ' + words[k].toUpperCase(), 'listen')
-                  rec.start(500)
-                  setTimeout(function () {
-                    rec.stop()
-                  }, 2000)
-                })
-              }
-              return recordOne(0)
-                .then(function () {
-                  return sleep(400).then(function () {
-                    return recordOne(1)
-                  })
-                })
-                .then(function () {
-                  return sleep(400).then(function () {
-                    return recordOne(2)
-                  })
-                })
-                .then(function () {
-                  stream.getTracks().forEach(function (t) {
-                    t.stop()
-                  })
-                  if (ctx && ctx.close) ctx.close().catch(function () {})
-                  prompt(good === 3 ? '✅ Запись работает' : 'Запись закончена', '')
-                  verdict(good === 3, 'Запись 3 раза подряд: звук есть в ' + good + ' из 3')
-                })
-            })
-            .catch(function (err) {
-              if (ctx && ctx.close) ctx.close().catch(function () {})
-              log('микрофон не дали: ' + err.name + ' — ' + err.message)
-              verdict(false, 'Запись: нет доступа к микрофону (' + err.name + ')')
-              prompt('Нет доступа к микрофону', '')
-            })
-        }
-
-        el('b1').addEventListener(
-          'click',
-          run(function () {
-            return series('es-ES', ['hola', 'gracias', 'adiós'], 1, 'Испанский')
-          })
-        )
-        el('b2').addEventListener(
-          'click',
-          run(function () {
-            return series('ru-RU', ['привет', 'спасибо', 'пока'], 1, 'Русский')
-          })
-        )
-        el('b3').addEventListener('click', run(recordSeries))
-        el('b4').addEventListener(
-          'click',
-          run(function () {
-            return series('es-ES', ['perro', 'gato', 'casa'], 0, 'Беззвучная подсказка')
-          })
-        )
+        stopBtn.addEventListener('click', () => {
+          stopped = true
+          if (cur) finish('timeout')
+          log('остановлено кнопкой')
+        })
 
         // ---------- отчёт ----------
-        var copyBtn = el('copy')
-        copyBtn.addEventListener('click', function () {
-          var text = lines.join('\n')
-          function selectLog() {
-            var r = document.createRange()
+        const copyBtn = $('copy')
+        copyBtn.addEventListener('click', () => {
+          const text = lines.join('\n')
+          const selectLog = () => {
+            const r = document.createRange()
             r.selectNodeContents(logEl)
-            var s = window.getSelection()
+            const s = getSelection()
             s.removeAllRanges()
             s.addRange(r)
             copyBtn.textContent = 'Текст выделен — нажми «Скопировать» в меню'
           }
           if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(text).then(function () {
-              copyBtn.textContent = '✅ Скопировано — вставь в чат'
-            }, selectLog)
-          } else {
-            selectLog()
-          }
+            navigator.clipboard.writeText(text).then(() => (copyBtn.textContent = '✅ Скопировано — вставь в чат'), selectLog)
+          } else selectLog()
         })
+
+        // Для проверки на компьютере (Playwright): доступ к внутренностям страницы.
+        window.__vt = { getModule, loadModel, getRecognizer, models, recognizers, lines, MODELS }
       })()
     </script>
   </body>

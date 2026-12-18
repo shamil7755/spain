@@ -1,8 +1,8 @@
 /**
- * Временная ссылка на страницу «Проверка голоса» (public/voice-test.html): работает ли на
- * телефоне запись с микрофона и встроенное распознавание речи. Страница отдельная и без
- * входа — её же можно открыть в Safari и сравнить с режимом приложения. Убрать, когда
- * способ для голосового режима будет выбран.
+ * Временная ссылка на страницу «Проверка голоса» (public/voice-test.html): распознавание речи
+ * прямо в телефоне движком Vosk (встроенное распознавание iOS 27 глохнет после первого сеанса).
+ * Страница отдельная и без входа: ей нужны заголовки изоляции (COOP/COEP), которые сервер
+ * отдаёт только для неё. Убрать, когда голосовой режим будет готов.
  */
 export function createVoiceTestGroup(): HTMLElement {
   const group = document.createElement('section')
@@ -15,11 +15,11 @@ export function createVoiceTestGroup(): HTMLElement {
   const note = document.createElement('p')
   note.className = 'settings-note'
   note.textContent =
-    'Откроется страница проверки микрофона и распознавания речи. Ту же страницу можно открыть в Safari: spainlearn123.duckdns.org/voice-test.html'
+    'Распознавание речи прямо в телефоне, без интернета. Модели скачаются один раз: испанская 40 МБ и русская 46 МБ — лучше по Wi-Fi.'
 
   const link = document.createElement('a')
   link.className = 'voice-test-btn'
-  link.href = 'voice-test.html?v=3'
+  link.href = 'voice-test.html?v=4'
   link.textContent = 'Открыть проверку голоса →'
 
   group.append(title, note, link)
