@@ -40,7 +40,10 @@ function fixMixedScript(phrase: string): string {
     .join(' ')
 }
 
-/** Короткие связки, которые после разбиения по запятой не могут быть ответом сами по себе. */
+/**
+ * Связки, которые остаются хвостом после разбиения по запятой («думать, что…» → «что») и сами
+ * ответом не считаются. Но если вся карточка и есть это слово («что?», «как?», «¿qué?») — это ответ.
+ */
 const NOT_AN_ANSWER = new Set(['что', 'как', 'чтобы', 'que', 'de'])
 
 /** Женская форма из записи «encantado/a», «profesor/a», «восхищён/на», «очарован/на». */
@@ -55,9 +58,10 @@ function feminine(base: string, suffix: string, lang: VoiceLang): string {
 export function answerVariants(text: string, lang: VoiceLang): string[] {
   const out = new Set<string>()
 
+  const whole = cleanPhrase(text.replace(/\([^)]*\)/g, ' '))
   const add = (raw: string): void => {
     const phrase = cleanPhrase(raw)
-    if (!phrase || NOT_AN_ANSWER.has(phrase)) return
+    if (!phrase || (NOT_AN_ANSWER.has(phrase) && phrase !== whole)) return
     out.add(phrase)
     // Артикль не обязателен: «la casa» и просто «casa» — оба правильно.
     const noArticle = lang === 'es' ? /^(el|la|los|las)\s+(.+)$/.exec(phrase) : null

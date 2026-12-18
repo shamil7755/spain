@@ -7,7 +7,14 @@
  * сам. Микрофон с эхоподавлением при этом звук не глушит (iOS 27.2: громкость обычная,
  * из основного динамика; WebKit 326286).
  */
-import { voicePlaybackContext } from './engine'
+import { onVoiceStop, voicePlaybackContext } from './engine'
+
+/** Что сейчас играет (или грузится) через голосовой режим. */
+const playing = new Set<VoicePlayback>()
+// Микрофон выключили — всё, что играло через него, считается доигравшим.
+onVoiceStop(() => {
+  for (const p of [...playing]) p.stop()
+})
 
 /** Разобранные записи по адресу: слово урока звучит не раз, второй раз — без задержки. */
 const buffers = new Map<string, Promise<AudioBuffer>>()
@@ -53,6 +60,7 @@ export function playThroughVoice(src: string, volume = 1, onDone?: () => void): 
     if (finished) return
     finished = true
     node = null
+    playing.delete(playback)
     onDone?.()
     events.dispatchEvent(new Event(type))
   }
@@ -70,7 +78,7 @@ export function playThroughVoice(src: string, volume = 1, onDone?: () => void): 
     },
     () => finish('error')
   )
-  return {
+  const playback: VoicePlayback = {
     events,
     stop(): void {
       if (finished) return
@@ -86,4 +94,6 @@ export function playThroughVoice(src: string, volume = 1, onDone?: () => void): 
       finish('ended')
     },
   }
+  playing.add(playback)
+  return playback
 }

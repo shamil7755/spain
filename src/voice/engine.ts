@@ -16,12 +16,22 @@ export type VoiceLang = 'es' | 'ru'
 
 export type LoadProgress = { stage: 'download'; got: number; total: number } | { stage: 'load' }
 
+/**
+ * Отдавать ли звук распознавателю: 'yes' — слушаем; 'hold' — пока нет (ответ принят, карточка
+ * меняется), но звук придерживаем: если человек начал следующее слово чуть раньше, его начало
+ * не потеряется; 'no' — звук выбрасываем (играет запись слова, режим выключен).
+ */
+export type Hearing = 'yes' | 'hold' | 'no'
+
+/**
+ * epoch — к какому слову относится звук: номер растёт с каждым закрытием фразы (flushVoice).
+ * Догадки по звуку, записанному до смены слова, приходят со старым номером.
+ */
 export type VoiceHandlers = {
-  /** false — звук сейчас не отдаём распознавателю (играет запись, карточка меняется). */
-  canHear(): boolean
-  onPartial(text: string): void
+  canHear(): Hearing
+  onPartial(text: string, epoch: number): void
   /** voicedMs — сколько в этой фразе было голоса: короткий стук или шорох попыткой не считаем. */
-  onFinal(text: string, voicedMs: number): void
+  onFinal(text: string, voicedMs: number, epoch: number): void
 }
 
 type Model = { findWord(word: string): number }
@@ -155,6 +165,7 @@ async function freeWorker(): Promise<void> {
   if (!old) return
   live = null
   old.dead = true // после удаления текст события указывает на освобождённую память
+  resetFeed()
   await old.rec.delete()
 }
 
@@ -174,12 +185,74 @@ function knownForm(model: Model, phrase: string): string | null {
  * Vosklet передаёт в событие не сам текст, а адрес строки внутри распознавателя и читает её
  * чуть позже. Если за это время распознаватель обработал следующий кусок звука, строку уже
  * переписал новый промежуточный результат: итог фразы приходит как {"partial": ""}
- * (так было в WebKit). Тип события при этом верный — итогом считаем последнюю догадку.
+ * (так было в WebKit). А короткое слово («где», «qué») часто видно только в итоге — оно
+ * пропадало. Поэтому звук отдаём по очереди: следующий кусок — только когда пришёл ответ
+ * на прошлый (на каждый кусок распознаватель отвечает ровно одним событием), и строку никто
+ * не успевает переписать. Если итог всё же пришёл без текста — берём последнюю догадку.
  */
 let lastPartial = ''
+/** Сколько голоса в отданном распознавателю звуке текущей фразы. */
 let voicedMs = 0
 
-function onResult(detail: unknown, final: boolean): void {
+/** loud — в каких долях куска (см. PARTS) был голос, по биту на долю. */
+type Piece = { buf: Float32Array; voicedMs: number; loud?: number; alone?: boolean; epoch?: number }
+/** Звук, который ждёт очереди к распознавателю. */
+let backlog: Piece[] = []
+/** Когда отдан кусок, ответа на который ещё нет; 0 — ничего не ждём. */
+let sentAt = 0
+/** Номер слова для звука, который идёт в очередь сейчас (см. VoiceHandlers). */
+let epoch = 0
+/** Номер слова у куска, ответа на который ждём. */
+let flightEpoch = 0
+/** После последнего закрытия фразы распознавателю уже отдавали звук. */
+let fedSinceFlush = false
+/** Ответ так и не пришёл — отдаём дальше: зависнуть хуже, чем потерять один итог. */
+const REPLY_TIMEOUT_MS = 1000
+/** Телефон был занят и звук накопился — отдаём до стольких кусков разом, чтобы догнать. */
+const MAX_BATCH = 4
+
+function pump(): void {
+  const l = live
+  if (!l || l.dead || !backlog.length) return
+  if (sentAt && performance.now() - sentAt < REPLY_TIMEOUT_MS) return
+  // Склеиваем, только если отстали; «тишину в конце фразы» (alone) — всегда отдельно:
+  // в одном куске с новым словом она не закроет прошлую фразу.
+  let n = 1
+  if (!backlog[0]!.alone && backlog.length > 2) {
+    while (n < MAX_BATCH && n < backlog.length && !backlog[n]!.alone) n++
+  }
+  const batch = backlog.splice(0, n)
+  let data = batch[0]!.buf
+  if (n > 1) {
+    data = new Float32Array(batch.reduce((s, p) => s + p.buf.length, 0))
+    let off = 0
+    for (const p of batch) {
+      data.set(p.buf, off)
+      off += p.buf.length
+    }
+  }
+  for (const p of batch) voicedMs += p.voicedMs
+  sentAt = performance.now()
+  flightEpoch = batch[0]!.epoch ?? epoch
+  l.rec.acceptWaveform(data)
+}
+
+function feed(piece: Piece): void {
+  piece.epoch = epoch
+  if (!piece.alone) fedSinceFlush = true
+  backlog.push(piece)
+  pump()
+}
+
+function resetFeed(): void {
+  backlog = []
+  sentAt = 0
+  fedSinceFlush = false
+  lastPartial = ''
+  voicedMs = 0
+}
+
+function onResult(detail: unknown, final: boolean, ep: number): void {
   let text = ''
   let isText = false
   try {
@@ -194,12 +267,12 @@ function onResult(detail: unknown, final: boolean): void {
     lastPartial = ''
     const voiced = voicedMs
     voicedMs = 0
-    if (text) handlers?.onFinal(text, voiced)
+    if (text) handlers?.onFinal(text, voiced, ep)
     return
   }
   if (text && text !== lastPartial) {
     lastPartial = text
-    handlers?.onPartial(text)
+    handlers?.onPartial(text, ep)
   }
 }
 
@@ -219,11 +292,16 @@ async function ensureRecognizer(lang: VoiceLang, phrases: string[], onProgress: 
   const shortAnswers = M.EpMode?.ANSWER_SHORT
   if (shortAnswers !== undefined && typeof rec.setEndpointerMode === 'function') rec.setEndpointerMode(shortAnswers)
   const entry: Live = { lang, rec, sampleRate, grammarKey, dead: false }
-  rec.addEventListener('partialResult', (ev) => entry.dead || onResult((ev as CustomEvent).detail, false))
-  rec.addEventListener('result', (ev) => entry.dead || onResult((ev as CustomEvent).detail, true))
+  const onEvent = (ev: Event, final: boolean): void => {
+    if (entry.dead) return
+    sentAt = 0
+    onResult((ev as CustomEvent).detail, final, flightEpoch)
+    pump()
+  }
+  rec.addEventListener('partialResult', (ev) => onEvent(ev, false))
+  rec.addEventListener('result', (ev) => onEvent(ev, true))
   live = entry
-  lastPartial = ''
-  voicedMs = 0
+  resetFeed()
   return known
 }
 
@@ -285,9 +363,49 @@ async function openMic(): Promise<void> {
   }
 }
 
+/** Голос ищем долями куска: 4 доли по 512 отсчётов ≈ 11 мс — паузу между словами видно точно. */
+const PARTS = 4
+
+/** Кто ждёт, когда с микрофона пойдёт звук (см. waitForAudio). */
+let audioWaiters: Array<() => void> = []
+
+/** Ждём n кусков звука с микрофона (но не дольше ms): «Говори» — только когда звук уже идёт. */
+function waitForAudio(n: number, ms: number): Promise<void> {
+  return new Promise((resolve) => {
+    let left = n
+    const timer = setTimeout(done, ms)
+    function tick(): void {
+      if (--left <= 0) done()
+      else audioWaiters.push(tick)
+    }
+    function done(): void {
+      clearTimeout(timer)
+      audioWaiters = audioWaiters.filter((f) => f !== tick)
+      resolve()
+    }
+    audioWaiters.push(tick)
+  })
+}
+
 function onChunk(buf: Float32Array): void {
+  if (audioWaiters.length) {
+    const waiters = audioWaiters
+    audioWaiters = []
+    for (const f of waiters) f()
+  }
+  const partLen = buf.length / PARTS
   let sum = 0
-  for (let i = 0; i < buf.length; i++) sum += buf[i]! * buf[i]!
+  let loud = 0
+  let voicedParts = 0
+  for (let k = 0; k < PARTS; k++) {
+    let part = 0
+    for (let i = k * partLen; i < (k + 1) * partLen; i++) part += buf[i]! * buf[i]!
+    sum += part
+    if (Math.sqrt(part / partLen) > threshold) {
+      loud |= 1 << k
+      voicedParts++
+    }
+  }
   const rms = Math.sqrt(sum / buf.length)
   if (calibration.length < 12) {
     // Первые полсекунды — уровень тишины: голосом считаем то, что заметно громче.
@@ -298,9 +416,74 @@ function onChunk(buf: Float32Array): void {
       threshold = Math.min(0.05, Math.max(0.012, sorted[6]! * 3))
     }
   }
-  if (!live || !handlers || !handlers.canHear()) return
-  if (rms > threshold) voicedMs += (buf.length / audio().sampleRate) * 1000
-  live.rec.acceptWaveform(buf)
+  const piece: Piece = { buf, voicedMs: voicedParts * partMs(partLen), loud }
+  const gate: Hearing = live && handlers ? handlers.canHear() : 'no'
+  if (gate === 'yes') {
+    if (!hearing) {
+      hearing = true
+      for (const p of phraseStart(held)) feed(p)
+      held = []
+    }
+    feed(piece)
+    return
+  }
+  hearing = false
+  if (gate === 'hold') {
+    held.push(piece)
+    if (held.length > HELD_MAX) held.shift()
+  } else held = []
+}
+
+/** Звук, пока не слушаем ('hold'): последняя ≈ 1 с. */
+let held: Piece[] = []
+const HELD_MAX = 24
+let hearing = false
+
+function partMs(partLen: number): number {
+  return (partLen / audio().sampleRate) * 1000
+}
+
+/** Пауза между словами — столько тихих долей подряд (≈ 85 мс): короче бывает внутри слова. */
+const GAP_PARTS = 8
+
+/**
+ * Из придержанного звука — только последнее слово, если перед ним была пауза: от последней
+ * тихой доли перед словом и до конца. Тишина после слова не мешает — человек мог успеть сказать
+ * его целиком, пока карточка менялась. Паузы перед словом нет — значит, человек говорил с самого
+ * начала: это хвост прошлого слова, его распознавателю не отдаём.
+ */
+function phraseStart(list: Piece[]): Piece[] {
+  let stage: 'after' | 'word' | 'gap' = 'after'
+  let run = 0
+  let endI = 0
+  let endK = 0
+  for (let i = list.length - 1; i >= 0; i--) {
+    const loud = list[i]!.loud ?? 0
+    for (let k = PARTS - 1; k >= 0; k--) {
+      const isLoud = (loud & (1 << k)) !== 0
+      if (stage === 'after') {
+        if (isLoud) stage = 'word'
+      } else if (stage === 'word') {
+        if (!isLoud) {
+          stage = 'gap'
+          run = 1
+          endI = i
+          endK = k
+        }
+      } else if (isLoud) {
+        stage = 'word' // короткая тишина внутри слова — слово начинается ещё раньше
+      } else if (++run >= GAP_PARTS) {
+        const first = list[endI]!
+        const firstLoud = (first.loud ?? 0) >> endK
+        const partLen = first.buf.length / PARTS
+        let voiced = 0
+        for (let b = firstLoud; b; b >>= 1) voiced += b & 1
+        const head: Piece = { buf: first.buf.subarray(endK * partLen), voicedMs: voiced * partMs(partLen), loud: firstLoud }
+        return [head, ...list.slice(endI + 1)]
+      }
+    }
+  }
+  return []
 }
 
 /** Состояние микрофона: включён ли он сейчас. */
@@ -343,6 +526,9 @@ export function startVoice(
     const known = await ensureRecognizer(lang, phrases, onProgress)
     if (my !== session) return null
     await openMic()
+    // iPhone начинает отдавать звук с микрофона не сразу: если сказать слово раньше,
+    // его начало пропадёт. Поэтому «Говори» — только когда звук уже пошёл.
+    await waitForAudio(3, 1500)
     if (my !== session) {
       closeMic() // пока ждали разрешения на микрофон, режим успели выключить
       return null
@@ -356,17 +542,20 @@ export function startVoice(
 }
 
 /**
- * Закрывает фразу, которую распознаватель ещё слушает: следующий звук — уже новая фраза.
- * Тишины даём с запасом: 0,6 с не хватало — фраза закрывалась только на следующей карточке.
+ * Закрывает фразу, которую распознаватель ещё слушает: следующий звук — уже новая фраза
+ * и следующее слово (номер epoch растёт). Тишины даём с запасом: 0,6 с не хватало — фраза
+ * закрывалась только на следующей карточке.
  */
 export function flushVoice(): void {
-  if (!live || !ctx) return
-  live.rec.acceptWaveform(new Float32Array(Math.round(ctx.sampleRate * 1.2)))
+  if (!live || !ctx || !fedSinceFlush) return
+  feed({ buf: new Float32Array(Math.round(ctx.sampleRate * 1.2)), voicedMs: 0, alone: true })
+  fedSinceFlush = false
+  epoch++
 }
 
-/** Есть ли незакрытая фраза с уже узнанными словами (её итог ещё придёт). */
-export function hasOpenPhrase(): boolean {
-  return lastPartial !== ''
+/** Номер слова для звука, который приходит сейчас: догадки с меньшим номером — про прошлое слово. */
+export function voiceEpoch(): number {
+  return epoch
 }
 
 function closeMic(): void {
@@ -376,11 +565,21 @@ function closeMic(): void {
   micStream = null
 }
 
+const beforeSuspend: Array<() => void> = []
+/** fn — перед тем как звук голосового режима ставится на паузу (микрофон выключили). */
+export function onVoiceStop(fn: () => void): void {
+  beforeSuspend.push(fn)
+}
+
 /** Выключает микрофон. Движок и модели остаются в памяти — следующий запуск быстрый. */
 export function stopVoice(): void {
   session++
   handlers = null
   flushVoice()
   closeMic()
+  // Звук через AudioContext (playback.ts) обрываем сразу: иначе на паузе он «замерзает»,
+  // доигрывает при следующем включении, и всё это время голосовой режим не слушает.
+  for (const fn of beforeSuspend) fn()
   if (ctx && ctx.state === 'running') void ctx.suspend().catch(() => {})
 }
+

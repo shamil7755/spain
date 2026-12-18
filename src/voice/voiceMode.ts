@@ -12,11 +12,12 @@
 import { answerVariants, heardOneOf, normVoice } from './answers'
 import {
   flushVoice,
-  hasOpenPhrase,
   startVoice,
   stopVoice,
   unlockVoiceAudio,
+  voiceEpoch,
   voiceUnsupportedReason,
+  type Hearing,
   type LoadProgress,
   type VoiceLang,
 } from './engine'
@@ -101,8 +102,8 @@ export function createVoiceMode(host: VoiceModeHost, options: VoiceModeOptions):
   let wrong = 0
   let answered = false
   let lastAudioAt = 0
-  /** Итог прошлой фразы ещё не пришёл — он к этому слову не относится. */
-  let skipTail = false
+  /** Номер звука текущего слова: догадки по звуку, записанному раньше, к этому слову не относятся. */
+  let cardEpoch = 0
   /** До какого времени показываем результат прошлого слова. */
   let resultUntil = 0
   /** Номер последнего сообщения — отложенная подсказка не затрёт более новое. */
@@ -189,18 +190,23 @@ export function createVoiceMode(host: VoiceModeHost, options: VoiceModeOptions):
     return [...all]
   }
 
-  function canListenNow(): boolean {
+  function canListenNow(): Hearing {
     if (!host.root.isConnected) {
       // Экран закрыли (вышли из урока, сменили вкладку) — микрофон больше не нужен.
       queueMicrotask(stop)
-      return false
+      return 'no'
     }
-    if (answered || targets.length === 0 || host.isBusy() || !host.currentCard()) return false
     if (isCardAudioPlaying()) {
       lastAudioAt = performance.now()
-      return false
+      return 'no'
     }
-    return performance.now() - lastAudioAt >= AFTER_AUDIO_MS
+    if (performance.now() - lastAudioAt < AFTER_AUDIO_MS) return 'no'
+    // Ответ принят, слово меняется: не слушаем, но звук придерживаем — человек может начать
+    // следующее слово чуть раньше, чем оно появится, и тогда без начала короткое слово
+    // («что», «qué») не узнаётся.
+    if (answered || host.isBusy()) return 'hold'
+    if (targets.length === 0 || !host.currentCard()) return 'no'
+    return 'yes'
   }
 
   function prepareCard(): void {
@@ -220,7 +226,9 @@ export function createVoiceMode(host: VoiceModeHost, options: VoiceModeOptions):
       .map(normVoice)
       .filter((v) => known.has(v))
     if (!ready) return
-    skipTail = hasOpenPhrase()
+    // Всё, что сказано до этой минуты, — про прошлое слово: закрываем фразу.
+    flushVoice()
+    cardEpoch = voiceEpoch()
     const lang = mode
     const say = (): void => {
       if (!targets.length) show('Это слово голосом не проверить — ответь кнопкой', 'warn')
@@ -234,8 +242,10 @@ export function createVoiceMode(host: VoiceModeHost, options: VoiceModeOptions):
     }, wait)
   }
 
-  function onHeard(text: string, final: boolean, voicedMs = 0): void {
+  function onHeard(text: string, final: boolean, epoch: number, voicedMs = 0): void {
     if (!ready || answered || !targets.length || mode === 'off') return
+    // Конец фразы, начатой ещё на прошлом слове: не засчитываем и ошибкой не считаем.
+    if (epoch < cardEpoch) return
     const shown = text === '[unk]' ? '' : text.replace(/\[unk\]/g, '…').trim()
     if (heardOneOf(text, targets)) {
       answered = true
@@ -243,11 +253,6 @@ export function createVoiceMode(host: VoiceModeHost, options: VoiceModeOptions):
       show('✓ ' + shown, 'ok')
       resultUntil = performance.now() + holdOkMs
       host.answer('know')
-      return
-    }
-    if (skipTail) {
-      // Конец фразы, начатой ещё на прошлом слове: не показываем и ошибкой не считаем.
-      if (final) skipTail = false
       return
     }
     if (!final) {
@@ -283,9 +288,9 @@ export function createVoiceMode(host: VoiceModeHost, options: VoiceModeOptions):
       lang,
       collectPhrases(lang),
       {
-        canHear: () => my === gen && ready && canListenNow(),
-        onPartial: (text) => my === gen && onHeard(text, false),
-        onFinal: (text, voicedMs) => my === gen && onHeard(text, true, voicedMs),
+        canHear: () => (my === gen && ready ? canListenNow() : 'no'),
+        onPartial: (text, epoch) => my === gen && onHeard(text, false, epoch),
+        onFinal: (text, voicedMs, epoch) => my === gen && onHeard(text, true, epoch, voicedMs),
       },
       (p) => my === gen && showProgress(lang, p)
     )
