@@ -1,0 +1,240 @@
+import { ALL_LESSON_WORDS } from '../section1/lessons'
+import { flattenLessonWords } from '../section1/flattenLessonWords'
+import { getCardImageSrc } from '../section1/cardImages'
+import { playUiSound } from '../settings/uiSounds'
+import { getToLearnWords, isWordToLearn, setWordToLearn } from '../section3/progress'
+
+type Field = 'image' | 'es' | 'ru'
+type Row = { lessonNumber: number; es: string; ru: string; asset?: string }
+/** 'learn' — список «Учить», число — номер урока. */
+type View = 'learn' | number
+
+const COLS_KEY = 'mnemonic-sets-columns-v1'
+const VIEW_KEY = 'mnemonic-sets-view-v1'
+
+const LESSONS = ALL_LESSON_WORDS.filter((l) => l.groups.some((g) => g.entries.length > 0))
+
+function loadCols(): Record<Field, boolean> {
+  const def = { image: true, es: true, ru: true }
+  try {
+    const p = JSON.parse(localStorage.getItem(COLS_KEY) ?? 'null')
+    if (p && typeof p === 'object') return { ...def, ...p }
+  } catch {
+    /* хранилище недоступно */
+  }
+  return def
+}
+
+function loadView(): View {
+  const raw = localStorage.getItem(VIEW_KEY)
+  if (raw === 'learn') return 'learn'
+  const n = Number(raw)
+  return LESSONS.some((l) => l.lessonNumber === n) ? n : (LESSONS[0]?.lessonNumber ?? 1)
+}
+
+function save(key: string, value: string): void {
+  try {
+    localStorage.setItem(key, value)
+  } catch {
+    /* приватный режим — настройка проживёт до перезагрузки */
+  }
+}
+
+function make<K extends keyof HTMLElementTagNameMap>(tag: K, className: string, text?: string): HTMLElementTagNameMap[K] {
+  const n = document.createElement(tag)
+  n.className = className
+  if (text !== undefined) n.textContent = text
+  return n
+}
+
+/** Раздел «Наборы»: слова урока таблицей (картинка / испанский / русский) и список «Учить». */
+export function createSetsPanel(): HTMLElement {
+  const root = make('div', 'sets-root')
+  const cols = loadCols()
+  let view = loadView()
+
+  // ---- Выбор: «Учить» + уроки ----
+  const picker = make('div', 'sets-picker')
+  const learnBtn = make('button', 'sets-chip sets-chip--learn')
+  learnBtn.type = 'button'
+  learnBtn.addEventListener('click', () => select('learn'))
+  picker.append(learnBtn)
+  const lessonBtns = new Map<number, HTMLButtonElement>()
+  for (const l of LESSONS) {
+    const b = make('button', 'sets-chip', `Урок ${l.lessonNumber}`)
+    b.type = 'button'
+    b.addEventListener('click', () => select(l.lessonNumber))
+    lessonBtns.set(l.lessonNumber, b)
+    picker.append(b)
+  }
+
+  // ---- Скрытие столбцов ----
+  const toggles = make('div', 'sets-col-toggles')
+  const colCfg: { field: Field; label: string }[] = [
+    { field: 'image', label: '🖼 Картинка' },
+    { field: 'es', label: 'ES' },
+    { field: 'ru', label: 'RU' },
+  ]
+  const toggleBtns = new Map<Field, HTMLButtonElement>()
+  for (const c of colCfg) {
+    const b = make('button', 'sets-col-toggle', c.label)
+    b.type = 'button'
+    b.addEventListener('click', () => {
+      cols[c.field] = !cols[c.field]
+      save(COLS_KEY, JSON.stringify(cols))
+      playUiSound('tab')
+      syncToggles()
+      renderTable()
+    })
+    toggleBtns.set(c.field, b)
+    toggles.append(b)
+  }
+
+  const summary = make('p', 'sets-summary')
+  const table = make('div', 'sets-table')
+  root.append(picker, toggles, summary, table)
+
+  function syncToggles(): void {
+    for (const [f, b] of toggleBtns) b.setAttribute('aria-pressed', String(cols[f]))
+  }
+
+  function syncPicker(): void {
+    learnBtn.textContent = `📌 Учить · ${getToLearnWords().length}`
+    learnBtn.setAttribute('aria-pressed', String(view === 'learn'))
+    for (const [n, b] of lessonBtns) b.setAttribute('aria-pressed', String(view === n))
+  }
+
+  function select(next: View): void {
+    if (next === view) return
+    view = next
+    save(VIEW_KEY, String(view))
+    playUiSound('tab')
+    syncPicker()
+    renderTable()
+  }
+
+  function rows(): Row[] {
+    if (view === 'learn') return getToLearnWords()
+    const lesson = LESSONS.find((l) => l.lessonNumber === view)
+    return lesson ? flattenLessonWords(lesson).map((w) => ({ ...w, lessonNumber: lesson.lessonNumber })) : []
+  }
+
+  function cell(field: Field, r: Row): HTMLElement {
+    const c = make('div', `sets-cell sets-cell--${field}`)
+    if (field === 'image') {
+      const src = getCardImageSrc(r.lessonNumber, r.es, r.asset)
+      if (src) {
+        const img = document.createElement('img')
+        img.src = src
+        img.alt = ''
+        img.loading = 'lazy'
+        img.decoding = 'async'
+        c.append(img)
+      } else {
+        c.append(make('span', 'sets-noimg', '—'))
+      }
+      const eye = make('span', 'sets-eye', '👁')
+      c.append(eye)
+    } else {
+      c.textContent = field === 'es' ? r.es : r.ru
+      if (field === 'es') c.lang = 'es'
+    }
+    return c
+  }
+
+  function renderTable(): void {
+    const list = rows()
+    table.replaceChildren()
+    if (view === 'learn') {
+      summary.textContent = list.length
+        ? `Слов к изучению: ${list.length}. «Знаю» убирает слово из списка.`
+        : ''
+    } else {
+      const marked = list.filter((r) => isWordToLearn(r.lessonNumber, r.es)).length
+      summary.textContent = `Урок ${view} · ${list.length} слов${marked ? ` · в «Учить»: ${marked}` : ''}`
+    }
+    if (list.length === 0) {
+      table.append(
+        make(
+          'div',
+          'sets-empty',
+          view === 'learn' ? 'Здесь пусто. Нажимай ✕ «не знаю» у слов в уроках — они соберутся тут.' : 'В этом уроке пока нет слов.'
+        )
+      )
+      return
+    }
+
+    for (const r of list) {
+      const row = make('div', 'sets-row')
+      if (view !== 'learn' && isWordToLearn(r.lessonNumber, r.es)) row.classList.add('is-learn')
+
+      const know = make('button', 'sets-mark sets-mark--know', '✓')
+      know.type = 'button'
+      know.setAttribute('aria-label', `Знаю: ${r.es}`)
+      const dunno = make('button', 'sets-mark sets-mark--dunno', '✕')
+      dunno.type = 'button'
+      dunno.setAttribute('aria-label', `Не знаю: ${r.es}`)
+
+      const content = make('div', 'sets-content')
+      const cells: Partial<Record<Field, HTMLElement>> = {}
+      for (const f of ['image', 'es', 'ru'] as Field[]) {
+        const c = cell(f, r)
+        if (!cols[f]) c.classList.add('is-hidden')
+        cells[f] = c
+        content.append(c)
+      }
+
+      // Клик по строке открывает скрытые столбцы в ней, повторный — снова прячет.
+      const anyHidden = (['image', 'es', 'ru'] as Field[]).some((f) => !cols[f])
+      if (anyHidden) {
+        content.classList.add('is-clickable')
+        content.addEventListener('click', () => {
+          const open = row.classList.toggle('is-revealed')
+          for (const f of ['image', 'es', 'ru'] as Field[]) {
+            if (!cols[f]) cells[f]!.classList.toggle('is-hidden', !open)
+          }
+        })
+      }
+
+      know.addEventListener('click', () => {
+        setWordToLearn(r.lessonNumber, r.es, false)
+        playUiSound('tab')
+        if (view === 'learn') {
+          row.classList.add('is-leaving')
+          setTimeout(() => {
+            syncPicker()
+            renderTable()
+          }, 220)
+        } else {
+          row.classList.remove('is-learn')
+          row.classList.add('is-known')
+          syncPicker()
+          refreshSummary()
+        }
+      })
+      dunno.addEventListener('click', () => {
+        setWordToLearn(r.lessonNumber, r.es, true)
+        playUiSound('tab')
+        row.classList.remove('is-known')
+        row.classList.add('is-learn')
+        syncPicker()
+        refreshSummary()
+      })
+
+      row.append(know, content, dunno)
+      table.append(row)
+    }
+  }
+
+  function refreshSummary(): void {
+    if (view === 'learn') return
+    const list = rows()
+    const marked = list.filter((r) => isWordToLearn(r.lessonNumber, r.es)).length
+    summary.textContent = `Урок ${view} · ${list.length} слов${marked ? ` · в «Учить»: ${marked}` : ''}`
+  }
+
+  syncToggles()
+  syncPicker()
+  renderTable()
+  return root
+}

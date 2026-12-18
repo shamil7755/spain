@@ -17,6 +17,8 @@ type WordProgress = {
   wrongBeforeMastery: number
   isFavorite: boolean
   attempts: AttemptKind[]
+  /** Отмечено «не знаю» в разделе «Наборы» — слово лежит в списке «Учить». */
+  toLearn?: boolean
 }
 
 type ProgressState = Record<string, WordProgress>
@@ -290,4 +292,32 @@ export function resetLessonProgress(lessonNumber: number): void {
     }
   }
   saveState(next)
+}
+
+/** Раздел «Наборы»: «не знаю» кладёт слово в список «Учить», «знаю» убирает оттуда. */
+export function setWordToLearn(lessonNumber: number, es: string, toLearn: boolean): void {
+  const state = loadState()
+  const item = ensureWord(state, toWordKey(lessonNumber, es))
+  item.toLearn = toLearn
+  saveState(state)
+}
+
+export function isWordToLearn(lessonNumber: number, es: string): boolean {
+  return Boolean(loadState()[toWordKey(lessonNumber, es)]?.toLearn)
+}
+
+/** Слова списка «Учить» в порядке уроков. */
+export function getToLearnWords(): { lessonNumber: number; es: string; ru: string; asset?: string; hint?: string }[] {
+  const state = loadState()
+  const out: { lessonNumber: number; es: string; ru: string; asset?: string; hint?: string }[] = []
+  for (const lesson of ALL_LESSON_WORDS) {
+    for (const group of lesson.groups) {
+      for (const w of group.entries) {
+        if (state[toWordKey(lesson.lessonNumber, w.es)]?.toLearn) {
+          out.push({ lessonNumber: lesson.lessonNumber, es: w.es, ru: w.ru, asset: w.asset, hint: w.hint })
+        }
+      }
+    }
+  }
+  return out
 }

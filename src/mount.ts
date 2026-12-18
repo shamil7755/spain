@@ -3,6 +3,7 @@ import { panelHint, panelTitle } from './content'
 import { addToHomeScreen, checkHomeScreen } from './auth/telegramUi'
 import { createSection1TopicList } from './section1/render'
 import { createSection3Categories } from './section3/render'
+import { createSetsPanel } from './section2/render'
 import { createSettingsPanel } from './settings/render'
 import { playUiSound } from './settings/uiSounds'
 import { pulse } from './settings/motion'
@@ -241,6 +242,8 @@ export function mountApp(root: HTMLElement, options: MountOptions = {}): void {
           getLessonProgress: (lessonNumber) => getLessonMasteredCount(lessonNumber),
         })
       )
+    } else if (tab === '2') {
+      body.appendChild(createSetsPanel())
     } else if (tab === '3') {
       body.appendChild(createSection3Categories({ onOpenReview: openReview }))
     } else if (tab === '4') {
