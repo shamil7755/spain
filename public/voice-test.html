@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Проверка голоса</title>
+    <!--
+      Временная страница: работает ли на телефоне запись с микрофона и встроенное
+      распознавание речи. Без входа, ничего не сохраняет и никуда не отправляет.
+      Открывается из «Настроек» (в режиме приложения с ярлыка) или прямо в Safari по адресу
+      /voice-test.html — так можно сравнить оба режима. Убрать, когда способ будет выбран.
+    -->
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: calc(env(safe-area-inset-top, 0px) + 14px) 16px calc(env(safe-area-inset-bottom, 0px) + 24px);
+        background: #0f1115;
+        color: #e8eaef;
+        font: 15px/1.45 -apple-system, system-ui, 'Segoe UI', Roboto, sans-serif;
+      }
+      a.back {
+        color: #a99bff;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      h1 {
+        margin: 10px 0 6px;
+        font-size: 1.5rem;
+      }
+      .note,
+      .env {
+        margin: 0 0 12px;
+        color: #9aa3b2;
+        font-size: 0.88rem;
+      }
+      .env {
+        color: #cfd5e1;
+      }
+      button {
+        display: block;
+        width: 100%;
+        margin: 0 0 8px;
+        padding: 12px 14px;
+        border-radius: 12px;
+        border: 1px solid #8b7cf6;
+        background: rgba(139, 124, 246, 0.16);
+        color: #e8eaef;
+        font: inherit;
+        font-weight: 700;
+        text-align: left;
+      }
+      button:disabled {
+        opacity: 0.45;
+      }
+      button.secondary {
+        border-color: #2a2f3a;
+        background: #171a21;
+        text-align: center;
+      }
+      .verdict {
+        margin: 0 0 6px;
+        padding: 8px 10px;
+        border-radius: 9px;
+        font-weight: 600;
+        font-size: 0.9rem;
+      }
+      .ok {
+        background: rgba(34, 197, 94, 0.14);
+        color: #4ade80;
+      }
+      .fail {
+        background: rgba(239, 68, 68, 0.14);
+        color: #f87171;
+      }
+      audio {
+        width: 100%;
+        margin: 4px 0 10px;
+      }
+      pre {
+        margin: 6px 0 0;
+        padding: 10px;
+        border-radius: 10px;
+        background: #171a21;
+        color: #9aa3b2;
+        font: 12px/1.5 ui-monospace, Menlo, monospace;
+        white-space: pre-wrap;
+        word-break: break-word;
+      }
+    </style>
+  </head>
+  <body>
+    <a class="back" href="index.html">← В приложение</a>
+    <h1>🎙 Проверка голоса</h1>
+    <p class="note">
+      Закрой приложение полностью (смахни вверх), открой и сразу зайди сюда. Нажимай кнопки по порядку, говори
+      вслух громко. В конце нажми «Скопировать отчёт» и вставь его в чат.
+    </p>
+    <p class="env" id="env"></p>
+    <button type="button" id="b1">1. Записать голос 3 секунды</button>
+    <button type="button" id="b2">2. Распознать по-испански: скажи «hola»</button>
+    <button type="button" id="b3">3. Распознать по-русски: скажи «привет»</button>
+    <button type="button" id="b4">4. Записать ещё раз в режиме «play-and-record»</button>
+    <div id="verdicts"></div>
+    <audio id="player" controls hidden></audio>
+    <button type="button" class="secondary" id="copy">📋 Скопировать отчёт</button>
+    <pre id="log"></pre>
+    <script>
+      (function () {
+        'use strict'
+        var PAGE = 'voice-test v2'
+        var t0 = Date.now()
+        var lines = []
+        var logEl = document.getElementById('log')
+        var verdictsEl = document.getElementById('verdicts')
+        var player = document.getElementById('player')
+        var buttons = [b('b1'), b('b2'), b('b3'), b('b4')]
+
+        function b(id) {
+          return document.getElementById(id)
+        }
+        function show() {
+          logEl.textContent = lines.join('\n')
+        }
+        function log(s) {
+          lines.push(((Date.now() - t0) / 1000).toFixed(1) + ' с — ' + s)
+          show()
+        }
+        function verdict(ok, s) {
+          var d = document.createElement('div')
+          d.className = 'verdict ' + (ok ? 'ok' : 'fail')
+          d.textContent = (ok ? '✅ ' : '❌ ') + s
+          verdictsEl.appendChild(d)
+          lines.push('ИТОГ ' + (ok ? '✅' : '❌') + ' ' + s)
+          show()
+        }
+
+        // ---------- окружение ----------
+        var ua = navigator.userAgent
+        var m = ua.match(/OS (\d+)_(\d+)(?:_(\d+))? like Mac OS X/)
+        var ios = m ? 'iOS ' + m[1] + '.' + m[2] + (m[3] ? '.' + m[3] : '') : 'не iOS'
+        var standalone = navigator.standalone === true || window.matchMedia('(display-mode: standalone)').matches
+        var SR = window.SpeechRecognition || window.webkitSpeechRecognition
+        var env = [
+          ios,
+          standalone ? 'открыто с ярлыка (как приложение)' : 'открыто во вкладке браузера',
+          'распознавание: ' + (SR ? 'есть' : 'нет'),
+          'запись: ' + (window.MediaRecorder ? 'есть' : 'нет'),
+          'audioSession: ' + (navigator.audioSession ? navigator.audioSession.type : 'нет'),
+        ].join(' · ')
+        document.getElementById('env').textContent = env
+        lines.push(PAGE + ' · ' + new Date().toLocaleString('ru-RU'))
+        lines.push('Окружение: ' + env)
+        lines.push('UA: ' + ua)
+        show()
+
+        // ---------- одна проверка за раз ----------
+        var busy = false
+        function run(fn) {
+          return function () {
+            if (busy) return
+            busy = true
+            buttons.forEach(function (x) {
+              x.disabled = true
+            })
+            fn(function () {
+              busy = false
+              buttons.forEach(function (x) {
+                x.disabled = false
+              })
+            })
+          }
+        }
+
+        function pickType() {
+          if (!window.MediaRecorder || !MediaRecorder.isTypeSupported) return ''
+          var types = ['audio/mp4', 'audio/webm;codecs=opus', 'audio/webm', 'audio/aac']
+          for (var i = 0; i < types.length; i++) if (MediaRecorder.isTypeSupported(types[i])) return types[i]
+          return ''
+        }
+
+        function listInputs() {
+          if (!navigator.mediaDevices || !navigator.mediaDevices.enumerateDevices) return
+          navigator.mediaDevices
+            .enumerateDevices()
+            .then(function (ds) {
+              var ins = ds
+                .filter(function (d) {
+                  return d.kind === 'audioinput'
+                })
+                .map(function (d) {
+                  return d.label || '(без названия)'
+                })
+              log('микрофоны в системе: ' + (ins.length ? ins.join(', ') : 'не найдены'))
+            })
+            .catch(function () {})
+        }
+
+        // ---------- запись с микрофона ----------
+        function recordTest(playAndRecord) {
+          return function (done) {
+            var title = playAndRecord ? 'Запись (play-and-record)' : 'Запись'
+            // Измеритель громкости создаём прямо в нажатии: созданный позже iOS держит на паузе.
+            var Ctx = window.AudioContext || window.webkitAudioContext
+            var ctx = null
+            try {
+              ctx = Ctx ? new Ctx() : null
+              if (ctx && ctx.resume) ctx.resume().catch(function () {})
+            } catch (e) {
+              log('измеритель громкости не создался: ' + e.message)
+            }
+            var sessionBefore = navigator.audioSession ? navigator.audioSession.type : null
+            if (navigator.audioSession) {
+              try {
+                navigator.audioSession.type = playAndRecord ? 'play-and-record' : 'auto'
+                log('audioSession: ' + sessionBefore + ' → ' + navigator.audioSession.type)
+              } catch (e) {
+                log('audioSession не меняется: ' + e.message)
+              }
+            }
+            function restoreSession() {
+              if (navigator.audioSession && sessionBefore) {
+                try {
+                  navigator.audioSession.type = sessionBefore
+                } catch (e) {}
+              }
+            }
+
+            if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder) {
+              verdict(false, title + ': в этом режиме недоступна')
+              restoreSession()
+              done()
+              return
+            }
+            log(title + ': прошу микрофон…')
+            navigator.mediaDevices.getUserMedia({ audio: true }).then(
+              function (stream) {
+                var track = stream.getAudioTracks()[0]
+                log(
+                  'микрофон дан: «' + (track ? track.label : '?') + '», muted=' + (track && track.muted) +
+                    ', enabled=' + (track && track.enabled) + ', state=' + (track && track.readyState)
+                )
+                try {
+                  log('настройки: ' + JSON.stringify(track.getSettings()))
+                } catch (e) {}
+                if (track) {
+                  track.onmute = function () {
+                    log('⚠ iOS выключил микрофон (mute)')
+                  }
+                  track.onunmute = function () {
+                    log('iOS включил микрофон (unmute)')
+                  }
+                  track.onended = function () {
+                    log('⚠ микрофон отключён (ended)')
+                  }
+                }
+                listInputs()
+
+                // громкость по секундам
+                var peak = 0
+                var secPeak = 0
+                var ticks = 0
+                var levels = []
+                var timer = null
+                if (ctx) {
+                  try {
+                    var src = ctx.createMediaStreamSource(stream)
+                    var an = ctx.createAnalyser()
+                    an.fftSize = 2048
+                    var silent = ctx.createGain()
+                    silent.gain.value = 0 // Safari считает анализатор, только если он подключён к выходу
+                    src.connect(an)
+                    an.connect(silent)
+                    silent.connect(ctx.destination)
+                    var buf = new Float32Array(an.fftSize)
+                    timer = setInterval(function () {
+                      an.getFloatTimeDomainData(buf)
+                      for (var i = 0; i < buf.length; i++) {
+                        var v = Math.abs(buf[i])
+                        if (v > secPeak) secPeak = v
+                      }
+                      if (++ticks % 10 === 0) {
+                        levels.push(Math.round(secPeak * 100))
+                        if (secPeak > peak) peak = secPeak
+                        secPeak = 0
+                      }
+                    }, 100)
+                    log('измеритель: ' + ctx.state + ', ' + ctx.sampleRate + ' Гц')
+                  } catch (e) {
+                    log('измеритель не подключился: ' + e.message)
+                  }
+                }
+
+                var type = pickType()
+                var rec
+                try {
+                  rec = type ? new MediaRecorder(stream, { mimeType: type }) : new MediaRecorder(stream)
+                } catch (e) {
+                  rec = new MediaRecorder(stream)
+                }
+                var chunks = []
+                rec.ondataavailable = function (e) {
+                  if (e.data && e.data.size) chunks.push(e.data)
+                }
+                rec.onerror = function (e) {
+                  log('ошибка записи: ' + (e.error ? e.error.name + ' ' + e.error.message : '?'))
+                }
+                rec.onstop = function () {
+                  if (timer) clearInterval(timer)
+                  if (secPeak > peak) peak = secPeak
+                  var ctxState = ctx ? ctx.state : '—'
+                  stream.getTracks().forEach(function (t) {
+                    t.stop()
+                  })
+                  if (ctx && ctx.close) ctx.close().catch(function () {})
+                  restoreSession()
+                  var blob = new Blob(chunks, { type: rec.mimeType || type || 'audio/mp4' })
+                  var kb = blob.size / 1024
+                  log(
+                    'записано: ' + chunks.length + ' кусков, ' + kb.toFixed(1) + ' КБ, ' + (blob.type || '?') +
+                      '; muted в конце=' + (track && track.muted)
+                  )
+                  log('громкость по секундам: ' + (levels.length ? levels.join('%, ') + '%' : 'нет данных') + ' (измеритель: ' + ctxState + ')')
+                  player.src = URL.createObjectURL(blob)
+                  player.hidden = false
+                  var meterWorks = ctxState === 'running' && levels.length > 0
+                  var heard = meterWorks ? peak > 0.02 : kb > 6
+                  if (heard) {
+                    verdict(true, title + ': микрофон слышит' + (meterWorks ? ' (громкость до ' + Math.round(peak * 100) + '%)' : '') + ', нажми ▶ и послушай')
+                  } else {
+                    verdict(false, title + ': тишина' + (track && track.muted ? ' — iOS выключил микрофон' : '') + ' (' + kb.toFixed(1) + ' КБ)')
+                  }
+                  done()
+                }
+                rec.start(500)
+                log(title + ': пишу 3 секунды — говори вслух')
+                setTimeout(function () {
+                  try {
+                    rec.stop()
+                  } catch (e) {
+                    log('не остановилась: ' + e.message)
+                  }
+                }, 3000)
+              },
+              function (err) {
+                log('микрофон не дали: ' + err.name + ' — ' + err.message)
+                if (ctx && ctx.close) ctx.close().catch(function () {})
+                restoreSession()
+                verdict(false, title + ': нет доступа к микрофону (' + err.name + ')')
+                done()
+              }
+            )
+          }
+        }
+
+        // ---------- встроенное распознавание ----------
+        var EVENTS = {
+          start: 'запущено',
+          audiostart: 'микрофон открыт',
+          soundstart: 'слышу звук',
+          speechstart: 'слышу речь',
+          speechend: 'речь закончилась',
+          soundend: 'звук закончился',
+          audioend: 'микрофон закрыт',
+        }
+        function speechTest(lang, word, title) {
+          return function (done) {
+            if (!SR) {
+              verdict(false, title + ': встроенного распознавания здесь нет')
+              done()
+              return
+            }
+            var rec = new SR()
+            rec.lang = lang
+            rec.interimResults = true // на iPhone итог без промежуточных иногда не приходит вовсе
+            rec.continuous = false
+            rec.maxAlternatives = 1
+            var heard = ''
+            var lastError = ''
+            var finished = false
+            var stopTimer = null
+            var killTimer = null
+            function finish() {
+              if (finished) return
+              finished = true
+              clearTimeout(stopTimer)
+              clearTimeout(killTimer)
+              if (heard) verdict(true, title + ': услышал «' + heard + '»')
+              else verdict(false, title + ': ничего не распознал' + (lastError ? ' (' + lastError + ')' : ''))
+              done()
+            }
+            Object.keys(EVENTS).forEach(function (ev) {
+              rec['on' + ev] = function () {
+                log(title + ': ' + EVENTS[ev])
+              }
+            })
+            rec.onresult = function (e) {
+              var text = ''
+              for (var i = 0; i < e.results.length; i++) text += e.results[i][0].transcript
+              var isFinal = e.results[e.results.length - 1].isFinal
+              if (text.trim()) heard = text.trim()
+              log(title + ': ' + (isFinal ? 'итог' : 'на лету') + ' «' + text + '»')
+              if (isFinal) {
+                try {
+                  rec.stop()
+                } catch (x) {}
+              }
+            }
+            rec.onnomatch = function () {
+              log(title + ': не разобрал слова')
+            }
+            rec.onerror = function (e) {
+              lastError = e.error + (e.message ? ' — ' + e.message : '')
+              log(title + ': ошибка ' + lastError)
+            }
+            rec.onend = function () {
+              log(title + ': закончено')
+              finish()
+            }
+            // Через 8 секунд останавливаем мягко (stop отдаёт то, что успело распознаться),
+            // и только если не остановилось — обрываем.
+            stopTimer = setTimeout(function () {
+              log(title + ': 8 секунд — останавливаю')
+              try {
+                rec.stop()
+              } catch (x) {}
+              killTimer = setTimeout(function () {
+                log(title + ': не остановилось — обрываю')
+                try {
+                  rec.abort()
+                } catch (x) {}
+                finish()
+              }, 3000)
+            }, 8000)
+            try {
+              rec.start()
+              log(title + ': скажи «' + word + '»')
+            } catch (e) {
+              lastError = e.message
+              log(title + ': не запустилось — ' + e.message)
+              finish()
+            }
+          }
+        }
+
+        b('b1').addEventListener('click', run(recordTest(false)))
+        b('b2').addEventListener('click', run(speechTest('es-ES', 'hola', 'Испанский')))
+        b('b3').addEventListener('click', run(speechTest('ru-RU', 'привет', 'Русский')))
+        b('b4').addEventListener('click', run(recordTest(true)))
+
+        // ---------- отчёт ----------
+        var copyBtn = b('copy')
+        copyBtn.addEventListener('click', function () {
+          var text = lines.join('\n')
+          function selectLog() {
+            var r = document.createRange()
+            r.selectNodeContents(logEl)
+            var s = window.getSelection()
+            s.removeAllRanges()
+            s.addRange(r)
+            copyBtn.textContent = 'Текст выделен — нажми «Скопировать» в меню'
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              copyBtn.textContent = '✅ Скопировано — вставь в чат'
+            }, selectLog)
+          } else {
+            selectLog()
+          }
+        })
+      })()
+    </script>
+  </body>
+</html>
