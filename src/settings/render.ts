@@ -8,6 +8,7 @@ import {
 } from './uiSounds'
 import { getMotionEnabled, setMotionEnabled } from './motion'
 import { PALETTES, getPalette, setPalette } from './palette'
+import { createVoiceTestGroup } from './voiceTest'
 
 function h<K extends keyof HTMLElementTagNameMap>(tag: K, className?: string, text?: string): HTMLElementTagNameMap[K] {
   const node = document.createElement(tag)
@@ -150,7 +151,7 @@ export function createSettingsPanel(): HTMLElement {
   motion.append(h('h2', 'settings-group-title', 'Анимации'))
   motion.append(switchRow('Анимации и конфетти', getMotionEnabled(), setMotionEnabled))
 
-  root.append(createColorsGroup(), motion, createSoundsGroup(), createVersionNote())
+  root.append(createVoiceTestGroup(), createColorsGroup(), motion, createSoundsGroup(), createVersionNote())
   return root
 }
 
