@@ -19,7 +19,7 @@ export function createVoiceTestGroup(): HTMLElement {
 
   const link = document.createElement('a')
   link.className = 'voice-test-btn'
-  link.href = 'voice-test.html?v=2'
+  link.href = 'voice-test.html?v=3'
   link.textContent = 'Открыть проверку голоса →'
 
   group.append(title, note, link)
