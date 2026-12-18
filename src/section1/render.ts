@@ -47,7 +47,7 @@ export function createSection1TopicList(options: Section1ListOptions): HTMLEleme
     bar.append(fill)
     body.append(title, status, bar)
     card.append(num, body)
-    card.setAttribute('aria-label', `${topic.title}: ${status.textContent}`)
+    card.setAttribute('aria-label', `Урок ${lessonNum}. ${topic.title}: ${status.textContent}`)
 
     if (isEmpty) {
       // Урок ещё не наполнен словами — не даём открыть пустой экран изучения.

@@ -1,4 +1,5 @@
 import { ALL_LESSON_WORDS } from '../section1/lessons'
+import { getLessonTitle } from '../section1'
 import { flattenLessonWords } from '../section1/flattenLessonWords'
 import { getCardImageSrc } from '../section1/cardImages'
 import { playUiSound } from '../settings/uiSounds'
@@ -151,7 +152,7 @@ export function createSetsPanel(): HTMLElement {
         : ''
     } else {
       const marked = list.filter((r) => isWordToLearn(r.lessonNumber, r.es)).length
-      summary.textContent = `Урок ${view} · ${list.length} слов${marked ? ` · в «Учить»: ${marked}` : ''}`
+      summary.textContent = `${getLessonTitle(view)} · ${list.length} слов${marked ? ` · в «Учить»: ${marked}` : ''}`
     }
     if (list.length === 0) {
       table.append(
@@ -230,7 +231,7 @@ export function createSetsPanel(): HTMLElement {
     if (view === 'learn') return
     const list = rows()
     const marked = list.filter((r) => isWordToLearn(r.lessonNumber, r.es)).length
-    summary.textContent = `Урок ${view} · ${list.length} слов${marked ? ` · в «Учить»: ${marked}` : ''}`
+    summary.textContent = `${getLessonTitle(view)} · ${list.length} слов${marked ? ` · в «Учить»: ${marked}` : ''}`
   }
 
   syncToggles()

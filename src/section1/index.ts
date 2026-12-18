@@ -10,13 +10,17 @@ export function getSection1Panel(): { heading: string; hint: string } {
   return { ...cfg.panel }
 }
 
+/** Тема урока («Настоящее время. Глаголы на «-ar»»); если темы нет — «Урок N». */
+export function getLessonTitle(n: number): string {
+  return cfg.topics.titles?.[n - 1] ?? cfg.topics.titleFormat.replaceAll('{n}', String(n))
+}
+
 export function getSection1Topics(): readonly Section1Topic[] {
-  const { count, titleFormat } = cfg.topics
-  return Array.from({ length: count }, (_, i) => {
+  return Array.from({ length: cfg.topics.count }, (_, i) => {
     const n = i + 1
     return {
       id: `lesson-${n}`,
-      title: titleFormat.replaceAll('{n}', String(n)),
+      title: getLessonTitle(n),
     }
   })
 }

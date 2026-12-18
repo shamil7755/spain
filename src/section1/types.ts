@@ -6,6 +6,8 @@ export type Section1Settings = {
   topics: {
     count: number
     titleFormat: string
+    /** Тема урока по курсу «Полиглот» — показывается вместо «Урок N» (номер и так виден слева). */
+    titles?: string[]
   }
 }
 
