@@ -3,6 +3,7 @@ import { getLessonTitle } from '../section1'
 import { flattenLessonWords } from '../section1/flattenLessonWords'
 import { getCardImageSrc } from '../section1/cardImages'
 import { playUiSound } from '../settings/uiSounds'
+import { pulse } from '../settings/motion'
 import { getToLearnWords, isWordToLearn, setWordToLearn } from '../section3/progress'
 
 type Field = 'image' | 'es' | 'ru'
@@ -12,6 +13,25 @@ type View = 'learn' | number
 
 const COLS_KEY = 'mnemonic-sets-columns-v1'
 const VIEW_KEY = 'mnemonic-sets-view-v1'
+const SHUFFLE_KEY = 'mnemonic-sets-shuffle-v1'
+
+function rowKey(r: Row): string {
+  return `${r.lessonNumber}:${r.es}`
+}
+
+/** Случайный порядок слов (Фишер — Йетс). Если вышел тот же, что был, — тасуем ещё раз. */
+function shuffledOrder(list: Row[], previous: Map<string, number> | null): Map<string, number> {
+  const keys = list.map(rowKey)
+  const same = (): boolean => keys.every((k, i) => previous?.get(k) === i)
+  for (let attempt = 0; attempt < 5; attempt++) {
+    for (let i = keys.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1))
+      ;[keys[i], keys[j]] = [keys[j], keys[i]]
+    }
+    if (keys.length < 2 || !previous || !same()) break
+  }
+  return new Map(keys.map((k, i) => [k, i]))
+}
 
 const LESSONS = ALL_LESSON_WORDS.filter((l) => l.groups.some((g) => g.entries.length > 0))
 
@@ -83,7 +103,7 @@ export function createSetsPanel(): HTMLElement {
     b.addEventListener('click', () => {
       cols[c.field] = !cols[c.field]
       save(COLS_KEY, JSON.stringify(cols))
-      playUiSound('tab')
+      playUiSound('tap')
       syncToggles()
       renderTable()
     })
@@ -91,9 +111,63 @@ export function createSetsPanel(): HTMLElement {
     toggles.append(b)
   }
 
+  // ---- Порядок слов: «Перемешать» / «По порядку» ----
+  // Режим перемешивания запоминается: включил — и все уроки открываются вперемешку,
+  // пока не нажмёшь «По порядку». Сам порядок держится, пока не нажмёшь «Перемешать»
+  // ещё раз или не сменишь урок, — скрытие столбцов и отметки его не сбивают.
+  const orderRow = make('div', 'sets-order')
+  const shuffleBtn = make('button', 'sets-order-btn sets-order-btn--shuffle')
+  shuffleBtn.type = 'button'
+  const inOrderBtn = make('button', 'sets-order-btn', '↩ По порядку')
+  inOrderBtn.type = 'button'
+  orderRow.append(shuffleBtn, inOrderBtn)
+
+  let shuffleOn = false
+  try {
+    shuffleOn = localStorage.getItem(SHUFFLE_KEY) === '1'
+  } catch {
+    /* хранилище недоступно — по умолчанию по порядку */
+  }
+  /** Место каждого слова в текущем перемешивании; null — перемешать заново при показе. */
+  let order: Map<string, number> | null = null
+
+  shuffleBtn.addEventListener('click', () => {
+    shuffleOn = true
+    save(SHUFFLE_KEY, '1')
+    order = shuffledOrder(rows(), order)
+    playUiSound('tap')
+    syncOrderBtns()
+    renderTable()
+    pulse(table, 'fx-fade-in')
+  })
+  inOrderBtn.addEventListener('click', () => {
+    shuffleOn = false
+    save(SHUFFLE_KEY, '0')
+    order = null
+    playUiSound('tap')
+    syncOrderBtns()
+    renderTable()
+    pulse(table, 'fx-fade-in')
+  })
+
+  function syncOrderBtns(): void {
+    shuffleBtn.textContent = shuffleOn ? '🔀 Перемешать ещё' : '🔀 Перемешать'
+    shuffleBtn.setAttribute('aria-pressed', String(shuffleOn))
+    inOrderBtn.hidden = !shuffleOn
+  }
+
+  /** Слова текущего списка в показываемом порядке. */
+  function orderedRows(): Row[] {
+    const list = rows()
+    if (!shuffleOn) return list
+    if (!order) order = shuffledOrder(list, null)
+    const pos = (r: Row): number => order!.get(rowKey(r)) ?? Number.MAX_SAFE_INTEGER
+    return [...list].sort((a, b) => pos(a) - pos(b))
+  }
+
   const summary = make('p', 'sets-summary')
   const table = make('div', 'sets-table')
-  root.append(picker, toggles, summary, table)
+  root.append(picker, toggles, orderRow, summary, table)
 
   function syncToggles(): void {
     for (const [f, b] of toggleBtns) b.setAttribute('aria-pressed', String(cols[f]))
@@ -108,6 +182,7 @@ export function createSetsPanel(): HTMLElement {
   function select(next: View): void {
     if (next === view) return
     view = next
+    order = null
     save(VIEW_KEY, String(view))
     playUiSound('tab')
     syncPicker()
@@ -144,7 +219,7 @@ export function createSetsPanel(): HTMLElement {
   }
 
   function renderTable(): void {
-    const list = rows()
+    const list = orderedRows()
     table.replaceChildren()
     if (view === 'learn') {
       summary.textContent = list.length
@@ -199,7 +274,7 @@ export function createSetsPanel(): HTMLElement {
 
       know.addEventListener('click', () => {
         setWordToLearn(r.lessonNumber, r.es, false)
-        playUiSound('tab')
+        playUiSound('know')
         if (view === 'learn') {
           row.classList.add('is-leaving')
           setTimeout(() => {
@@ -215,7 +290,7 @@ export function createSetsPanel(): HTMLElement {
       })
       dunno.addEventListener('click', () => {
         setWordToLearn(r.lessonNumber, r.es, true)
-        playUiSound('tab')
+        playUiSound('learn')
         row.classList.remove('is-known')
         row.classList.add('is-learn')
         syncPicker()
@@ -235,6 +310,7 @@ export function createSetsPanel(): HTMLElement {
   }
 
   syncToggles()
+  syncOrderBtns()
   syncPicker()
   renderTable()
   return root
