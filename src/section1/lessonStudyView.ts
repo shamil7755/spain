@@ -6,6 +6,7 @@ import { normalizeWord } from '../shared/wordKey'
 import { playUiSound } from '../settings/uiSounds'
 import { burstConfetti, pulse } from '../settings/motion'
 import { getVisibilityPrefs, toggleGlobalFieldVisible, type VisibleField } from './visibilityPrefs'
+import { createVoiceMode } from './voiceMode'
 
 /** Слово карточки + свой номер урока — нужен на каждом слове, а не один на всю сессию,
  *  чтобы можно было прогонять подборку из нескольких уроков сразу (блок 3). */
@@ -93,7 +94,10 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
   backBtn.className = 'lesson-study-back lesson-study-back--top'
   backBtn.textContent = '←'
   backBtn.setAttribute('aria-label', 'Назад')
-  backBtn.addEventListener('click', onBack)
+  backBtn.addEventListener('click', () => {
+    voice.stop()
+    onBack()
+  })
 
   // Глобальный режим показа: скрывает/открывает картинку, ES или RU сразу на всех
   // карточках всех уроков (хранится в src/section1/visibilityPrefs.ts).
@@ -142,6 +146,17 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
   }
   syncVisToggleButtons()
 
+  // Голосовой режим: кнопка 🎙 сразу после переключателей показа (см. voiceMode.ts).
+  const voice = createVoiceMode({
+    root,
+    currentCard: () => (hasCurrentWord() && currentEs ? { es: currentEs, ru: currentRu } : null),
+    allCards: () => words.map((w) => ({ es: w.es, ru: w.ru })),
+    isBusy: () => swipeAnimating,
+    answer: (action) => {
+      if (!swipeAnimating && hasCurrentWord()) submitCurrentAnswer(action)
+    },
+  })
+
   const lessonLabel = document.createElement('p')
   lessonLabel.className = 'lesson-study-lesson-label'
 
@@ -172,7 +187,7 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
   imgWrap.append(img, imgPlaceholder)
   // Сердечки на карточке не висят постоянно: всплывают поверх картинки только после «знаю».
   hearts.setAttribute('aria-live', 'polite')
-  topbar.append(backBtn, visToggles, lessonLabel, topCounter)
+  topbar.append(backBtn, visToggles, voice.button, lessonLabel, topCounter)
   visual.append(topbar, imgWrap, hearts)
 
   const wordsBlock = document.createElement('div')
@@ -494,6 +509,7 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
     // Ответ фиксируется сразу; сама смена карточки может быть отложена (см. revealBeforeAdvancing) —
     // блокируем повторный ввод на всё время этой паузы, а не только на анимацию свайпа.
     swipeAnimating = true
+    voice.onAnswered()
     for (const b of actionButtons) {
       b.disabled = true
     }
@@ -630,6 +646,7 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
       if (!restartBtn.isConnected) {
         actions.appendChild(restartBtn)
       }
+      voice.onCardShown()
       return
     }
 
@@ -657,6 +674,7 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
       for (const b of actionButtons) {
         b.disabled = true
       }
+      voice.onCardShown()
       return
     }
     if (cursor >= timeline.length) return
@@ -712,6 +730,7 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
       b.disabled = false
     }
     pulse(swipeCard, 'fx-card-in')
+    voice.onCardShown()
   }
 
   function nextCard(): void {
@@ -895,7 +914,7 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
   renderCounter()
   showCard()
 
-  swipeCard.append(scroll, actions)
+  swipeCard.append(scroll, voice.status, actions)
   root.append(fillKnow, fillLearn, swipeCard)
 
   return root

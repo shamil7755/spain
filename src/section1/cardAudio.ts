@@ -35,6 +35,11 @@ export function getCardAudioSrc(lessonNumber: number, es: string, asset?: string
 
 let player: HTMLAudioElement | null = null
 
+/** Звучит ли сейчас слово карточки — голосовой режим в это время не слушает, иначе «услышит» запись. */
+export function isCardAudioPlaying(): boolean {
+  return Boolean(player && !player.paused && !player.ended)
+}
+
 /**
  * @returns проигрываемый `<audio>`-элемент (чтобы вызывающий мог подписаться на `ended`),
  *   либо `null`, если для слова нет звукового файла — тогда ничего не проигрывается.
