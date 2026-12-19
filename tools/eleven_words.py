@@ -19,6 +19,12 @@
 только такие варианты. Так ставят дубль, выбранный на слух, или записанный другим текстом с тем же
 звучанием: «Ben.» для «ven» (в испанском v = b), «ayí,» для «allí».
 
+Теория урока (lessons/lesson-XX/theory.json) — тем же голосом:
+    python tools/eleven_words.py texts --theory 1
+        примеры теории, для которых нет записи ни в теории, ни среди слов уроков
+    python tools/eleven_words.py install файл.json --theory 1
+        лучшие варианты ложатся в src/assets/theory-audio/lesson-01/ (имя — theory_key)
+
 Голос, модель и настройки: tools/eleven-voice.md.
 """
 import argparse
@@ -44,6 +50,9 @@ ROOT = Path(__file__).resolve().parent.parent
 AUDIO = ROOT / "src" / "assets" / "audio"
 MEDIA_DONE = ROOT / "tools" / ".media-done.json"
 REPORT = ROOT / "tools" / "eleven-report.md"
+THEORY_AUDIO = ROOT / "src" / "assets" / "theory-audio"
+THEORY_REPORT = ROOT / "tools" / "eleven-theory-report.md"
+LESSONS = ROOT / "src" / "section1" / "lessons"
 BAD_NAME = set('\\/:*?"<>|')
 GOOD = 0.8
 
@@ -252,15 +261,239 @@ def cmd_install(args) -> int:
     return 0
 
 
+# ---------- Теория урока ----------
+
+def theory_key(say: str) -> str:
+    """Имя файла записи теории. Копия theoryAudioKey из src/section1/theory/theoryAudio.ts.
+
+    «¿Tú trabajas?» → «tu-trabajas-q», «Él no habla.» → «el-no-habla»: у вопроса своё имя,
+    он звучит иначе, чем утверждение.
+    """
+    base = asset_key(re.sub(r'[¿?¡!.,;:…«»"]', " ", say))
+    return f"{base}-q" if say.rstrip().endswith("?") else base
+
+
+def theory_take_key(text: str) -> str:
+    """Как take_key, но вопрос и утверждение — разные тексты («Tú tomas.» ≠ «¿Tú tomas?»)."""
+    return take_key(text) + ("?" if text.rstrip().endswith("?") else "")
+
+
+def end_height(mp3: Path) -> float:
+    """Насколько конец фразы выше самого низкого места, в полутонах (высота голоса по YIN).
+
+    Вопрос в испанском кончается подъёмом голоса: у «¿Tú trabajas?» около 6, а утверждение
+    падает — меньше 2. Считаются только громкие кадры: тихий выдох после слова сбивал оценку.
+    """
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(mp3), "-f", "f32le", "-ac", "1", "-ar", "16000", "-"],
+                         capture_output=True, check=True).stdout
+    x = np.frombuffer(raw, dtype=np.float32)
+    sr, frame, hop = 16000, 640, 320
+    tau_min, tau_max = sr // 450, sr // 110
+    frames = []
+    for start in range(0, len(x) - frame, hop):
+        w = x[start:start + frame]
+        rms = float(np.sqrt(np.mean(w ** 2)))
+        f0 = 0.0
+        if rms >= 0.01:
+            w = w - w.mean()
+            d = np.array([np.sum((w[:frame - tau_max] - w[t:t + frame - tau_max]) ** 2) for t in range(tau_max + 1)])
+            c = np.ones_like(d)
+            c[1:] = d[1:] * np.arange(1, len(d)) / np.maximum(np.cumsum(d[1:]), 1e-9)
+            cand = np.where(c[tau_min:] < 0.15)[0]
+            if len(cand):
+                t = cand[0] + tau_min
+                while t + 1 < len(c) and c[t + 1] < c[t]:
+                    t += 1
+                f0 = sr / t
+        frames.append((f0, rms))
+    if not frames:
+        return 0.0
+    peak = max(r for _, r in frames)
+    loud = [f for f, r in frames if f and r >= 0.12 * peak]
+    clean = []
+    for j, f in enumerate(loud):  # скачки на октаву — ошибки измерения
+        near = loud[max(0, j - 2):j] + loud[j + 1:j + 3]
+        if near and not 0.62 < f / float(np.median(near)) < 1.6:
+            continue
+        clean.append(f)
+    if len(clean) < 4:
+        return 0.0
+    return float(12 * np.log2(np.median(clean[-3:]) / min(clean)))
+
+
+def tone_ok(say: str, heard: str, height: float) -> int:
+    """Совпала ли интонация. Вопрос: Whisper услышал «?» или голос в конце поднялся.
+    Утверждение: ни «!», ни «?» («¡Gente!» — сказано с нажимом) и голос в конце не поднят."""
+    if say.rstrip().endswith("?"):
+        return int("?" in heard or height >= 2.5)
+    if say.rstrip().endswith("!"):
+        return 1
+    return int("!" not in heard and "?" not in heard and height < 2.5)
+
+
+def theory_says(lesson: int) -> list:
+    """Всё, что звучит в теории урока (поле say или текст примера), в порядке экрана."""
+    data = json.loads((LESSONS / f"lesson-{lesson:02d}" / "theory.json").read_text("utf-8"))
+    out = []
+
+    def add(text):
+        if text and text not in out:
+            out.append(text)
+
+    def ex_say(ex):
+        say = ex.get("say")
+        return None if say is False else (say or re.sub(r"\*\*|==|__", "", ex["es"]))
+
+    for section in data["sections"]:
+        for b in section["blocks"]:
+            kind = b["type"]
+            if kind == "rule":
+                for ex in b.get("examples", []):
+                    add(ex_say(ex))
+            elif kind in ("examples",):
+                for ex in b["items"]:
+                    add(ex_say(ex))
+            elif kind == "pattern":
+                for ex in b["examples"]:
+                    add(ex_say(ex))
+            elif kind == "letters":
+                for row in b["rows"]:
+                    add(ex_say(row["example"]))
+            elif kind == "pairs":
+                for row in b["rows"]:
+                    add(None if row.get("say") is False else (row.get("say") or row["es"]))
+            elif kind == "conj":
+                add(b["verb"])
+                for row in b["rows"]:
+                    add(row.get("say") or None)
+            elif kind == "check":
+                for item in b["items"]:
+                    add(item.get("say"))
+    return out
+
+
+def word_audio() -> dict:
+    """Ключ записи слова → это вопрос? (по words.json). Только слова, у которых файл есть."""
+    files = {asset_key(f.stem) for f in AUDIO.glob("lesson-*/*.mp3")}
+    out = {}
+    for _, e in entries():
+        key = asset_key(e.get("asset") or e["es"])
+        if key in files:
+            out[key] = out.get(key, False) or e["es"].rstrip().endswith("?")
+    for key in files:
+        out.setdefault(key, False)
+    return out
+
+
+def theory_todo(lesson: int, redo: bool = False) -> list:
+    """Что озвучить для теории: нет своей записи (redo — и уже записанное) и нет такого же
+    слова среди уроков. Вопрос можно взять у слова, только если и слово — вопрос: «¿Hablas?» ≠ «hablas».
+    """
+    words = word_audio()
+    folder = THEORY_AUDIO / f"lesson-{lesson:02d}"
+    todo = []
+    for say in theory_says(lesson):
+        if not redo and (folder / f"{theory_key(say)}.mp3").exists():
+            continue
+        key = asset_key(say)
+        question = say.rstrip().endswith("?")
+        if key in words and (words[key] or not question):
+            continue
+        todo.append(say)
+    return todo
+
+
+def cmd_theory_texts(lesson: int, all_texts: bool) -> int:
+    texts = theory_todo(lesson, redo=all_texts)
+    print(json.dumps(texts, ensure_ascii=False))
+    print(f"Текстов: {len(texts)}, символов (= кредитов): {sum(len(t) for t in texts)}", file=sys.stderr)
+    return 0
+
+
+def cmd_theory_install(args, lesson: int) -> int:
+    items = []
+    for path in args.json:
+        items += json.loads(Path(path).read_text("utf-8"))
+    takes = {}
+    for it in items:
+        takes.setdefault(theory_take_key(it.get("for") or it["text"]), []).append(it)
+
+    wanted = theory_todo(lesson, redo=args.all)
+    folder = THEORY_AUDIO / f"lesson-{lesson:02d}"
+    folder.mkdir(parents=True, exist_ok=True)
+    rows, doubtful, missing = [], [], []
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = Path(tmp)
+        pool = [it for say in wanted for it in takes.get(theory_take_key(say), [])]
+        heard_by_id = listen_all(pool, Path(args.json[0] + ".heard.json"), tmp)
+        for say in wanted:
+            pool = takes.get(theory_take_key(say))
+            if not pool:
+                missing.append(say)
+                continue
+            chosen = [it for it in pool if it.get("for")]
+            pool = chosen or pool
+            question = say.rstrip().endswith("?")
+            scored = []
+            for i, it in enumerate(pool):
+                heard, logprob = heard_by_id[take_id(it)]
+                sim = max(similarity(say, heard), similarity(it["text"], heard))
+                raw = tmp / f"{take_id(it)}.mp3"
+                raw.write_bytes(base64.b64decode(it["b64"]))
+                height = end_height(raw)
+                tone = tone_ok(say, heard, height)
+                # Слова верные — дальше интонация; у вопроса ещё и подъём повыше, потом уверенность.
+                scored.append(((round(sim, 2), tone, round(height, 1) if question else 0, logprob),
+                               sim, i, it, heard, height, tone))
+            _, sim, i, it, heard, height, tone = max(scored, key=lambda s: s[0])
+            raw = tmp / f"{take_id(it)}.mp3"
+            target = folder / f"{theory_key(say)}.mp3"
+            finish(raw, target)
+            how = "на слух" if chosen else f"{i + 1} из {len(pool)}"
+            row = (target.name, it["text"], heard, round(sim, 2), f"{how}, конец {height:+.1f}")
+            rows.append(row)
+            if not chosen and (sim < GOOD or not tone):
+                doubtful.append(row)
+            mark = "РУЧ" if chosen else "OK" if sim >= GOOD and tone else "??"
+            print(f"{mark} {it['text']!r} -> {heard!r} (вариант {how}, сходство {sim:.2f}, "
+                  f"конец {height:+.1f} пт) -> {target.name}", flush=True)
+
+    lines = [f"# Озвучка теории урока {lesson} (ElevenLabs)", "",
+             f"Записей: **{len(rows)}**, под вопросом: **{len(doubtful)}**.", ""]
+    if missing:
+        lines += ["## Нет вариантов", "", *[f"- {m}" for m in missing], ""]
+    if doubtful:
+        lines += ["## Послушать вручную", "", "| Файл | Текст | Whisper услышал | Сходство |", "|---|---|---|---|"]
+        lines += [f"| {n} | {t} | {h} | {s} |" for n, t, h, s, _ in doubtful]
+        lines.append("")
+    lines += ["## Все записи", "", "| Файл | Текст | Whisper услышал | Сходство | Вариант |", "|---|---|---|---|---|"]
+    lines += [f"| {n} | {t} | {h} | {s} | {v} |" for n, t, h, s, v in rows]
+    THEORY_REPORT.write_text("\n".join(lines) + "\n", "utf-8")
+    if missing:
+        print("! нет вариантов для:", "; ".join(missing))
+    print(f"Готово: {len(rows)} записей, под вопросом {len(doubtful)}. Отчёт: {THEORY_REPORT}")
+    return 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
     t = sub.add_parser("texts")
-    t.add_argument("--lesson", nargs="+", required=True, help="2, 2-16 или 3 5 7")
+    t.add_argument("--lesson", nargs="+", help="2, 2-16 или 3 5 7")
+    t.add_argument("--theory", type=int, help="номер урока: тексты его теории")
+    t.add_argument("--all", action="store_true", help="с --theory: и уже записанные (для переозвучки)")
     i = sub.add_parser("install")
     i.add_argument("json", nargs="+")
-    i.add_argument("--lesson", nargs="+", required=True, help="2, 2-16 или 3 5 7")
+    i.add_argument("--lesson", nargs="+", help="2, 2-16 или 3 5 7")
+    i.add_argument("--theory", type=int, help="номер урока: записи для его теории")
+    i.add_argument("--all", action="store_true", help="с --theory: переставить и уже записанные")
     args = ap.parse_args()
+    if args.theory:
+        if args.cmd == "texts":
+            return cmd_theory_texts(args.theory, args.all)
+        return cmd_theory_install(args, args.theory)
+    if not args.lesson:
+        ap.error("нужен --lesson или --theory")
     return cmd_texts(args) if args.cmd == "texts" else cmd_install(args)
 
 

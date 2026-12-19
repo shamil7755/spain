@@ -1,0 +1,263 @@
+{
+  "lessonNumber": 1,
+  "title": "Настоящее время. Глаголы на -ar",
+  "intro": "Всё для первого урока: как читать испанские слова, где ставить ударение, как менять глагол по лицам и как построить фразу — утверждение, отрицание и вопрос. Нажимай на испанские слова со значком 🔊 — они озвучены.",
+  "sections": [
+    {
+      "id": "read",
+      "icon": "🔤",
+      "short": "Чтение",
+      "title": "Как читать",
+      "blocks": [
+        { "type": "p", "text": "В испанском почти всё читается так, как пишется. Запомни несколько исключений — и сможешь прочитать любое слово." },
+        {
+          "type": "letters",
+          "rows": [
+            { "letter": "c", "sound": "«к»", "when": "обычно", "example": { "es": "==c==antar", "ru": "петь" } },
+            { "letter": "c", "sound": "«с»", "when": "перед **e**, **i**", "example": { "es": "gra==c==ias", "ru": "спасибо", "say": "Gracias" } },
+            { "letter": "ch", "sound": "«ч»", "example": { "es": "Buenas no==ch==es", "ru": "доброй ночи", "say": "¡Buenas noches!" } },
+            { "letter": "g", "sound": "«г»", "when": "обычно", "example": { "es": "pa==g==ar", "ru": "платить" } },
+            { "letter": "g", "sound": "«х»", "when": "перед **e**, **i**", "example": { "es": "==g==ente", "ru": "люди" } },
+            { "letter": "gue, gui", "sound": "«ге», «ги»", "when": "**u** не читается", "example": { "es": "==gui==tarra", "ru": "гитара" } },
+            { "letter": "que, qui", "sound": "«ке», «ки»", "when": "**u** не читается", "example": { "es": "==que==so", "ru": "сыр" } },
+            { "letter": "h", "sound": "не читается", "example": { "es": "==h==ablar", "ru": "говорить" } },
+            { "letter": "j", "sound": "«х»", "example": { "es": "via==j==ar", "ru": "путешествовать" } },
+            { "letter": "ll", "sound": "«й»", "example": { "es": "==ll==amar", "ru": "звать" } },
+            { "letter": "ñ", "sound": "«нь»", "example": { "es": "Espa==ñ==a", "ru": "Испания" } },
+            { "letter": "rr", "sound": "раскатистое «р»", "when": "и **r** в начале слова", "example": { "es": "pe==rr==o", "ru": "собака" } },
+            { "letter": "v", "sound": "«б»", "example": { "es": "en==v==iar", "ru": "отправлять" } },
+            { "letter": "z", "sound": "«с»", "example": { "es": "==z==apato", "ru": "ботинок" } }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Голос в приложении — из Испании. Там **z** и **c** перед e, i звучат как английское **th**. В Латинской Америке это обычное «с». Правильно и так, и так.",
+            "**ll** в Латинской Америке часто звучит ближе к «дж» или «ж»."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            { "kind": "choice", "q": "Как читается **hola**?", "options": ["хола", "ола", "гола"], "answer": 1, "explain": "**h** не читается.", "say": "¡Hola!" },
+            { "kind": "choice", "q": "Как читается **gente**?", "options": ["генте", "гуэнте", "хенте"], "answer": 2, "explain": "**g** перед e звучит как «х».", "say": "gente" },
+            { "kind": "choice", "q": "Как читается **queso**?", "options": ["кесо", "квесо", "куэсо"], "answer": 0, "explain": "В **que** буква u не читается.", "say": "queso" },
+            { "kind": "choice", "q": "Как читается **llamar**?", "options": ["лламар", "ямар", "ламар"], "answer": 1, "explain": "**ll** звучит как «й».", "say": "llamar" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stress",
+      "icon": "🎯",
+      "short": "Ударение",
+      "title": "Где ударение",
+      "blocks": [
+        {
+          "type": "rule",
+          "text": "Слово кончается на **гласную**, **n** или **s** → ударение на **предпоследний** слог.",
+          "examples": [
+            { "es": "h__o__la", "ru": "привет", "say": "¡Hola!" },
+            { "es": "gr__a__cias", "ru": "спасибо", "say": "Gracias" }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Кончается на **другую согласную** (r, l, d…) → ударение на **последний** слог.",
+          "examples": [
+            { "es": "habl__a__r", "ru": "говорить" },
+            { "es": "trabaj__a__r", "ru": "работать" }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Слово не слушается правил → над ударной гласной ставят знак: **á é í ó ú**.",
+          "examples": [
+            { "es": "adi__ó__s", "ru": "пока", "say": "¡Adiós!" },
+            { "es": "Mosc__ú__", "ru": "Москва" }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Подсказка",
+          "items": ["Все глаголы этого урока кончаются на **-r**. Значит, ударение у них всегда в конце: tom__a__r, estudi__a__r, pregunt__a__r."]
+        },
+        {
+          "type": "check",
+          "title": "Проверь себя: нажми на ударный слог",
+          "items": [
+            { "kind": "stress", "word": "tra·ba·jar", "answer": 2, "ru": "работать", "say": "trabajar" },
+            { "kind": "stress", "word": "no·so·tros", "answer": 1, "ru": "мы", "explain": "Кончается на **s** → предпоследний слог.", "say": "nosotros" },
+            { "kind": "stress", "word": "gra·cias", "answer": 0, "ru": "спасибо", "say": "Gracias" },
+            { "kind": "stress", "word": "us·te·des", "answer": 1, "ru": "Вы", "explain": "Кончается на **s** → предпоследний слог.", "say": "ustedes" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "icon": "👥",
+      "short": "Кто",
+      "title": "Кто делает: местоимения",
+      "blocks": [
+        {
+          "type": "pairs",
+          "rows": [
+            { "es": "yo", "ru": "я" },
+            { "es": "tú", "ru": "ты" },
+            { "es": "él", "ru": "он" },
+            { "es": "ella", "ru": "она" },
+            { "es": "usted", "ru": "Вы — вежливо, одному" },
+            { "es": "nosotros", "ru": "мы" },
+            { "es": "nosotras", "ru": "мы — только женщины" },
+            { "es": "vosotros", "ru": "вы — нескольким" },
+            { "es": "vosotras", "ru": "вы — только женщинам" },
+            { "es": "ellos", "ru": "они" },
+            { "es": "ellas", "ru": "они — только женщины" },
+            { "es": "ustedes", "ru": "Вы — вежливо, нескольким" }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "**-os** — мужчины или смешанная компания, **-as** — только женщины. Если в компании хотя бы один мужчина — уже **nosotros**.",
+            "**usted** и **ustedes** — вежливое «Вы». Глагол с ними такой же, как с **él** и **ellos**.",
+            "**vosotros** говорят только в Испании. В Латинской Америке вместо него всегда **ustedes**."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            { "kind": "choice", "q": "Пять женщин и один мужчина. Как сказать «мы»?", "options": ["nosotros", "nosotras"], "answer": 0, "explain": "Хотя бы один мужчина — уже **-os**.", "say": "nosotros" },
+            { "kind": "choice", "q": "Как вежливо сказать «Вы» одному человеку?", "options": ["vosotros", "usted", "ustedes"], "answer": 1, "explain": "**ustedes** — это уже нескольким людям.", "say": "usted" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verb",
+      "icon": "🔁",
+      "short": "Глагол",
+      "title": "Глагол меняет окончание",
+      "blocks": [
+        { "type": "p", "text": "Как и в русском, глагол меняется по лицам: я беру — ты берёшь. Все глаголы этого урока кончаются на **-ar** и меняются одинаково." },
+        { "type": "p", "text": "Отбрось **-ar** — останется основа. Добавь к ней окончание:" },
+        {
+          "type": "conj",
+          "verb": "tomar",
+          "ru": "брать",
+          "stem": "tom",
+          "rows": [
+            { "who": "yo", "end": "o", "ru": "я беру", "say": "Yo tomo." },
+            { "who": "tú", "end": "as", "ru": "ты берёшь", "say": "Tú tomas." },
+            { "who": "él, ella, usted", "end": "a", "ru": "он, она берёт; Вы берёте", "say": "Él toma." },
+            { "who": "nosotros, nosotras", "end": "amos", "ru": "мы берём", "say": "Nosotros tomamos." },
+            { "who": "vosotros, vosotras", "end": "áis", "ru": "вы берёте", "say": "Vosotros tomáis." },
+            { "who": "ellos, ellas, ustedes", "end": "an", "ru": "они берут; Вы берёте", "say": "Ellos toman." }
+          ]
+        },
+        { "type": "endings", "items": ["-o", "-as", "-a", "-amos", "-áis", "-an"] },
+        {
+          "type": "note",
+          "title": "Ударение",
+          "items": ["Всё по правилу: t__o__mo, t__o__mas, tom__a__mos, t__o__man. Только в tom__á__is правило нарушено — поэтому там знак."]
+        },
+        {
+          "type": "check",
+          "title": "Попробуй сам: hablar — говорить",
+          "items": [
+            { "kind": "ending", "who": "yo", "stem": "habl", "options": ["o", "as", "an"], "answer": 0, "ru": "я говорю", "say": "Yo hablo." },
+            { "kind": "ending", "who": "tú", "stem": "habl", "options": ["a", "as", "amos"], "answer": 1, "ru": "ты говоришь", "say": "Tú hablas." },
+            { "kind": "ending", "who": "nosotros", "stem": "habl", "options": ["an", "áis", "amos"], "answer": 2, "ru": "мы говорим", "say": "Nosotros hablamos." },
+            { "kind": "ending", "who": "ellos", "stem": "habl", "options": ["an", "a", "o"], "answer": 0, "ru": "они говорят", "say": "Ellos hablan." },
+            { "kind": "ending", "who": "usted", "stem": "habl", "options": ["as", "an", "a"], "answer": 2, "ru": "Вы говорите", "explain": "С **usted** — как с **él**.", "say": "Usted habla." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases",
+      "icon": "💬",
+      "short": "Фразы",
+      "title": "Строим фразы",
+      "blocks": [
+        {
+          "type": "pattern",
+          "mark": "✅",
+          "title": "Утверждение",
+          "text": "Порядок слов как в русском: **кто** + **что делает**.",
+          "tiles": [{ "t": "Él", "role": "who" }, { "t": "habla", "role": "verb" }, { "t": ".", "role": "mark" }],
+          "examples": [
+            { "es": "Él habla.", "ru": "Он говорит." },
+            { "es": "Nosotros trabajamos.", "ru": "Мы работаем." }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "❌",
+          "title": "Отрицание",
+          "text": "Поставь **no** прямо перед глаголом.",
+          "tiles": [{ "t": "Él", "role": "who" }, { "t": "no", "role": "neg" }, { "t": "habla", "role": "verb" }, { "t": ".", "role": "mark" }],
+          "examples": [
+            { "es": "Él no habla.", "ru": "Он не говорит." },
+            { "es": "Yo no trabajo.", "ru": "Я не работаю." }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "❓",
+          "title": "Вопрос",
+          "text": "Слова те же — меняется только голос: в конце он идёт вверх. На письме вопрос берут в знаки: **¿** в начале и **?** в конце.",
+          "tiles": [{ "t": "¿", "role": "mark" }, { "t": "Él", "role": "who" }, { "t": "habla", "role": "verb" }, { "t": "?", "role": "mark" }],
+          "examples": [
+            { "es": "¿Él habla?", "ru": "Он говорит?" },
+            { "es": "¿Usted trabaja?", "ru": "Вы работаете?" }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Совет",
+          "items": [
+            "Местоимение часто пропускают: окончание и так показывает, кто делает.",
+            "Восклицание тоже пишут со знаками с двух сторон: **¡Hola!**"
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            { "es": "Trabajo.", "ru": "Я работаю." },
+            { "es": "¿Hablas?", "ru": "Ты говоришь?" }
+          ]
+        },
+        {
+          "type": "check",
+          "title": "Собери фразу",
+          "items": [
+            { "kind": "build", "ru": "Он не говорит.", "answer": ["Él", "no", "habla"], "extra": ["hablas"], "say": "Él no habla." },
+            { "kind": "build", "ru": "Ты работаешь?", "answer": ["Tú", "trabajas"], "extra": ["trabaja", "no"], "question": true, "say": "¿Tú trabajas?" },
+            { "kind": "build", "ru": "Мы не отдыхаем.", "answer": ["Nosotros", "no", "descansamos"], "extra": ["descansan"], "say": "Nosotros no descansamos." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "icon": "📋",
+      "short": "Итог",
+      "title": "Шпаргалка",
+      "blocks": [
+        {
+          "type": "summary",
+          "rows": [
+            { "label": "Чтение", "text": "**h** — не читается · **j** и **g** перед e, i — «х» · **ll** — «й» · **ñ** — «нь» · **v** — «б» · **z** и **c** перед e, i — «с» · в **que, qui, gue, gui** буква u молчит" },
+            { "label": "Ударение", "text": "на гласную, **n**, **s** → предпоследний слог · на другую согласную → последний · есть знак — ударение там" },
+            { "label": "Окончания -ar", "text": "yo tom==o== · tú tom==as== · él tom==a== · nosotros tom==amos== · vosotros tom==áis== · ellos tom==an==" },
+            { "label": "Фразы", "text": "Él habla. · Él **no** habla. · **¿**Él habla**?**" }
+          ]
+        }
+      ]
+    }
+  ]
+}

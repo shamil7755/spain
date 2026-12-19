@@ -7,6 +7,7 @@ import { playUiSound } from '../settings/uiSounds'
 import { burstConfetti, pulse } from '../settings/motion'
 import { getVisibilityPrefs, toggleGlobalFieldVisible, type VisibleField } from './visibilityPrefs'
 import { createVoiceMode } from '../voice/voiceMode'
+import { LESSON_HIDE_EVENT } from './lessonShell'
 
 /** Слово карточки + свой номер урока — нужен на каждом слове, а не один на всю сессию,
  *  чтобы можно было прогонять подборку из нескольких уроков сразу (блок 3). */
@@ -108,6 +109,8 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
     voice.stop()
     onBack()
   })
+  // Урок с теорией: карточки спрятали за вкладку «Теория» или закрыли урок (lessonShell.ts).
+  root.addEventListener(LESSON_HIDE_EVENT, () => voice.stop())
 
   // Глобальный режим показа: скрывает/открывает картинку, ES или RU сразу на всех
   // карточках всех уроков (хранится в src/section1/visibilityPrefs.ts).

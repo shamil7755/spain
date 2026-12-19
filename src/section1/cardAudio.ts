@@ -34,6 +34,17 @@ export function getCardAudioSrc(lessonNumber: number, es: string, asset?: string
   return BY_LESSON_AND_STEM[`${lessonFolderKey(lessonNumber)}/${key}`] ?? BY_STEM[key]
 }
 
+/** Запись слова из любого урока (первая по порядку уроков) — для примеров в теории. */
+export function getAnyLessonAudioSrc(text: string): string | undefined {
+  const key = assetKey(text)
+  if (!key) return undefined
+  for (let n = 1; n <= 16; n++) {
+    const src = BY_LESSON_AND_STEM[`${lessonFolderKey(n)}/${key}`]
+    if (src) return src
+  }
+  return BY_STEM[key]
+}
+
 let player: HTMLAudioElement | null = null
 /** Запись, которая играет через голосовой режим (см. src/voice/playback.ts); null — нет такой. */
 let voicePlayback: VoicePlayback | null = null

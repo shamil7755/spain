@@ -10,6 +10,8 @@ import { pulse } from './settings/motion'
 import { getLessonWords } from './section1'
 import { flattenLessonWords } from './section1/flattenLessonWords'
 import { createLessonStudyView, type StudyCard } from './section1/lessonStudyView'
+import { createLessonShell } from './section1/lessonShell'
+import { getLessonTheory } from './section1/theory'
 import { getLessonPasses, recordLessonPass } from './section1/lessonPasses'
 import {
   getLessonMasteredCount,
@@ -170,27 +172,31 @@ export function mountApp(root: HTMLElement, options: MountOptions = {}): void {
   }
 
   function openLesson(lessonNumber: number): void {
-    const file = getLessonWords(lessonNumber)
-    const totals = getLessonMasteredCount(lessonNumber)
-    const words: StudyCard[] = file
-      ? flattenLessonWords(file)
-          .filter((w) => !isWordMastered(lessonNumber, w.es))
-          .map((w) => ({ ...w, lessonNumber }))
-      : []
-    const view = createLessonStudyView({
-      words,
-      totalWords: totals.total,
-      masteredStartCount: totals.mastered,
-      onRestart: () => {
-        resetLessonProgress(lessonNumber)
-        openLesson(lessonNumber)
-      },
-      onWordSeen: (ln, es) => markWordSeen(ln, es),
-      onWordAction: answerWord,
-      onComplete: () => recordLessonPass(lessonNumber),
-      onBack: closeLesson,
-    })
-    showStudyOverlay(view)
+    const createWords = (): HTMLElement => {
+      const file = getLessonWords(lessonNumber)
+      const totals = getLessonMasteredCount(lessonNumber)
+      const words: StudyCard[] = file
+        ? flattenLessonWords(file)
+            .filter((w) => !isWordMastered(lessonNumber, w.es))
+            .map((w) => ({ ...w, lessonNumber }))
+        : []
+      return createLessonStudyView({
+        words,
+        totalWords: totals.total,
+        masteredStartCount: totals.mastered,
+        onRestart: () => {
+          resetLessonProgress(lessonNumber)
+          openLesson(lessonNumber)
+        },
+        onWordSeen: (ln, es) => markWordSeen(ln, es),
+        onWordAction: answerWord,
+        onComplete: () => recordLessonPass(lessonNumber),
+        onBack: closeLesson,
+      })
+    }
+    // У урока есть теория — вкладки «Теория | Слова» (src/section1/lessonShell.ts).
+    const theory = getLessonTheory(lessonNumber)
+    showStudyOverlay(theory ? createLessonShell({ lessonNumber, theory, createWords, onBack: closeLesson }) : createWords())
   }
 
   /** Карточка открыта из блока 3 (список слов): линейный проход по переданному списку,
