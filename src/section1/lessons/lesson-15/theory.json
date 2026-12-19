@@ -1,0 +1,2840 @@
+{
+  "lessonNumber": 15,
+  "title": "Повелительное наклонение. Делай!",
+  "intro": "Как попросить, посоветовать или скомандовать: «Делай!» для «ты», «Вы» и «вы». Правильные и неправильные глаголы, чередование, местоимение в конце (dime, créeme) и обороты урока. В «Попробуй сам» выбирай глагол — и ставь форму для каждого, кому говоришь.",
+  "sections": [
+    {
+      "id": "reg",
+      "icon": "🔁",
+      "short": "Правильные",
+      "title": "Правильные глаголы: trabaja, come, abre",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Повелительное наклонение — это «Делай!»: просьба, совет, команда, разрешение. Форм у него четыре — смотря кому говоришь: **tú** — ты, **usted** — Вы (вежливо, одному), **vosotros** — вы (друзьям), **ustedes** — Вы (вежливо, нескольким)."
+        },
+        {
+          "type": "rule",
+          "text": "**tú** — бери форму **él** из настоящего времени: él trabaja → **¡Trabaja!**",
+          "examples": [
+            {
+              "es": "¡Trabaja!",
+              "ru": "Работай!"
+            },
+            {
+              "es": "¡Come!",
+              "ru": "Ешь!"
+            },
+            {
+              "es": "¡Abre la puerta!",
+              "ru": "Открой дверь!"
+            },
+            {
+              "es": "¡Escucha!",
+              "ru": "Слушай!"
+            },
+            {
+              "es": "¡Lee el libro!",
+              "ru": "Читай книгу!"
+            },
+            {
+              "es": "¡Escribe la dirección!",
+              "ru": "Напиши адрес!"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**usted** и **ustedes** — «гласная наоборот»: у глаголов на **-ar** в окончании **e**, у глаголов на **-er** и **-ir** — **a**. Для ustedes добавь **n**.",
+          "examples": [
+            {
+              "es": "¡Trabaj==e==!",
+              "ru": "Работайте! (вежливо, одному)"
+            },
+            {
+              "es": "¡Com==a==!",
+              "ru": "Ешьте! (вежливо, одному)"
+            },
+            {
+              "es": "¡Abr==a== la ventana!",
+              "ru": "Откройте окно! (вежливо, одному)"
+            },
+            {
+              "es": "¡Habl==en== más bajo!",
+              "ru": "Говорите тише! (вежливо, нескольким)"
+            },
+            {
+              "es": "¡Le==an== con atención!",
+              "ru": "Читайте внимательно! (вежливо, нескольким)"
+            },
+            {
+              "es": "¡Escrib==an== a mano!",
+              "ru": "Пишите от руки! (вежливо, нескольким)"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**vosotros** — проще всех: возьми инфинитив и замени **r** на **d**: trabajar → **¡Trabajad!**",
+          "examples": [
+            {
+              "es": "¡Trabaja==d==!",
+              "ru": "Работайте! (друзьям)"
+            },
+            {
+              "es": "¡Escucha==d==!",
+              "ru": "Слушайте! (друзьям)"
+            },
+            {
+              "es": "¡Bebe==d== agua!",
+              "ru": "Пейте воду! (друзьям)"
+            },
+            {
+              "es": "¡Abri==d== los libros!",
+              "ru": "Откройте книги! (друзьям)"
+            },
+            {
+              "es": "¡Lee==d== en original!",
+              "ru": "Читайте в подлиннике! (друзьям)"
+            },
+            {
+              "es": "¡Escribi==d== a mano!",
+              "ru": "Пишите от руки! (друзьям)"
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "trabajar",
+          "ru": "работать",
+          "stem": "trabaj",
+          "sub": "основа **trabaj-**; у usted, ustedes — гласная **e**",
+          "rows": [
+            {
+              "who": "tú",
+              "end": "a",
+              "ru": "работай",
+              "say": "¡Trabaja!"
+            },
+            {
+              "who": "usted",
+              "end": "e",
+              "ru": "работайте — вежливо, одному",
+              "say": "¡Trabaje!"
+            },
+            {
+              "who": "vosotros",
+              "end": "ad",
+              "ru": "работайте — друзьям",
+              "say": "¡Trabajad!"
+            },
+            {
+              "who": "ustedes",
+              "end": "en",
+              "ru": "работайте — вежливо, нескольким",
+              "say": "¡Trabajen!"
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "comer",
+          "ru": "есть",
+          "stem": "com",
+          "sub": "основа **com-**; у usted, ustedes — гласная **a**",
+          "rows": [
+            {
+              "who": "tú",
+              "end": "e",
+              "ru": "ешь",
+              "say": "¡Come!"
+            },
+            {
+              "who": "usted",
+              "end": "a",
+              "ru": "ешьте — вежливо, одному",
+              "say": "¡Coma!"
+            },
+            {
+              "who": "vosotros",
+              "end": "ed",
+              "ru": "ешьте — друзьям",
+              "say": "¡Comed!"
+            },
+            {
+              "who": "ustedes",
+              "end": "an",
+              "ru": "ешьте — вежливо, нескольким",
+              "say": "¡Coman!"
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "abrir",
+          "ru": "открывать",
+          "stem": "abr",
+          "sub": "основа **abr-**; как у -er, только vosotros — **-id**",
+          "rows": [
+            {
+              "who": "tú",
+              "end": "e",
+              "ru": "открой",
+              "say": "¡Abre!"
+            },
+            {
+              "who": "usted",
+              "end": "a",
+              "ru": "откройте — вежливо, одному",
+              "say": "¡Abra!"
+            },
+            {
+              "who": "vosotros",
+              "end": "id",
+              "ru": "откройте — друзьям",
+              "say": "¡Abrid!"
+            },
+            {
+              "who": "ustedes",
+              "end": "an",
+              "ru": "откройте — вежливо, нескольким",
+              "say": "¡Abran!"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Не путай просьбу с фактом: **usted trabaja** — Вы работаете, **¡trabaje!** — работайте. По «чужой» гласной и слышно, что это просьба.",
+            "Местоимение в просьбе обычно не говорят: **¡Abre!**, а не «¡Tú abre!». Кому говоришь — видно по форме.",
+            "**Por favor** — пожалуйста — ставь в начало или в конец: **¡Abre la puerta, por favor!** = **¡Por favor, abre la puerta!**"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Примеры из курса:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "Abre la puerta, por favor.",
+              "ru": "Открой дверь, пожалуйста."
+            },
+            {
+              "es": "Comed más verduras.",
+              "ru": "Ешьте больше овощей. (друзьям)"
+            },
+            {
+              "es": "Por favor, hablen más bajo.",
+              "ru": "Пожалуйста, говорите тише. (вежливо, нескольким)"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Ударение",
+          "items": [
+            "trab__a__ja, trab__a__je, trab__a__jen — на предпоследний слог, как обычно. А у vosotros — на последний: trabaj__a__d, com__e__d, abr__i__d (слово кончается на **d**)."
+          ]
+        },
+        {
+          "type": "drill",
+          "title": "Попробуй сам",
+          "persons": [
+            "tú",
+            "usted",
+            "vosotros",
+            "ustedes"
+          ],
+          "verbs": [
+            {
+              "es": "hablar",
+              "ru": "говорить",
+              "forms": [
+                "",
+                "habla",
+                "hable",
+                "",
+                "hablad",
+                "hablen"
+              ],
+              "ruForms": [
+                "",
+                "говори",
+                "",
+                "",
+                "говорите",
+                ""
+              ]
+            },
+            {
+              "es": "escuchar",
+              "ru": "слушать",
+              "forms": [
+                "",
+                "escucha",
+                "escuche",
+                "",
+                "escuchad",
+                "escuchen"
+              ],
+              "ruForms": [
+                "",
+                "слушай",
+                "",
+                "",
+                "слушайте",
+                ""
+              ]
+            },
+            {
+              "es": "esperar",
+              "ru": "ждать",
+              "forms": [
+                "",
+                "espera",
+                "espere",
+                "",
+                "esperad",
+                "esperen"
+              ],
+              "ruForms": [
+                "",
+                "жди",
+                "",
+                "",
+                "ждите",
+                ""
+              ]
+            },
+            {
+              "es": "llamar",
+              "ru": "звонить",
+              "forms": [
+                "",
+                "llama",
+                "llame",
+                "",
+                "llamad",
+                "llamen"
+              ],
+              "ruForms": [
+                "",
+                "звони",
+                "",
+                "",
+                "звоните",
+                ""
+              ]
+            },
+            {
+              "es": "comprar",
+              "ru": "покупать",
+              "forms": [
+                "",
+                "compra",
+                "compre",
+                "",
+                "comprad",
+                "compren"
+              ],
+              "ruForms": [
+                "",
+                "купи",
+                "",
+                "",
+                "купите",
+                ""
+              ]
+            },
+            {
+              "es": "comer",
+              "ru": "есть",
+              "forms": [
+                "",
+                "come",
+                "coma",
+                "",
+                "comed",
+                "coman"
+              ],
+              "ruForms": [
+                "",
+                "ешь",
+                "",
+                "",
+                "ешьте",
+                ""
+              ]
+            },
+            {
+              "es": "beber",
+              "ru": "пить",
+              "forms": [
+                "",
+                "bebe",
+                "beba",
+                "",
+                "bebed",
+                "beban"
+              ],
+              "ruForms": [
+                "",
+                "пей",
+                "",
+                "",
+                "пейте",
+                ""
+              ]
+            },
+            {
+              "es": "leer",
+              "ru": "читать",
+              "forms": [
+                "",
+                "lee",
+                "lea",
+                "",
+                "leed",
+                "lean"
+              ],
+              "ruForms": [
+                "",
+                "читай",
+                "",
+                "",
+                "читайте",
+                ""
+              ]
+            },
+            {
+              "es": "abrir",
+              "ru": "открывать",
+              "forms": [
+                "",
+                "abre",
+                "abra",
+                "",
+                "abrid",
+                "abran"
+              ],
+              "ruForms": [
+                "",
+                "открой",
+                "",
+                "",
+                "откройте",
+                ""
+              ]
+            },
+            {
+              "es": "escribir",
+              "ru": "писать",
+              "forms": [
+                "",
+                "escribe",
+                "escriba",
+                "",
+                "escribid",
+                "escriban"
+              ],
+              "ruForms": [
+                "",
+                "пиши",
+                "",
+                "",
+                "пишите",
+                ""
+              ]
+            }
+          ],
+          "say": "¡{Form}!",
+          "ruLine": "{ru}!",
+          "sub": "tú — как «он»; usted, ustedes — гласная наоборот; vosotros — r → d"
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "choice",
+              "q": "«Работай!» — как сказать другу?",
+              "options": [
+                "¡Trabaja!",
+                "¡Trabaje!",
+                "¡Trabajad!"
+              ],
+              "answer": 0,
+              "explain": "Для **tú** — форма «он»: él trabaja → **¡Trabaja!** Trabaje — вежливо, trabajad — нескольким друзьям.",
+              "say": "¡Trabaja!"
+            },
+            {
+              "kind": "choice",
+              "q": "«Откройте окно!» — вежливо, одному человеку:",
+              "options": [
+                "¡Abre la ventana!",
+                "¡Abra la ventana!",
+                "¡Abrid la ventana!"
+              ],
+              "answer": 1,
+              "explain": "abrir — на **-ir**, гласная наоборот — **a**: **abra**.",
+              "say": "¡Abra la ventana!"
+            },
+            {
+              "kind": "gap",
+              "before": "Por favor,",
+              "after": "más bajo.",
+              "options": [
+                "hablan",
+                "hablen",
+                "hablad"
+              ],
+              "answer": 1,
+              "ru": "Пожалуйста, ==говорите== тише. (вежливо, нескольким)",
+              "explain": "ustedes: -ar → **-en**. А **hablan** — «они говорят».",
+              "say": "Por favor, hablen más bajo."
+            },
+            {
+              "kind": "gap",
+              "after": "más verduras.",
+              "options": [
+                "Comen",
+                "Comed",
+                "Coma"
+              ],
+              "answer": 1,
+              "ru": "==Ешьте== больше овощей. (друзьям)",
+              "explain": "vosotros: comer → come**d**.",
+              "say": "Comed más verduras."
+            },
+            {
+              "kind": "ending",
+              "who": "usted",
+              "stem": "escrib",
+              "options": [
+                "e",
+                "a",
+                "id"
+              ],
+              "answer": 1,
+              "ru": "пишите — вежливо, одному",
+              "explain": "escribir на **-ir** → гласная **a**.",
+              "say": "¡Escriba!"
+            },
+            {
+              "kind": "ending",
+              "who": "vosotros",
+              "stem": "beb",
+              "options": [
+                "ed",
+                "ad",
+                "an"
+              ],
+              "answer": 0,
+              "ru": "пейте — друзьям",
+              "explain": "beber → bebe**d**: r → d.",
+              "say": "¡Bebed!"
+            },
+            {
+              "kind": "ending",
+              "who": "ustedes",
+              "stem": "le",
+              "options": [
+                "en",
+                "an",
+                "ed"
+              ],
+              "answer": 1,
+              "ru": "читайте — вежливо, нескольким",
+              "explain": "leer на **-er** → гласная **a**: **lean**. Leen — «они читают».",
+              "say": "¡Lean!"
+            },
+            {
+              "kind": "choice",
+              "q": "Что значит **¡Coma!**?",
+              "options": [
+                "Ешь! (другу)",
+                "Ешьте! (вежливо, одному)",
+                "Он ест."
+              ],
+              "answer": 1,
+              "explain": "**coma** — comer с гласной наоборот: просьба к **usted**. «Он ест» — come.",
+              "say": "¡Coma!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "irr",
+      "icon": "⚡",
+      "short": "Особые",
+      "title": "Неправильные глаголы: di, haz, pon, ven",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "У девяти частых глаголов форма **tú** короткая и особая — её надо запомнить. Зато **vosotros** у всех правильный: **r → d**."
+        },
+        {
+          "type": "sheet",
+          "cards": [
+            {
+              "kind": "table",
+              "icon": "⚡",
+              "title": "Неправильные: все формы",
+              "cols": [
+                "tú",
+                "usted",
+                "ustedes"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "decir",
+                    "ru": "скажи",
+                    "form": "==di=="
+                  },
+                  {
+                    "who": "",
+                    "ru": "скажите",
+                    "form": "==dig==a"
+                  },
+                  {
+                    "who": "",
+                    "ru": "скажите",
+                    "form": "==dig==an"
+                  }
+                ],
+                [
+                  {
+                    "who": "hacer",
+                    "ru": "сделай",
+                    "form": "==haz=="
+                  },
+                  {
+                    "who": "",
+                    "ru": "сделайте",
+                    "form": "==hag==a"
+                  },
+                  {
+                    "who": "",
+                    "ru": "сделайте",
+                    "form": "==hag==an"
+                  }
+                ],
+                [
+                  {
+                    "who": "poner",
+                    "ru": "положи",
+                    "form": "==pon=="
+                  },
+                  {
+                    "who": "",
+                    "ru": "положите",
+                    "form": "==pong==a"
+                  },
+                  {
+                    "who": "",
+                    "ru": "положите",
+                    "form": "==pong==an"
+                  }
+                ],
+                [
+                  {
+                    "who": "salir",
+                    "ru": "выйди",
+                    "form": "==sal=="
+                  },
+                  {
+                    "who": "",
+                    "ru": "выйдите",
+                    "form": "==salg==a"
+                  },
+                  {
+                    "who": "",
+                    "ru": "выйдите",
+                    "form": "==salg==an"
+                  }
+                ],
+                [
+                  {
+                    "who": "tener",
+                    "ru": "имей",
+                    "form": "==ten=="
+                  },
+                  {
+                    "who": "",
+                    "ru": "имейте",
+                    "form": "==teng==a"
+                  },
+                  {
+                    "who": "",
+                    "ru": "имейте",
+                    "form": "==teng==an"
+                  }
+                ],
+                [
+                  {
+                    "who": "venir",
+                    "ru": "приходи",
+                    "form": "==ven=="
+                  },
+                  {
+                    "who": "",
+                    "ru": "приходите",
+                    "form": "==veng==a"
+                  },
+                  {
+                    "who": "",
+                    "ru": "приходите",
+                    "form": "==veng==an"
+                  }
+                ],
+                [
+                  {
+                    "who": "ser",
+                    "ru": "будь",
+                    "form": "==sé=="
+                  },
+                  {
+                    "who": "",
+                    "ru": "будьте",
+                    "form": "==se==a"
+                  },
+                  {
+                    "who": "",
+                    "ru": "будьте",
+                    "form": "==se==an"
+                  }
+                ],
+                [
+                  {
+                    "who": "ir",
+                    "ru": "иди",
+                    "form": "==ve=="
+                  },
+                  {
+                    "who": "",
+                    "ru": "идите",
+                    "form": "==vay==a"
+                  },
+                  {
+                    "who": "",
+                    "ru": "идите",
+                    "form": "==vay==an"
+                  }
+                ],
+                [
+                  {
+                    "who": "traer",
+                    "ru": "принеси",
+                    "form": "trae"
+                  },
+                  {
+                    "who": "",
+                    "ru": "принесите",
+                    "form": "==traig==a"
+                  },
+                  {
+                    "who": "",
+                    "ru": "принесите",
+                    "form": "==traig==an"
+                  }
+                ]
+              ],
+              "note": "**vosotros** — всегда по правилу r → d: deci**d**, hace**d**, pone**d**, sali**d**, tene**d**, veni**d**, se**d**, i**d**, trae**d**."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Короткие формы **tú** в деле:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "¡Di la verdad!",
+              "ru": "Скажи правду!"
+            },
+            {
+              "es": "¡Haz los deberes!",
+              "ru": "Сделай домашнее задание!"
+            },
+            {
+              "es": "¡Pon la mesa!",
+              "ru": "Накрой на стол!"
+            },
+            {
+              "es": "¡Sal de casa!",
+              "ru": "Выйди из дома!"
+            },
+            {
+              "es": "¡Ten cuidado!",
+              "ru": "Будь осторожен!"
+            },
+            {
+              "es": "¡Ven aquí!",
+              "ru": "Иди сюда!"
+            },
+            {
+              "es": "¡Sé bueno!",
+              "ru": "Будь хорошим!"
+            },
+            {
+              "es": "¡Ve a casa!",
+              "ru": "Иди домой!"
+            },
+            {
+              "es": "¡Trae el diccionario!",
+              "ru": "Принеси словарь!"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**usted, ustedes** — от формы **yo**: убери **-o** и поставь гласную наоборот. Особая основа остаётся.",
+          "examples": [
+            {
+              "es": "==dig==o → ¡==Dig==a la verdad!",
+              "ru": "говорю → Скажите правду!",
+              "say": "¡Diga la verdad!"
+            },
+            {
+              "es": "==hag==o → ¡==Hag==an los deberes!",
+              "ru": "делаю → Сделайте домашнее задание! (нескольким)",
+              "say": "¡Hagan los deberes!"
+            },
+            {
+              "es": "==pong==o → ¡==Pong==a el libro aquí!",
+              "ru": "кладу → Положите книгу сюда!",
+              "say": "¡Ponga el libro aquí!"
+            },
+            {
+              "es": "==salg==o → ¡==Salg==an, por favor!",
+              "ru": "выхожу → Выйдите, пожалуйста! (нескольким)",
+              "say": "¡Salgan, por favor!"
+            },
+            {
+              "es": "==teng==o → ¡==Teng==a paciencia!",
+              "ru": "имею → Наберитесь терпения!",
+              "say": "¡Tenga paciencia!"
+            },
+            {
+              "es": "==veng==o → ¡==Veng==a mañana!",
+              "ru": "прихожу → Приходите завтра!",
+              "say": "¡Venga mañana!"
+            },
+            {
+              "es": "==traig==o → ¡==Traig==a agua, por favor!",
+              "ru": "приношу → Принесите воды, пожалуйста!",
+              "say": "¡Traiga agua, por favor!"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Два исключения запомни отдельно: **ser → sea, sean** (¡Sea cortés! — Будьте вежливы!) и **ir → vaya, vayan** (¡Vaya al médico! — Сходите к врачу!).",
+            "**sé** (будь) пишется со знаком — чтобы не путать с **se**.",
+            "**ve** — иди (уходи), **ven** — иди сюда, приходи: ¡Ve a casa! — Иди домой. ¡Ven aquí! — Иди сюда.",
+            "**¿Diga?** или **¿Dígame?** — так в Испании отвечают по телефону: «Слушаю!»"
+          ]
+        },
+        {
+          "type": "drill",
+          "title": "Попробуй сам",
+          "persons": [
+            "tú",
+            "usted",
+            "vosotros",
+            "ustedes"
+          ],
+          "verbs": [
+            {
+              "es": "decir",
+              "ru": "сказать",
+              "forms": [
+                "",
+                "di",
+                "diga",
+                "",
+                "decid",
+                "digan"
+              ],
+              "ruForms": [
+                "",
+                "скажи",
+                "",
+                "",
+                "скажите",
+                ""
+              ]
+            },
+            {
+              "es": "hacer",
+              "ru": "делать",
+              "forms": [
+                "",
+                "haz",
+                "haga",
+                "",
+                "haced",
+                "hagan"
+              ],
+              "ruForms": [
+                "",
+                "сделай",
+                "",
+                "",
+                "сделайте",
+                ""
+              ]
+            },
+            {
+              "es": "poner",
+              "ru": "класть",
+              "forms": [
+                "",
+                "pon",
+                "ponga",
+                "",
+                "poned",
+                "pongan"
+              ],
+              "ruForms": [
+                "",
+                "положи",
+                "",
+                "",
+                "положите",
+                ""
+              ]
+            },
+            {
+              "es": "salir",
+              "ru": "выходить",
+              "forms": [
+                "",
+                "sal",
+                "salga",
+                "",
+                "salid",
+                "salgan"
+              ],
+              "ruForms": [
+                "",
+                "выйди",
+                "",
+                "",
+                "выйдите",
+                ""
+              ]
+            },
+            {
+              "es": "tener",
+              "ru": "иметь",
+              "forms": [
+                "",
+                "ten",
+                "tenga",
+                "",
+                "tened",
+                "tengan"
+              ],
+              "ruForms": [
+                "",
+                "имей",
+                "",
+                "",
+                "имейте",
+                ""
+              ]
+            },
+            {
+              "es": "venir",
+              "ru": "приходить",
+              "forms": [
+                "",
+                "ven",
+                "venga",
+                "",
+                "venid",
+                "vengan"
+              ],
+              "ruForms": [
+                "",
+                "приходи",
+                "",
+                "",
+                "приходите",
+                ""
+              ]
+            },
+            {
+              "es": "ser",
+              "ru": "быть",
+              "forms": [
+                "",
+                "sé",
+                "sea",
+                "",
+                "sed",
+                "sean"
+              ],
+              "ruForms": [
+                "",
+                "будь",
+                "",
+                "",
+                "будьте",
+                ""
+              ]
+            },
+            {
+              "es": "ir",
+              "ru": "идти",
+              "forms": [
+                "",
+                "ve",
+                "vaya",
+                "",
+                "id",
+                "vayan"
+              ],
+              "ruForms": [
+                "",
+                "иди",
+                "",
+                "",
+                "идите",
+                ""
+              ]
+            },
+            {
+              "es": "traer",
+              "ru": "приносить",
+              "forms": [
+                "",
+                "trae",
+                "traiga",
+                "",
+                "traed",
+                "traigan"
+              ],
+              "ruForms": [
+                "",
+                "принеси",
+                "",
+                "",
+                "принесите",
+                ""
+              ]
+            }
+          ],
+          "say": "¡{Form}!",
+          "ruLine": "{ru}!",
+          "sub": "tú — короткая форма; usted, ustedes — от «я»: digo → diga; vosotros — r → d"
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "choice",
+              "q": "«Скажи!» — другу:",
+              "options": [
+                "¡Dice!",
+                "¡Di!",
+                "¡Diga!"
+              ],
+              "answer": 1,
+              "explain": "**dice** — «он говорит», **diga** — вежливо «скажите».",
+              "say": "¡Di!"
+            },
+            {
+              "kind": "choice",
+              "q": "«Иди сюда!» — другу:",
+              "options": [
+                "¡Ve aquí!",
+                "¡Ven aquí!",
+                "¡Venga aquí!"
+              ],
+              "answer": 1,
+              "explain": "**ven** — иди сюда, приходи (venir). **ve** — иди, уходи (ir). **venga** — вежливо.",
+              "say": "¡Ven aquí!"
+            },
+            {
+              "kind": "gap",
+              "before": "Por favor,",
+              "after": "cuidado.",
+              "options": [
+                "tienes",
+                "ten",
+                "tened"
+              ],
+              "answer": 1,
+              "ru": "Пожалуйста, ==будь== осторожен.",
+              "explain": "tener cuidado — быть осторожным; для tú — **ten**.",
+              "say": "Por favor, ten cuidado."
+            },
+            {
+              "kind": "gap",
+              "after": "la mesa, por favor.",
+              "options": [
+                "Pon",
+                "Ponga",
+                "Pone"
+              ],
+              "answer": 1,
+              "ru": "==Накройте== на стол, пожалуйста. (вежливо, одному)",
+              "explain": "yo **pong**o → **pong**a.",
+              "say": "Ponga la mesa, por favor."
+            },
+            {
+              "kind": "choice",
+              "q": "Форма **usted** от **tener**:",
+              "options": [
+                "tiene",
+                "tenga",
+                "tened"
+              ],
+              "answer": 1,
+              "explain": "yo **teng**o → **teng**a. Tiene — «он имеет».",
+              "say": "Tenga"
+            },
+            {
+              "kind": "choice",
+              "q": "Форма **vosotros** от **ir**:",
+              "options": [
+                "id",
+                "vais",
+                "vayan"
+              ],
+              "answer": 0,
+              "explain": "ir → i**d**: r → d. Vais — «вы идёте», vayan — вежливо, нескольким.",
+              "say": "¡Id!"
+            },
+            {
+              "kind": "choice",
+              "q": "«Приходите завтра!» — вежливо, нескольким:",
+              "options": [
+                "¡Venid mañana!",
+                "¡Vengan mañana!",
+                "¡Vienen mañana!"
+              ],
+              "answer": 1,
+              "explain": "ustedes: yo **veng**o → **veng**an. Venid — друзьям, vienen — «они приходят».",
+              "say": "¡Vengan mañana!"
+            },
+            {
+              "kind": "gap",
+              "after": "bueno, por favor.",
+              "options": [
+                "Eres",
+                "Sé",
+                "Sea"
+              ],
+              "answer": 1,
+              "ru": "==Будь== хорошим, пожалуйста.",
+              "explain": "**sé** — будь (tú). Sea — вежливо, «будьте».",
+              "say": "Sé bueno, por favor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stem",
+      "icon": "🔄",
+      "short": "Чередов.",
+      "title": "Чередование и буквы: vuelve, cierra, pide",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Глаголы с чередованием из урока 4 меняют гласную и здесь — во всех формах, **кроме vosotros**. Форма tú — снова как у «он»: él vuelve → ¡vuelve!"
+        },
+        {
+          "type": "conj",
+          "verb": "volver",
+          "ru": "возвращаться",
+          "sub": "**o → ue**, кроме vosotros",
+          "rows": [
+            {
+              "who": "tú",
+              "form": "v==ue==lve",
+              "ru": "возвращайся",
+              "say": "¡Vuelve!"
+            },
+            {
+              "who": "usted",
+              "form": "v==ue==lva",
+              "ru": "возвращайтесь — вежливо, одному",
+              "say": "¡Vuelva!"
+            },
+            {
+              "who": "vosotros",
+              "form": "volved",
+              "ru": "возвращайтесь — друзьям",
+              "say": "¡Volved!"
+            },
+            {
+              "who": "ustedes",
+              "form": "v==ue==lvan",
+              "ru": "возвращайтесь — вежливо, нескольким",
+              "say": "¡Vuelvan!"
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "cerrar",
+          "ru": "закрывать",
+          "sub": "**e → ie**, кроме vosotros",
+          "rows": [
+            {
+              "who": "tú",
+              "form": "c==ie==rra",
+              "ru": "закрой",
+              "say": "¡Cierra!"
+            },
+            {
+              "who": "usted",
+              "form": "c==ie==rre",
+              "ru": "закройте — вежливо, одному",
+              "say": "¡Cierre!"
+            },
+            {
+              "who": "vosotros",
+              "form": "cerrad",
+              "ru": "закройте — друзьям",
+              "say": "¡Cerrad!"
+            },
+            {
+              "who": "ustedes",
+              "form": "c==ie==rren",
+              "ru": "закройте — вежливо, нескольким",
+              "say": "¡Cierren!"
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "pedir",
+          "ru": "просить",
+          "sub": "**e → i**, кроме vosotros",
+          "rows": [
+            {
+              "who": "tú",
+              "form": "p==i==de",
+              "ru": "попроси",
+              "say": "¡Pide!"
+            },
+            {
+              "who": "usted",
+              "form": "p==i==da",
+              "ru": "попросите — вежливо, одному",
+              "say": "¡Pida!"
+            },
+            {
+              "who": "vosotros",
+              "form": "pedid",
+              "ru": "попросите — друзьям",
+              "say": "¡Pedid!"
+            },
+            {
+              "who": "ustedes",
+              "form": "p==i==dan",
+              "ru": "попросите — вежливо, нескольким",
+              "say": "¡Pidan!"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Так же меняются (tú · usted · vosotros · ustedes):"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "c==ue==nta · c==ue==nte · contad · c==ue==nten",
+              "ru": "contar — расскажи(те)",
+              "say": false
+            },
+            {
+              "es": "d==ue==rme · d==ue==rma · dormid · d==ue==rman",
+              "ru": "dormir — спи(те)",
+              "say": false
+            },
+            {
+              "es": "emp==ie==za · emp==ie==ce · empezad · emp==ie==cen",
+              "ru": "empezar — начинай(те)",
+              "say": false
+            },
+            {
+              "es": "p==ie==nsa · p==ie==nse · pensad · p==ie==nsen",
+              "ru": "pensar — думай(те)",
+              "say": false
+            },
+            {
+              "es": "el==i==ge · el==i==ja · elegid · el==i==jan",
+              "ru": "elegir — выбери(те)",
+              "say": false
+            },
+            {
+              "es": "rep==i==te · rep==i==ta · repetid · rep==i==tan",
+              "ru": "repetir — повтори(те)",
+              "say": false
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Почему у vosotros нет чередования?",
+          "items": [
+            "Гласная меняется только под ударением: v__ue__lve, c__ie__rra, p__i__de. А у vosotros ударение на окончании — volv__e__d, cerr__a__d, ped__i__d, — корень остаётся как в инфинитиве."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "¡Vuelve pronto!",
+              "ru": "Возвращайся скорее!"
+            },
+            {
+              "es": "¡Cuenta un chiste!",
+              "ru": "Расскажи анекдот!"
+            },
+            {
+              "es": "¡Cierra los ojos!",
+              "ru": "Закрой глаза!"
+            },
+            {
+              "es": "¡Piensa un momento!",
+              "ru": "Подумай минутку!"
+            },
+            {
+              "es": "¡Pide la cuenta!",
+              "ru": "Попроси счёт!"
+            },
+            {
+              "es": "¡Repetid otra vez!",
+              "ru": "Повторите ещё раз! (друзьям)"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**Буквы меняются.** Чтобы звук остался прежним, в формах **usted** и **ustedes** у этих глаголов меняется написание:",
+          "examples": [
+            {
+              "es": "lle==g==ar → lle==gu==e, lle==gu==en",
+              "ru": "приходите: без u было бы «льехе»",
+              "say": "llegue"
+            },
+            {
+              "es": "pa==g==ar → pa==gu==e, pa==gu==en",
+              "ru": "платите",
+              "say": "pague"
+            },
+            {
+              "es": "ju==g==ar → jue==gu==e, jue==gu==en",
+              "ru": "играйте: и чередование, и u",
+              "say": "juegue"
+            },
+            {
+              "es": "bus==c==ar → bus==qu==e, bus==qu==en",
+              "ru": "ищите: без qu было бы «бусе»",
+              "say": "busque"
+            },
+            {
+              "es": "practi==c==ar → practi==qu==e, practi==qu==en",
+              "ru": "практикуйте",
+              "say": "practique"
+            },
+            {
+              "es": "empe==z==ar → empie==c==e, empie==c==en",
+              "ru": "начинайте: перед e пишут c",
+              "say": "empiece"
+            },
+            {
+              "es": "ele==g==ir → eli==j==a, eli==j==an",
+              "ru": "выберите: без j было бы «элига»",
+              "say": "elija"
+            },
+            {
+              "es": "co==g==er → co==j==a, co==j==an",
+              "ru": "возьмите",
+              "say": "coja"
+            },
+            {
+              "es": "reco==g==er → reco==j==a, reco==j==an",
+              "ru": "заберите, соберите",
+              "say": "recoja"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Подсказка",
+          "items": [
+            "Это правила чтения из урока 1: **ge, gi** — «хе, хи», **gue, gui** — «ге, ги»; **ce, ci** — «се, си», **que, qui** — «ке, ки». Звук тот же — меняются буквы.",
+            "Примеры: ¡Pague la cuenta! — Оплатите счёт! ¡Coja un taxi! — Возьмите такси! ¡Busquen en el diccionario! — Поищите в словаре!"
+          ]
+        },
+        {
+          "type": "drill",
+          "title": "Попробуй сам",
+          "persons": [
+            "tú",
+            "usted",
+            "vosotros",
+            "ustedes"
+          ],
+          "verbs": [
+            {
+              "es": "volver",
+              "ru": "возвращаться",
+              "forms": [
+                "",
+                "vuelve",
+                "vuelva",
+                "",
+                "volved",
+                "vuelvan"
+              ],
+              "ruForms": [
+                "",
+                "возвращайся",
+                "",
+                "",
+                "возвращайтесь",
+                ""
+              ]
+            },
+            {
+              "es": "contar",
+              "ru": "рассказывать",
+              "forms": [
+                "",
+                "cuenta",
+                "cuente",
+                "",
+                "contad",
+                "cuenten"
+              ],
+              "ruForms": [
+                "",
+                "расскажи",
+                "",
+                "",
+                "расскажите",
+                ""
+              ]
+            },
+            {
+              "es": "dormir",
+              "ru": "спать",
+              "forms": [
+                "",
+                "duerme",
+                "duerma",
+                "",
+                "dormid",
+                "duerman"
+              ],
+              "ruForms": [
+                "",
+                "спи",
+                "",
+                "",
+                "спите",
+                ""
+              ]
+            },
+            {
+              "es": "jugar",
+              "ru": "играть",
+              "forms": [
+                "",
+                "juega",
+                "juegue",
+                "",
+                "jugad",
+                "jueguen"
+              ],
+              "ruForms": [
+                "",
+                "играй",
+                "",
+                "",
+                "играйте",
+                ""
+              ]
+            },
+            {
+              "es": "cerrar",
+              "ru": "закрывать",
+              "forms": [
+                "",
+                "cierra",
+                "cierre",
+                "",
+                "cerrad",
+                "cierren"
+              ],
+              "ruForms": [
+                "",
+                "закрой",
+                "",
+                "",
+                "закройте",
+                ""
+              ]
+            },
+            {
+              "es": "empezar",
+              "ru": "начинать",
+              "forms": [
+                "",
+                "empieza",
+                "empiece",
+                "",
+                "empezad",
+                "empiecen"
+              ],
+              "ruForms": [
+                "",
+                "начинай",
+                "",
+                "",
+                "начинайте",
+                ""
+              ]
+            },
+            {
+              "es": "pensar",
+              "ru": "думать",
+              "forms": [
+                "",
+                "piensa",
+                "piense",
+                "",
+                "pensad",
+                "piensen"
+              ],
+              "ruForms": [
+                "",
+                "думай",
+                "",
+                "",
+                "думайте",
+                ""
+              ]
+            },
+            {
+              "es": "pedir",
+              "ru": "просить",
+              "forms": [
+                "",
+                "pide",
+                "pida",
+                "",
+                "pedid",
+                "pidan"
+              ],
+              "ruForms": [
+                "",
+                "попроси",
+                "",
+                "",
+                "попросите",
+                ""
+              ]
+            },
+            {
+              "es": "elegir",
+              "ru": "выбирать",
+              "forms": [
+                "",
+                "elige",
+                "elija",
+                "",
+                "elegid",
+                "elijan"
+              ],
+              "ruForms": [
+                "",
+                "выбери",
+                "",
+                "",
+                "выберите",
+                ""
+              ]
+            },
+            {
+              "es": "repetir",
+              "ru": "повторять",
+              "forms": [
+                "",
+                "repite",
+                "repita",
+                "",
+                "repetid",
+                "repitan"
+              ],
+              "ruForms": [
+                "",
+                "повтори",
+                "",
+                "",
+                "повторите",
+                ""
+              ]
+            }
+          ],
+          "say": "¡{Form}!",
+          "ruLine": "{ru}!",
+          "sub": "гласная меняется везде, кроме vosotros"
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "choice",
+              "q": "«Закрой глаза!»",
+              "options": [
+                "¡Cierra los ojos!",
+                "¡Cerra los ojos!",
+                "¡Cierre los ojos!"
+              ],
+              "answer": 0,
+              "explain": "e → ie: **cierra**. Cierre — вежливо, «закройте».",
+              "say": "¡Cierra los ojos!"
+            },
+            {
+              "kind": "choice",
+              "q": "Форма **vosotros** от **volver**:",
+              "options": [
+                "vuelved",
+                "volved",
+                "vuelvan"
+              ],
+              "answer": 1,
+              "explain": "У vosotros чередования нет: ударение на окончании — volv__e__d.",
+              "say": "¡Volved!"
+            },
+            {
+              "kind": "gap",
+              "after": "la cuenta, por favor.",
+              "options": [
+                "Pide",
+                "Pida",
+                "Peda"
+              ],
+              "answer": 1,
+              "ru": "==Попросите== счёт, пожалуйста. (вежливо, одному)",
+              "explain": "e → i: yo **pido** → **pida**.",
+              "say": "Pida la cuenta, por favor."
+            },
+            {
+              "kind": "choice",
+              "q": "«Оплатите здесь!» — вежливо, одному:",
+              "options": [
+                "¡Page aquí!",
+                "¡Pague aquí!",
+                "¡Paga aquí!"
+              ],
+              "answer": 1,
+              "explain": "pag + e читалось бы «пахе» — чтобы осталось «г», пишут **gu**: pague. Paga — это «ты».",
+              "say": "¡Pague aquí!"
+            },
+            {
+              "kind": "choice",
+              "q": "Форма **usted** от **buscar**:",
+              "options": [
+                "busce",
+                "busque",
+                "busca"
+              ],
+              "answer": 1,
+              "explain": "c перед e читалась бы как «с» — пишут **qu**: busque.",
+              "say": "Busque"
+            },
+            {
+              "kind": "choice",
+              "q": "Форма **usted** от **elegir**:",
+              "options": [
+                "elija",
+                "eliga",
+                "elige"
+              ],
+              "answer": 0,
+              "explain": "e → i и **g → j**: звук «х» остаётся — elija.",
+              "say": "Elija"
+            },
+            {
+              "kind": "gap",
+              "after": "un chiste, por favor.",
+              "options": [
+                "Conta",
+                "Cuenta",
+                "Cuente"
+              ],
+              "answer": 1,
+              "ru": "==Расскажи== анекдот, пожалуйста.",
+              "explain": "o → ue, для tú — как «он»: él cuenta → **cuenta**.",
+              "say": "Cuenta un chiste, por favor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pron",
+      "icon": "🔗",
+      "short": "Мне, ему",
+      "title": "Скажи мне: dime, créeme",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Местоимения из уроков 4 и 11 — **me, te, le, nos, os, les, lo, la** — в просьбе «Делай!» ставятся **после глагола** и пишутся **слитно**, одним словом."
+        },
+        {
+          "type": "rule",
+          "text": "Глагол + местоимение = одно слово: di + me → **dime**.",
+          "examples": [
+            {
+              "es": "¡Dime la verdad!",
+              "ru": "Скажи мне правду!"
+            },
+            {
+              "es": "¡Ayúdame!",
+              "ru": "Помоги мне!"
+            },
+            {
+              "es": "¡Escúchame!",
+              "ru": "Послушай меня!"
+            },
+            {
+              "es": "¡Llámame mañana!",
+              "ru": "Позвони мне завтра!"
+            },
+            {
+              "es": "¡Cuéntame un chiste!",
+              "ru": "Расскажи мне анекдот!"
+            },
+            {
+              "es": "¡Tráeme agua!",
+              "ru": "Принеси мне воды!"
+            },
+            {
+              "es": "¡Déjame en paz!",
+              "ru": "Оставь меня в покое!"
+            },
+            {
+              "es": "¡Hazme un favor!",
+              "ru": "Сделай мне одолжение!"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**Ударение остаётся на месте.** Если после слияния оно оказалось на третьем слоге с конца — над ним ставят знак:",
+          "examples": [
+            {
+              "es": "esc==ú==chame",
+              "ru": "escucha + me",
+              "say": "¡Escúchame!"
+            },
+            {
+              "es": "cr==é==eme",
+              "ru": "cree + me — поверь мне",
+              "say": "¡Créeme!"
+            },
+            {
+              "es": "d==í==game",
+              "ru": "diga + me — скажите мне",
+              "say": "¡Dígame!"
+            },
+            {
+              "es": "ll==á==meme",
+              "ru": "llame + me — позвоните мне",
+              "say": "¡Llámeme!"
+            },
+            {
+              "es": "dime",
+              "ru": "di + me — знак не нужен: ударение и так на предпоследнем слоге",
+              "say": "¡Dime!"
+            },
+            {
+              "es": "decidme",
+              "ru": "decid + me — тоже без знака",
+              "say": "¡Decidme!"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "В курсе написано **creeme** и **digame** — правильно **créeme** и **dígame**: без знака ударение «уехало» бы.",
+            "Два местоимения — сначала «кому», потом «что»: **dímelo** — скажи мне это."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Примеры для usted, ustedes и vosotros:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "Dígame la verdad.",
+              "ru": "Скажите мне правду. (из курса)"
+            },
+            {
+              "es": "¡Ayúdenme, por favor!",
+              "ru": "Помогите мне, пожалуйста! (вежливо, нескольким)"
+            },
+            {
+              "es": "¡Tráigame el diccionario!",
+              "ru": "Принесите мне словарь! (вежливо, одному)"
+            },
+            {
+              "es": "¡Escuchadme!",
+              "ru": "Послушайте меня! (друзьям)"
+            },
+            {
+              "es": "¡Decidme la verdad!",
+              "ru": "Скажите мне правду! (друзьям)"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "choice",
+              "q": "«Помоги мне!»",
+              "options": [
+                "¡Me ayuda!",
+                "¡Ayúdame!",
+                "¡Ayuda me!"
+              ],
+              "answer": 1,
+              "explain": "Местоимение — после глагола, слитно, и знак: **ayúdame**.",
+              "say": "¡Ayúdame!"
+            },
+            {
+              "kind": "choice",
+              "q": "Какое слово написано с ошибкой?",
+              "options": [
+                "dime",
+                "escuchame",
+                "hazme"
+              ],
+              "answer": 1,
+              "explain": "escucha + me: ударение на «cu» — третий слог с конца, нужен знак: **escúchame**.",
+              "say": "¡Escúchame!"
+            },
+            {
+              "kind": "choice",
+              "q": "«Скажите мне правду!» — вежливо, одному:",
+              "options": [
+                "¡Dígame la verdad!",
+                "¡Me diga la verdad!",
+                "¡Dime la verdad!"
+              ],
+              "answer": 0,
+              "explain": "usted: diga + me → **dígame**. Dime — это «ты».",
+              "say": "¡Dígame la verdad!"
+            },
+            {
+              "kind": "stress",
+              "word": "cre·e·me",
+              "answer": 0,
+              "ru": "поверь мне",
+              "explain": "Ударение на третьем слоге с конца — поэтому знак: **créeme**.",
+              "say": "¡Créeme!"
+            },
+            {
+              "kind": "stress",
+              "word": "di·me",
+              "answer": 0,
+              "ru": "скажи мне",
+              "explain": "Два слога, ударение на предпоследнем — знак не нужен.",
+              "say": "¡Dime!"
+            },
+            {
+              "kind": "gap",
+              "after": "en paz.",
+              "options": [
+                "Déjame",
+                "Dejame",
+                "Me deja"
+              ],
+              "answer": 0,
+              "ru": "==Оставь меня== в покое.",
+              "explain": "deja + me → **déjame**: со знаком.",
+              "say": "Déjame en paz."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "words",
+      "icon": "📚",
+      "short": "Обороты",
+      "title": "Обороты урока",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Обороты из словаря урока как будто созданы для просьб и советов."
+        },
+        {
+          "type": "pairs",
+          "rows": [
+            {
+              "es": "con atención",
+              "ru": "внимательно"
+            },
+            {
+              "es": "otra vez",
+              "ru": "ещё раз"
+            },
+            {
+              "es": "escribir a mano",
+              "ru": "писать от руки"
+            },
+            {
+              "es": "leer en original",
+              "ru": "читать в подлиннике"
+            },
+            {
+              "es": "hacer el favor",
+              "ru": "делать одолжение"
+            },
+            {
+              "es": "tener cuidado",
+              "ru": "быть осторожным"
+            },
+            {
+              "es": "dejar en paz",
+              "ru": "оставить в покое"
+            },
+            {
+              "es": "bajo",
+              "ru": "тихо (о речи): **más bajo** — тише"
+            },
+            {
+              "es": "claro",
+              "ru": "ясно, чётко; **¡Claro!** — конечно!"
+            },
+            {
+              "es": "inmediatamente",
+              "ru": "немедленно"
+            },
+            {
+              "es": "tenazmente",
+              "ru": "упорно"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "¡Escucha con atención!",
+              "ru": "Слушай внимательно!"
+            },
+            {
+              "es": "¡Repite otra vez!",
+              "ru": "Повтори ещё раз!"
+            },
+            {
+              "es": "¡Escribid a mano!",
+              "ru": "Пишите от руки! (друзьям)"
+            },
+            {
+              "es": "¡Lee la novela en original!",
+              "ru": "Читай роман в подлиннике!"
+            },
+            {
+              "es": "¡Haga el favor de esperar!",
+              "ru": "Сделайте одолжение, подождите! (вежливо)"
+            },
+            {
+              "es": "¡Tened cuidado!",
+              "ru": "Будьте осторожны! (друзьям)"
+            },
+            {
+              "es": "¡Deja al bebé en paz!",
+              "ru": "Оставь ребёнка в покое!"
+            },
+            {
+              "es": "¡Habla más bajo!",
+              "ru": "Говори тише!"
+            },
+            {
+              "es": "¡Habla claro!",
+              "ru": "Говори ясно!"
+            },
+            {
+              "es": "¡Ven inmediatamente!",
+              "ru": "Приходи немедленно!"
+            },
+            {
+              "es": "¡Estudia tenazmente!",
+              "ru": "Учись упорно!"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Совет",
+          "items": [
+            "**Haz el favor de** + инфинитив — вежливая просьба: ¡Haz el favor de cerrar la puerta! — Будь добр, закрой дверь.",
+            "Personal «a»: **¡Deja al bebé en paz!** — перед человеком ставь **a** (a + el = al)."
+          ]
+        },
+        {
+          "type": "pairs",
+          "rows": [
+            {
+              "es": "bueno",
+              "ru": "хороший"
+            },
+            {
+              "es": "cortés",
+              "ru": "вежливый"
+            },
+            {
+              "es": "sincero",
+              "ru": "откровенный, искренний"
+            },
+            {
+              "es": "abierto",
+              "ru": "открытый"
+            },
+            {
+              "es": "viejo",
+              "ru": "старый"
+            },
+            {
+              "es": "necesario",
+              "ru": "необходимый, нужный"
+            },
+            {
+              "es": "frecuente",
+              "ru": "частый (в курсе — «часто»; «часто» — con frecuencia)"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "¡Sé cortés!",
+              "ru": "Будь вежлив!"
+            },
+            {
+              "es": "¡Sed sinceros!",
+              "ru": "Будьте откровенны! (друзьям)"
+            },
+            {
+              "es": "¡Deja la puerta abierta!",
+              "ru": "Оставь дверь открытой!"
+            },
+            {
+              "es": "¡Vende el coche viejo!",
+              "ru": "Продай старую машину!"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Запомни род",
+          "items": [
+            "**la mano** — рука: женский род, хотя на -o.",
+            "**el tema** — тема: мужской род, хотя на -a.",
+            "**el agua** — вода: женский род, но в единственном числе — с **el** (mucha agua)."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "Escucha",
+              "options": [
+                "con atención",
+                "otra vez",
+                "a mano"
+              ],
+              "answer": 0,
+              "ru": "Слушай ==внимательно==.",
+              "say": "Escucha con atención."
+            },
+            {
+              "kind": "gap",
+              "before": "Repite la pregunta",
+              "options": [
+                "otra vez",
+                "a mano",
+                "claro"
+              ],
+              "answer": 0,
+              "ru": "Повтори вопрос ==ещё раз==.",
+              "say": "Repite la pregunta otra vez."
+            },
+            {
+              "kind": "gap",
+              "before": "Escribe la carta",
+              "options": [
+                "a mano",
+                "en mano",
+                "con mano"
+              ],
+              "answer": 0,
+              "ru": "Напиши письмо ==от руки==.",
+              "explain": "escribir **a mano** — писать от руки.",
+              "say": "Escribe la carta a mano."
+            },
+            {
+              "kind": "gap",
+              "before": "Niños,",
+              "after": "cuidado.",
+              "options": [
+                "tened",
+                "tenéis",
+                "tienen"
+              ],
+              "answer": 0,
+              "ru": "Дети, ==будьте== осторожны.",
+              "explain": "Детям — vosotros: tener → tene**d**. Tenéis — «вы имеете».",
+              "say": "Niños, tened cuidado."
+            },
+            {
+              "kind": "gap",
+              "before": "Deja al bebé",
+              "options": [
+                "en paz",
+                "a paz",
+                "con paz"
+              ],
+              "answer": 0,
+              "ru": "Оставь ребёнка ==в покое==.",
+              "explain": "dejar **en paz** — оставить в покое.",
+              "say": "Deja al bebé en paz."
+            },
+            {
+              "kind": "gap",
+              "before": "Habla más",
+              "options": [
+                "bajo",
+                "alto",
+                "claro"
+              ],
+              "answer": 0,
+              "ru": "Говори ==тише==.",
+              "explain": "**más bajo** — тише, **más alto** — громче, **más claro** — яснее.",
+              "say": "Habla más bajo."
+            },
+            {
+              "kind": "gap",
+              "before": "Haga el",
+              "after": "de esperar.",
+              "options": [
+                "favor",
+                "momento",
+                "cuidado"
+              ],
+              "answer": 0,
+              "ru": "==Сделайте одолжение==, подождите.",
+              "explain": "hacer **el favor** de + инфинитив — вежливая просьба.",
+              "say": "Haga el favor de esperar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases",
+      "icon": "💬",
+      "short": "Фразы",
+      "title": "Строим фразы",
+      "blocks": [
+        {
+          "type": "pattern",
+          "mark": "❗",
+          "title": "Просьба или команда",
+          "text": "Глагол — первым, без местоимения. Дальше — что сделать или куда.",
+          "tiles": [
+            {
+              "t": "¡",
+              "role": "mark"
+            },
+            {
+              "t": "Abre",
+              "role": "verb",
+              "cap": "делай"
+            },
+            {
+              "t": "la puerta",
+              "role": "obj"
+            },
+            {
+              "t": "!",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¡Abre la puerta!",
+              "ru": "Открой дверь!"
+            },
+            {
+              "es": "¡Cierra los ojos!",
+              "ru": "Закрой глаза!"
+            },
+            {
+              "es": "¡Trae el diccionario!",
+              "ru": "Принеси словарь!"
+            },
+            {
+              "es": "¡Bebe agua!",
+              "ru": "Пей воду!"
+            },
+            {
+              "es": "¡Ve a la farmacia!",
+              "ru": "Сходи в аптеку!"
+            },
+            {
+              "es": "¡Pon el pan en la mesa!",
+              "ru": "Положи хлеб на стол!"
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "🙏",
+          "title": "Вежливая просьба",
+          "text": "Для **usted** и **ustedes** — гласная наоборот. **Por favor** — в начале или в конце.",
+          "tiles": [
+            {
+              "t": "¡",
+              "role": "mark"
+            },
+            {
+              "t": "Abra",
+              "role": "verb",
+              "cap": "делайте"
+            },
+            {
+              "t": "la ventana",
+              "role": "obj"
+            },
+            {
+              "t": ",",
+              "role": "mark"
+            },
+            {
+              "t": "por favor",
+              "role": "obj",
+              "cap": "пожалуйста"
+            },
+            {
+              "t": "!",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¡Abra la ventana, por favor!",
+              "ru": "Откройте окно, пожалуйста! (вежливо, одному)"
+            },
+            {
+              "es": "¡Espere un momento, por favor!",
+              "ru": "Подождите минутку, пожалуйста! (вежливо, одному)"
+            },
+            {
+              "es": "¡Por favor, hablen más bajo!",
+              "ru": "Пожалуйста, говорите тише! (вежливо, нескольким)"
+            },
+            {
+              "es": "¡Repita la pregunta, por favor!",
+              "ru": "Повторите вопрос, пожалуйста! (вежливо, одному)"
+            },
+            {
+              "es": "¡Coja un taxi!",
+              "ru": "Возьмите такси! (вежливо, одному)"
+            },
+            {
+              "es": "¡Pidan la cuenta, por favor!",
+              "ru": "Попросите счёт, пожалуйста! (вежливо, нескольким)"
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "👥",
+          "title": "Друзьям: vosotros",
+          "text": "Инфинитив, только **d** вместо **r** — у всех глаголов, даже у неправильных.",
+          "tiles": [
+            {
+              "t": "¡",
+              "role": "mark"
+            },
+            {
+              "t": "Venid",
+              "role": "verb",
+              "cap": "делайте"
+            },
+            {
+              "t": "a la fiesta",
+              "role": "obj",
+              "cap": "куда"
+            },
+            {
+              "t": "!",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¡Venid a la fiesta!",
+              "ru": "Приходите на вечеринку!"
+            },
+            {
+              "es": "¡Comed más pan!",
+              "ru": "Ешьте больше хлеба!"
+            },
+            {
+              "es": "¡Abrid los libros!",
+              "ru": "Откройте книги!"
+            },
+            {
+              "es": "¡Haced los deberes!",
+              "ru": "Сделайте домашнее задание!"
+            },
+            {
+              "es": "¡Id a casa!",
+              "ru": "Идите домой!"
+            },
+            {
+              "es": "¡Sed buenos!",
+              "ru": "Будьте хорошими!"
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "🔗",
+          "title": "С местоимением",
+          "text": "Местоимение — в конце глагола, слитно: **dime**, **dígame**.",
+          "tiles": [
+            {
+              "t": "¡",
+              "role": "mark"
+            },
+            {
+              "t": "Dime",
+              "role": "verb",
+              "cap": "скажи мне"
+            },
+            {
+              "t": "la dirección",
+              "role": "obj"
+            },
+            {
+              "t": "!",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¡Dime la dirección!",
+              "ru": "Скажи мне адрес!"
+            },
+            {
+              "es": "¡Ayúdame, por favor!",
+              "ru": "Помоги мне, пожалуйста!"
+            },
+            {
+              "es": "¡Llámame mañana!",
+              "ru": "Позвони мне завтра!"
+            },
+            {
+              "es": "¡Tráigame agua!",
+              "ru": "Принесите мне воды! (вежливо, одному)"
+            },
+            {
+              "es": "¡Cuéntame un chiste!",
+              "ru": "Расскажи мне анекдот!"
+            },
+            {
+              "es": "¡Escuchadme con atención!",
+              "ru": "Послушайте меня внимательно! (друзьям)"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Совет",
+          "items": [
+            "«Ты» или «Вы» — выбирай форму глагола, а не местоимение: **¡Abre!** — ты, **¡Abra!** — Вы.",
+            "Вместо «¡…!» можно поставить точку — звучит спокойнее, как совет: **Abre la puerta, por favor.**"
+          ]
+        },
+        {
+          "type": "check",
+          "title": "Собери фразу",
+          "items": [
+            {
+              "kind": "build",
+              "ru": "Открой окно!",
+              "answer": [
+                "Abre",
+                "la",
+                "ventana"
+              ],
+              "extra": [
+                "Abra",
+                "Abres"
+              ],
+              "exclaim": true,
+              "say": "¡Abre la ventana!"
+            },
+            {
+              "kind": "build",
+              "ru": "Говорите тише! (вежливо, нескольким)",
+              "answer": [
+                "Hablen",
+                "más",
+                "bajo"
+              ],
+              "extra": [
+                "Hablan",
+                "Hablad"
+              ],
+              "exclaim": true,
+              "say": "¡Hablen más bajo!"
+            },
+            {
+              "kind": "build",
+              "ru": "Скажи мне правду!",
+              "answer": [
+                "Dime",
+                "la",
+                "verdad"
+              ],
+              "extra": [
+                "Dice",
+                "me"
+              ],
+              "exclaim": true,
+              "say": "¡Dime la verdad!"
+            },
+            {
+              "kind": "build",
+              "ru": "Приходите на вечеринку! (друзьям)",
+              "answer": [
+                "Venid",
+                "a",
+                "la",
+                "fiesta"
+              ],
+              "extra": [
+                "Vengan",
+                "Venís"
+              ],
+              "exclaim": true,
+              "say": "¡Venid a la fiesta!"
+            },
+            {
+              "kind": "build",
+              "ru": "Закройте дверь! (вежливо, одному)",
+              "answer": [
+                "Cierre",
+                "la",
+                "puerta"
+              ],
+              "extra": [
+                "Cierra",
+                "Cerre"
+              ],
+              "exclaim": true,
+              "say": "¡Cierre la puerta!"
+            },
+            {
+              "kind": "build",
+              "ru": "Будь осторожен!",
+              "answer": [
+                "Ten",
+                "cuidado"
+              ],
+              "extra": [
+                "Tienes",
+                "Tenga"
+              ],
+              "exclaim": true,
+              "say": "¡Ten cuidado!"
+            },
+            {
+              "kind": "build",
+              "ru": "Расскажи анекдот!",
+              "answer": [
+                "Cuenta",
+                "un",
+                "chiste"
+              ],
+              "extra": [
+                "Conta",
+                "Cuente"
+              ],
+              "exclaim": true,
+              "say": "¡Cuenta un chiste!"
+            },
+            {
+              "kind": "build",
+              "ru": "Иди домой!",
+              "answer": [
+                "Ve",
+                "a",
+                "casa"
+              ],
+              "extra": [
+                "Va",
+                "Vaya"
+              ],
+              "exclaim": true,
+              "say": "¡Ve a casa!"
+            },
+            {
+              "kind": "build",
+              "ru": "Принесите мне словарь! (вежливо, одному)",
+              "answer": [
+                "Tráigame",
+                "el",
+                "diccionario"
+              ],
+              "extra": [
+                "Tráeme",
+                "Traigame"
+              ],
+              "exclaim": true,
+              "say": "¡Tráigame el diccionario!"
+            },
+            {
+              "kind": "build",
+              "ru": "Выберите тему! (вежливо, одному)",
+              "answer": [
+                "Elija",
+                "un",
+                "tema"
+              ],
+              "extra": [
+                "Elige",
+                "una"
+              ],
+              "exclaim": true,
+              "say": "¡Elija un tema!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "icon": "📋",
+      "short": "Итог",
+      "title": "Шпаргалка",
+      "blocks": [
+        {
+          "type": "sheet",
+          "cards": [
+            {
+              "kind": "table",
+              "icon": "🔁",
+              "title": "Делай! Правильные глаголы",
+              "cols": [
+                "-ar",
+                "-er",
+                "-ir"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "tú",
+                    "ru": "работай",
+                    "form": "trabaj==a=="
+                  },
+                  {
+                    "who": "tú",
+                    "ru": "ешь",
+                    "form": "com==e=="
+                  },
+                  {
+                    "who": "tú",
+                    "ru": "открой",
+                    "form": "abr==e=="
+                  }
+                ],
+                [
+                  {
+                    "who": "usted",
+                    "ru": "работайте",
+                    "form": "trabaj==e=="
+                  },
+                  {
+                    "who": "usted",
+                    "ru": "ешьте",
+                    "form": "com==a=="
+                  },
+                  {
+                    "who": "usted",
+                    "ru": "откройте",
+                    "form": "abr==a=="
+                  }
+                ],
+                [
+                  {
+                    "who": "vosotros",
+                    "ru": "работайте",
+                    "form": "trabaj==ad=="
+                  },
+                  {
+                    "who": "vosotros",
+                    "ru": "ешьте",
+                    "form": "com==ed=="
+                  },
+                  {
+                    "who": "vosotros",
+                    "ru": "откройте",
+                    "form": "abr==id=="
+                  }
+                ],
+                [
+                  {
+                    "who": "ustedes",
+                    "ru": "работайте",
+                    "form": "trabaj==en=="
+                  },
+                  {
+                    "who": "ustedes",
+                    "ru": "ешьте",
+                    "form": "com==an=="
+                  },
+                  {
+                    "who": "ustedes",
+                    "ru": "откройте",
+                    "form": "abr==an=="
+                  }
+                ]
+              ],
+              "note": "**tú** — как «он»; **usted, ustedes** — гласная наоборот; **vosotros** — r → d."
+            },
+            {
+              "kind": "pairs",
+              "icon": "⚡",
+              "title": "Неправильные: tú · usted · vosotros · ustedes",
+              "rows": [
+                {
+                  "es": "==di== · ==dig==a · decid · ==dig==an",
+                  "ru": "decir — скажи"
+                },
+                {
+                  "es": "==haz== · ==hag==a · haced · ==hag==an",
+                  "ru": "hacer — сделай"
+                },
+                {
+                  "es": "==pon== · ==pong==a · poned · ==pong==an",
+                  "ru": "poner — положи"
+                },
+                {
+                  "es": "==sal== · ==salg==a · salid · ==salg==an",
+                  "ru": "salir — выйди"
+                },
+                {
+                  "es": "==ten== · ==teng==a · tened · ==teng==an",
+                  "ru": "tener — имей"
+                },
+                {
+                  "es": "==ven== · ==veng==a · venid · ==veng==an",
+                  "ru": "venir — приходи"
+                },
+                {
+                  "es": "==sé== · ==se==a · sed · ==se==an",
+                  "ru": "ser — будь"
+                },
+                {
+                  "es": "==ve== · ==vay==a · id · ==vay==an",
+                  "ru": "ir — иди"
+                },
+                {
+                  "es": "trae · ==traig==a · traed · ==traig==an",
+                  "ru": "traer — принеси"
+                }
+              ],
+              "note": "usted, ustedes — от формы «я»: **dig**o → **dig**a."
+            },
+            {
+              "kind": "pairs",
+              "icon": "🔄",
+              "title": "Чередование и буквы",
+              "rows": [
+                {
+                  "es": "v==ue==lve · v==ue==lva · volved · v==ue==lvan",
+                  "ru": "o → ue: volver, contar, dormir, jugar"
+                },
+                {
+                  "es": "c==ie==rra · c==ie==rre · cerrad · c==ie==rren",
+                  "ru": "e → ie: cerrar, empezar, pensar"
+                },
+                {
+                  "es": "p==i==de · p==i==da · pedid · p==i==dan",
+                  "ru": "e → i: pedir, elegir, repetir"
+                },
+                {
+                  "es": "lle==gu==e · pa==gu==e · bus==qu==e · empie==c==e",
+                  "ru": "usted: буквы меняются"
+                },
+                {
+                  "es": "eli==j==a · co==j==a · reco==j==a · jue==gu==e",
+                  "ru": "usted: буквы меняются"
+                }
+              ],
+              "note": "У **vosotros** чередования нет: volved, cerrad, pedid."
+            },
+            {
+              "kind": "formulas",
+              "icon": "💬",
+              "title": "Фразы",
+              "rows": [
+                {
+                  "mark": "❗",
+                  "tiles": [
+                    {
+                      "t": "¡",
+                      "role": "mark"
+                    },
+                    {
+                      "t": "Abre",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "la puerta",
+                      "role": "obj"
+                    },
+                    {
+                      "t": "!",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Открой дверь!"
+                },
+                {
+                  "mark": "🙏",
+                  "tiles": [
+                    {
+                      "t": "¡",
+                      "role": "mark"
+                    },
+                    {
+                      "t": "Abra",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "la puerta",
+                      "role": "obj"
+                    },
+                    {
+                      "t": ",",
+                      "role": "mark"
+                    },
+                    {
+                      "t": "por favor",
+                      "role": "obj"
+                    },
+                    {
+                      "t": "!",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Откройте дверь, пожалуйста!"
+                },
+                {
+                  "mark": "🔗",
+                  "tiles": [
+                    {
+                      "t": "¡",
+                      "role": "mark"
+                    },
+                    {
+                      "t": "Dime",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "la verdad",
+                      "role": "obj"
+                    },
+                    {
+                      "t": "!",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Скажи мне правду!"
+                }
+              ],
+              "note": "Местоимение — в конце и слитно; если ударение сдвинулось — знак: **escúchame**."
+            },
+            {
+              "kind": "pairs",
+              "icon": "📚",
+              "title": "Обороты",
+              "rows": [
+                {
+                  "es": "con atención",
+                  "ru": "внимательно"
+                },
+                {
+                  "es": "otra vez",
+                  "ru": "ещё раз"
+                },
+                {
+                  "es": "escribir a mano",
+                  "ru": "писать от руки"
+                },
+                {
+                  "es": "leer en original",
+                  "ru": "читать в подлиннике"
+                },
+                {
+                  "es": "hacer el favor",
+                  "ru": "делать одолжение"
+                },
+                {
+                  "es": "tener cuidado",
+                  "ru": "быть осторожным"
+                },
+                {
+                  "es": "dejar en paz",
+                  "ru": "оставить в покое"
+                },
+                {
+                  "es": "más bajo",
+                  "ru": "тише"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

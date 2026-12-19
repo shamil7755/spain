@@ -1,0 +1,2930 @@
+{
+  "lessonNumber": 16,
+  "title": "Повелительное наклонение. Не делай!",
+  "intro": "Как запретить или отговорить: «Не делай!» для «ты», «Вы» и «вы». Правильные и неправильные глаголы, чередование, место местоимения (no me digas), выражения с tener и слова tan, tanto. Таблица «Делай! — Не делай!» сравнивает этот урок с прошлым.",
+  "sections": [
+    {
+      "id": "reg",
+      "icon": "🚫",
+      "short": "Правильные",
+      "title": "Не делай: правильные глаголы",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "«Не делай!» строится иначе, чем «Делай!» из урока 15: **no** + форма с «гласной наоборот» — для всех четырёх лиц. Так говорят, когда запрещают, предупреждают или советуют чего-то не делать."
+        },
+        {
+          "type": "rule",
+          "text": "Глаголы на **-ar** → гласная **e**: no trabaj==es==, no trabaj==e==, no trabaj==éis==, no trabaj==en==.",
+          "examples": [
+            {
+              "es": "¡No trabaj==es== tanto!",
+              "ru": "Не работай так много!"
+            },
+            {
+              "es": "¡No compr==es== dulces!",
+              "ru": "Не покупай сладости!"
+            },
+            {
+              "es": "¡No fum==e== aquí, por favor!",
+              "ru": "Не курите здесь, пожалуйста! (вежливо, одному)"
+            },
+            {
+              "es": "No trabaj==éis== tantas horas.",
+              "ru": "Не работайте так много часов. (друзьям)"
+            },
+            {
+              "es": "¡No habl==en== tan alto!",
+              "ru": "Не говорите так громко! (вежливо, нескольким)"
+            },
+            {
+              "es": "¡No esper==es== el autobús!",
+              "ru": "Не жди автобус!"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Глаголы на **-er** и **-ir** → гласная **a**: no com==as==, no com==a==, no com==áis==, no com==an==.",
+          "examples": [
+            {
+              "es": "¡No abr==as== la ventana!",
+              "ru": "Не открывай окно!"
+            },
+            {
+              "es": "No com==a== dulces.",
+              "ru": "Не ешьте сладости. (вежливо, одному)"
+            },
+            {
+              "es": "¡No romp==as== la botella!",
+              "ru": "Не разбей бутылку!"
+            },
+            {
+              "es": "¡No le==áis== en la cama!",
+              "ru": "Не читайте в кровати! (друзьям)"
+            },
+            {
+              "es": "¡No escrib==an== aquí!",
+              "ru": "Не пишите здесь! (вежливо, нескольким)"
+            },
+            {
+              "es": "¡No corr==as==!",
+              "ru": "Не беги!"
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "trabajar",
+          "ru": "работать",
+          "sub": "**no** + основа + **-es, -e, -éis, -en**",
+          "rows": [
+            {
+              "who": "tú",
+              "form": "no trabaj==es==",
+              "ru": "не работай",
+              "say": "¡No trabajes!"
+            },
+            {
+              "who": "usted",
+              "form": "no trabaj==e==",
+              "ru": "не работайте — вежливо, одному",
+              "say": "¡No trabaje!"
+            },
+            {
+              "who": "vosotros",
+              "form": "no trabaj==éis==",
+              "ru": "не работайте — друзьям",
+              "say": "¡No trabajéis!"
+            },
+            {
+              "who": "ustedes",
+              "form": "no trabaj==en==",
+              "ru": "не работайте — вежливо, нескольким",
+              "say": "¡No trabajen!"
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "comer",
+          "ru": "есть",
+          "sub": "**no** + основа + **-as, -a, -áis, -an**",
+          "rows": [
+            {
+              "who": "tú",
+              "form": "no com==as==",
+              "ru": "не ешь",
+              "say": "¡No comas!"
+            },
+            {
+              "who": "usted",
+              "form": "no com==a==",
+              "ru": "не ешьте — вежливо, одному",
+              "say": "¡No coma!"
+            },
+            {
+              "who": "vosotros",
+              "form": "no com==áis==",
+              "ru": "не ешьте — друзьям",
+              "say": "¡No comáis!"
+            },
+            {
+              "who": "ustedes",
+              "form": "no com==an==",
+              "ru": "не ешьте — вежливо, нескольким",
+              "say": "¡No coman!"
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "abrir",
+          "ru": "открывать",
+          "sub": "**-ir** — точно как **-er**",
+          "rows": [
+            {
+              "who": "tú",
+              "form": "no abr==as==",
+              "ru": "не открывай",
+              "say": "¡No abras!"
+            },
+            {
+              "who": "usted",
+              "form": "no abr==a==",
+              "ru": "не открывайте — вежливо, одному",
+              "say": "¡No abra!"
+            },
+            {
+              "who": "vosotros",
+              "form": "no abr==áis==",
+              "ru": "не открывайте — друзьям",
+              "say": "¡No abráis!"
+            },
+            {
+              "who": "ustedes",
+              "form": "no abr==an==",
+              "ru": "не открывайте — вежливо, нескольким",
+              "say": "¡No abran!"
+            }
+          ]
+        },
+        {
+          "type": "sheet",
+          "cards": [
+            {
+              "kind": "table",
+              "icon": "↔️",
+              "title": "Делай! — Не делай!",
+              "cols": [
+                "Делай!",
+                "Не делай!"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "tú",
+                    "ru": "работай",
+                    "form": "trabaj==a=="
+                  },
+                  {
+                    "who": "tú",
+                    "ru": "не работай",
+                    "form": "no trabaj==es=="
+                  }
+                ],
+                [
+                  {
+                    "who": "usted",
+                    "ru": "работайте",
+                    "form": "trabaj==e=="
+                  },
+                  {
+                    "who": "usted",
+                    "ru": "не работайте",
+                    "form": "no trabaj==e=="
+                  }
+                ],
+                [
+                  {
+                    "who": "vosotros",
+                    "ru": "работайте",
+                    "form": "trabaj==ad=="
+                  },
+                  {
+                    "who": "vosotros",
+                    "ru": "не работайте",
+                    "form": "no trabaj==éis=="
+                  }
+                ],
+                [
+                  {
+                    "who": "ustedes",
+                    "ru": "работайте",
+                    "form": "trabaj==en=="
+                  },
+                  {
+                    "who": "ustedes",
+                    "ru": "не работайте",
+                    "form": "no trabaj==en=="
+                  }
+                ],
+                [
+                  {
+                    "who": "tú",
+                    "ru": "ешь",
+                    "form": "com==e=="
+                  },
+                  {
+                    "who": "tú",
+                    "ru": "не ешь",
+                    "form": "no com==as=="
+                  }
+                ],
+                [
+                  {
+                    "who": "usted",
+                    "ru": "ешьте",
+                    "form": "com==a=="
+                  },
+                  {
+                    "who": "usted",
+                    "ru": "не ешьте",
+                    "form": "no com==a=="
+                  }
+                ],
+                [
+                  {
+                    "who": "vosotros",
+                    "ru": "ешьте",
+                    "form": "com==ed=="
+                  },
+                  {
+                    "who": "vosotros",
+                    "ru": "не ешьте",
+                    "form": "no com==áis=="
+                  }
+                ],
+                [
+                  {
+                    "who": "ustedes",
+                    "ru": "ешьте",
+                    "form": "com==an=="
+                  },
+                  {
+                    "who": "ustedes",
+                    "ru": "не ешьте",
+                    "form": "no com==an=="
+                  }
+                ]
+              ],
+              "note": "**usted** и **ustedes** — те же формы, только с **no**. Для **tú** добавь к форме usted **-s**: trabaje → no trabaje**s**."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Из формы «Делай!» запрет не сделать: не «no trabaja», а **no trabajes**; не «no trabajad», а **no trabajéis**.",
+            "Не путай с настоящим временем: **no trabajas** — ты не работаешь (факт), **¡no trabajes!** — не работай (просьба).",
+            "У vosotros — знак ударения: trabaj__é__is, com__á__is, abr__á__is."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Примеры из курса:"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "¡No abras la ventana!",
+              "ru": "Не открывай окно!"
+            },
+            {
+              "es": "No coma dulces.",
+              "ru": "Не ешьте сладости. (вежливо, одному)"
+            },
+            {
+              "es": "No trabajéis tantas horas.",
+              "ru": "Не работайте так много часов. (друзьям)"
+            }
+          ]
+        },
+        {
+          "type": "drill",
+          "lead": "{who}: no",
+          "title": "Попробуй сам",
+          "persons": [
+            "tú",
+            "usted",
+            "vosotros",
+            "ustedes"
+          ],
+          "verbs": [
+            {
+              "es": "hablar",
+              "ru": "говорить",
+              "forms": [
+                "",
+                "hables",
+                "hable",
+                "",
+                "habléis",
+                "hablen"
+              ],
+              "ruForms": [
+                "",
+                "говори",
+                "",
+                "",
+                "говорите",
+                ""
+              ]
+            },
+            {
+              "es": "fumar",
+              "ru": "курить",
+              "forms": [
+                "",
+                "fumes",
+                "fume",
+                "",
+                "fuméis",
+                "fumen"
+              ],
+              "ruForms": [
+                "",
+                "кури",
+                "",
+                "",
+                "курите",
+                ""
+              ]
+            },
+            {
+              "es": "comprar",
+              "ru": "покупать",
+              "forms": [
+                "",
+                "compres",
+                "compre",
+                "",
+                "compréis",
+                "compren"
+              ],
+              "ruForms": [
+                "",
+                "покупай",
+                "",
+                "",
+                "покупайте",
+                ""
+              ]
+            },
+            {
+              "es": "esperar",
+              "ru": "ждать",
+              "forms": [
+                "",
+                "esperes",
+                "espere",
+                "",
+                "esperéis",
+                "esperen"
+              ],
+              "ruForms": [
+                "",
+                "жди",
+                "",
+                "",
+                "ждите",
+                ""
+              ]
+            },
+            {
+              "es": "llamar",
+              "ru": "звонить",
+              "forms": [
+                "",
+                "llames",
+                "llame",
+                "",
+                "llaméis",
+                "llamen"
+              ],
+              "ruForms": [
+                "",
+                "звони",
+                "",
+                "",
+                "звоните",
+                ""
+              ]
+            },
+            {
+              "es": "comer",
+              "ru": "есть",
+              "forms": [
+                "",
+                "comas",
+                "coma",
+                "",
+                "comáis",
+                "coman"
+              ],
+              "ruForms": [
+                "",
+                "ешь",
+                "",
+                "",
+                "ешьте",
+                ""
+              ]
+            },
+            {
+              "es": "beber",
+              "ru": "пить",
+              "forms": [
+                "",
+                "bebas",
+                "beba",
+                "",
+                "bebáis",
+                "beban"
+              ],
+              "ruForms": [
+                "",
+                "пей",
+                "",
+                "",
+                "пейте",
+                ""
+              ]
+            },
+            {
+              "es": "correr",
+              "ru": "бегать",
+              "forms": [
+                "",
+                "corras",
+                "corra",
+                "",
+                "corráis",
+                "corran"
+              ],
+              "ruForms": [
+                "",
+                "беги",
+                "",
+                "",
+                "бегите",
+                ""
+              ]
+            },
+            {
+              "es": "abrir",
+              "ru": "открывать",
+              "forms": [
+                "",
+                "abras",
+                "abra",
+                "",
+                "abráis",
+                "abran"
+              ],
+              "ruForms": [
+                "",
+                "открывай",
+                "",
+                "",
+                "открывайте",
+                ""
+              ]
+            },
+            {
+              "es": "escribir",
+              "ru": "писать",
+              "forms": [
+                "",
+                "escribas",
+                "escriba",
+                "",
+                "escribáis",
+                "escriban"
+              ],
+              "ruForms": [
+                "",
+                "пиши",
+                "",
+                "",
+                "пишите",
+                ""
+              ]
+            }
+          ],
+          "say": "¡No {form}!",
+          "ruLine": "не {ru}!",
+          "sub": "no + гласная наоборот: -ar → -es, -er и -ir → -as"
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "choice",
+              "q": "«Не работай!»",
+              "options": [
+                "¡No trabaja!",
+                "¡No trabajes!",
+                "¡No trabajas!"
+              ],
+              "answer": 1,
+              "explain": "**no trabajas** — «ты не работаешь». Запрет — с гласной наоборот: no trabaj**es**.",
+              "say": "¡No trabajes!"
+            },
+            {
+              "kind": "choice",
+              "q": "«Не открывайте окно!» — друзьям:",
+              "options": [
+                "¡No abrid la ventana!",
+                "¡No abráis la ventana!",
+                "¡No abrís la ventana!"
+              ],
+              "answer": 1,
+              "explain": "abrir на -ir → **-áis**. Abrid — это «откройте», abrís — «вы открываете».",
+              "say": "¡No abráis la ventana!"
+            },
+            {
+              "kind": "ending",
+              "who": "tú",
+              "stem": "no com",
+              "options": [
+                "es",
+                "as",
+                "a"
+              ],
+              "answer": 1,
+              "ru": "не ешь",
+              "explain": "comer на -er → гласная **a**: no com**as**.",
+              "say": "¡No comas!"
+            },
+            {
+              "kind": "ending",
+              "who": "ustedes",
+              "stem": "no habl",
+              "options": [
+                "an",
+                "en",
+                "éis"
+              ],
+              "answer": 1,
+              "ru": "не говорите — вежливо, нескольким",
+              "explain": "hablar на -ar → **-en**. Hablan — «они говорят».",
+              "say": "¡No hablen!"
+            },
+            {
+              "kind": "ending",
+              "who": "vosotros",
+              "stem": "no escrib",
+              "options": [
+                "áis",
+                "éis",
+                "ís"
+              ],
+              "answer": 0,
+              "ru": "не пишите — друзьям",
+              "explain": "-ir → **-áis**: no escrib**áis**.",
+              "say": "¡No escribáis!"
+            },
+            {
+              "kind": "ending",
+              "who": "usted",
+              "stem": "no fum",
+              "options": [
+                "e",
+                "a",
+                "es"
+              ],
+              "answer": 0,
+              "ru": "не курите — вежливо, одному",
+              "explain": "-ar → **-e**: no fum**e**.",
+              "say": "¡No fume!"
+            },
+            {
+              "kind": "gap",
+              "before": "No",
+              "after": "dulces.",
+              "options": [
+                "coma",
+                "come",
+                "comes"
+              ],
+              "answer": 0,
+              "ru": "Не ==ешьте== сладости. (вежливо, одному)",
+              "explain": "usted: comer → no com**a**. Come — «он ест».",
+              "say": "No coma dulces."
+            },
+            {
+              "kind": "gap",
+              "before": "¡No",
+              "after": "la botella!",
+              "options": [
+                "rompes",
+                "rompas",
+                "rompe"
+              ],
+              "answer": 1,
+              "ru": "Не ==разбей== бутылку!",
+              "explain": "romper на -er → no romp**as**.",
+              "say": "¡No rompas la botella!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "irr",
+      "icon": "⚡",
+      "short": "Особые",
+      "title": "Неправильные: no digas, no hagas",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "В курсе сказано: окончания добавляются к изменённому корню. Где его взять? В форме **yo** настоящего времени — как для usted в уроке 15."
+        },
+        {
+          "type": "rule",
+          "text": "Форма **yo** без **-o** + **-as, -a, -áis, -an**:",
+          "examples": [
+            {
+              "es": "==dig==o → no ==dig==as",
+              "ru": "говорю → не говори",
+              "say": "¡No digas!"
+            },
+            {
+              "es": "==hag==o → no ==hag==as",
+              "ru": "делаю → не делай",
+              "say": "¡No hagas!"
+            },
+            {
+              "es": "==pong==o → no ==pong==as",
+              "ru": "кладу → не клади",
+              "say": "¡No pongas!"
+            },
+            {
+              "es": "==salg==o → no ==salg==as",
+              "ru": "выхожу → не выходи",
+              "say": "¡No salgas!"
+            },
+            {
+              "es": "==teng==o → no ==teng==as",
+              "ru": "имею → не имей",
+              "say": "¡No tengas!"
+            },
+            {
+              "es": "==veng==o → no ==veng==as",
+              "ru": "прихожу → не приходи",
+              "say": "¡No vengas!"
+            },
+            {
+              "es": "==traig==o → no ==traig==as",
+              "ru": "приношу → не приноси",
+              "say": "¡No traigas!"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Исключения — те же, что в уроке 15: **ser → no seas**, **ir → no vayas**.",
+            "Все эти глаголы на -er и -ir, поэтому окончания с **a**: **-as, -a, -áis, -an**."
+          ]
+        },
+        {
+          "type": "sheet",
+          "cards": [
+            {
+              "kind": "pairs",
+              "icon": "⚡",
+              "title": "tú · usted · vosotros · ustedes",
+              "rows": [
+                {
+                  "es": "no ==digas== · no ==diga== · no ==digáis== · no ==digan==",
+                  "ru": "decir — не говори"
+                },
+                {
+                  "es": "no ==hagas== · no ==haga== · no ==hagáis== · no ==hagan==",
+                  "ru": "hacer — не делай"
+                },
+                {
+                  "es": "no ==pongas== · no ==ponga== · no ==pongáis== · no ==pongan==",
+                  "ru": "poner — не клади"
+                },
+                {
+                  "es": "no ==salgas== · no ==salga== · no ==salgáis== · no ==salgan==",
+                  "ru": "salir — не выходи"
+                },
+                {
+                  "es": "no ==tengas== · no ==tenga== · no ==tengáis== · no ==tengan==",
+                  "ru": "tener — не имей"
+                },
+                {
+                  "es": "no ==vengas== · no ==venga== · no ==vengáis== · no ==vengan==",
+                  "ru": "venir — не приходи"
+                },
+                {
+                  "es": "no ==seas== · no ==sea== · no ==seáis== · no ==sean==",
+                  "ru": "ser — не будь"
+                },
+                {
+                  "es": "no ==vayas== · no ==vaya== · no ==vayáis== · no ==vayan==",
+                  "ru": "ir — не ходи"
+                },
+                {
+                  "es": "no ==traigas== · no ==traiga== · no ==traigáis== · no ==traigan==",
+                  "ru": "traer — не приноси"
+                }
+              ],
+              "note": "Сравни с «Делай!»: di — **no digas**, haz — **no hagas**, ve — **no vayas**, sé — **no seas**."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "¡No digas nada!",
+              "ru": "Ничего не говори!"
+            },
+            {
+              "es": "¡No hagas ruido!",
+              "ru": "Не шуми!"
+            },
+            {
+              "es": "¡No pongas los pies en la mesa!",
+              "ru": "Не клади ноги на стол!"
+            },
+            {
+              "es": "¡No salgas de casa!",
+              "ru": "Не выходи из дома!"
+            },
+            {
+              "es": "¡No tengas miedo!",
+              "ru": "Не бойся!"
+            },
+            {
+              "es": "¡No vengas tarde!",
+              "ru": "Не приходи поздно!"
+            },
+            {
+              "es": "¡No seas tan vago!",
+              "ru": "Не будь таким ленивым!"
+            },
+            {
+              "es": "¡No vayas a la fiesta!",
+              "ru": "Не ходи на вечеринку!"
+            },
+            {
+              "es": "¡No traigas al perro!",
+              "ru": "Не приводи собаку!"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Совет",
+          "items": [
+            "**No … nada** — «ничего не»: ¡No digas nada! Два отрицания в испанском — норма.",
+            "Вежливо — те же формы, что в «Делай!», плюс **no**: ¡Diga la verdad! → ¡No diga nada! ¡Vaya al médico! → ¡No vaya al médico!"
+          ]
+        },
+        {
+          "type": "drill",
+          "lead": "{who}: no",
+          "title": "Попробуй сам",
+          "persons": [
+            "tú",
+            "usted",
+            "vosotros",
+            "ustedes"
+          ],
+          "verbs": [
+            {
+              "es": "decir",
+              "ru": "говорить",
+              "forms": [
+                "",
+                "digas",
+                "diga",
+                "",
+                "digáis",
+                "digan"
+              ],
+              "ruForms": [
+                "",
+                "говори",
+                "",
+                "",
+                "говорите",
+                ""
+              ]
+            },
+            {
+              "es": "hacer",
+              "ru": "делать",
+              "forms": [
+                "",
+                "hagas",
+                "haga",
+                "",
+                "hagáis",
+                "hagan"
+              ],
+              "ruForms": [
+                "",
+                "делай",
+                "",
+                "",
+                "делайте",
+                ""
+              ]
+            },
+            {
+              "es": "poner",
+              "ru": "класть",
+              "forms": [
+                "",
+                "pongas",
+                "ponga",
+                "",
+                "pongáis",
+                "pongan"
+              ],
+              "ruForms": [
+                "",
+                "клади",
+                "",
+                "",
+                "кладите",
+                ""
+              ]
+            },
+            {
+              "es": "salir",
+              "ru": "выходить",
+              "forms": [
+                "",
+                "salgas",
+                "salga",
+                "",
+                "salgáis",
+                "salgan"
+              ],
+              "ruForms": [
+                "",
+                "выходи",
+                "",
+                "",
+                "выходите",
+                ""
+              ]
+            },
+            {
+              "es": "tener",
+              "ru": "иметь",
+              "forms": [
+                "",
+                "tengas",
+                "tenga",
+                "",
+                "tengáis",
+                "tengan"
+              ],
+              "ruForms": [
+                "",
+                "имей",
+                "",
+                "",
+                "имейте",
+                ""
+              ]
+            },
+            {
+              "es": "venir",
+              "ru": "приходить",
+              "forms": [
+                "",
+                "vengas",
+                "venga",
+                "",
+                "vengáis",
+                "vengan"
+              ],
+              "ruForms": [
+                "",
+                "приходи",
+                "",
+                "",
+                "приходите",
+                ""
+              ]
+            },
+            {
+              "es": "ser",
+              "ru": "быть",
+              "forms": [
+                "",
+                "seas",
+                "sea",
+                "",
+                "seáis",
+                "sean"
+              ],
+              "ruForms": [
+                "",
+                "будь",
+                "",
+                "",
+                "будьте",
+                ""
+              ]
+            },
+            {
+              "es": "ir",
+              "ru": "идти",
+              "forms": [
+                "",
+                "vayas",
+                "vaya",
+                "",
+                "vayáis",
+                "vayan"
+              ],
+              "ruForms": [
+                "",
+                "ходи",
+                "",
+                "",
+                "ходите",
+                ""
+              ]
+            },
+            {
+              "es": "traer",
+              "ru": "приносить",
+              "forms": [
+                "",
+                "traigas",
+                "traiga",
+                "",
+                "traigáis",
+                "traigan"
+              ],
+              "ruForms": [
+                "",
+                "приноси",
+                "",
+                "",
+                "приносите",
+                ""
+              ]
+            }
+          ],
+          "say": "¡No {form}!",
+          "ruLine": "не {ru}!",
+          "sub": "от формы «я»: digo → no digas; ser → no seas, ir → no vayas"
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "choice",
+              "q": "«Не говори!»",
+              "options": [
+                "¡No dices!",
+                "¡No digas!",
+                "¡No di!"
+              ],
+              "answer": 1,
+              "explain": "От формы «я»: **dig**o → no **dig**as. Dices — «ты говоришь», di — «скажи».",
+              "say": "¡No digas!"
+            },
+            {
+              "kind": "choice",
+              "q": "«Не бойся!»",
+              "options": [
+                "¡No tengas miedo!",
+                "¡No ten miedo!",
+                "¡No tienes miedo!"
+              ],
+              "answer": 0,
+              "explain": "tengo → no **teng**as. «No tienes miedo» — ты не боишься.",
+              "say": "¡No tengas miedo!"
+            },
+            {
+              "kind": "gap",
+              "before": "¡No",
+              "after": "tarde!",
+              "options": [
+                "vengas",
+                "vienes",
+                "ven"
+              ],
+              "answer": 0,
+              "ru": "Не ==приходи== поздно!",
+              "explain": "vengo → no **veng**as.",
+              "say": "¡No vengas tarde!"
+            },
+            {
+              "kind": "gap",
+              "before": "¡No",
+              "after": "tan vago!",
+              "options": [
+                "eres",
+                "seas",
+                "sé"
+              ],
+              "answer": 1,
+              "ru": "Не ==будь== таким ленивым!",
+              "explain": "ser — исключение: no **seas**.",
+              "say": "¡No seas tan vago!"
+            },
+            {
+              "kind": "choice",
+              "q": "Форма **vosotros** от **ir** с no:",
+              "options": [
+                "no id",
+                "no vais",
+                "no vayáis"
+              ],
+              "answer": 2,
+              "explain": "ir → no **vay**áis. Id — «идите», vais — «вы идёте».",
+              "say": "¡No vayáis!"
+            },
+            {
+              "kind": "gap",
+              "before": "¡No",
+              "after": "ruido, por favor!",
+              "options": [
+                "hagan",
+                "hacen",
+                "haced"
+              ],
+              "answer": 0,
+              "ru": "Не ==шумите==, пожалуйста! (вежливо, нескольким)",
+              "explain": "hacer ruido — шуметь; hago → no **hag**an.",
+              "say": "¡No hagan ruido, por favor!"
+            },
+            {
+              "kind": "choice",
+              "q": "Что значит **¡No salgáis!**?",
+              "options": [
+                "Не выходите! (друзьям)",
+                "Вы не выходите.",
+                "Не выходи!"
+              ],
+              "answer": 0,
+              "explain": "**-áis** + no — запрет для vosotros. «Вы не выходите» — no salís.",
+              "say": "¡No salgáis!"
+            },
+            {
+              "kind": "gap",
+              "before": "¡No",
+              "after": "al perro!",
+              "options": [
+                "traigas",
+                "traes",
+                "trae"
+              ],
+              "answer": 0,
+              "ru": "Не ==приводи== собаку!",
+              "explain": "traigo → no **traig**as.",
+              "say": "¡No traigas al perro!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stem",
+      "icon": "🔄",
+      "short": "Чередов.",
+      "title": "Чередование и буквы: no vuelvas, no pidas",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Как в уроке 15: гласная меняется во всех формах, **кроме vosotros**. Но у глаголов с **e → i** — везде, даже у vosotros."
+        },
+        {
+          "type": "conj",
+          "verb": "volver",
+          "ru": "возвращаться",
+          "sub": "**o → ue**, кроме vosotros",
+          "rows": [
+            {
+              "who": "tú",
+              "form": "no v==ue==lvas",
+              "ru": "не возвращайся",
+              "say": "¡No vuelvas!"
+            },
+            {
+              "who": "usted",
+              "form": "no v==ue==lva",
+              "ru": "не возвращайтесь — вежливо, одному",
+              "say": "¡No vuelva!"
+            },
+            {
+              "who": "vosotros",
+              "form": "no volváis",
+              "ru": "не возвращайтесь — друзьям",
+              "say": "¡No volváis!"
+            },
+            {
+              "who": "ustedes",
+              "form": "no v==ue==lvan",
+              "ru": "не возвращайтесь — вежливо, нескольким",
+              "say": "¡No vuelvan!"
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "cerrar",
+          "ru": "закрывать",
+          "sub": "**e → ie**, кроме vosotros",
+          "rows": [
+            {
+              "who": "tú",
+              "form": "no c==ie==rres",
+              "ru": "не закрывай",
+              "say": "¡No cierres!"
+            },
+            {
+              "who": "usted",
+              "form": "no c==ie==rre",
+              "ru": "не закрывайте — вежливо, одному",
+              "say": "¡No cierre!"
+            },
+            {
+              "who": "vosotros",
+              "form": "no cerréis",
+              "ru": "не закрывайте — друзьям",
+              "say": "¡No cerréis!"
+            },
+            {
+              "who": "ustedes",
+              "form": "no c==ie==rren",
+              "ru": "не закрывайте — вежливо, нескольким",
+              "say": "¡No cierren!"
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "pedir",
+          "ru": "просить",
+          "sub": "**e → i** — во всех четырёх формах",
+          "rows": [
+            {
+              "who": "tú",
+              "form": "no p==i==das",
+              "ru": "не проси",
+              "say": "¡No pidas!"
+            },
+            {
+              "who": "usted",
+              "form": "no p==i==da",
+              "ru": "не просите — вежливо, одному",
+              "say": "¡No pida!"
+            },
+            {
+              "who": "vosotros",
+              "form": "no p==i==dáis",
+              "ru": "не просите — друзьям",
+              "say": "¡No pidáis!"
+            },
+            {
+              "who": "ustedes",
+              "form": "no p==i==dan",
+              "ru": "не просите — вежливо, нескольким",
+              "say": "¡No pidan!"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Так же (tú · usted · vosotros · ustedes):"
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "no c==ue==ntes · no c==ue==nte · no contéis · no c==ue==nten",
+              "ru": "contar — не рассказывай",
+              "say": false
+            },
+            {
+              "es": "no d==ue==rmas · no d==ue==rma · no d==u==rmáis · no d==ue==rman",
+              "ru": "dormir — не спи",
+              "say": false
+            },
+            {
+              "es": "no emp==ie==ces · no emp==ie==ce · no empecéis · no emp==ie==cen",
+              "ru": "empezar — не начинай",
+              "say": false
+            },
+            {
+              "es": "no p==ie==nses · no p==ie==nse · no penséis · no p==ie==nsen",
+              "ru": "pensar — не думай",
+              "say": false
+            },
+            {
+              "es": "no el==i==jas · no el==i==ja · no el==i==jáis · no el==i==jan",
+              "ru": "elegir — не выбирай",
+              "say": false
+            },
+            {
+              "es": "no rep==i==tas · no rep==i==ta · no rep==i==táis · no rep==i==tan",
+              "ru": "repetir — не повторяй",
+              "say": false
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "**dormir** у vosotros тоже меняет гласную, но на **u**: **no durmáis**. В курсе об этом не сказано, а так правильно.",
+            "Без чередования у vosotros только **o → ue** и **e → ie**: no volváis, no cerréis. У **e → i** — no p**i**dáis."
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**Буквы.** Чтобы звук не изменился, написание меняется во **всех четырёх** формах (в «Делай!» — только у usted, ustedes):",
+          "examples": [
+            {
+              "es": "llegar → no lle==gu==es, no lle==gu==éis",
+              "ru": "не приходи; llegar tarde — опаздывать",
+              "say": "¡No llegues tarde!"
+            },
+            {
+              "es": "pagar → no pa==gu==es, no pa==gu==éis",
+              "ru": "не плати",
+              "say": "¡No pagues!"
+            },
+            {
+              "es": "jugar → no jue==gu==es, no ju==gu==éis",
+              "ru": "не играй; у vosotros — без ue",
+              "say": "¡No juegues!"
+            },
+            {
+              "es": "buscar → no bus==qu==es, no bus==qu==éis",
+              "ru": "не ищи",
+              "say": "¡No busques!"
+            },
+            {
+              "es": "practicar → no practi==qu==es, no practi==qu==éis",
+              "ru": "не занимайся, не практикуй",
+              "say": "¡No practiques!"
+            },
+            {
+              "es": "empezar → no empie==c==es, no empe==c==éis",
+              "ru": "не начинай",
+              "say": "¡No empieces!"
+            },
+            {
+              "es": "elegir → no eli==j==as, no eli==j==áis",
+              "ru": "не выбирай",
+              "say": "¡No elijas!"
+            },
+            {
+              "es": "coger → no co==j==as, no co==j==áis",
+              "ru": "не бери",
+              "say": "¡No cojas!"
+            },
+            {
+              "es": "recoger → no reco==j==as, no reco==j==áis",
+              "ru": "не забирай, не собирай",
+              "say": "¡No recojas!"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "¡No vuelvas tarde!",
+              "ru": "Не возвращайся поздно!"
+            },
+            {
+              "es": "¡No cuentes lo que pasó!",
+              "ru": "Не рассказывай, что произошло!"
+            },
+            {
+              "es": "¡No cierres la puerta!",
+              "ru": "Не закрывай дверь!"
+            },
+            {
+              "es": "¡No pienses en el trabajo!",
+              "ru": "Не думай о работе!"
+            },
+            {
+              "es": "¡No pidas dinero!",
+              "ru": "Не проси денег!"
+            },
+            {
+              "es": "¡No juguéis en la calle!",
+              "ru": "Не играйте на улице! (друзьям)"
+            },
+            {
+              "es": "¡No llegues tarde!",
+              "ru": "Не опаздывай!"
+            },
+            {
+              "es": "¡No coja el móvil!",
+              "ru": "Не берите мобильный! (вежливо, одному)"
+            }
+          ]
+        },
+        {
+          "type": "drill",
+          "lead": "{who}: no",
+          "title": "Попробуй сам",
+          "persons": [
+            "tú",
+            "usted",
+            "vosotros",
+            "ustedes"
+          ],
+          "verbs": [
+            {
+              "es": "volver",
+              "ru": "возвращаться",
+              "forms": [
+                "",
+                "vuelvas",
+                "vuelva",
+                "",
+                "volváis",
+                "vuelvan"
+              ],
+              "ruForms": [
+                "",
+                "возвращайся",
+                "",
+                "",
+                "возвращайтесь",
+                ""
+              ]
+            },
+            {
+              "es": "contar",
+              "ru": "рассказывать",
+              "forms": [
+                "",
+                "cuentes",
+                "cuente",
+                "",
+                "contéis",
+                "cuenten"
+              ],
+              "ruForms": [
+                "",
+                "рассказывай",
+                "",
+                "",
+                "рассказывайте",
+                ""
+              ]
+            },
+            {
+              "es": "dormir",
+              "ru": "спать",
+              "forms": [
+                "",
+                "duermas",
+                "duerma",
+                "",
+                "durmáis",
+                "duerman"
+              ],
+              "ruForms": [
+                "",
+                "спи",
+                "",
+                "",
+                "спите",
+                ""
+              ]
+            },
+            {
+              "es": "cerrar",
+              "ru": "закрывать",
+              "forms": [
+                "",
+                "cierres",
+                "cierre",
+                "",
+                "cerréis",
+                "cierren"
+              ],
+              "ruForms": [
+                "",
+                "закрывай",
+                "",
+                "",
+                "закрывайте",
+                ""
+              ]
+            },
+            {
+              "es": "empezar",
+              "ru": "начинать",
+              "forms": [
+                "",
+                "empieces",
+                "empiece",
+                "",
+                "empecéis",
+                "empiecen"
+              ],
+              "ruForms": [
+                "",
+                "начинай",
+                "",
+                "",
+                "начинайте",
+                ""
+              ]
+            },
+            {
+              "es": "pedir",
+              "ru": "просить",
+              "forms": [
+                "",
+                "pidas",
+                "pida",
+                "",
+                "pidáis",
+                "pidan"
+              ],
+              "ruForms": [
+                "",
+                "проси",
+                "",
+                "",
+                "просите",
+                ""
+              ]
+            },
+            {
+              "es": "elegir",
+              "ru": "выбирать",
+              "forms": [
+                "",
+                "elijas",
+                "elija",
+                "",
+                "elijáis",
+                "elijan"
+              ],
+              "ruForms": [
+                "",
+                "выбирай",
+                "",
+                "",
+                "выбирайте",
+                ""
+              ]
+            },
+            {
+              "es": "jugar",
+              "ru": "играть",
+              "forms": [
+                "",
+                "juegues",
+                "juegue",
+                "",
+                "juguéis",
+                "jueguen"
+              ],
+              "ruForms": [
+                "",
+                "играй",
+                "",
+                "",
+                "играйте",
+                ""
+              ]
+            },
+            {
+              "es": "llegar",
+              "ru": "приходить",
+              "forms": [
+                "",
+                "llegues",
+                "llegue",
+                "",
+                "lleguéis",
+                "lleguen"
+              ],
+              "ruForms": [
+                "",
+                "приходи",
+                "",
+                "",
+                "приходите",
+                ""
+              ]
+            },
+            {
+              "es": "buscar",
+              "ru": "искать",
+              "forms": [
+                "",
+                "busques",
+                "busque",
+                "",
+                "busquéis",
+                "busquen"
+              ],
+              "ruForms": [
+                "",
+                "ищи",
+                "",
+                "",
+                "ищите",
+                ""
+              ]
+            }
+          ],
+          "say": "¡No {form}!",
+          "ruLine": "не {ru}!",
+          "sub": "гласная меняется, кроме vosotros (у e → i — везде); буквы — во всех формах"
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "choice",
+              "q": "«Не возвращайся!»",
+              "options": [
+                "¡No vuelves!",
+                "¡No vuelvas!",
+                "¡No volvas!"
+              ],
+              "answer": 1,
+              "explain": "o → ue и гласная наоборот: no v**ue**lv**as**. Vuelves — «ты возвращаешься».",
+              "say": "¡No vuelvas!"
+            },
+            {
+              "kind": "choice",
+              "q": "«Не закрывайте!» — друзьям:",
+              "options": [
+                "¡No cierréis!",
+                "¡No cerréis!",
+                "¡No cerrad!"
+              ],
+              "answer": 1,
+              "explain": "У vosotros чередования нет: no cerr**éis**.",
+              "say": "¡No cerréis!"
+            },
+            {
+              "kind": "choice",
+              "q": "«Не просите!» — друзьям:",
+              "options": [
+                "¡No pedáis!",
+                "¡No pidáis!",
+                "¡No pidéis!"
+              ],
+              "answer": 1,
+              "explain": "e → i меняется везде, даже у vosotros: no p**i**dáis.",
+              "say": "¡No pidáis!"
+            },
+            {
+              "kind": "gap",
+              "before": "¡No",
+              "after": "tarde!",
+              "options": [
+                "llegues",
+                "llegas",
+                "lleges"
+              ],
+              "answer": 0,
+              "ru": "Не ==опаздывай==!",
+              "explain": "llegar tarde — опаздывать; без u было бы «льехес» — пишут **gu**.",
+              "say": "¡No llegues tarde!"
+            },
+            {
+              "kind": "choice",
+              "q": "Как правильно?",
+              "options": [
+                "no busces",
+                "no busques",
+                "no buscas"
+              ],
+              "answer": 1,
+              "explain": "c перед e читалась бы как «с» — пишут **qu**: no busques.",
+              "say": "¡No busques!"
+            },
+            {
+              "kind": "choice",
+              "q": "Форма **vosotros** от **jugar** с no:",
+              "options": [
+                "no juguéis",
+                "no jueguéis",
+                "no jugáis"
+              ],
+              "answer": 0,
+              "explain": "У vosotros ue нет, а u после g нужна: no ju**gu**éis.",
+              "say": "¡No juguéis!"
+            },
+            {
+              "kind": "gap",
+              "before": "¡No",
+              "after": "en clase!",
+              "options": [
+                "durmáis",
+                "dormáis",
+                "duermáis"
+              ],
+              "answer": 0,
+              "ru": "Не ==спите== на уроке! (друзьям)",
+              "explain": "dormir у vosotros: o → **u**: no durmáis.",
+              "say": "¡No durmáis en clase!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pron",
+      "icon": "🔗",
+      "short": "Мне, ему",
+      "title": "Местоимение перед глаголом: no me digas",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "В уроке 15 местоимение стояло в конце и слитно: **dime**. С **no** оно уходит вперёд: **no** + местоимение + глагол — отдельными словами."
+        },
+        {
+          "type": "rule",
+          "text": "**No** — местоимение — глагол:",
+          "examples": [
+            {
+              "es": "¡No le creas!",
+              "ru": "Не верь ему! (из курса)"
+            },
+            {
+              "es": "No me pidáis dinero, no lo tengo.",
+              "ru": "Не просите у меня денег, у меня их нет. (друзьям, из курса)"
+            },
+            {
+              "es": "¡No me llames!",
+              "ru": "Не звони мне!"
+            },
+            {
+              "es": "¡No nos esperes!",
+              "ru": "Не жди нас!"
+            },
+            {
+              "es": "¡No le digas la verdad!",
+              "ru": "Не говори ему правду!"
+            },
+            {
+              "es": "¡No lo hagas!",
+              "ru": "Не делай этого!"
+            },
+            {
+              "es": "¡No me esperéis!",
+              "ru": "Не ждите меня! (друзьям)"
+            },
+            {
+              "es": "¡No les crea!",
+              "ru": "Не верьте им! (вежливо, одному)"
+            }
+          ]
+        },
+        {
+          "type": "sheet",
+          "cards": [
+            {
+              "kind": "table",
+              "icon": "↔️",
+              "title": "Делай! — Не делай!",
+              "cols": [
+                "Делай!",
+                "Не делай!"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "tú",
+                    "ru": "скажи мне",
+                    "form": "Di==me=="
+                  },
+                  {
+                    "who": "tú",
+                    "ru": "не говори мне",
+                    "form": "No ==me== digas"
+                  }
+                ],
+                [
+                  {
+                    "who": "tú",
+                    "ru": "поверь мне",
+                    "form": "Crée==me=="
+                  },
+                  {
+                    "who": "tú",
+                    "ru": "не верь мне",
+                    "form": "No ==me== creas"
+                  }
+                ],
+                [
+                  {
+                    "who": "tú",
+                    "ru": "послушай меня",
+                    "form": "Escúcha==me=="
+                  },
+                  {
+                    "who": "tú",
+                    "ru": "не слушай меня",
+                    "form": "No ==me== escuches"
+                  }
+                ],
+                [
+                  {
+                    "who": "tú",
+                    "ru": "позвони мне",
+                    "form": "Lláma==me=="
+                  },
+                  {
+                    "who": "tú",
+                    "ru": "не звони мне",
+                    "form": "No ==me== llames"
+                  }
+                ],
+                [
+                  {
+                    "who": "tú",
+                    "ru": "сделай это",
+                    "form": "Haz==lo=="
+                  },
+                  {
+                    "who": "tú",
+                    "ru": "не делай этого",
+                    "form": "No ==lo== hagas"
+                  }
+                ],
+                [
+                  {
+                    "who": "usted",
+                    "ru": "скажите мне",
+                    "form": "Díga==me=="
+                  },
+                  {
+                    "who": "usted",
+                    "ru": "не говорите мне",
+                    "form": "No ==me== diga"
+                  }
+                ]
+              ],
+              "note": "В «Делай!» — слитно и часто со знаком, в «Не делай!» — отдельно и без знака."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Знак ударения нужен только при слитном написании: **escúchame**, но **no me escuches**.",
+            "**¡No me digas!** — ещё и восклицание: «Да ты что! Не может быть!»"
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "choice",
+              "q": "«Не верь ему!»",
+              "options": [
+                "¡No créele!",
+                "¡No le creas!",
+                "¡Le no creas!"
+              ],
+              "answer": 1,
+              "explain": "no + местоимение + глагол: **no le creas**.",
+              "say": "¡No le creas!"
+            },
+            {
+              "kind": "choice",
+              "q": "«Не звони мне!»",
+              "options": [
+                "¡No me llames!",
+                "¡No llámame!",
+                "¡Me no llames!"
+              ],
+              "answer": 0,
+              "explain": "С no местоимение — перед глаголом и отдельно.",
+              "say": "¡No me llames!"
+            },
+            {
+              "kind": "gap",
+              "before": "¡No",
+              "after": "esperes!",
+              "options": [
+                "nos",
+                "nosotros",
+                "os"
+              ],
+              "answer": 0,
+              "ru": "Не жди ==нас==!",
+              "explain": "«нас» — **nos**; os — «вас».",
+              "say": "¡No nos esperes!"
+            },
+            {
+              "kind": "gap",
+              "before": "¡No",
+              "after": "digas la verdad!",
+              "options": [
+                "le",
+                "lo",
+                "él"
+              ],
+              "answer": 0,
+              "ru": "Не говори ==ему== правду!",
+              "explain": "«кому?» — **le**; lo — «его, это» (что?).",
+              "say": "¡No le digas la verdad!"
+            },
+            {
+              "kind": "choice",
+              "q": "Где ошибка?",
+              "options": [
+                "¡No me escuches!",
+                "¡No me escúches!",
+                "¡Escúchame!"
+              ],
+              "answer": 1,
+              "explain": "С no местоимение отдельно — знак не нужен: **no me escuches**.",
+              "say": "¡No me escuches!"
+            },
+            {
+              "kind": "choice",
+              "q": "«Не делай этого!»",
+              "options": [
+                "¡No lo hagas!",
+                "¡No hazlo!",
+                "¡No lo haces!"
+              ],
+              "answer": 0,
+              "explain": "no + lo + hagas. «No lo haces» — ты этого не делаешь.",
+              "say": "¡No lo hagas!"
+            },
+            {
+              "kind": "gap",
+              "before": "No me",
+              "after": "dinero, no lo tengo.",
+              "options": [
+                "pidáis",
+                "pedid",
+                "pedís"
+              ],
+              "answer": 0,
+              "ru": "Не ==просите== у меня денег, у меня их нет. (друзьям)",
+              "explain": "e → i везде: no me p**i**dáis.",
+              "say": "No me pidáis dinero, no lo tengo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "words",
+      "icon": "🌡️",
+      "short": "Обороты",
+      "title": "tener miedo, tan, tanto и слова урока",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "По-русски «мне холодно», «я боюсь», а по-испански — «имею холод», «имею страх»: **tener** + существительное."
+        },
+        {
+          "type": "pairs",
+          "rows": [
+            {
+              "es": "tener miedo",
+              "ru": "бояться"
+            },
+            {
+              "es": "tener prisa",
+              "ru": "торопиться"
+            },
+            {
+              "es": "tener frío",
+              "ru": "мёрзнуть: **tengo frío** — мне холодно"
+            },
+            {
+              "es": "tener calor",
+              "ru": "**tengo calor** — мне жарко"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "Tengo frío.",
+              "ru": "Мне холодно."
+            },
+            {
+              "es": "¿Tienes calor?",
+              "ru": "Тебе жарко?"
+            },
+            {
+              "es": "Ella tiene miedo.",
+              "ru": "Она боится."
+            },
+            {
+              "es": "Tenemos prisa.",
+              "ru": "Мы торопимся."
+            },
+            {
+              "es": "No tengo frío.",
+              "ru": "Мне не холодно."
+            },
+            {
+              "es": "¿Tiene usted calor?",
+              "ru": "Вам жарко? (вежливо, одному)"
+            },
+            {
+              "es": "¡No tengas miedo!",
+              "ru": "Не бойся!"
+            },
+            {
+              "es": "¡No tengáis prisa!",
+              "ru": "Не торопитесь! (друзьям)"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Про себя — **tengo frío**. «Soy frío» — «я холодный человек». А погоду описывают с hacer: **hace frío** — на улице холодно.",
+            "«Очень» здесь — **mucho, mucha**, а не muy: tengo **mucho** miedo — мне очень страшно, tengo **mucha** prisa — я очень тороплюсь (la prisa — женский род).",
+            "Из прошлых уроков в ту же семью: **tener hambre** — быть голодным, **tener cuidado** — быть осторожным."
+          ]
+        },
+        {
+          "type": "pairs",
+          "rows": [
+            {
+              "es": "llegar tarde",
+              "ru": "опаздывать"
+            },
+            {
+              "es": "lo que pasó",
+              "ru": "то, что произошло"
+            },
+            {
+              "es": "vale la pena",
+              "ru": "стоит того; **no vale la pena** — не стоит"
+            },
+            {
+              "es": "el móvil",
+              "ru": "мобильный телефон"
+            },
+            {
+              "es": "el pie",
+              "ru": "нога, ступня"
+            },
+            {
+              "es": "el perro",
+              "ru": "собака"
+            },
+            {
+              "es": "la maleta",
+              "ru": "чемодан"
+            },
+            {
+              "es": "la botella",
+              "ru": "бутылка"
+            },
+            {
+              "es": "la foto",
+              "ru": "фотография — женский род, хотя на -o"
+            },
+            {
+              "es": "las grasas",
+              "ru": "жирная пища"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "¡No llegues tarde!",
+              "ru": "Не опаздывай!"
+            },
+            {
+              "es": "¡No cuentes lo que pasó!",
+              "ru": "Не рассказывай, что произошло!"
+            },
+            {
+              "es": "No vale la pena.",
+              "ru": "Не стоит того."
+            },
+            {
+              "es": "¡No comas grasas!",
+              "ru": "Не ешь жирного!"
+            },
+            {
+              "es": "¡No hagas fotos aquí!",
+              "ru": "Не фотографируй здесь!"
+            },
+            {
+              "es": "¡No uses el móvil en clase!",
+              "ru": "Не пользуйся мобильным на уроке!"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**tan** + прилагательное или наречие — «так», «такой». Не меняется.",
+          "examples": [
+            {
+              "es": "No hables tan alto.",
+              "ru": "Не говори так громко. (из курса)"
+            },
+            {
+              "es": "¡No seas tan vago!",
+              "ru": "Не будь таким ленивым!"
+            },
+            {
+              "es": "¡No vengas tan tarde!",
+              "ru": "Не приходи так поздно!"
+            },
+            {
+              "es": "¡No seáis tan habladores!",
+              "ru": "Не будьте такими болтливыми! (друзьям)"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**tanto, tanta, tantos, tantas** + существительное — «столько», «так много». Согласуется с ним в роде и числе.",
+          "examples": [
+            {
+              "es": "No bebas ==tanto== café.",
+              "ru": "Не пей так много кофе. (el café)"
+            },
+            {
+              "es": "No practiques ==tanto== deporte.",
+              "ru": "Не занимайся столько спортом. (el deporte)"
+            },
+            {
+              "es": "¡No comas ==tanta== carne!",
+              "ru": "Не ешь столько мяса! (la carne)"
+            },
+            {
+              "es": "¡No compres ==tantos== dulces!",
+              "ru": "Не покупай столько сладостей! (los dulces)"
+            },
+            {
+              "es": "No trabajéis ==tantas== horas.",
+              "ru": "Не работайте так много часов. (las horas)"
+            },
+            {
+              "es": "¡No hagas ==tantas== fotos!",
+              "ru": "Не делай столько фотографий! (las fotos)"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Совет",
+          "items": [
+            "После глагола — просто **tanto**, оно не меняется: ¡No trabajes tanto! — Не работай так много!"
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "choice",
+              "q": "«Мне холодно»",
+              "options": [
+                "Estoy frío.",
+                "Tengo frío.",
+                "Soy frío."
+              ],
+              "answer": 1,
+              "explain": "Холодно, жарко, страшно — с **tener**: tengo frío.",
+              "say": "Tengo frío."
+            },
+            {
+              "kind": "gap",
+              "before": "Ella tiene mucha",
+              "options": [
+                "prisa",
+                "frío",
+                "calor"
+              ],
+              "answer": 0,
+              "ru": "Она очень ==торопится==.",
+              "explain": "**mucha** — женский род: подходит только **la prisa**.",
+              "say": "Ella tiene mucha prisa."
+            },
+            {
+              "kind": "gap",
+              "before": "¡No bebas",
+              "after": "café!",
+              "options": [
+                "tanto",
+                "tanta",
+                "tan"
+              ],
+              "answer": 0,
+              "ru": "Не пей ==столько== кофе!",
+              "explain": "el café — мужской род: **tanto**.",
+              "say": "¡No bebas tanto café!"
+            },
+            {
+              "kind": "gap",
+              "before": "¡No comas",
+              "after": "carne!",
+              "options": [
+                "tanto",
+                "tanta",
+                "tan"
+              ],
+              "answer": 1,
+              "ru": "Не ешь ==столько== мяса!",
+              "explain": "la carne — женский род: **tanta**.",
+              "say": "¡No comas tanta carne!"
+            },
+            {
+              "kind": "gap",
+              "before": "¡No hables",
+              "after": "alto!",
+              "options": [
+                "tan",
+                "tanto",
+                "tanta"
+              ],
+              "answer": 0,
+              "ru": "Не говори ==так== громко!",
+              "explain": "Перед прилагательным и наречием — **tan**.",
+              "say": "¡No hables tan alto!"
+            },
+            {
+              "kind": "gap",
+              "before": "¡No trabajéis",
+              "after": "horas!",
+              "options": [
+                "tantos",
+                "tantas",
+                "tan"
+              ],
+              "answer": 1,
+              "ru": "Не работайте ==так много== часов!",
+              "explain": "las horas — женский род, множественное число: **tantas**.",
+              "say": "¡No trabajéis tantas horas!"
+            },
+            {
+              "kind": "gap",
+              "before": "No",
+              "after": "la pena.",
+              "options": [
+                "vale",
+                "es",
+                "tiene"
+              ],
+              "answer": 0,
+              "ru": "Не ==стоит== того.",
+              "explain": "**vale la pena** — стоит того.",
+              "say": "No vale la pena."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases",
+      "icon": "💬",
+      "short": "Фразы",
+      "title": "Строим фразы",
+      "blocks": [
+        {
+          "type": "pattern",
+          "mark": "🚫",
+          "title": "Запрет",
+          "text": "**No** + глагол с гласной наоборот. Дальше — что, где, когда.",
+          "tiles": [
+            {
+              "t": "¡",
+              "role": "mark"
+            },
+            {
+              "t": "No",
+              "role": "neg"
+            },
+            {
+              "t": "abras",
+              "role": "verb",
+              "cap": "делай"
+            },
+            {
+              "t": "la ventana",
+              "role": "obj"
+            },
+            {
+              "t": "!",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¡No abras la ventana!",
+              "ru": "Не открывай окно!"
+            },
+            {
+              "es": "¡No fumes aquí!",
+              "ru": "Не кури здесь!"
+            },
+            {
+              "es": "¡No cierres la puerta!",
+              "ru": "Не закрывай дверь!"
+            },
+            {
+              "es": "¡No salgas de casa!",
+              "ru": "Не выходи из дома!"
+            },
+            {
+              "es": "¡No llegues tarde!",
+              "ru": "Не опаздывай!"
+            },
+            {
+              "es": "¡No escribas en el libro!",
+              "ru": "Не пиши в книге!"
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "🙏",
+          "title": "Вежливо",
+          "text": "**usted, ustedes** — те же формы, что в «Делай!», только с **no**.",
+          "tiles": [
+            {
+              "t": "¡",
+              "role": "mark"
+            },
+            {
+              "t": "No",
+              "role": "neg"
+            },
+            {
+              "t": "fume",
+              "role": "verb",
+              "cap": "делайте"
+            },
+            {
+              "t": "aquí",
+              "role": "obj",
+              "cap": "где"
+            },
+            {
+              "t": ",",
+              "role": "mark"
+            },
+            {
+              "t": "por favor",
+              "role": "obj",
+              "cap": "пожалуйста"
+            },
+            {
+              "t": "!",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¡No fume aquí, por favor!",
+              "ru": "Не курите здесь, пожалуйста! (вежливо, одному)"
+            },
+            {
+              "es": "¡No tenga miedo!",
+              "ru": "Не бойтесь! (вежливо, одному)"
+            },
+            {
+              "es": "¡No ponga la maleta aquí!",
+              "ru": "Не ставьте чемодан сюда! (вежливо, одному)"
+            },
+            {
+              "es": "¡No hagan fotos, por favor!",
+              "ru": "Не фотографируйте, пожалуйста! (вежливо, нескольким)"
+            },
+            {
+              "es": "¡No lleguen tarde!",
+              "ru": "Не опаздывайте! (вежливо, нескольким)"
+            },
+            {
+              "es": "¡No usen el móvil aquí!",
+              "ru": "Не пользуйтесь здесь мобильным! (вежливо, нескольким)"
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "👥",
+          "title": "Друзьям: vosotros",
+          "text": "**-éis** у глаголов на -ar, **-áis** у -er и -ir — всегда со знаком.",
+          "tiles": [
+            {
+              "t": "¡",
+              "role": "mark"
+            },
+            {
+              "t": "No",
+              "role": "neg"
+            },
+            {
+              "t": "trabajéis",
+              "role": "verb",
+              "cap": "делайте"
+            },
+            {
+              "t": "tantas horas",
+              "role": "obj",
+              "cap": "сколько"
+            },
+            {
+              "t": "!",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¡No trabajéis tantas horas!",
+              "ru": "Не работайте так много часов!"
+            },
+            {
+              "es": "¡No bebáis tanta cerveza!",
+              "ru": "Не пейте столько пива!"
+            },
+            {
+              "es": "¡No vengáis tarde!",
+              "ru": "Не приходите поздно!"
+            },
+            {
+              "es": "¡No digáis nada!",
+              "ru": "Ничего не говорите!"
+            },
+            {
+              "es": "¡No abráis las maletas!",
+              "ru": "Не открывайте чемоданы!"
+            },
+            {
+              "es": "¡No durmáis en el sofá!",
+              "ru": "Не спите на диване!"
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "🔗",
+          "title": "С местоимением",
+          "text": "**no** + местоимение + глагол — раздельно.",
+          "tiles": [
+            {
+              "t": "¡",
+              "role": "mark"
+            },
+            {
+              "t": "No",
+              "role": "neg"
+            },
+            {
+              "t": "me",
+              "role": "obj",
+              "cap": "мне"
+            },
+            {
+              "t": "llames",
+              "role": "verb",
+              "cap": "делай"
+            },
+            {
+              "t": "!",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¡No me llames!",
+              "ru": "Не звони мне!"
+            },
+            {
+              "es": "¡No le creas!",
+              "ru": "Не верь ему!"
+            },
+            {
+              "es": "¡No lo hagas!",
+              "ru": "Не делай этого!"
+            },
+            {
+              "es": "¡No nos esperéis!",
+              "ru": "Не ждите нас! (друзьям)"
+            },
+            {
+              "es": "¡No me pidas dinero!",
+              "ru": "Не проси у меня денег!"
+            },
+            {
+              "es": "¡No le digas lo que pasó!",
+              "ru": "Не говори ему, что произошло!"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Совет",
+          "items": [
+            "Вместо «¡…!» можно поставить точку — звучит мягче, как совет: **No coma dulces.**",
+            "«Ничего не» — **no … nada**: ¡No digas nada!"
+          ]
+        },
+        {
+          "type": "check",
+          "title": "Собери фразу",
+          "items": [
+            {
+              "kind": "build",
+              "ru": "Не открывай окно!",
+              "answer": [
+                "No",
+                "abras",
+                "la",
+                "ventana"
+              ],
+              "extra": [
+                "abres",
+                "abre"
+              ],
+              "exclaim": true,
+              "say": "¡No abras la ventana!"
+            },
+            {
+              "kind": "build",
+              "ru": "Не курите здесь! (вежливо, одному)",
+              "answer": [
+                "No",
+                "fume",
+                "aquí"
+              ],
+              "extra": [
+                "fuma",
+                "fumes"
+              ],
+              "exclaim": true,
+              "say": "¡No fume aquí!"
+            },
+            {
+              "kind": "build",
+              "ru": "Не бойся!",
+              "answer": [
+                "No",
+                "tengas",
+                "miedo"
+              ],
+              "extra": [
+                "tienes",
+                "ten"
+              ],
+              "exclaim": true,
+              "say": "¡No tengas miedo!"
+            },
+            {
+              "kind": "build",
+              "ru": "Не звони мне!",
+              "answer": [
+                "No",
+                "me",
+                "llames"
+              ],
+              "extra": [
+                "llámame",
+                "llamas"
+              ],
+              "exclaim": true,
+              "say": "¡No me llames!"
+            },
+            {
+              "kind": "build",
+              "ru": "Не работайте так много! (друзьям)",
+              "answer": [
+                "No",
+                "trabajéis",
+                "tanto"
+              ],
+              "extra": [
+                "trabajad",
+                "tan"
+              ],
+              "exclaim": true,
+              "say": "¡No trabajéis tanto!"
+            },
+            {
+              "kind": "build",
+              "ru": "Не опаздывай!",
+              "answer": [
+                "No",
+                "llegues",
+                "tarde"
+              ],
+              "extra": [
+                "llegas",
+                "pronto"
+              ],
+              "exclaim": true,
+              "say": "¡No llegues tarde!"
+            },
+            {
+              "kind": "build",
+              "ru": "Ничего не говорите! (вежливо, нескольким)",
+              "answer": [
+                "No",
+                "digan",
+                "nada"
+              ],
+              "extra": [
+                "dicen",
+                "decid"
+              ],
+              "exclaim": true,
+              "say": "¡No digan nada!"
+            },
+            {
+              "kind": "build",
+              "ru": "Не ешь столько мяса!",
+              "answer": [
+                "No",
+                "comas",
+                "tanta",
+                "carne"
+              ],
+              "extra": [
+                "tanto",
+                "comes"
+              ],
+              "exclaim": true,
+              "say": "¡No comas tanta carne!"
+            },
+            {
+              "kind": "build",
+              "ru": "Не возвращайтесь поздно! (друзьям)",
+              "answer": [
+                "No",
+                "volváis",
+                "tarde"
+              ],
+              "extra": [
+                "vuelváis",
+                "volved"
+              ],
+              "exclaim": true,
+              "say": "¡No volváis tarde!"
+            },
+            {
+              "kind": "build",
+              "ru": "Не верь ему!",
+              "answer": [
+                "No",
+                "le",
+                "creas"
+              ],
+              "extra": [
+                "crees",
+                "él"
+              ],
+              "exclaim": true,
+              "say": "¡No le creas!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "icon": "📋",
+      "short": "Итог",
+      "title": "Шпаргалка",
+      "blocks": [
+        {
+          "type": "sheet",
+          "cards": [
+            {
+              "kind": "table",
+              "icon": "🚫",
+              "title": "Не делай! Правильные глаголы",
+              "cols": [
+                "-ar",
+                "-er",
+                "-ir"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "tú",
+                    "ru": "не работай",
+                    "form": "no trabaj==es=="
+                  },
+                  {
+                    "who": "tú",
+                    "ru": "не ешь",
+                    "form": "no com==as=="
+                  },
+                  {
+                    "who": "tú",
+                    "ru": "не открывай",
+                    "form": "no abr==as=="
+                  }
+                ],
+                [
+                  {
+                    "who": "usted",
+                    "ru": "не работайте",
+                    "form": "no trabaj==e=="
+                  },
+                  {
+                    "who": "usted",
+                    "ru": "не ешьте",
+                    "form": "no com==a=="
+                  },
+                  {
+                    "who": "usted",
+                    "ru": "не открывайте",
+                    "form": "no abr==a=="
+                  }
+                ],
+                [
+                  {
+                    "who": "vosotros",
+                    "ru": "не работайте",
+                    "form": "no trabaj==éis=="
+                  },
+                  {
+                    "who": "vosotros",
+                    "ru": "не ешьте",
+                    "form": "no com==áis=="
+                  },
+                  {
+                    "who": "vosotros",
+                    "ru": "не открывайте",
+                    "form": "no abr==áis=="
+                  }
+                ],
+                [
+                  {
+                    "who": "ustedes",
+                    "ru": "не работайте",
+                    "form": "no trabaj==en=="
+                  },
+                  {
+                    "who": "ustedes",
+                    "ru": "не ешьте",
+                    "form": "no com==an=="
+                  },
+                  {
+                    "who": "ustedes",
+                    "ru": "не открывайте",
+                    "form": "no abr==an=="
+                  }
+                ]
+              ],
+              "note": "**no** + гласная наоборот: у -ar — **e**, у -er и -ir — **a**."
+            },
+            {
+              "kind": "table",
+              "icon": "↔️",
+              "title": "Делай! — Не делай!",
+              "cols": [
+                "Делай!",
+                "Не делай!"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "tú",
+                    "ru": "работай",
+                    "form": "trabaj==a=="
+                  },
+                  {
+                    "who": "tú",
+                    "ru": "не работай",
+                    "form": "no trabaj==es=="
+                  }
+                ],
+                [
+                  {
+                    "who": "usted",
+                    "ru": "работайте",
+                    "form": "trabaj==e=="
+                  },
+                  {
+                    "who": "usted",
+                    "ru": "не работайте",
+                    "form": "no trabaj==e=="
+                  }
+                ],
+                [
+                  {
+                    "who": "vosotros",
+                    "ru": "работайте",
+                    "form": "trabaj==ad=="
+                  },
+                  {
+                    "who": "vosotros",
+                    "ru": "не работайте",
+                    "form": "no trabaj==éis=="
+                  }
+                ],
+                [
+                  {
+                    "who": "ustedes",
+                    "ru": "работайте",
+                    "form": "trabaj==en=="
+                  },
+                  {
+                    "who": "ustedes",
+                    "ru": "не работайте",
+                    "form": "no trabaj==en=="
+                  }
+                ]
+              ],
+              "note": "Меняются только **tú** и **vosotros**; usted, ustedes — те же, плюс **no**."
+            },
+            {
+              "kind": "pairs",
+              "icon": "⚡",
+              "title": "Неправильные и с чередованием",
+              "rows": [
+                {
+                  "es": "no ==digas==, no ==hagas==, no ==pongas==",
+                  "ru": "не говори, не делай, не клади"
+                },
+                {
+                  "es": "no ==salgas==, no ==tengas==, no ==vengas==",
+                  "ru": "не выходи, не имей, не приходи"
+                },
+                {
+                  "es": "no ==seas==, no ==vayas==, no ==traigas==",
+                  "ru": "не будь, не ходи, не приноси"
+                },
+                {
+                  "es": "no v==ue==lvas · no volváis",
+                  "ru": "o → ue, кроме vosotros"
+                },
+                {
+                  "es": "no c==ie==rres · no cerréis",
+                  "ru": "e → ie, кроме vosotros"
+                },
+                {
+                  "es": "no p==i==das · no p==i==dáis",
+                  "ru": "e → i — везде"
+                },
+                {
+                  "es": "no lle==gu==es · no bus==qu==es · no eli==j==as",
+                  "ru": "буквы меняются во всех формах"
+                }
+              ],
+              "note": "Основа — от формы «я»: **dig**o → no **dig**as."
+            },
+            {
+              "kind": "formulas",
+              "icon": "💬",
+              "title": "Фразы",
+              "rows": [
+                {
+                  "mark": "🚫",
+                  "tiles": [
+                    {
+                      "t": "¡",
+                      "role": "mark"
+                    },
+                    {
+                      "t": "No",
+                      "role": "neg"
+                    },
+                    {
+                      "t": "abras",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "la ventana",
+                      "role": "obj"
+                    },
+                    {
+                      "t": "!",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Не открывай окно!"
+                },
+                {
+                  "mark": "🔗",
+                  "tiles": [
+                    {
+                      "t": "¡",
+                      "role": "mark"
+                    },
+                    {
+                      "t": "No",
+                      "role": "neg"
+                    },
+                    {
+                      "t": "me",
+                      "role": "obj"
+                    },
+                    {
+                      "t": "llames",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "!",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Не звони мне!"
+                },
+                {
+                  "mark": "📏",
+                  "tiles": [
+                    {
+                      "t": "¡",
+                      "role": "mark"
+                    },
+                    {
+                      "t": "No",
+                      "role": "neg"
+                    },
+                    {
+                      "t": "bebas",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "tanto café",
+                      "role": "obj"
+                    },
+                    {
+                      "t": "!",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Не пей столько кофе!"
+                }
+              ],
+              "note": "Местоимение — между **no** и глаголом, отдельно."
+            },
+            {
+              "kind": "pairs",
+              "icon": "🌡️",
+              "title": "tener и tan, tanto",
+              "rows": [
+                {
+                  "es": "tengo miedo",
+                  "ru": "я боюсь"
+                },
+                {
+                  "es": "tengo prisa",
+                  "ru": "я тороплюсь"
+                },
+                {
+                  "es": "tengo frío",
+                  "ru": "мне холодно"
+                },
+                {
+                  "es": "tengo calor",
+                  "ru": "мне жарко"
+                },
+                {
+                  "es": "tan alto, tan vago",
+                  "ru": "так, такой: **tan** + прилагательное"
+                },
+                {
+                  "es": "tanto café, tanta carne",
+                  "ru": "столько: **tanto, tanta, tantos, tantas** + существительное"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

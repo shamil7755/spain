@@ -1,0 +1,1845 @@
+{
+  "lessonNumber": 2,
+  "title": "Настоящее время. Глаголы на -er",
+  "intro": "Во втором уроке — глаголы на **-er** и вопросы со словами «что», «где», «почему», «когда», «как», «кто». Нажимай на испанские слова со значком 🔊 — они озвучены.",
+  "sections": [
+    {
+      "id": "verb",
+      "icon": "🔁",
+      "short": "Глагол",
+      "title": "Глаголы на -er",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Глаголы этого урока кончаются на **-er**: com==er==, beb==er==, le==er==. Меняются они так же, как глаголы на -ar из урока 1: отбрось **-er** — останется основа, добавь к ней окончание."
+        },
+        {
+          "type": "conj",
+          "verb": "comer",
+          "ru": "есть",
+          "stem": "com",
+          "rows": [
+            {
+              "who": "yo",
+              "end": "o",
+              "ru": "я ем",
+              "say": "Yo como."
+            },
+            {
+              "who": "tú",
+              "end": "es",
+              "ru": "ты ешь",
+              "say": "Tú comes."
+            },
+            {
+              "who": "él, ella, usted",
+              "end": "e",
+              "ru": "он, она ест; Вы едите",
+              "say": "Él come."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "end": "emos",
+              "ru": "мы едим",
+              "say": "Nosotros comemos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "end": "éis",
+              "ru": "вы едите",
+              "say": "Vosotros coméis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "end": "en",
+              "ru": "они едят; Вы едите",
+              "say": "Ellos comen."
+            }
+          ]
+        },
+        {
+          "type": "endings",
+          "items": [
+            "-o",
+            "-es",
+            "-e",
+            "-emos",
+            "-éis",
+            "-en"
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Ударение",
+          "items": [
+            "Всё по правилу: c__o__mo, c__o__mes, com__e__mos, c__o__men. Только в com__é__is правило нарушено — поэтому там знак."
+          ]
+        },
+        {
+          "type": "check",
+          "title": "Проверь себя: нажми на ударный слог",
+          "items": [
+            {
+              "kind": "stress",
+              "word": "co·men",
+              "answer": 0,
+              "ru": "они едят",
+              "explain": "Кончается на **n** → предпоследний слог.",
+              "say": "comen"
+            },
+            {
+              "kind": "stress",
+              "word": "a·pren·de·mos",
+              "answer": 2,
+              "ru": "мы изучаем",
+              "say": "aprendemos"
+            },
+            {
+              "kind": "stress",
+              "word": "le·e·mos",
+              "answer": 1,
+              "ru": "мы читаем",
+              "explain": "Две **e** — два слога: le-e-mos. Кончается на **s** → предпоследний слог.",
+              "say": "leemos"
+            },
+            {
+              "kind": "stress",
+              "word": "be·béis",
+              "answer": 1,
+              "ru": "вы пьёте",
+              "explain": "Знак над **é** — ударение там.",
+              "say": "bebéis"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Сравни с глаголами на -ar из урока 1. У «я» окончание то же — **-o**, а дальше вместо **a** везде **e**:"
+        },
+        {
+          "type": "sheet",
+          "cards": [
+            {
+              "kind": "table",
+              "icon": "⚖️",
+              "title": "-ar и -er рядом",
+              "cols": [
+                "-ar · tomar",
+                "-er · comer"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "tom==o=="
+                  },
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "com==o=="
+                  }
+                ],
+                [
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "tom==as=="
+                  },
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "com==es=="
+                  }
+                ],
+                [
+                  {
+                    "who": "él, ella, usted",
+                    "ru": "он, она, Вы",
+                    "form": "tom==a=="
+                  },
+                  {
+                    "who": "él, ella, usted",
+                    "ru": "он, она, Вы",
+                    "form": "com==e=="
+                  }
+                ],
+                [
+                  {
+                    "who": "nosotros",
+                    "ru": "мы",
+                    "form": "tom==amos=="
+                  },
+                  {
+                    "who": "nosotros",
+                    "ru": "мы",
+                    "form": "com==emos=="
+                  }
+                ],
+                [
+                  {
+                    "who": "vosotros",
+                    "ru": "вы",
+                    "form": "tom==áis=="
+                  },
+                  {
+                    "who": "vosotros",
+                    "ru": "вы",
+                    "form": "com==éis=="
+                  }
+                ],
+                [
+                  {
+                    "who": "ellos, ellas, ustedes",
+                    "ru": "они, Вы",
+                    "form": "tom==an=="
+                  },
+                  {
+                    "who": "ellos, ellas, ustedes",
+                    "ru": "они, Вы",
+                    "form": "com==en=="
+                  }
+                ]
+              ],
+              "note": "Запомни пару: **a** — у глаголов на -ar, **e** — у глаголов на -er. Одинаково только у «я»: tom==o==, com==o==."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Не путай: **comes** — «ты ешь», **come** — «он ест». Разница в одной букве **s**.",
+            "Окончание у «вы» (vosotros) всегда со знаком: com==éis==, beb==éis==, le==éis==.",
+            "Местоимение можно пропустить: **Como.** — Я ем. **Comemos.** — Мы едим. Окончание и так говорит, кто."
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**leer** (читать), **creer** (верить) и **poseer** (владеть): основа кончается на **e** — le-, cre-, pose-. С окончанием на **e** получается двойное **ee**. Пишутся обе буквы, и звучат обе: le-e — «лее».",
+          "examples": [
+            {
+              "es": "Él le==e== mucho.",
+              "ru": "Он много читает."
+            },
+            {
+              "es": "Nosotros le==emos== libros.",
+              "ru": "Мы читаем книги."
+            },
+            {
+              "es": "Vosotros le==éis== mucho.",
+              "ru": "Вы много читаете (друзьям)."
+            },
+            {
+              "es": "¿Tú cre==es==?",
+              "ru": "Ты веришь?"
+            },
+            {
+              "es": "Ellos no cre==en==.",
+              "ru": "Они не верят."
+            },
+            {
+              "es": "Ella pose==e== una casa.",
+              "ru": "Она владеет домом."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**coger** (брать) и **recoger** (забирать, собирать) у «я» пишутся через **j**: **cojo**, **recojo**. Помнишь чтение? **g** перед **o** звучит как «г», а нужно сохранить звук «х» — поэтому **j**. У остальных лиц — обычная **g**: coges, coge, cogemos."
+        },
+        {
+          "type": "conj",
+          "verb": "coger",
+          "ru": "брать",
+          "sub": "g → **j** только у «я»: co==j==o",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "co==j==o",
+              "ru": "я беру",
+              "say": "Yo cojo."
+            },
+            {
+              "who": "tú",
+              "form": "coges",
+              "ru": "ты берёшь",
+              "say": "Tú coges."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "coge",
+              "ru": "он, она берёт; Вы берёте",
+              "say": "Él coge."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "cogemos",
+              "ru": "мы берём",
+              "say": "Nosotros cogemos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "cogéis",
+              "ru": "вы берёте",
+              "say": "Vosotros cogéis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "cogen",
+              "ru": "они берут; Вы берёте",
+              "say": "Ellos cogen."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "Co==j==o el libro.",
+              "ru": "Я беру книгу."
+            },
+            {
+              "es": "Reco==j==o los libros.",
+              "ru": "Я собираю книги."
+            },
+            {
+              "es": "¿Co==g==es el autobús?",
+              "ru": "Ты садишься на автобус?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "В Испании **coger** — самое обычное «брать»: coger el autobús — сесть на автобус.",
+            "А в Латинской Америке **coger** — грубое, неприличное слово! Там говорят **tomar** (урок 1) или **agarrar**: Tomo el autobús."
+          ]
+        },
+        {
+          "type": "drill",
+          "title": "Попробуй сам",
+          "endings": [
+            "o",
+            "es",
+            "e",
+            "emos",
+            "éis",
+            "en"
+          ],
+          "persons": [
+            "yo",
+            "tú",
+            "él|ella",
+            "usted",
+            "nosotros",
+            "vosotros",
+            "ellos|ellas",
+            "ustedes"
+          ],
+          "verbs": [
+            {
+              "es": "comer",
+              "ru": "есть",
+              "forms": [
+                "como",
+                "comes",
+                "come",
+                "comemos",
+                "coméis",
+                "comen"
+              ],
+              "ruForms": [
+                "ем",
+                "ешь",
+                "ест",
+                "едим",
+                "едите",
+                "едят"
+              ]
+            },
+            {
+              "es": "beber",
+              "ru": "пить",
+              "forms": [
+                "bebo",
+                "bebes",
+                "bebe",
+                "bebemos",
+                "bebéis",
+                "beben"
+              ],
+              "ruForms": [
+                "пью",
+                "пьёшь",
+                "пьёт",
+                "пьём",
+                "пьёте",
+                "пьют"
+              ]
+            },
+            {
+              "es": "leer",
+              "ru": "читать",
+              "forms": [
+                "leo",
+                "lees",
+                "lee",
+                "leemos",
+                "leéis",
+                "leen"
+              ],
+              "ruForms": [
+                "читаю",
+                "читаешь",
+                "читает",
+                "читаем",
+                "читаете",
+                "читают"
+              ]
+            },
+            {
+              "es": "correr",
+              "ru": "бегать",
+              "forms": [
+                "corro",
+                "corres",
+                "corre",
+                "corremos",
+                "corréis",
+                "corren"
+              ],
+              "ruForms": [
+                "бегаю",
+                "бегаешь",
+                "бегает",
+                "бегаем",
+                "бегаете",
+                "бегают"
+              ]
+            },
+            {
+              "es": "aprender",
+              "ru": "изучать",
+              "forms": [
+                "aprendo",
+                "aprendes",
+                "aprende",
+                "aprendemos",
+                "aprendéis",
+                "aprenden"
+              ],
+              "ruForms": [
+                "изучаю",
+                "изучаешь",
+                "изучает",
+                "изучаем",
+                "изучаете",
+                "изучают"
+              ]
+            },
+            {
+              "es": "comprender",
+              "ru": "понимать",
+              "forms": [
+                "comprendo",
+                "comprendes",
+                "comprende",
+                "comprendemos",
+                "comprendéis",
+                "comprenden"
+              ],
+              "ruForms": [
+                "понимаю",
+                "понимаешь",
+                "понимает",
+                "понимаем",
+                "понимаете",
+                "понимают"
+              ]
+            },
+            {
+              "es": "vender",
+              "ru": "продавать",
+              "forms": [
+                "vendo",
+                "vendes",
+                "vende",
+                "vendemos",
+                "vendéis",
+                "venden"
+              ],
+              "ruForms": [
+                "продаю",
+                "продаёшь",
+                "продаёт",
+                "продаём",
+                "продаёте",
+                "продают"
+              ]
+            },
+            {
+              "es": "romper",
+              "ru": "ломать",
+              "forms": [
+                "rompo",
+                "rompes",
+                "rompe",
+                "rompemos",
+                "rompéis",
+                "rompen"
+              ],
+              "ruForms": [
+                "ломаю",
+                "ломаешь",
+                "ломает",
+                "ломаем",
+                "ломаете",
+                "ломают"
+              ]
+            },
+            {
+              "es": "creer",
+              "ru": "верить",
+              "forms": [
+                "creo",
+                "crees",
+                "cree",
+                "creemos",
+                "creéis",
+                "creen"
+              ],
+              "ruForms": [
+                "верю",
+                "веришь",
+                "верит",
+                "верим",
+                "верите",
+                "верят"
+              ]
+            },
+            {
+              "es": "coger",
+              "ru": "брать",
+              "forms": [
+                "cojo",
+                "coges",
+                "coge",
+                "cogemos",
+                "cogéis",
+                "cogen"
+              ],
+              "ruForms": [
+                "беру",
+                "берёшь",
+                "берёт",
+                "берём",
+                "берёте",
+                "берут"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "ending",
+              "who": "tú",
+              "stem": "beb",
+              "options": [
+                "es",
+                "as",
+                "e"
+              ],
+              "answer": 0,
+              "ru": "ты пьёшь",
+              "explain": "Глагол на -er: **-es**. -as — у глаголов на -ar.",
+              "say": "Tú bebes."
+            },
+            {
+              "kind": "ending",
+              "who": "nosotros",
+              "stem": "corr",
+              "options": [
+                "amos",
+                "emos",
+                "en"
+              ],
+              "answer": 1,
+              "ru": "мы бегаем",
+              "explain": "У «мы» — **-emos**. -amos — у глаголов на -ar.",
+              "say": "Nosotros corremos."
+            },
+            {
+              "kind": "ending",
+              "who": "vosotros",
+              "stem": "vend",
+              "options": [
+                "en",
+                "áis",
+                "éis"
+              ],
+              "answer": 2,
+              "ru": "вы продаёте",
+              "say": "Vosotros vendéis."
+            },
+            {
+              "kind": "ending",
+              "who": "ella",
+              "stem": "aprend",
+              "options": [
+                "es",
+                "e",
+                "a"
+              ],
+              "answer": 1,
+              "ru": "она изучает",
+              "say": "Ella aprende."
+            },
+            {
+              "kind": "ending",
+              "who": "ustedes",
+              "stem": "comprend",
+              "options": [
+                "éis",
+                "en",
+                "e"
+              ],
+              "answer": 1,
+              "ru": "Вы понимаете (нескольким)",
+              "explain": "С **ustedes** — как с **ellos**: -en.",
+              "say": "Ustedes comprenden."
+            },
+            {
+              "kind": "gap",
+              "before": "Yo",
+              "after": "el libro.",
+              "options": [
+                "cogo",
+                "cojo",
+                "coje"
+              ],
+              "answer": 1,
+              "ru": "Я ==беру== книгу.",
+              "explain": "Перед **o** пишем **j**: co==j==o. Читается «кохо».",
+              "say": "Yo cojo el libro."
+            },
+            {
+              "kind": "gap",
+              "before": "Ellos",
+              "after": "mucho.",
+              "options": [
+                "len",
+                "leen",
+                "lee"
+              ],
+              "answer": 1,
+              "ru": "Они много ==читают==.",
+              "explain": "Основа **le-** + **en** = le==en==: две e подряд.",
+              "say": "Ellos leen mucho."
+            },
+            {
+              "kind": "choice",
+              "q": "Какая форма — «ты веришь»?",
+              "options": [
+                "cree",
+                "crees",
+                "creéis"
+              ],
+              "answer": 1,
+              "explain": "cre- + **es** = crees.",
+              "say": "Tú crees."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "words",
+      "icon": "📚",
+      "short": "Слова",
+      "title": "Глаголы урока во фразах",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Все пятнадцать глаголов урока — в коротких фразах. Посмотри, как их используют, и обрати внимание на окончания."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "Yo com==o== pan.",
+              "ru": "Я ем хлеб."
+            },
+            {
+              "es": "Tú beb==es== agua.",
+              "ru": "Ты пьёшь воду."
+            },
+            {
+              "es": "Él le==e== un libro.",
+              "ru": "Он читает книгу."
+            },
+            {
+              "es": "Nosotros corr==emos== mucho.",
+              "ru": "Мы много бегаем."
+            },
+            {
+              "es": "Aprend==o== español.",
+              "ru": "Я учу испанский."
+            },
+            {
+              "es": "Él romp==e== la mesa.",
+              "ru": "Он ломает стол."
+            },
+            {
+              "es": "Ella tem==e== el examen.",
+              "ru": "Она боится экзамена."
+            },
+            {
+              "es": "Cre==o== que sí.",
+              "ru": "Думаю, что да."
+            },
+            {
+              "es": "Co==j==o el autobús.",
+              "ru": "Я сажусь на автобус."
+            },
+            {
+              "es": "Recog==éis== la mesa.",
+              "ru": "Вы убираете со стола (друзьям)."
+            },
+            {
+              "es": "Promet==o== llamar.",
+              "ru": "Обещаю позвонить."
+            },
+            {
+              "es": "¿Comprend==es==?",
+              "ru": "Понимаешь?"
+            },
+            {
+              "es": "Vend==emos== la casa.",
+              "ru": "Мы продаём дом."
+            },
+            {
+              "es": "Ella escond==e== el dinero.",
+              "ru": "Она прячет деньги."
+            },
+            {
+              "es": "Ellos pose==en== una casa.",
+              "ru": "Они владеют домом."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "**aprender** — учить что-то новое: aprendo español. **estudiar** из урока 1 — учиться, заниматься: estudio en Madrid.",
+            "**creer** — не только «верить», но и «думать, считать»: **Creo que sí.** — Думаю, да. **Creo que no.** — Думаю, нет.",
+            "**recoger** — забирать (recoger a los niños — забирать детей) и собирать, убирать (recoger la mesa — убирать со стола).",
+            "**temer** и **poseer** звучат книжно. В разговоре чаще говорят **tener miedo** — бояться и **tener** — иметь: этот глагол будет позже."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "choice",
+              "q": "Как по-испански «пить»?",
+              "options": [
+                "comer",
+                "beber",
+                "correr"
+              ],
+              "answer": 1,
+              "say": "beber"
+            },
+            {
+              "kind": "choice",
+              "q": "**vender** — это…",
+              "options": [
+                "продавать",
+                "покупать",
+                "прятать"
+              ],
+              "answer": 0,
+              "explain": "«Покупать» — **comprar** (урок 1), «прятать» — **esconder**.",
+              "say": "vender"
+            },
+            {
+              "kind": "choice",
+              "q": "Ты в Мексике. Как сказать «Я сажусь на автобус»?",
+              "options": [
+                "Cojo el autobús.",
+                "Tomo el autobús."
+              ],
+              "answer": 1,
+              "explain": "В Латинской Америке **coger** — грубое слово. Там говорят **tomar**.",
+              "say": "Tomo el autobús."
+            },
+            {
+              "kind": "choice",
+              "q": "Что значит **Creo que no**?",
+              "options": [
+                "Думаю, нет.",
+                "Не верю тебе.",
+                "Не создаю."
+              ],
+              "answer": 0,
+              "say": "Creo que no."
+            },
+            {
+              "kind": "gap",
+              "before": "Ella",
+              "after": "el dinero.",
+              "options": [
+                "esconde",
+                "vende",
+                "rompe"
+              ],
+              "answer": 0,
+              "ru": "Она ==прячет== деньги.",
+              "say": "Ella esconde el dinero."
+            },
+            {
+              "kind": "gap",
+              "before": "Nosotros",
+              "after": "español.",
+              "options": [
+                "aprendemos",
+                "vendemos",
+                "corremos"
+              ],
+              "answer": 0,
+              "ru": "Мы ==учим== испанский.",
+              "say": "Nosotros aprendemos español."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "icon": "❓",
+      "short": "Вопросы",
+      "title": "Вопросительные слова",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Вопрос можно задать одной интонацией: **¿Tú corres?** — Ты бегаешь? А можно начать с вопросительного слова, как в русском: «Что…?», «Где…?», «Почему…?»"
+        },
+        {
+          "type": "pairs",
+          "rows": [
+            {
+              "es": "¿qué?",
+              "ru": "что?"
+            },
+            {
+              "es": "¿dónde?",
+              "ru": "где?"
+            },
+            {
+              "es": "¿por qué?",
+              "ru": "почему?"
+            },
+            {
+              "es": "¿cuándo?",
+              "ru": "когда?"
+            },
+            {
+              "es": "¿cómo?",
+              "ru": "как?"
+            },
+            {
+              "es": "¿quién?",
+              "ru": "кто? — об одном"
+            },
+            {
+              "es": "¿quiénes?",
+              "ru": "кто? — о нескольких"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Вопросительное слово — **в начале**, сразу за ним — **глагол**. Если нужно местоимение, оно встаёт **после глагола**.",
+          "examples": [
+            {
+              "es": "¿Qué comes?",
+              "ru": "Что ты ешь?"
+            },
+            {
+              "es": "¿Dónde corre él?",
+              "ru": "Где он бегает?"
+            },
+            {
+              "es": "¿Cuándo bebes café?",
+              "ru": "Когда ты пьёшь кофе?"
+            },
+            {
+              "es": "¿Cómo aprende usted español?",
+              "ru": "Как Вы учите испанский?"
+            },
+            {
+              "es": "¿Qué venden ellos?",
+              "ru": "Что они продают?"
+            },
+            {
+              "es": "¿Dónde trabajas?",
+              "ru": "Где ты работаешь?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Порядок слов",
+          "items": [
+            "В курсе написано «¿Por qué tú no comes?». После **por qué** так можно: местоимение и перед глаголом, и после — ¿Por qué no comes tú?",
+            "После других слов обычный порядок — «¿Dónde come él?». Вариант «¿Dónde él come?», «¿Qué tú comes?» тоже встретишь: так говорят на Кубе и в Пуэрто-Рико.",
+            "Чаще всего местоимение просто пропускают: **¿Qué comes?** — окончание и так говорит, что это «ты»."
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Вопросительные слова пишутся **со знаком ударения**: qu==é==, d==ó==nde, cu==á==ndo, c==ó==mo, qui==é==n. Без знака это другие слова — их ставят не в вопросе: **que** — «что» внутри фразы, **cuando** — «когда», **donde** — «где».",
+          "examples": [
+            {
+              "es": "¿Qu==é== lees?",
+              "ru": "Что ты читаешь?"
+            },
+            {
+              "es": "Creo que sí.",
+              "ru": "Думаю, что да."
+            },
+            {
+              "es": "¿Cu==á==ndo comes?",
+              "ru": "Когда ты ешь?"
+            },
+            {
+              "es": "Leo cuando viajo.",
+              "ru": "Я читаю, когда путешествую."
+            },
+            {
+              "es": "¿D==ó==nde vendes libros?",
+              "ru": "Где ты продаёшь книги?"
+            },
+            {
+              "es": "Como donde trabajo.",
+              "ru": "Я ем там, где работаю."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**¿Por qué?** — «почему?»: два слова и знак над **é**. **porque** — «потому что»: одно слово без знака, им начинают ответ.",
+          "examples": [
+            {
+              "es": "¿Por qué lees mucho?",
+              "ru": "Почему ты много читаешь?"
+            },
+            {
+              "es": "Porque aprendo español.",
+              "ru": "Потому что учу испанский."
+            },
+            {
+              "es": "¿Por qué no bebes vino?",
+              "ru": "Почему ты не пьёшь вино?"
+            },
+            {
+              "es": "Porque trabajo.",
+              "ru": "Потому что работаю."
+            },
+            {
+              "es": "¿Por qué vendéis la casa?",
+              "ru": "Почему вы продаёте дом?"
+            },
+            {
+              "es": "Porque viajamos mucho.",
+              "ru": "Потому что мы много путешествуем."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Подсказка",
+          "items": [
+            "Разницу слышно: в **por qu__é__** ударение в конце, в **p__o__rque** — в начале."
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**¿Quién?** — «кто?». Глагол после него — как у «он»: **¿Quién lee?** Если ясно, что людей несколько, говорят **¿quiénes?**, и глагол — как у «они».",
+          "examples": [
+            {
+              "es": "¿Quién come?",
+              "ru": "Кто ест?"
+            },
+            {
+              "es": "¿Quién bebe café?",
+              "ru": "Кто пьёт кофе?"
+            },
+            {
+              "es": "¿Quién vende la casa?",
+              "ru": "Кто продаёт дом?"
+            },
+            {
+              "es": "¿Quién paga?",
+              "ru": "Кто платит?"
+            },
+            {
+              "es": "¿Quiénes corren?",
+              "ru": "Кто бегает? (о нескольких)"
+            },
+            {
+              "es": "¿Quiénes venden libros?",
+              "ru": "Кто продаёт книги? (о нескольких)"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "В вопросе с **quién** глагол как у «он», даже если ответ — «я»: ¿Quién lee? — Yo leo."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "choice",
+              "q": "Как спросить «Где ты ешь?»",
+              "options": [
+                "¿Dónde comes?",
+                "¿Cuándo comes?",
+                "¿Cómo comes?"
+              ],
+              "answer": 0,
+              "say": "¿Dónde comes?"
+            },
+            {
+              "kind": "choice",
+              "q": "Как спросить «Когда ты бегаешь?»",
+              "options": [
+                "¿Cómo corres?",
+                "¿Cuándo corres?",
+                "¿Quién corre?"
+              ],
+              "answer": 1,
+              "say": "¿Cuándo corres?"
+            },
+            {
+              "kind": "choice",
+              "q": "«Думаю, что да» — как написать?",
+              "options": [
+                "Creo qué sí.",
+                "Creo que sí."
+              ],
+              "answer": 1,
+              "explain": "Это не вопрос: **que** — без знака.",
+              "say": "Creo que sí."
+            },
+            {
+              "kind": "choice",
+              "q": "«Почему ты не пьёшь?»",
+              "options": [
+                "¿Porque no bebes?",
+                "¿Por qué no bebes?",
+                "¿Por que no bebes?"
+              ],
+              "answer": 1,
+              "explain": "«Почему» — два слова и знак: **por qué**.",
+              "say": "¿Por qué no bebes?"
+            },
+            {
+              "kind": "choice",
+              "q": "«Потому что я работаю.»",
+              "options": [
+                "Por qué trabajo.",
+                "Porque trabajo."
+              ],
+              "answer": 1,
+              "explain": "«Потому что» — одно слово без знака: **porque**.",
+              "say": "Porque trabajo."
+            },
+            {
+              "kind": "gap",
+              "before": "¿Quién",
+              "after": "pan?",
+              "options": [
+                "comes",
+                "come",
+                "comen"
+              ],
+              "answer": 1,
+              "ru": "Кто ==ест== хлеб?",
+              "explain": "После **quién** — глагол как у «он».",
+              "say": "¿Quién come pan?"
+            },
+            {
+              "kind": "gap",
+              "before": "¿Quiénes",
+              "after": "café?",
+              "options": [
+                "bebe",
+                "beben",
+                "bebes"
+              ],
+              "answer": 1,
+              "ru": "Кто ==пьёт== кофе? (о нескольких)",
+              "explain": "**quiénes** — несколько человек, глагол как у «они».",
+              "say": "¿Quiénes beben café?"
+            },
+            {
+              "kind": "gap",
+              "before": "¿Qué",
+              "after": "ellos?",
+              "options": [
+                "vende",
+                "venden",
+                "vendéis"
+              ],
+              "answer": 1,
+              "ru": "Что они ==продают==?",
+              "say": "¿Qué venden ellos?"
+            },
+            {
+              "kind": "choice",
+              "q": "Как обычно спрашивают «Где он бегает?»",
+              "options": [
+                "¿Dónde corre él?",
+                "¿Dónde él corre?"
+              ],
+              "answer": 0,
+              "explain": "Обычный порядок: вопросительное слово → глагол → местоимение. «¿Dónde él corre?» скажут на Кубе.",
+              "say": "¿Dónde corre él?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases",
+      "icon": "💬",
+      "short": "Фразы",
+      "title": "Строим фразы",
+      "blocks": [
+        {
+          "type": "pattern",
+          "mark": "✅",
+          "title": "Утверждение",
+          "text": "Порядок слов как в русском: **кто** + **что делает** + **что**.",
+          "tiles": [
+            {
+              "t": "Yo",
+              "role": "who"
+            },
+            {
+              "t": "bebo",
+              "role": "verb"
+            },
+            {
+              "t": "agua",
+              "role": "obj"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "Tú corres.",
+              "ru": "Ты бегаешь."
+            },
+            {
+              "es": "Él aprende.",
+              "ru": "Он учится."
+            },
+            {
+              "es": "Yo bebo agua.",
+              "ru": "Я пью воду."
+            },
+            {
+              "es": "Nosotros leemos mucho.",
+              "ru": "Мы много читаем."
+            },
+            {
+              "es": "Ella vende libros.",
+              "ru": "Она продаёт книги."
+            },
+            {
+              "es": "Vosotros comprendéis.",
+              "ru": "Вы понимаете. (друзьям)"
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "❌",
+          "title": "Отрицание",
+          "text": "Поставь **no** прямо перед глаголом.",
+          "tiles": [
+            {
+              "t": "Tú",
+              "role": "who"
+            },
+            {
+              "t": "no",
+              "role": "neg"
+            },
+            {
+              "t": "corres",
+              "role": "verb"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "Tú no corres.",
+              "ru": "Ты не бегаешь."
+            },
+            {
+              "es": "Él no aprende.",
+              "ru": "Он не учится."
+            },
+            {
+              "es": "Yo no bebo café.",
+              "ru": "Я не пью кофе."
+            },
+            {
+              "es": "Ella no come pan.",
+              "ru": "Она не ест хлеб."
+            },
+            {
+              "es": "Nosotros no vendemos la casa.",
+              "ru": "Мы не продаём дом."
+            },
+            {
+              "es": "Ellos no comprenden.",
+              "ru": "Они не понимают."
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "❓",
+          "title": "Вопрос «да или нет»",
+          "text": "Слова те же — меняется только голос: в конце он идёт вверх. На письме — знаки **¿…?**",
+          "tiles": [
+            {
+              "t": "¿",
+              "role": "mark"
+            },
+            {
+              "t": "Tú",
+              "role": "who"
+            },
+            {
+              "t": "corres",
+              "role": "verb"
+            },
+            {
+              "t": "?",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¿Tú corres?",
+              "ru": "Ты бегаешь?"
+            },
+            {
+              "es": "¿Él aprende?",
+              "ru": "Он учится?"
+            },
+            {
+              "es": "¿Usted bebe vino?",
+              "ru": "Вы пьёте вино? (вежливо)"
+            },
+            {
+              "es": "¿Ellos leen?",
+              "ru": "Они читают?"
+            },
+            {
+              "es": "¿Vosotros coméis aquí?",
+              "ru": "Вы едите здесь? (друзьям)"
+            },
+            {
+              "es": "¿Tú comprendes?",
+              "ru": "Ты понимаешь?"
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "🔎",
+          "title": "Вопрос со словом",
+          "text": "**Вопросительное слово** → **глагол** → остальное. Местоимение — после глагола или вовсе без него.",
+          "tiles": [
+            {
+              "t": "¿",
+              "role": "mark"
+            },
+            {
+              "t": "Dónde",
+              "role": "q"
+            },
+            {
+              "t": "come",
+              "role": "verb"
+            },
+            {
+              "t": "él",
+              "role": "who"
+            },
+            {
+              "t": "?",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¿Qué comes?",
+              "ru": "Что ты ешь?"
+            },
+            {
+              "es": "¿Dónde come él?",
+              "ru": "Где он ест?"
+            },
+            {
+              "es": "¿Cuándo corréis?",
+              "ru": "Когда вы бегаете? (друзьям)"
+            },
+            {
+              "es": "¿Cómo aprende usted?",
+              "ru": "Как Вы учитесь?"
+            },
+            {
+              "es": "¿Quién lee?",
+              "ru": "Кто читает?"
+            },
+            {
+              "es": "¿Por qué corres?",
+              "ru": "Почему ты бегаешь?"
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "🤔",
+          "title": "Вопрос со словом и «не»",
+          "text": "**no** — как всегда, прямо перед глаголом.",
+          "tiles": [
+            {
+              "t": "¿",
+              "role": "mark"
+            },
+            {
+              "t": "Por qué",
+              "role": "q"
+            },
+            {
+              "t": "no",
+              "role": "neg"
+            },
+            {
+              "t": "comes",
+              "role": "verb"
+            },
+            {
+              "t": "?",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¿Por qué no comes?",
+              "ru": "Почему ты не ешь?"
+            },
+            {
+              "es": "¿Por qué no lee él?",
+              "ru": "Почему он не читает?"
+            },
+            {
+              "es": "¿Quién no bebe café?",
+              "ru": "Кто не пьёт кофе?"
+            },
+            {
+              "es": "¿Por qué no vendéis la casa?",
+              "ru": "Почему вы не продаёте дом? (друзьям)"
+            },
+            {
+              "es": "¿Qué no comprendes?",
+              "ru": "Что ты не понимаешь?"
+            },
+            {
+              "es": "¿Por qué no corren?",
+              "ru": "Почему они не бегают?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Совет",
+          "items": [
+            "Местоимение часто пропускают: окончание и так показывает, кто делает.",
+            "С **usted** и **ustedes** местоимение лучше оставить: без него не понять, к кому ты обращаешься."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "Como pan.",
+              "ru": "Я ем хлеб."
+            },
+            {
+              "es": "¿Bebes café?",
+              "ru": "Ты пьёшь кофе?"
+            },
+            {
+              "es": "No comprendo.",
+              "ru": "Я не понимаю."
+            },
+            {
+              "es": "¿Dónde corréis?",
+              "ru": "Где вы бегаете? (друзьям)"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "title": "Собери фразу",
+          "items": [
+            {
+              "kind": "build",
+              "ru": "Что ты ешь?",
+              "answer": [
+                "Qué",
+                "comes"
+              ],
+              "extra": [
+                "Dónde",
+                "come"
+              ],
+              "question": true,
+              "say": "¿Qué comes?"
+            },
+            {
+              "kind": "build",
+              "ru": "Он не читает.",
+              "answer": [
+                "Él",
+                "no",
+                "lee"
+              ],
+              "extra": [
+                "lees"
+              ],
+              "say": "Él no lee."
+            },
+            {
+              "kind": "build",
+              "ru": "Почему ты не пьёшь?",
+              "answer": [
+                "Por",
+                "qué",
+                "no",
+                "bebes"
+              ],
+              "extra": [
+                "Porque",
+                "bebe"
+              ],
+              "question": true,
+              "say": "¿Por qué no bebes?"
+            },
+            {
+              "kind": "build",
+              "ru": "Где вы бегаете? (друзьям)",
+              "answer": [
+                "Dónde",
+                "corréis"
+              ],
+              "extra": [
+                "Cuándo",
+                "corren"
+              ],
+              "question": true,
+              "say": "¿Dónde corréis?"
+            },
+            {
+              "kind": "build",
+              "ru": "Мы продаём книги.",
+              "answer": [
+                "Nosotros",
+                "vendemos",
+                "libros"
+              ],
+              "extra": [
+                "venden"
+              ],
+              "say": "Nosotros vendemos libros."
+            },
+            {
+              "kind": "build",
+              "ru": "Кто пьёт кофе?",
+              "answer": [
+                "Quién",
+                "bebe",
+                "café"
+              ],
+              "extra": [
+                "Qué",
+                "bebes"
+              ],
+              "question": true,
+              "say": "¿Quién bebe café?"
+            },
+            {
+              "kind": "build",
+              "ru": "Вы понимаете? (вежливо, одному)",
+              "answer": [
+                "Usted",
+                "comprende"
+              ],
+              "extra": [
+                "Tú",
+                "comprendéis"
+              ],
+              "question": true,
+              "say": "¿Usted comprende?"
+            },
+            {
+              "kind": "build",
+              "ru": "Когда она ест?",
+              "answer": [
+                "Cuándo",
+                "come",
+                "ella"
+              ],
+              "extra": [
+                "Cómo",
+                "comes"
+              ],
+              "question": true,
+              "say": "¿Cuándo come ella?"
+            },
+            {
+              "kind": "build",
+              "ru": "Я не понимаю.",
+              "answer": [
+                "Yo",
+                "no",
+                "comprendo"
+              ],
+              "extra": [
+                "Tú",
+                "comprende"
+              ],
+              "say": "Yo no comprendo."
+            },
+            {
+              "kind": "build",
+              "ru": "Они учатся?",
+              "answer": [
+                "Ellos",
+                "aprenden"
+              ],
+              "extra": [
+                "aprende",
+                "no"
+              ],
+              "question": true,
+              "say": "¿Ellos aprenden?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "icon": "📋",
+      "short": "Итог",
+      "title": "Шпаргалка",
+      "blocks": [
+        {
+          "type": "sheet",
+          "cards": [
+            {
+              "kind": "table",
+              "icon": "🔁",
+              "title": "Кто + окончание: -ar и -er",
+              "cols": [
+                "-ar · tomar",
+                "-er · comer"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "tom==o=="
+                  },
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "com==o=="
+                  }
+                ],
+                [
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "tom==as=="
+                  },
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "com==es=="
+                  }
+                ],
+                [
+                  {
+                    "who": "él, ella, usted",
+                    "ru": "он, она, Вы",
+                    "form": "tom==a=="
+                  },
+                  {
+                    "who": "él, ella, usted",
+                    "ru": "он, она, Вы",
+                    "form": "com==e=="
+                  }
+                ],
+                [
+                  {
+                    "who": "nosotros",
+                    "ru": "мы",
+                    "form": "tom==amos=="
+                  },
+                  {
+                    "who": "nosotros",
+                    "ru": "мы",
+                    "form": "com==emos=="
+                  }
+                ],
+                [
+                  {
+                    "who": "vosotros",
+                    "ru": "вы",
+                    "form": "tom==áis=="
+                  },
+                  {
+                    "who": "vosotros",
+                    "ru": "вы",
+                    "form": "com==éis=="
+                  }
+                ],
+                [
+                  {
+                    "who": "ellos, ellas, ustedes",
+                    "ru": "они, Вы",
+                    "form": "tom==an=="
+                  },
+                  {
+                    "who": "ellos, ellas, ustedes",
+                    "ru": "они, Вы",
+                    "form": "com==en=="
+                  }
+                ]
+              ],
+              "note": "У «я» — **-o** в обеих группах. Дальше у -er вместо **a** везде **e**."
+            },
+            {
+              "kind": "formulas",
+              "icon": "💬",
+              "title": "Фразы",
+              "rows": [
+                {
+                  "mark": "✅",
+                  "tiles": [
+                    {
+                      "t": "Tú",
+                      "role": "who"
+                    },
+                    {
+                      "t": "corres",
+                      "role": "verb"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Ты бегаешь."
+                },
+                {
+                  "mark": "❌",
+                  "tiles": [
+                    {
+                      "t": "Tú",
+                      "role": "who"
+                    },
+                    {
+                      "t": "no",
+                      "role": "neg"
+                    },
+                    {
+                      "t": "corres",
+                      "role": "verb"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Ты не бегаешь."
+                },
+                {
+                  "mark": "❓",
+                  "tiles": [
+                    {
+                      "t": "¿",
+                      "role": "mark"
+                    },
+                    {
+                      "t": "Tú",
+                      "role": "who"
+                    },
+                    {
+                      "t": "corres",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "?",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Ты бегаешь?"
+                },
+                {
+                  "mark": "🔎",
+                  "tiles": [
+                    {
+                      "t": "¿",
+                      "role": "mark"
+                    },
+                    {
+                      "t": "Dónde",
+                      "role": "q"
+                    },
+                    {
+                      "t": "corre",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "él",
+                      "role": "who"
+                    },
+                    {
+                      "t": "?",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Где он бегает?"
+                },
+                {
+                  "mark": "🤔",
+                  "tiles": [
+                    {
+                      "t": "¿",
+                      "role": "mark"
+                    },
+                    {
+                      "t": "Por qué",
+                      "role": "q"
+                    },
+                    {
+                      "t": "no",
+                      "role": "neg"
+                    },
+                    {
+                      "t": "comes",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "?",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Почему ты не ешь?"
+                }
+              ],
+              "note": "После вопросительного слова — сразу глагол: **¿Qué comes?**"
+            },
+            {
+              "kind": "pairs",
+              "icon": "❓",
+              "title": "Вопросительные слова",
+              "rows": [
+                {
+                  "es": "¿qué?",
+                  "ru": "что?"
+                },
+                {
+                  "es": "¿dónde?",
+                  "ru": "где?"
+                },
+                {
+                  "es": "¿cuándo?",
+                  "ru": "когда?"
+                },
+                {
+                  "es": "¿cómo?",
+                  "ru": "как?"
+                },
+                {
+                  "es": "¿quién? ¿quiénes?",
+                  "ru": "кто? — об одном, о нескольких"
+                },
+                {
+                  "es": "¿por qué?",
+                  "ru": "почему?"
+                },
+                {
+                  "es": "porque",
+                  "ru": "потому что"
+                }
+              ],
+              "note": "В вопросе — всегда со знаком: **qué**, **cómo**. Без знака **que** — «что» внутри фразы: Creo que sí."
+            },
+            {
+              "kind": "pairs",
+              "icon": "⚠️",
+              "title": "Запомни",
+              "rows": [
+                {
+                  "es": "co==j==o, reco==j==o",
+                  "ru": "я беру, я забираю: у «я» g → j"
+                },
+                {
+                  "es": "le==e==, cre==e==, le==emos==",
+                  "ru": "двойное ee: обе буквы звучат"
+                },
+                {
+                  "es": "coger",
+                  "ru": "в Латинской Америке — грубое слово; там tomar"
+                },
+                {
+                  "es": "Creo que sí.",
+                  "ru": "Думаю, да."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

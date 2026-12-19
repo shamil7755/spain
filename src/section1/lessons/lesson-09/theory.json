@@ -1,0 +1,2041 @@
+{
+  "lessonNumber": 9,
+  "title": "Прошедшее время. Глаголы на -er, -ir",
+  "intro": "Прошедшее время глаголов на -er и -ir: ел, жил, написал, видел. Ещё в уроке — «a» перед человеком (Vi a María), hasta — «до», desde … hasta — «с … по» и вопрос «сколько?» — cuánto. Испанские слова со значком 🔊 можно послушать.",
+  "sections": [
+    {
+      "id": "verb",
+      "icon": "⏪",
+      "short": "Глагол",
+      "title": "Прошедшее время: глаголы на -er и -ir",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Глаголы на **-er** и **-ir** в прошедшем времени меняются **одинаково** — окончания у них общие. Отбрось -er или -ir и добавь к основе окончание:"
+        },
+        {
+          "type": "conj",
+          "verb": "comer",
+          "ru": "есть",
+          "stem": "com",
+          "rows": [
+            {
+              "who": "yo",
+              "end": "í",
+              "ru": "я ел, ела",
+              "say": "Yo comí."
+            },
+            {
+              "who": "tú",
+              "end": "iste",
+              "ru": "ты ел, ела",
+              "say": "Tú comiste."
+            },
+            {
+              "who": "él, ella, usted",
+              "end": "ió",
+              "ru": "он ел, она ела; Вы ели",
+              "say": "Él comió."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "end": "imos",
+              "ru": "мы ели",
+              "say": "Nosotros comimos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "end": "isteis",
+              "ru": "вы ели",
+              "say": "Vosotros comisteis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "end": "ieron",
+              "ru": "они ели; Вы ели",
+              "say": "Ellos comieron."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "vivir",
+          "ru": "жить",
+          "stem": "viv",
+          "rows": [
+            {
+              "who": "yo",
+              "end": "í",
+              "ru": "я жил, жила",
+              "say": "Yo viví."
+            },
+            {
+              "who": "tú",
+              "end": "iste",
+              "ru": "ты жил, жила",
+              "say": "Tú viviste."
+            },
+            {
+              "who": "él, ella, usted",
+              "end": "ió",
+              "ru": "он жил, она жила; Вы жили",
+              "say": "Él vivió."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "end": "imos",
+              "ru": "мы жили",
+              "say": "Nosotros vivimos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "end": "isteis",
+              "ru": "вы жили",
+              "say": "Vosotros vivisteis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "end": "ieron",
+              "ru": "они жили; Вы жили",
+              "say": "Ellos vivieron."
+            }
+          ]
+        },
+        {
+          "type": "endings",
+          "items": [
+            "-í",
+            "-iste",
+            "-ió",
+            "-imos",
+            "-isteis",
+            "-ieron"
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Ударение",
+          "items": [
+            "Знак — только в **-í** и **-ió**: com__í__ — я ел, com__ió__ — он ел. Сравни: **como** — я ем.",
+            "Остальные формы — по правилу, без знака: com__i__ste, com__i__mos, com__i__steis, comi__e__ron.",
+            "В курсе написано **comísteis** и **vivísteis** — правильно **comisteis**, **vivisteis**."
+          ]
+        },
+        {
+          "type": "sheet",
+          "cards": [
+            {
+              "kind": "table",
+              "icon": "🔁",
+              "title": "Сравни с -ar",
+              "cols": [
+                "-ar",
+                "-er, -ir"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "habl==é=="
+                  },
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "com==í=="
+                  }
+                ],
+                [
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "habl==aste=="
+                  },
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "com==iste=="
+                  }
+                ],
+                [
+                  {
+                    "who": "él, ella, usted",
+                    "ru": "он, она, Вы",
+                    "form": "habl==ó=="
+                  },
+                  {
+                    "who": "él, ella, usted",
+                    "ru": "он, она, Вы",
+                    "form": "com==ió=="
+                  }
+                ],
+                [
+                  {
+                    "who": "nosotros",
+                    "ru": "мы",
+                    "form": "habl==amos=="
+                  },
+                  {
+                    "who": "nosotros",
+                    "ru": "мы",
+                    "form": "com==imos=="
+                  }
+                ],
+                [
+                  {
+                    "who": "vosotros",
+                    "ru": "вы",
+                    "form": "habl==asteis=="
+                  },
+                  {
+                    "who": "vosotros",
+                    "ru": "вы",
+                    "form": "com==isteis=="
+                  }
+                ],
+                [
+                  {
+                    "who": "ellos, ellas, ustedes",
+                    "ru": "они, Вы",
+                    "form": "habl==aron=="
+                  },
+                  {
+                    "who": "ellos, ellas, ustedes",
+                    "ru": "они, Вы",
+                    "form": "com==ieron=="
+                  }
+                ]
+              ],
+              "note": "Схема та же, только вместо **a** — **i**: -aste → -iste, -amos → -imos, -aron → -ieron."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Окончания одинаковые у всех правильных глаголов на -er и -ir:",
+          "examples": [
+            {
+              "es": "Ayer com==í== en casa.",
+              "ru": "Вчера я ел дома."
+            },
+            {
+              "es": "¿Beb==iste== café?",
+              "ru": "Ты пил кофе?"
+            },
+            {
+              "es": "Él vend==ió== el coche.",
+              "ru": "Он продал машину."
+            },
+            {
+              "es": "Corr==imos== cinco kilómetros.",
+              "ru": "Мы пробежали пять километров."
+            },
+            {
+              "es": "¿Recib==isteis== el paquete?",
+              "ru": "Вы получили посылку? (друзьям)"
+            },
+            {
+              "es": "Ellos abr==ieron== la maleta.",
+              "ru": "Они открыли чемодан."
+            },
+            {
+              "es": "Ella escrib==ió== un poema.",
+              "ru": "Она написала стихотворение."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Форма **мы**: у глаголов на **-ir** она одна для настоящего и прошедшего, у глаголов на **-er** — разная.",
+          "examples": [
+            {
+              "es": "Vivimos en Madrid.",
+              "ru": "Мы живём в Мадриде — или жили: смотри по смыслу."
+            },
+            {
+              "es": "El año pasado vivimos en Inglaterra.",
+              "ru": "В прошлом году мы жили в Англии."
+            },
+            {
+              "es": "Com==emos== en casa.",
+              "ru": "Мы едим дома."
+            },
+            {
+              "es": "Ayer com==imos== en casa.",
+              "ru": "Вчера мы ели дома."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Чередование из урока 4 у глаголов на -er в прошедшем пропадает: vuelvo — **volví**, pierdo — **perdí**, entiendo — **entendí**.",
+            "Неправильные глаголы (hacer, tener, poder, querer…) и глаголы на -ir с чередованием (pedir, dormir) — в уроке 10."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "ending",
+              "who": "yo",
+              "stem": "com",
+              "options": [
+                "í",
+                "ió",
+                "o"
+              ],
+              "answer": 0,
+              "ru": "я ел",
+              "explain": "**como** — я ем, **comí** — я ел.",
+              "say": "Yo comí."
+            },
+            {
+              "kind": "ending",
+              "who": "él",
+              "stem": "escrib",
+              "options": [
+                "ió",
+                "í",
+                "e"
+              ],
+              "answer": 0,
+              "ru": "он написал",
+              "say": "Él escribió."
+            },
+            {
+              "kind": "ending",
+              "who": "tú",
+              "stem": "beb",
+              "options": [
+                "iste",
+                "isteis",
+                "ió"
+              ],
+              "answer": 0,
+              "ru": "ты пила",
+              "say": "Tú bebiste."
+            },
+            {
+              "kind": "ending",
+              "who": "nosotros",
+              "stem": "viv",
+              "options": [
+                "imos",
+                "ieron",
+                "isteis"
+              ],
+              "answer": 0,
+              "ru": "мы жили",
+              "say": "Nosotros vivimos."
+            },
+            {
+              "kind": "ending",
+              "who": "vosotros",
+              "stem": "vend",
+              "options": [
+                "isteis",
+                "ísteis",
+                "éis"
+              ],
+              "answer": 0,
+              "ru": "вы продали",
+              "explain": "Без знака: vend__i__steis. **vendéis** — настоящее время: вы продаёте.",
+              "say": "Vosotros vendisteis."
+            },
+            {
+              "kind": "ending",
+              "who": "ustedes",
+              "stem": "abr",
+              "options": [
+                "isteis",
+                "ieron",
+                "ió"
+              ],
+              "answer": 1,
+              "ru": "Вы открыли",
+              "explain": "С **ustedes** — как с **ellos**.",
+              "say": "Ustedes abrieron."
+            },
+            {
+              "kind": "choice",
+              "q": "Что значит **Vivimos en Madrid**?",
+              "options": [
+                "Мы живём в Мадриде.",
+                "Мы жили в Мадриде.",
+                "И то и другое"
+              ],
+              "answer": 2,
+              "explain": "У глаголов на -ir форма «мы» одна для настоящего и прошедшего.",
+              "say": "Vivimos en Madrid."
+            },
+            {
+              "kind": "choice",
+              "q": "«Мы ели» — это…",
+              "options": [
+                "comemos",
+                "comimos"
+              ],
+              "answer": 1,
+              "explain": "У глаголов на -er формы разные: **comemos** — едим, **comimos** — ели.",
+              "say": "Comimos."
+            },
+            {
+              "kind": "choice",
+              "q": "«Я вернулся» (volver) — это…",
+              "options": [
+                "vuelví",
+                "volví",
+                "volvió"
+              ],
+              "answer": 1,
+              "explain": "В прошедшем o → ue не меняется: **volví**.",
+              "say": "Volví."
+            }
+          ]
+        },
+        {
+          "type": "drill",
+          "title": "Попробуй сам",
+          "endings": [
+            "í",
+            "iste",
+            "ió",
+            "imos",
+            "isteis",
+            "ieron"
+          ],
+          "persons": [
+            "yo",
+            "tú",
+            "él|ella",
+            "usted",
+            "nosotros",
+            "vosotros",
+            "ellos|ellas",
+            "ustedes"
+          ],
+          "verbs": [
+            {
+              "es": "comer",
+              "ru": "есть",
+              "forms": [
+                "comí",
+                "comiste",
+                "comió",
+                "comimos",
+                "comisteis",
+                "comieron"
+              ],
+              "ruForms": [
+                "ел|ела",
+                "ел|ела",
+                "ел|ела",
+                "ели",
+                "ели",
+                "ели"
+              ]
+            },
+            {
+              "es": "beber",
+              "ru": "пить",
+              "forms": [
+                "bebí",
+                "bebiste",
+                "bebió",
+                "bebimos",
+                "bebisteis",
+                "bebieron"
+              ],
+              "ruForms": [
+                "пил|пила",
+                "пил|пила",
+                "пил|пила",
+                "пили",
+                "пили",
+                "пили"
+              ]
+            },
+            {
+              "es": "correr",
+              "ru": "бегать",
+              "forms": [
+                "corrí",
+                "corriste",
+                "corrió",
+                "corrimos",
+                "corristeis",
+                "corrieron"
+              ],
+              "ruForms": [
+                "бегал|бегала",
+                "бегал|бегала",
+                "бегал|бегала",
+                "бегали",
+                "бегали",
+                "бегали"
+              ]
+            },
+            {
+              "es": "vender",
+              "ru": "продавать",
+              "forms": [
+                "vendí",
+                "vendiste",
+                "vendió",
+                "vendimos",
+                "vendisteis",
+                "vendieron"
+              ],
+              "ruForms": [
+                "продал|продала",
+                "продал|продала",
+                "продал|продала",
+                "продали",
+                "продали",
+                "продали"
+              ]
+            },
+            {
+              "es": "aprender",
+              "ru": "учить",
+              "forms": [
+                "aprendí",
+                "aprendiste",
+                "aprendió",
+                "aprendimos",
+                "aprendisteis",
+                "aprendieron"
+              ],
+              "ruForms": [
+                "выучил|выучила",
+                "выучил|выучила",
+                "выучил|выучила",
+                "выучили",
+                "выучили",
+                "выучили"
+              ]
+            },
+            {
+              "es": "volver",
+              "ru": "возвращаться",
+              "forms": [
+                "volví",
+                "volviste",
+                "volvió",
+                "volvimos",
+                "volvisteis",
+                "volvieron"
+              ],
+              "ruForms": [
+                "вернулся|вернулась",
+                "вернулся|вернулась",
+                "вернулся|вернулась",
+                "вернулись",
+                "вернулись",
+                "вернулись"
+              ]
+            },
+            {
+              "es": "vivir",
+              "ru": "жить",
+              "forms": [
+                "viví",
+                "viviste",
+                "vivió",
+                "vivimos",
+                "vivisteis",
+                "vivieron"
+              ],
+              "ruForms": [
+                "жил|жила",
+                "жил|жила",
+                "жил|жила",
+                "жили",
+                "жили",
+                "жили"
+              ]
+            },
+            {
+              "es": "escribir",
+              "ru": "писать",
+              "forms": [
+                "escribí",
+                "escribiste",
+                "escribió",
+                "escribimos",
+                "escribisteis",
+                "escribieron"
+              ],
+              "ruForms": [
+                "написал|написала",
+                "написал|написала",
+                "написал|написала",
+                "написали",
+                "написали",
+                "написали"
+              ]
+            },
+            {
+              "es": "recibir",
+              "ru": "получать",
+              "forms": [
+                "recibí",
+                "recibiste",
+                "recibió",
+                "recibimos",
+                "recibisteis",
+                "recibieron"
+              ],
+              "ruForms": [
+                "получил|получила",
+                "получил|получила",
+                "получил|получила",
+                "получили",
+                "получили",
+                "получили"
+              ]
+            },
+            {
+              "es": "abrir",
+              "ru": "открывать",
+              "forms": [
+                "abrí",
+                "abriste",
+                "abrió",
+                "abrimos",
+                "abristeis",
+                "abrieron"
+              ],
+              "ruForms": [
+                "открыл|открыла",
+                "открыл|открыла",
+                "открыл|открыла",
+                "открыли",
+                "открыли",
+                "открыли"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "y",
+      "icon": "✍️",
+      "short": "leyó, vi",
+      "title": "Особые формы: leyó, creyó, vi, vio",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Окончания у этих глаголов обычные, но на письме есть две особенности."
+        },
+        {
+          "type": "rule",
+          "text": "**leer**, **creer**: основа кончается на гласную (le-, cre-). В формах **él** и **ellos** **i** между гласными превращается в **y**: le + ió → **leyó**, le + ieron → **leyeron**.",
+          "examples": [
+            {
+              "es": "Él le==y==ó la carta.",
+              "ru": "Он прочитал письмо."
+            },
+            {
+              "es": "Ellos le==y==eron el poema.",
+              "ru": "Они прочитали стихотворение."
+            },
+            {
+              "es": "Ella no me cre==y==ó.",
+              "ru": "Она мне не поверила."
+            },
+            {
+              "es": "Ellas lo cre==y==eron.",
+              "ru": "Они этому поверили."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "leer",
+          "ru": "читать",
+          "sub": "i → **y** между гласными; в остальных формах — знак над **í**",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "le==í==",
+              "ru": "я читал, читала",
+              "say": "Yo leí."
+            },
+            {
+              "who": "tú",
+              "form": "le==í==ste",
+              "ru": "ты читал, читала",
+              "say": "Tú leíste."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "le==y==ó",
+              "ru": "он читал, она читала; Вы читали",
+              "say": "Él leyó."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "le==í==mos",
+              "ru": "мы читали",
+              "say": "Nosotros leímos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "le==í==steis",
+              "ru": "вы читали",
+              "say": "Vosotros leísteis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "le==y==eron",
+              "ru": "они читали; Вы читали",
+              "say": "Ellos leyeron."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Знак над **í** (leí, leíste, leímos, leísteis) показывает, что **e** и **i** читаются отдельно: le-ís-te, а не «лейсте».",
+            "Так же спрягается **creer** — верить: creí, creíste, creyó, creímos, creísteis, creyeron."
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**ver** — видеть: окончания обычные, но **vi** и **vio** пишутся без знака — в них всего один слог.",
+          "examples": [
+            {
+              "es": "Ayer vi a María.",
+              "ru": "Вчера я видел Марию."
+            },
+            {
+              "es": "¿Viste el concierto?",
+              "ru": "Ты смотрел концерт?"
+            },
+            {
+              "es": "Él no vio nada.",
+              "ru": "Он ничего не видел."
+            },
+            {
+              "es": "Vimos el coche de Pedro.",
+              "ru": "Мы видели машину Педро."
+            },
+            {
+              "es": "¿Visteis las noticias?",
+              "ru": "Вы смотрели новости? (друзьям)"
+            },
+            {
+              "es": "Ellos vieron todo.",
+              "ru": "Они всё видели."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Ошибка в курсе",
+          "items": [
+            "В курсе написано **ví** — правильно **vi**. И **vio**, а не «vió»: в этих формах один слог, а такие формы глагола пишут без знака."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "choice",
+              "q": "«Он прочитал» — это…",
+              "options": [
+                "leió",
+                "leyó",
+                "leó"
+              ],
+              "answer": 1,
+              "explain": "Между двумя гласными **i** становится **y**: le-y-ó.",
+              "say": "Leyó."
+            },
+            {
+              "kind": "choice",
+              "q": "«Они поверили» — это…",
+              "options": [
+                "creieron",
+                "creyeron",
+                "creeron"
+              ],
+              "answer": 1,
+              "explain": "Как у leer: **cre-y-eron**.",
+              "say": "Creyeron."
+            },
+            {
+              "kind": "choice",
+              "q": "Как пишется «ты читал»?",
+              "options": [
+                "leiste",
+                "leíste",
+                "leyste"
+              ],
+              "answer": 1,
+              "explain": "Знак над **í**: e и i читаются отдельно — le·ís·te.",
+              "say": "Leíste."
+            },
+            {
+              "kind": "choice",
+              "q": "Как пишется «я видел»?",
+              "options": [
+                "ví",
+                "vi",
+                "veí"
+              ],
+              "answer": 1,
+              "explain": "Один слог — знак не нужен.",
+              "say": "Vi."
+            },
+            {
+              "kind": "choice",
+              "q": "«Она видела» — это…",
+              "options": [
+                "vió",
+                "vio",
+                "veyó"
+              ],
+              "answer": 1,
+              "explain": "Тоже один слог: **vio**.",
+              "say": "Vio."
+            },
+            {
+              "kind": "stress",
+              "word": "le·í·mos",
+              "answer": 1,
+              "ru": "мы читали",
+              "explain": "Знак над **í** — ударение здесь.",
+              "say": "leímos"
+            },
+            {
+              "kind": "gap",
+              "before": "Ayer ella",
+              "after": "el poema.",
+              "options": [
+                "leyó",
+                "leió",
+                "leí"
+              ],
+              "answer": 0,
+              "ru": "Вчера она ==прочитала== стихотворение.",
+              "say": "Ayer ella leyó el poema."
+            }
+          ]
+        },
+        {
+          "type": "drill",
+          "title": "Попробуй сам",
+          "persons": [
+            "yo",
+            "tú",
+            "él|ella",
+            "usted",
+            "nosotros",
+            "vosotros",
+            "ellos|ellas",
+            "ustedes"
+          ],
+          "sub": "между гласными **i → y**; **vi** и **vio** — без знака",
+          "verbs": [
+            {
+              "es": "leer",
+              "ru": "читать",
+              "forms": [
+                "leí",
+                "leíste",
+                "leyó",
+                "leímos",
+                "leísteis",
+                "leyeron"
+              ],
+              "ruForms": [
+                "прочитал|прочитала",
+                "прочитал|прочитала",
+                "прочитал|прочитала",
+                "прочитали",
+                "прочитали",
+                "прочитали"
+              ]
+            },
+            {
+              "es": "creer",
+              "ru": "верить",
+              "forms": [
+                "creí",
+                "creíste",
+                "creyó",
+                "creímos",
+                "creísteis",
+                "creyeron"
+              ],
+              "ruForms": [
+                "поверил|поверила",
+                "поверил|поверила",
+                "поверил|поверила",
+                "поверили",
+                "поверили",
+                "поверили"
+              ]
+            },
+            {
+              "es": "ver",
+              "ru": "видеть",
+              "forms": [
+                "vi",
+                "viste",
+                "vio",
+                "vimos",
+                "visteis",
+                "vieron"
+              ],
+              "ruForms": [
+                "видел|видела",
+                "видел|видела",
+                "видел|видела",
+                "видели",
+                "видели",
+                "видели"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "icon": "👤",
+      "short": "Кого: a",
+      "title": "«a» перед человеком: Vi a María",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Если действие направлено на **человека** (или домашнее животное) — он отвечает на вопрос «кого?», — перед ним ставят **a**. На русский это **a** не переводится."
+        },
+        {
+          "type": "rule",
+          "text": "глагол + **a** + человек:",
+          "examples": [
+            {
+              "es": "Ayer vi ==a== María.",
+              "ru": "Вчера я видел Марию."
+            },
+            {
+              "es": "Conocí ==a== Pedro en 2010.",
+              "ru": "Я познакомился с Педро в 2010 году."
+            },
+            {
+              "es": "Esperamos ==a== Ana.",
+              "ru": "Мы ждали Анну."
+            },
+            {
+              "es": "¿Llamaste ==a== María?",
+              "ru": "Ты позвонил Марии?"
+            },
+            {
+              "es": "Vimos ==al== niño en el parque.",
+              "ru": "Мы видели ребёнка в парке."
+            },
+            {
+              "es": "Pedro no entendió ==a== María.",
+              "ru": "Педро не понял Марию."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "С вещами **a** не нужна. Сравни:",
+          "examples": [
+            {
+              "es": "Vi el coche.",
+              "ru": "Я видел машину."
+            },
+            {
+              "es": "Vi ==a== Pedro.",
+              "ru": "Я видел Педро."
+            },
+            {
+              "es": "Esperé el paquete.",
+              "ru": "Я ждал посылку."
+            },
+            {
+              "es": "Esperé ==a== Ana.",
+              "ru": "Я ждал Анну."
+            },
+            {
+              "es": "Vimos el concierto.",
+              "ru": "Мы смотрели концерт."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "**a + el = al**: Vi **al** niño. — Я видел ребёнка.",
+            "В вопросе **a** идёт первой: **¿A quién viste?** — Кого ты видел?",
+            "«Познакомиться с кем-то» — **conocer a**, без con: **Conocí a Pedro.**",
+            "В курсе написано «Ayer yo ví a Maria» — правильно **Ayer vi a María**: vi — без знака, María — со знаком."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "Ayer vi",
+              "after": "Pedro.",
+              "options": [
+                "a",
+                "de",
+                "en"
+              ],
+              "answer": 0,
+              "ru": "Вчера я видел ==Педро==.",
+              "explain": "Педро — человек, поэтому **a**.",
+              "say": "Ayer vi a Pedro."
+            },
+            {
+              "kind": "gap",
+              "before": "Vendí",
+              "after": "coche.",
+              "options": [
+                "el",
+                "al",
+                "a"
+              ],
+              "answer": 0,
+              "ru": "Я продал ==машину==.",
+              "explain": "Машина — вещь: **a** не нужна.",
+              "say": "Vendí el coche."
+            },
+            {
+              "kind": "gap",
+              "before": "¿Viste",
+              "after": "niño?",
+              "options": [
+                "al",
+                "el",
+                "a el"
+              ],
+              "answer": 0,
+              "ru": "Ты видел ==ребёнка==?",
+              "explain": "**a + el = al**.",
+              "say": "¿Viste al niño?"
+            },
+            {
+              "kind": "choice",
+              "q": "В какой фразе нужно **a**?",
+              "options": [
+                "Escribí … poema.",
+                "Esperé … Ana.",
+                "Abrí … maleta."
+              ],
+              "answer": 1,
+              "explain": "Анна — человек: **Esperé a Ana.** Стихотворение и чемодан — вещи.",
+              "say": "Esperé a Ana."
+            },
+            {
+              "kind": "choice",
+              "q": "Как спросить «Кого ты видел?»",
+              "options": [
+                "¿Quién viste?",
+                "¿A quién viste?",
+                "¿Qué viste?"
+              ],
+              "answer": 1,
+              "explain": "Человек — значит **a**, и она стоит в самом начале вопроса.",
+              "say": "¿A quién viste?"
+            },
+            {
+              "kind": "gap",
+              "before": "Perdí",
+              "after": "monedero.",
+              "options": [
+                "el",
+                "al",
+                "a"
+              ],
+              "answer": 0,
+              "ru": "Я потерял ==кошелёк==.",
+              "say": "Perdí el monedero."
+            },
+            {
+              "kind": "choice",
+              "q": "Как сказать «Я познакомился с Педро»?",
+              "options": [
+                "Conocí con Pedro.",
+                "Conocí a Pedro.",
+                "Conocí Pedro."
+              ],
+              "answer": 1,
+              "explain": "**conocer a** + человек — без con.",
+              "say": "Conocí a Pedro."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "until",
+      "icon": "⏳",
+      "short": "До и с",
+      "title": "hasta — «до», desde … hasta — «с … по»",
+      "blocks": [
+        {
+          "type": "rule",
+          "text": "**hasta** — «до»: до какого времени или до какого места.",
+          "examples": [
+            {
+              "es": "hasta el final",
+              "ru": "до конца"
+            },
+            {
+              "es": "hasta 2001",
+              "ru": "до 2001 года"
+            },
+            {
+              "es": "Leí el libro hasta el final.",
+              "ru": "Я прочитал книгу до конца."
+            },
+            {
+              "es": "Viví en Madrid hasta 2001.",
+              "ru": "Я жил в Мадриде до 2001 года."
+            },
+            {
+              "es": "Trabajé hasta las diez.",
+              "ru": "Я работал до десяти."
+            },
+            {
+              "es": "Corrimos hasta el parque.",
+              "ru": "Мы бежали до парка."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**desde … hasta** — «с … по», «с … до», «от … до».",
+          "examples": [
+            {
+              "es": "desde 2001 hasta 2005",
+              "ru": "с 2001 по 2005 год"
+            },
+            {
+              "es": "Viví en Inglaterra desde 2001 hasta 2005.",
+              "ru": "Я жил в Англии с 2001 по 2005 год."
+            },
+            {
+              "es": "Trabajé desde las nueve hasta las seis.",
+              "ru": "Я работал с девяти до шести."
+            },
+            {
+              "es": "Corrió desde casa hasta el parque.",
+              "ru": "Он бежал от дома до парка."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "С часами нужен артикль: **hasta las diez**, **desde la una**. С годом — без артикля: **hasta 2001**.",
+            "Ты уже знаешь **hasta** по прощанию **¡Hasta la vista!** — «До встречи!»."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "Leímos el libro",
+              "after": "el final.",
+              "options": [
+                "hasta",
+                "desde",
+                "en"
+              ],
+              "answer": 0,
+              "ru": "Мы прочитали книгу ==до== конца.",
+              "say": "Leímos el libro hasta el final."
+            },
+            {
+              "kind": "gap",
+              "before": "Vivió en Madrid desde 1995",
+              "after": "2001.",
+              "options": [
+                "hasta",
+                "en",
+                "a las"
+              ],
+              "answer": 0,
+              "ru": "Он жил в Мадриде с 1995 ==по== 2001 год.",
+              "explain": "**desde … hasta** — пара: с … по.",
+              "say": "Vivió en Madrid desde 1995 hasta 2001."
+            },
+            {
+              "kind": "gap",
+              "before": "Trabajé desde las nueve hasta",
+              "after": "seis.",
+              "options": [
+                "las",
+                "la",
+                "los"
+              ],
+              "answer": 0,
+              "ru": "Я работал с девяти ==до шести==.",
+              "explain": "Часы — с **las** (одна — **la una**).",
+              "say": "Trabajé desde las nueve hasta las seis."
+            },
+            {
+              "kind": "choice",
+              "q": "Как сказать «с 2001 по 2005»?",
+              "options": [
+                "desde 2001 hasta 2005",
+                "hasta 2001 desde 2005",
+                "en 2001 hasta 2005"
+              ],
+              "answer": 0,
+              "say": "desde 2001 hasta 2005"
+            },
+            {
+              "kind": "gap",
+              "before": "Corrimos",
+              "after": "el parque.",
+              "options": [
+                "hasta",
+                "en",
+                "por"
+              ],
+              "answer": 0,
+              "ru": "Мы бежали ==до== парка.",
+              "explain": "**por el parque** — по парку, **en el parque** — в парке.",
+              "say": "Corrimos hasta el parque."
+            },
+            {
+              "kind": "gap",
+              "before": "Ellos esperaron",
+              "after": "la una.",
+              "options": [
+                "hasta",
+                "desde",
+                "en"
+              ],
+              "answer": 0,
+              "ru": "Они ждали ==до== часа.",
+              "say": "Ellos esperaron hasta la una."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cuanto",
+      "icon": "🔢",
+      "short": "Сколько",
+      "title": "Сколько: cuánto, cuánta, cuántos, cuántas",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**cuánto** — «сколько». Перед существительным он меняется по роду и числу — как **mucho** в уроке 7: mucho café, mucha agua, muchos libros."
+        },
+        {
+          "type": "rule",
+          "text": "Посмотри на слово после cuánto: какого оно рода и числа — такое и окончание.",
+          "examples": [
+            {
+              "es": "¿Cuánt==o== dinero?",
+              "ru": "Сколько денег?"
+            },
+            {
+              "es": "¿Cuánt==a== agua?",
+              "ru": "Сколько воды?"
+            },
+            {
+              "es": "¿Cuánt==os== kilómetros?",
+              "ru": "Сколько километров?"
+            },
+            {
+              "es": "¿Cuánt==as== cartas?",
+              "ru": "Сколько писем?"
+            },
+            {
+              "es": "¿Cuánt==os== poemas?",
+              "ru": "Сколько стихотворений?"
+            },
+            {
+              "es": "¿Cuánt==as== maletas?",
+              "ru": "Сколько чемоданов?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Осторожно с родом",
+          "items": [
+            "**el dinero** — одно слово мужского рода: **cuánto dinero**, хотя «деньги» по-русски — множественное.",
+            "**la maleta** (чемодан) — женского рода: **cuántas maletas**. **el agua** — тоже женского: **cuánta agua**.",
+            "**el poema** — мужского рода, хоть и на -a: **cuántos poemas**."
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Вопрос: **cuánto + существительное** — в самом начале, за ним глагол.",
+          "examples": [
+            {
+              "es": "¿Cuántos kilómetros corriste ayer?",
+              "ru": "Сколько километров ты пробежал вчера?"
+            },
+            {
+              "es": "¿Cuántas cartas escribiste ayer?",
+              "ru": "Сколько писем ты написал вчера?"
+            },
+            {
+              "es": "¿Cuánto dinero perdiste?",
+              "ru": "Сколько денег ты потерял?"
+            },
+            {
+              "es": "¿Cuánta agua bebisteis?",
+              "ru": "Сколько воды вы выпили? (друзьям)"
+            },
+            {
+              "es": "¿Cuántos poemas aprendió de memoria?",
+              "ru": "Сколько стихотворений он выучил наизусть?"
+            },
+            {
+              "es": "¿Cuántas maletas abrieron?",
+              "ru": "Сколько чемоданов они открыли?"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Без существительного — просто **cuánto**:",
+          "examples": [
+            {
+              "es": "¿Cuánto pagaste?",
+              "ru": "Сколько ты заплатил?"
+            },
+            {
+              "es": "¿Cuánto costó el coche?",
+              "ru": "Сколько стоила машина?"
+            },
+            {
+              "es": "¿Cuánto corriste?",
+              "ru": "Сколько ты пробежал?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Порядок слов",
+          "items": [
+            "В курсе: **¿Cuántos kilómetros tú corriste ayer?** — так говорят на Кубе и в Пуэрто-Рико.",
+            "Обычно местоимение ставят после глагола или опускают: **¿Cuántos kilómetros corriste (tú) ayer?**"
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "¿",
+              "after": "kilómetros corriste?",
+              "options": [
+                "Cuántos",
+                "Cuántas",
+                "Cuánto"
+              ],
+              "answer": 0,
+              "ru": "==Сколько== километров ты пробежал?",
+              "explain": "**el kilómetro** — мужской род, их много: **-os**.",
+              "say": "¿Cuántos kilómetros corriste?"
+            },
+            {
+              "kind": "gap",
+              "before": "¿",
+              "after": "cartas recibiste?",
+              "options": [
+                "Cuántas",
+                "Cuántos",
+                "Cuánta"
+              ],
+              "answer": 0,
+              "ru": "==Сколько== писем ты получил?",
+              "explain": "**la carta** — женский род: cuánt**as** cartas.",
+              "say": "¿Cuántas cartas recibiste?"
+            },
+            {
+              "kind": "gap",
+              "before": "¿",
+              "after": "dinero perdiste?",
+              "options": [
+                "Cuánto",
+                "Cuántos",
+                "Cuánta"
+              ],
+              "answer": 0,
+              "ru": "==Сколько== денег ты потерял?",
+              "explain": "**el dinero** — одно слово мужского рода.",
+              "say": "¿Cuánto dinero perdiste?"
+            },
+            {
+              "kind": "gap",
+              "before": "¿",
+              "after": "agua bebiste?",
+              "options": [
+                "Cuánta",
+                "Cuánto",
+                "Cuántas"
+              ],
+              "answer": 0,
+              "ru": "==Сколько== воды ты выпил?",
+              "explain": "**agua** — женского рода, хоть и **el agua**.",
+              "say": "¿Cuánta agua bebiste?"
+            },
+            {
+              "kind": "gap",
+              "before": "¿",
+              "after": "maletas abrieron?",
+              "options": [
+                "Cuántas",
+                "Cuántos",
+                "Cuánto"
+              ],
+              "answer": 0,
+              "ru": "==Сколько== чемоданов они открыли?",
+              "explain": "**la maleta** — женского рода, хотя «чемодан» — мужского.",
+              "say": "¿Cuántas maletas abrieron?"
+            },
+            {
+              "kind": "gap",
+              "before": "¿",
+              "after": "poemas escribió?",
+              "options": [
+                "Cuántos",
+                "Cuántas",
+                "Cuánta"
+              ],
+              "answer": 0,
+              "ru": "==Сколько== стихотворений он написал?",
+              "explain": "**el poema** — мужского рода, хоть и на -a.",
+              "say": "¿Cuántos poemas escribió?"
+            },
+            {
+              "kind": "choice",
+              "q": "Как спросить «Сколько ты заплатил?»",
+              "options": [
+                "¿Cuánto pagaste?",
+                "¿Cuántos pagaste?",
+                "¿Cuánta pagaste?"
+              ],
+              "answer": 0,
+              "explain": "Без существительного — просто **cuánto**.",
+              "say": "¿Cuánto pagaste?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases",
+      "icon": "💬",
+      "short": "Фразы",
+      "title": "Строим фразы",
+      "blocks": [
+        {
+          "type": "pairs",
+          "rows": [
+            {
+              "es": "aprender de memoria",
+              "ru": "выучить наизусть"
+            },
+            {
+              "es": "todo",
+              "ru": "всё"
+            },
+            {
+              "es": "nada",
+              "ru": "ничего (с no: No comí nada.)"
+            },
+            {
+              "es": "dejar de fumar",
+              "ru": "бросить курить"
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "✅",
+          "title": "Утверждение",
+          "text": "**кто** + **глагол в прошедшем** + остальное. Слово времени — в начале или в конце.",
+          "tiles": [
+            {
+              "t": "Ayer",
+              "role": "obj",
+              "cap": "когда"
+            },
+            {
+              "t": "comí",
+              "role": "verb"
+            },
+            {
+              "t": "en casa",
+              "role": "obj",
+              "cap": "где"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "Ayer comí en casa.",
+              "ru": "Вчера я ел дома."
+            },
+            {
+              "es": "Ella escribió un poema.",
+              "ru": "Она написала стихотворение."
+            },
+            {
+              "es": "Vivimos en Madrid hasta 2005.",
+              "ru": "Мы жили в Мадриде до 2005 года."
+            },
+            {
+              "es": "Recibí un paquete hace una semana.",
+              "ru": "Я получил посылку неделю назад."
+            },
+            {
+              "es": "Aprendí el poema de memoria.",
+              "ru": "Я выучил стихотворение наизусть."
+            },
+            {
+              "es": "Conocí a Pedro en 2010.",
+              "ru": "Я познакомился с Педро в 2010 году."
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "❌",
+          "title": "Отрицание",
+          "text": "**no** — прямо перед глаголом. «Ничего» — **nada** после глагола, а **no** остаётся.",
+          "tiles": [
+            {
+              "t": "No",
+              "role": "neg"
+            },
+            {
+              "t": "comí",
+              "role": "verb"
+            },
+            {
+              "t": "nada",
+              "role": "obj",
+              "cap": "что"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "No comí nada.",
+              "ru": "Я ничего не ел."
+            },
+            {
+              "es": "Él no leyó la carta.",
+              "ru": "Он не прочитал письмо."
+            },
+            {
+              "es": "No vimos a María.",
+              "ru": "Мы не видели Марию."
+            },
+            {
+              "es": "Ellos no vendieron el coche.",
+              "ru": "Они не продали машину."
+            },
+            {
+              "es": "No entendí la situación.",
+              "ru": "Я не понял ситуацию."
+            },
+            {
+              "es": "Ella no bebió nada.",
+              "ru": "Она ничего не пила."
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "❓",
+          "title": "Вопрос",
+          "text": "Слова те же, что в утверждении. Голос в конце идёт вверх, на письме — **¿…?**",
+          "tiles": [
+            {
+              "t": "¿",
+              "role": "mark"
+            },
+            {
+              "t": "Abriste",
+              "role": "verb"
+            },
+            {
+              "t": "la maleta",
+              "role": "obj"
+            },
+            {
+              "t": "?",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¿Abriste la maleta?",
+              "ru": "Ты открыл чемодан?"
+            },
+            {
+              "es": "¿Recibisteis el paquete?",
+              "ru": "Вы получили посылку? (друзьям)"
+            },
+            {
+              "es": "¿Usted perdió el monedero?",
+              "ru": "Вы потеряли кошелёк? (вежливо)"
+            },
+            {
+              "es": "¿Ellos vieron a Pedro?",
+              "ru": "Они видели Педро?"
+            },
+            {
+              "es": "¿Comprendiste todo?",
+              "ru": "Ты всё понял?"
+            },
+            {
+              "es": "¿Leíste el poema?",
+              "ru": "Ты прочитал стихотворение?"
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "🔎",
+          "title": "Вопрос с вопросительным словом",
+          "text": "Вопросительное слово — первым, за ним глагол. С **a** и **cuánto** — то же: **¿A quién…?**, **¿Cuántos kilómetros…?**",
+          "tiles": [
+            {
+              "t": "¿",
+              "role": "mark"
+            },
+            {
+              "t": "Cuántos kilómetros",
+              "role": "q"
+            },
+            {
+              "t": "corriste",
+              "role": "verb"
+            },
+            {
+              "t": "?",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¿Cuántos kilómetros corriste?",
+              "ru": "Сколько километров ты пробежал?"
+            },
+            {
+              "es": "¿Dónde viviste hasta 2005?",
+              "ru": "Где ты жил до 2005 года?"
+            },
+            {
+              "es": "¿A quién viste ayer?",
+              "ru": "Кого ты видел вчера?"
+            },
+            {
+              "es": "¿Qué aprendiste de memoria?",
+              "ru": "Что ты выучил наизусть?"
+            },
+            {
+              "es": "¿Cuándo vendieron el coche?",
+              "ru": "Когда они продали машину?"
+            },
+            {
+              "es": "¿Por qué no comiste?",
+              "ru": "Почему ты не ел?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Порядок слов",
+          "items": [
+            "Местоимение после вопросительного слова обычно ставят после глагола или опускают: **¿Por qué no comiste (tú)?**",
+            "Вариант курса **¿Por qué tú no comiste?** — карибский, в Испании так не говорят."
+          ]
+        },
+        {
+          "type": "check",
+          "title": "Собери фразу",
+          "items": [
+            {
+              "kind": "build",
+              "ru": "Вчера я видел Марию.",
+              "answer": [
+                "Ayer",
+                "vi",
+                "a",
+                "María"
+              ],
+              "extra": [
+                "vio",
+                "de"
+              ],
+              "say": "Ayer vi a María."
+            },
+            {
+              "kind": "build",
+              "ru": "Ты выучил стихотворение наизусть?",
+              "answer": [
+                "Aprendiste",
+                "el",
+                "poema",
+                "de",
+                "memoria"
+              ],
+              "extra": [
+                "la",
+                "Aprendió"
+              ],
+              "question": true,
+              "say": "¿Aprendiste el poema de memoria?"
+            },
+            {
+              "kind": "build",
+              "ru": "Он не прочитал письмо.",
+              "answer": [
+                "Él",
+                "no",
+                "leyó",
+                "la",
+                "carta"
+              ],
+              "extra": [
+                "leió",
+                "leí"
+              ],
+              "say": "Él no leyó la carta."
+            },
+            {
+              "kind": "build",
+              "ru": "Сколько денег ты потерял?",
+              "answer": [
+                "Cuánto",
+                "dinero",
+                "perdiste"
+              ],
+              "extra": [
+                "Cuántos",
+                "perdió"
+              ],
+              "question": true,
+              "say": "¿Cuánto dinero perdiste?"
+            },
+            {
+              "kind": "build",
+              "ru": "Мы жили в Англии с 2001 по 2005 год.",
+              "answer": [
+                "Vivimos",
+                "en",
+                "Inglaterra",
+                "desde",
+                "2001",
+                "hasta",
+                "2005"
+              ],
+              "extra": [
+                "Vivieron",
+                "hace"
+              ],
+              "say": "Vivimos en Inglaterra desde 2001 hasta 2005."
+            },
+            {
+              "kind": "build",
+              "ru": "Они ничего не ели.",
+              "answer": [
+                "Ellos",
+                "no",
+                "comieron",
+                "nada"
+              ],
+              "extra": [
+                "comimos",
+                "comió"
+              ],
+              "say": "Ellos no comieron nada."
+            },
+            {
+              "kind": "build",
+              "ru": "Кого вы видели? (друзьям)",
+              "answer": [
+                "A",
+                "quién",
+                "visteis"
+              ],
+              "extra": [
+                "Qué",
+                "vieron"
+              ],
+              "question": true,
+              "say": "¿A quién visteis?"
+            },
+            {
+              "kind": "build",
+              "ru": "Она получила посылку неделю назад.",
+              "answer": [
+                "Ella",
+                "recibió",
+                "el",
+                "paquete",
+                "hace",
+                "una",
+                "semana"
+              ],
+              "extra": [
+                "recibí",
+                "pasada"
+              ],
+              "say": "Ella recibió el paquete hace una semana."
+            },
+            {
+              "kind": "build",
+              "ru": "Почему ты не пил воду?",
+              "answer": [
+                "Por",
+                "qué",
+                "no",
+                "bebiste",
+                "agua"
+              ],
+              "extra": [
+                "Porque",
+                "bebió"
+              ],
+              "question": true,
+              "say": "¿Por qué no bebiste agua?"
+            },
+            {
+              "kind": "build",
+              "ru": "Мы бежали до парка.",
+              "answer": [
+                "Corrimos",
+                "hasta",
+                "el",
+                "parque"
+              ],
+              "extra": [
+                "desde",
+                "Corrieron"
+              ],
+              "say": "Corrimos hasta el parque."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "icon": "📋",
+      "short": "Итог",
+      "title": "Шпаргалка",
+      "blocks": [
+        {
+          "type": "sheet",
+          "cards": [
+            {
+              "kind": "table",
+              "icon": "⏪",
+              "title": "Прошедшее время: -er, -ir",
+              "cols": [
+                "один",
+                "несколько"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "com==í=="
+                  },
+                  {
+                    "who": "nosotros, nosotras",
+                    "ru": "мы",
+                    "form": "com==imos=="
+                  }
+                ],
+                [
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "com==iste=="
+                  },
+                  {
+                    "who": "vosotros, vosotras",
+                    "ru": "вы",
+                    "form": "com==isteis=="
+                  }
+                ],
+                [
+                  {
+                    "who": "él, ella, usted",
+                    "ru": "он, она, Вы",
+                    "form": "com==ió=="
+                  },
+                  {
+                    "who": "ellos, ellas, ustedes",
+                    "ru": "они, Вы",
+                    "form": "com==ieron=="
+                  }
+                ]
+              ],
+              "note": "Так же vivir: viví, viviste, vivió… **vivimos** — и «живём», и «жили»."
+            },
+            {
+              "kind": "pairs",
+              "icon": "✍️",
+              "title": "Особые формы",
+              "rows": [
+                {
+                  "es": "le==y==ó · le==y==eron",
+                  "ru": "он прочитал · они прочитали"
+                },
+                {
+                  "es": "cre==y==ó · cre==y==eron",
+                  "ru": "он поверил · они поверили"
+                },
+                {
+                  "es": "le==í==, le==í==ste, le==í==mos",
+                  "ru": "знак над í: e и i — отдельно"
+                },
+                {
+                  "es": "vi · vio",
+                  "ru": "я видел · он видел — без знака"
+                }
+              ]
+            },
+            {
+              "kind": "pairs",
+              "icon": "👤",
+              "title": "Предлоги и сколько",
+              "rows": [
+                {
+                  "es": "Vi ==a== María.",
+                  "ru": "a перед человеком: кого?"
+                },
+                {
+                  "es": "Vi ==al== niño.",
+                  "ru": "a + el = al"
+                },
+                {
+                  "es": "hasta el final",
+                  "ru": "до конца"
+                },
+                {
+                  "es": "desde 2001 hasta 2005",
+                  "ru": "с 2001 по 2005 год"
+                },
+                {
+                  "es": "cuánt==o== dinero · cuánt==a== agua",
+                  "ru": "сколько денег · воды"
+                },
+                {
+                  "es": "cuánt==os== kilómetros · cuánt==as== cartas",
+                  "ru": "сколько километров · писем"
+                }
+              ]
+            },
+            {
+              "kind": "formulas",
+              "icon": "💬",
+              "title": "Фразы",
+              "rows": [
+                {
+                  "mark": "✅",
+                  "tiles": [
+                    {
+                      "t": "Ayer",
+                      "role": "obj"
+                    },
+                    {
+                      "t": "vi",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "a María",
+                      "role": "obj"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Вчера я видел Марию."
+                },
+                {
+                  "mark": "❌",
+                  "tiles": [
+                    {
+                      "t": "No",
+                      "role": "neg"
+                    },
+                    {
+                      "t": "comí",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "nada",
+                      "role": "obj"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Я ничего не ел."
+                },
+                {
+                  "mark": "❓",
+                  "tiles": [
+                    {
+                      "t": "¿",
+                      "role": "mark"
+                    },
+                    {
+                      "t": "Cuántos kilómetros",
+                      "role": "q"
+                    },
+                    {
+                      "t": "corriste",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "?",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Сколько километров ты пробежал?"
+                }
+              ],
+              "note": "Местоимение можно пропустить: **Comí en casa.** — Я ел дома."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -9,120 +9,272 @@
       "short": "Чтение",
       "title": "Как читать",
       "blocks": [
-        { "type": "p", "text": "В испанском почти всё читается так, как пишется. Запомни несколько исключений — и сможешь прочитать любое слово." },
+        {
+          "type": "p",
+          "text": "В испанском почти всё читается так, как пишется. Запомни несколько исключений — и сможешь прочитать любое слово."
+        },
         {
           "type": "letters",
           "rows": [
             {
-              "letter": "c", "sound": "«к»", "when": "обычно",
+              "letter": "c",
+              "sound": "«к»",
+              "when": "обычно",
               "examples": [
-                { "es": "==c==antar", "ru": "петь" },
-                { "es": "==c==omprar", "ru": "покупать" },
-                { "es": "¿==c==uándo?", "ru": "когда?" }
+                {
+                  "es": "==c==antar",
+                  "ru": "петь"
+                },
+                {
+                  "es": "==c==omprar",
+                  "ru": "покупать"
+                },
+                {
+                  "es": "¿==c==uándo?",
+                  "ru": "когда?"
+                }
               ]
             },
             {
-              "letter": "c", "sound": "«с»", "when": "перед **e**, **i**",
+              "letter": "c",
+              "sound": "«с»",
+              "when": "перед **e**, **i**",
               "examples": [
-                { "es": "gra==c==ias", "ru": "спасибо", "say": "Gracias" },
-                { "es": "==c==inco", "ru": "пять" },
-                { "es": "la ==c==erveza", "ru": "пиво" }
+                {
+                  "es": "gra==c==ias",
+                  "ru": "спасибо",
+                  "say": "Gracias"
+                },
+                {
+                  "es": "==c==inco",
+                  "ru": "пять"
+                },
+                {
+                  "es": "la ==c==erveza",
+                  "ru": "пиво"
+                }
               ]
             },
             {
-              "letter": "ch", "sound": "«ч»",
+              "letter": "ch",
+              "sound": "«ч»",
               "examples": [
-                { "es": "escu==ch==ar", "ru": "слушать" },
-                { "es": "o==ch==o", "ru": "восемь" },
-                { "es": "Buenas no==ch==es", "ru": "доброй ночи", "say": "¡Buenas noches!" }
+                {
+                  "es": "escu==ch==ar",
+                  "ru": "слушать"
+                },
+                {
+                  "es": "o==ch==o",
+                  "ru": "восемь"
+                },
+                {
+                  "es": "Buenas no==ch==es",
+                  "ru": "доброй ночи",
+                  "say": "¡Buenas noches!"
+                }
               ]
             },
             {
-              "letter": "g", "sound": "«г»", "when": "обычно",
+              "letter": "g",
+              "sound": "«г»",
+              "when": "обычно",
               "examples": [
-                { "es": "pa==g==ar", "ru": "платить" },
-                { "es": "el ami==g==o", "ru": "друг" },
-                { "es": "==g==rande", "ru": "большой" }
+                {
+                  "es": "pa==g==ar",
+                  "ru": "платить"
+                },
+                {
+                  "es": "el ami==g==o",
+                  "ru": "друг"
+                },
+                {
+                  "es": "==g==rande",
+                  "ru": "большой"
+                }
               ]
             },
             {
-              "letter": "g", "sound": "«х»", "when": "перед **e**, **i**",
+              "letter": "g",
+              "sound": "«х»",
+              "when": "перед **e**, **i**",
               "examples": [
-                { "es": "==g==ente", "ru": "люди" },
-                { "es": "el cole==g==io", "ru": "школа" },
-                { "es": "inteli==g==ente", "ru": "умный" }
+                {
+                  "es": "==g==ente",
+                  "ru": "люди"
+                },
+                {
+                  "es": "el cole==g==io",
+                  "ru": "школа"
+                },
+                {
+                  "es": "inteli==g==ente",
+                  "ru": "умный"
+                }
               ]
             },
             {
-              "letter": "gue, gui", "sound": "«ге», «ги»", "when": "**u** не читается",
+              "letter": "gue, gui",
+              "sound": "«ге», «ги»",
+              "when": "**u** не читается",
               "examples": [
-                { "es": "==gui==tarra", "ru": "гитара" },
-                { "es": "se==gui==r", "ru": "продолжать" },
-                { "es": "Mi==gue==l", "ru": "Мигель" }
+                {
+                  "es": "==gui==tarra",
+                  "ru": "гитара"
+                },
+                {
+                  "es": "se==gui==r",
+                  "ru": "продолжать"
+                },
+                {
+                  "es": "Mi==gue==l",
+                  "ru": "Мигель"
+                }
               ]
             },
             {
-              "letter": "que, qui", "sound": "«ке», «ки»", "when": "**u** не читается",
+              "letter": "que, qui",
+              "sound": "«ке», «ки»",
+              "when": "**u** не читается",
               "examples": [
-                { "es": "==que==so", "ru": "сыр" },
-                { "es": "a==quí==", "ru": "здесь" },
-                { "es": "el par==que==", "ru": "парк" }
+                {
+                  "es": "==que==so",
+                  "ru": "сыр"
+                },
+                {
+                  "es": "a==quí==",
+                  "ru": "здесь"
+                },
+                {
+                  "es": "el par==que==",
+                  "ru": "парк"
+                }
               ]
             },
             {
-              "letter": "h", "sound": "не читается",
+              "letter": "h",
+              "sound": "не читается",
               "examples": [
-                { "es": "==h==ablar", "ru": "говорить" },
-                { "es": "¡==H==ola!", "ru": "привет" },
-                { "es": "el ==h==otel", "ru": "отель" }
+                {
+                  "es": "==h==ablar",
+                  "ru": "говорить"
+                },
+                {
+                  "es": "¡==H==ola!",
+                  "ru": "привет"
+                },
+                {
+                  "es": "el ==h==otel",
+                  "ru": "отель"
+                }
               ]
             },
             {
-              "letter": "j", "sound": "«х»",
+              "letter": "j",
+              "sound": "«х»",
               "examples": [
-                { "es": "via==j==ar", "ru": "путешествовать" },
-                { "es": "==j==ugar", "ru": "играть" },
-                { "es": "ro==j==o", "ru": "красный" }
+                {
+                  "es": "via==j==ar",
+                  "ru": "путешествовать"
+                },
+                {
+                  "es": "==j==ugar",
+                  "ru": "играть"
+                },
+                {
+                  "es": "ro==j==o",
+                  "ru": "красный"
+                }
               ]
             },
             {
-              "letter": "ll", "sound": "«й»",
+              "letter": "ll",
+              "sound": "«й»",
               "examples": [
-                { "es": "==ll==amar", "ru": "звать" },
-                { "es": "e==ll==a", "ru": "она" },
-                { "es": "la ca==ll==e", "ru": "улица" }
+                {
+                  "es": "==ll==amar",
+                  "ru": "звать"
+                },
+                {
+                  "es": "e==ll==a",
+                  "ru": "она"
+                },
+                {
+                  "es": "la ca==ll==e",
+                  "ru": "улица"
+                }
               ]
             },
             {
-              "letter": "ñ", "sound": "«нь»",
+              "letter": "ñ",
+              "sound": "«нь»",
               "examples": [
-                { "es": "Espa==ñ==a", "ru": "Испания" },
-                { "es": "ma==ñ==ana", "ru": "завтра" },
-                { "es": "el ni==ñ==o", "ru": "ребёнок" }
+                {
+                  "es": "Espa==ñ==a",
+                  "ru": "Испания"
+                },
+                {
+                  "es": "ma==ñ==ana",
+                  "ru": "завтра"
+                },
+                {
+                  "es": "el ni==ñ==o",
+                  "ru": "ребёнок"
+                }
               ]
             },
             {
-              "letter": "rr", "sound": "раскатистое «р»", "when": "и **r** в начале слова",
+              "letter": "rr",
+              "sound": "раскатистое «р»",
+              "when": "и **r** в начале слова",
               "examples": [
-                { "es": "pe==rr==o", "ru": "собака" },
-                { "es": "ce==rr==ar", "ru": "закрывать" },
-                { "es": "==r==uso", "ru": "русский" }
+                {
+                  "es": "pe==rr==o",
+                  "ru": "собака"
+                },
+                {
+                  "es": "ce==rr==ar",
+                  "ru": "закрывать"
+                },
+                {
+                  "es": "==r==uso",
+                  "ru": "русский"
+                }
               ]
             },
             {
-              "letter": "v", "sound": "«б»",
+              "letter": "v",
+              "sound": "«б»",
               "examples": [
-                { "es": "en==v==iar", "ru": "отправлять" },
-                { "es": "==v==i==v==ir", "ru": "жить" },
-                { "es": "nue==v==e", "ru": "девять" }
+                {
+                  "es": "en==v==iar",
+                  "ru": "отправлять"
+                },
+                {
+                  "es": "==v==i==v==ir",
+                  "ru": "жить"
+                },
+                {
+                  "es": "nue==v==e",
+                  "ru": "девять"
+                }
               ]
             },
             {
-              "letter": "z", "sound": "«с»",
+              "letter": "z",
+              "sound": "«с»",
               "examples": [
-                { "es": "==z==apato", "ru": "ботинок" },
-                { "es": "la pla==z==a", "ru": "площадь" },
-                { "es": "die==z==", "ru": "десять" }
+                {
+                  "es": "==z==apato",
+                  "ru": "ботинок"
+                },
+                {
+                  "es": "la pla==z==a",
+                  "ru": "площадь"
+                },
+                {
+                  "es": "die==z==",
+                  "ru": "десять"
+                }
               ]
             }
           ]
@@ -138,20 +290,173 @@
         {
           "type": "check",
           "items": [
-            { "kind": "choice", "q": "Как читается **cantar**?", "options": ["кантар", "сантар", "чантар"], "answer": 0, "explain": "Перед **a** буква c — «к».", "say": "cantar" },
-            { "kind": "choice", "q": "Как читается **cinco**?", "options": ["кинко", "чинко", "синко"], "answer": 2, "explain": "Перед **i** буква c — «с», перед **o** — «к».", "say": "cinco" },
-            { "kind": "choice", "q": "Как читается **escuchar**?", "options": ["эскухар", "эскучар", "эскусар"], "answer": 1, "explain": "**ch** — всегда «ч».", "say": "escuchar" },
-            { "kind": "choice", "q": "Как читается **pagar**?", "options": ["пагар", "пахар", "паджар"], "answer": 0, "explain": "Перед **a** буква g — обычное «г».", "say": "pagar" },
-            { "kind": "choice", "q": "Как читается **gente**?", "options": ["генте", "гуэнте", "хенте"], "answer": 2, "explain": "**g** перед e звучит как «х».", "say": "gente" },
-            { "kind": "choice", "q": "Как читается **guitarra**?", "options": ["гуитарра", "гитарра", "хитарра"], "answer": 1, "explain": "В **gui** буква u не читается, а g остаётся «г».", "say": "guitarra" },
-            { "kind": "choice", "q": "Как читается **queso**?", "options": ["кесо", "квесо", "куэсо"], "answer": 0, "explain": "В **que** буква u не читается.", "say": "queso" },
-            { "kind": "choice", "q": "Как читается **hola**?", "options": ["хола", "ола", "гола"], "answer": 1, "explain": "**h** не читается.", "say": "¡Hola!" },
-            { "kind": "choice", "q": "Как читается **jugar**?", "options": ["жугар", "джугар", "хугар"], "answer": 2, "explain": "**j** — всегда «х».", "say": "jugar" },
-            { "kind": "choice", "q": "Как читается **llamar**?", "options": ["лламар", "ямар", "ламар"], "answer": 1, "explain": "**ll** звучит как «й».", "say": "llamar" },
-            { "kind": "choice", "q": "Как читается **mañana**?", "options": ["манана", "маньяна", "мангана"], "answer": 1, "explain": "**ñ** — «нь»: ма-ньа-на.", "say": "mañana" },
-            { "kind": "choice", "q": "В каком слове раскатистое «р»?", "options": ["pero — но", "perro — собака"], "answer": 1, "explain": "Двойное **rr** — долгое раскатистое «р». В **pero** — короткое.", "say": "perro" },
-            { "kind": "choice", "q": "Как читается **vivir**?", "options": ["вивир", "бибир", "фифир"], "answer": 1, "explain": "**v** звучит как «б».", "say": "vivir" },
-            { "kind": "choice", "q": "Как читается **zapato**?", "options": ["запато", "цапато", "сапато"], "answer": 2, "explain": "**z** — «с» (в Испании — как английское th).", "say": "zapato" }
+            {
+              "kind": "choice",
+              "q": "Как читается **cantar**?",
+              "options": [
+                "кантар",
+                "сантар",
+                "чантар"
+              ],
+              "answer": 0,
+              "explain": "Перед **a** буква c — «к».",
+              "say": "cantar"
+            },
+            {
+              "kind": "choice",
+              "q": "Как читается **cinco**?",
+              "options": [
+                "кинко",
+                "чинко",
+                "синко"
+              ],
+              "answer": 2,
+              "explain": "Перед **i** буква c — «с», перед **o** — «к».",
+              "say": "cinco"
+            },
+            {
+              "kind": "choice",
+              "q": "Как читается **escuchar**?",
+              "options": [
+                "эскухар",
+                "эскучар",
+                "эскусар"
+              ],
+              "answer": 1,
+              "explain": "**ch** — всегда «ч».",
+              "say": "escuchar"
+            },
+            {
+              "kind": "choice",
+              "q": "Как читается **pagar**?",
+              "options": [
+                "пагар",
+                "пахар",
+                "паджар"
+              ],
+              "answer": 0,
+              "explain": "Перед **a** буква g — обычное «г».",
+              "say": "pagar"
+            },
+            {
+              "kind": "choice",
+              "q": "Как читается **gente**?",
+              "options": [
+                "генте",
+                "гуэнте",
+                "хенте"
+              ],
+              "answer": 2,
+              "explain": "**g** перед e звучит как «х».",
+              "say": "gente"
+            },
+            {
+              "kind": "choice",
+              "q": "Как читается **guitarra**?",
+              "options": [
+                "гуитарра",
+                "гитарра",
+                "хитарра"
+              ],
+              "answer": 1,
+              "explain": "В **gui** буква u не читается, а g остаётся «г».",
+              "say": "guitarra"
+            },
+            {
+              "kind": "choice",
+              "q": "Как читается **queso**?",
+              "options": [
+                "кесо",
+                "квесо",
+                "куэсо"
+              ],
+              "answer": 0,
+              "explain": "В **que** буква u не читается.",
+              "say": "queso"
+            },
+            {
+              "kind": "choice",
+              "q": "Как читается **hola**?",
+              "options": [
+                "хола",
+                "ола",
+                "гола"
+              ],
+              "answer": 1,
+              "explain": "**h** не читается.",
+              "say": "¡Hola!"
+            },
+            {
+              "kind": "choice",
+              "q": "Как читается **jugar**?",
+              "options": [
+                "жугар",
+                "джугар",
+                "хугар"
+              ],
+              "answer": 2,
+              "explain": "**j** — всегда «х».",
+              "say": "jugar"
+            },
+            {
+              "kind": "choice",
+              "q": "Как читается **llamar**?",
+              "options": [
+                "лламар",
+                "ямар",
+                "ламар"
+              ],
+              "answer": 1,
+              "explain": "**ll** звучит как «й».",
+              "say": "llamar"
+            },
+            {
+              "kind": "choice",
+              "q": "Как читается **mañana**?",
+              "options": [
+                "манана",
+                "маньяна",
+                "мангана"
+              ],
+              "answer": 1,
+              "explain": "**ñ** — «нь»: ма-ньа-на.",
+              "say": "mañana"
+            },
+            {
+              "kind": "choice",
+              "q": "В каком слове раскатистое «р»?",
+              "options": [
+                "pero — но",
+                "perro — собака"
+              ],
+              "answer": 1,
+              "explain": "Двойное **rr** — долгое раскатистое «р». В **pero** — короткое.",
+              "say": "perro"
+            },
+            {
+              "kind": "choice",
+              "q": "Как читается **vivir**?",
+              "options": [
+                "вивир",
+                "бибир",
+                "фифир"
+              ],
+              "answer": 1,
+              "explain": "**v** звучит как «б».",
+              "say": "vivir"
+            },
+            {
+              "kind": "choice",
+              "q": "Как читается **zapato**?",
+              "options": [
+                "запато",
+                "цапато",
+                "сапато"
+              ],
+              "answer": 2,
+              "explain": "**z** — «с» (в Испании — как английское th).",
+              "say": "zapato"
+            }
           ]
         }
       ]
@@ -166,45 +471,134 @@
           "type": "rule",
           "text": "Слово кончается на **гласную**, **n** или **s** → ударение на **предпоследний** слог.",
           "examples": [
-            { "es": "h__o__la", "ru": "привет", "say": "¡Hola!" },
-            { "es": "gr__a__cias", "ru": "спасибо", "say": "Gracias" }
+            {
+              "es": "h__o__la",
+              "ru": "привет",
+              "say": "¡Hola!"
+            },
+            {
+              "es": "gr__a__cias",
+              "ru": "спасибо",
+              "say": "Gracias"
+            }
           ]
         },
         {
           "type": "rule",
           "text": "Кончается на **другую согласную** (r, l, d…) → ударение на **последний** слог.",
           "examples": [
-            { "es": "habl__a__r", "ru": "говорить" },
-            { "es": "trabaj__a__r", "ru": "работать" }
+            {
+              "es": "habl__a__r",
+              "ru": "говорить"
+            },
+            {
+              "es": "trabaj__a__r",
+              "ru": "работать"
+            }
           ]
         },
         {
           "type": "rule",
           "text": "Слово не слушается правил → над ударной гласной ставят знак: **á é í ó ú**.",
           "examples": [
-            { "es": "adi__ó__s", "ru": "пока", "say": "¡Adiós!" },
-            { "es": "Mosc__ú__", "ru": "Москва" }
+            {
+              "es": "adi__ó__s",
+              "ru": "пока",
+              "say": "¡Adiós!"
+            },
+            {
+              "es": "Mosc__ú__",
+              "ru": "Москва"
+            }
           ]
         },
         {
           "type": "note",
           "title": "Подсказка",
-          "items": ["Все глаголы этого урока кончаются на **-r**. Значит, ударение у них всегда в конце: tom__a__r, estudi__a__r, pregunt__a__r."]
+          "items": [
+            "Все глаголы этого урока кончаются на **-r**. Значит, ударение у них всегда в конце: tom__a__r, estudi__a__r, pregunt__a__r."
+          ]
         },
         {
           "type": "check",
           "title": "Проверь себя: нажми на ударный слог",
           "items": [
-            { "kind": "stress", "word": "tra·ba·jar", "answer": 2, "ru": "работать", "say": "trabajar" },
-            { "kind": "stress", "word": "ho·la", "answer": 0, "ru": "привет", "explain": "Кончается на гласную → предпоследний слог.", "say": "¡Hola!" },
-            { "kind": "stress", "word": "no·so·tros", "answer": 1, "ru": "мы", "explain": "Кончается на **s** → предпоследний слог.", "say": "nosotros" },
-            { "kind": "stress", "word": "pa·gar", "answer": 1, "ru": "платить", "say": "pagar" },
-            { "kind": "stress", "word": "Es·pa·ña", "answer": 1, "ru": "Испания", "say": "España" },
-            { "kind": "stress", "word": "a·diós", "answer": 1, "ru": "пока", "explain": "Знак над **ó** — ударение там.", "say": "¡Adiós!" },
-            { "kind": "stress", "word": "gra·cias", "answer": 0, "ru": "спасибо", "say": "Gracias" },
-            { "kind": "stress", "word": "es·cu·char", "answer": 2, "ru": "слушать", "explain": "Кончается на **r** → последний слог.", "say": "escuchar" },
-            { "kind": "stress", "word": "us·te·des", "answer": 1, "ru": "Вы", "explain": "Кончается на **s** → предпоследний слог.", "say": "ustedes" },
-            { "kind": "stress", "word": "Mos·cú", "answer": 1, "ru": "Москва", "explain": "Слово кончается на гласную, но знак над **ú** важнее правила.", "say": "Moscú" }
+            {
+              "kind": "stress",
+              "word": "tra·ba·jar",
+              "answer": 2,
+              "ru": "работать",
+              "say": "trabajar"
+            },
+            {
+              "kind": "stress",
+              "word": "ho·la",
+              "answer": 0,
+              "ru": "привет",
+              "explain": "Кончается на гласную → предпоследний слог.",
+              "say": "¡Hola!"
+            },
+            {
+              "kind": "stress",
+              "word": "no·so·tros",
+              "answer": 1,
+              "ru": "мы",
+              "explain": "Кончается на **s** → предпоследний слог.",
+              "say": "nosotros"
+            },
+            {
+              "kind": "stress",
+              "word": "pa·gar",
+              "answer": 1,
+              "ru": "платить",
+              "say": "pagar"
+            },
+            {
+              "kind": "stress",
+              "word": "Es·pa·ña",
+              "answer": 1,
+              "ru": "Испания",
+              "say": "España"
+            },
+            {
+              "kind": "stress",
+              "word": "a·diós",
+              "answer": 1,
+              "ru": "пока",
+              "explain": "Знак над **ó** — ударение там.",
+              "say": "¡Adiós!"
+            },
+            {
+              "kind": "stress",
+              "word": "gra·cias",
+              "answer": 0,
+              "ru": "спасибо",
+              "say": "Gracias"
+            },
+            {
+              "kind": "stress",
+              "word": "es·cu·char",
+              "answer": 2,
+              "ru": "слушать",
+              "explain": "Кончается на **r** → последний слог.",
+              "say": "escuchar"
+            },
+            {
+              "kind": "stress",
+              "word": "us·te·des",
+              "answer": 1,
+              "ru": "Вы",
+              "explain": "Кончается на **s** → предпоследний слог.",
+              "say": "ustedes"
+            },
+            {
+              "kind": "stress",
+              "word": "Mos·cú",
+              "answer": 1,
+              "ru": "Москва",
+              "explain": "Слово кончается на гласную, но знак над **ú** важнее правила.",
+              "say": "Moscú"
+            }
           ]
         }
       ]
@@ -218,18 +612,54 @@
         {
           "type": "pairs",
           "rows": [
-            { "es": "yo", "ru": "я" },
-            { "es": "tú", "ru": "ты" },
-            { "es": "él", "ru": "он" },
-            { "es": "ella", "ru": "она" },
-            { "es": "usted", "ru": "Вы — вежливо, одному" },
-            { "es": "nosotros", "ru": "мы" },
-            { "es": "nosotras", "ru": "мы — только женщины" },
-            { "es": "vosotros", "ru": "вы — нескольким" },
-            { "es": "vosotras", "ru": "вы — только женщинам" },
-            { "es": "ellos", "ru": "они" },
-            { "es": "ellas", "ru": "они — только женщины" },
-            { "es": "ustedes", "ru": "Вы — вежливо, нескольким" }
+            {
+              "es": "yo",
+              "ru": "я"
+            },
+            {
+              "es": "tú",
+              "ru": "ты"
+            },
+            {
+              "es": "él",
+              "ru": "он"
+            },
+            {
+              "es": "ella",
+              "ru": "она"
+            },
+            {
+              "es": "usted",
+              "ru": "Вы — вежливо, одному"
+            },
+            {
+              "es": "nosotros",
+              "ru": "мы"
+            },
+            {
+              "es": "nosotras",
+              "ru": "мы — только женщины"
+            },
+            {
+              "es": "vosotros",
+              "ru": "вы — нескольким"
+            },
+            {
+              "es": "vosotras",
+              "ru": "вы — только женщинам"
+            },
+            {
+              "es": "ellos",
+              "ru": "они"
+            },
+            {
+              "es": "ellas",
+              "ru": "они — только женщины"
+            },
+            {
+              "es": "ustedes",
+              "ru": "Вы — вежливо, нескольким"
+            }
           ]
         },
         {
@@ -244,11 +674,63 @@
         {
           "type": "check",
           "items": [
-            { "kind": "choice", "q": "Пять женщин и один мужчина. Как сказать «мы»?", "options": ["nosotros", "nosotras"], "answer": 0, "explain": "Хотя бы один мужчина — уже **-os**.", "say": "nosotros" },
-            { "kind": "choice", "q": "Как вежливо сказать «Вы» одному человеку?", "options": ["vosotros", "usted", "ustedes"], "answer": 1, "explain": "**ustedes** — это уже нескольким людям.", "say": "usted" },
-            { "kind": "choice", "q": "Две подруги. Как сказать про них «они»?", "options": ["ellos", "ellas"], "answer": 1, "explain": "Только женщины — **-as**.", "say": "ellas" },
-            { "kind": "choice", "q": "Ты в Мексике, говоришь с друзьями. Как сказать «вы»?", "options": ["vosotros", "ustedes"], "answer": 1, "explain": "В Латинской Америке **vosotros** не говорят: всем — **ustedes**.", "say": "ustedes" },
-            { "kind": "choice", "q": "С каким словом глагол такой же, как с **él**?", "options": ["tú", "usted", "vosotros"], "answer": 1, "explain": "**usted** — вежливое «Вы», а глагол как у «он»: él habla — usted habla.", "say": "usted" }
+            {
+              "kind": "choice",
+              "q": "Пять женщин и один мужчина. Как сказать «мы»?",
+              "options": [
+                "nosotros",
+                "nosotras"
+              ],
+              "answer": 0,
+              "explain": "Хотя бы один мужчина — уже **-os**.",
+              "say": "nosotros"
+            },
+            {
+              "kind": "choice",
+              "q": "Как вежливо сказать «Вы» одному человеку?",
+              "options": [
+                "vosotros",
+                "usted",
+                "ustedes"
+              ],
+              "answer": 1,
+              "explain": "**ustedes** — это уже нескольким людям.",
+              "say": "usted"
+            },
+            {
+              "kind": "choice",
+              "q": "Две подруги. Как сказать про них «они»?",
+              "options": [
+                "ellos",
+                "ellas"
+              ],
+              "answer": 1,
+              "explain": "Только женщины — **-as**.",
+              "say": "ellas"
+            },
+            {
+              "kind": "choice",
+              "q": "Ты в Мексике, говоришь с друзьями. Как сказать «вы»?",
+              "options": [
+                "vosotros",
+                "ustedes"
+              ],
+              "answer": 1,
+              "explain": "В Латинской Америке **vosotros** не говорят: всем — **ustedes**.",
+              "say": "ustedes"
+            },
+            {
+              "kind": "choice",
+              "q": "С каким словом глагол такой же, как с **él**?",
+              "options": [
+                "tú",
+                "usted",
+                "vosotros"
+              ],
+              "answer": 1,
+              "explain": "**usted** — вежливое «Вы», а глагол как у «он»: él habla — usted habla.",
+              "say": "usted"
+            }
           ]
         }
       ]
@@ -259,33 +741,299 @@
       "short": "Глагол",
       "title": "Глагол меняет окончание",
       "blocks": [
-        { "type": "p", "text": "Как и в русском, глагол меняется по лицам: я беру — ты берёшь. Все глаголы этого урока кончаются на **-ar** и меняются одинаково." },
-        { "type": "p", "text": "Отбрось **-ar** — останется основа. Добавь к ней окончание:" },
+        {
+          "type": "p",
+          "text": "Как и в русском, глагол меняется по лицам: я беру — ты берёшь. Все глаголы этого урока кончаются на **-ar** и меняются одинаково."
+        },
+        {
+          "type": "p",
+          "text": "Отбрось **-ar** — останется основа. Добавь к ней окончание:"
+        },
         {
           "type": "conj",
           "verb": "tomar",
           "ru": "брать",
           "stem": "tom",
           "rows": [
-            { "who": "yo", "end": "o", "ru": "я беру", "say": "Yo tomo." },
-            { "who": "tú", "end": "as", "ru": "ты берёшь", "say": "Tú tomas." },
-            { "who": "él, ella, usted", "end": "a", "ru": "он, она берёт; Вы берёте", "say": "Él toma." },
-            { "who": "nosotros, nosotras", "end": "amos", "ru": "мы берём", "say": "Nosotros tomamos." },
-            { "who": "vosotros, vosotras", "end": "áis", "ru": "вы берёте", "say": "Vosotros tomáis." },
-            { "who": "ellos, ellas, ustedes", "end": "an", "ru": "они берут; Вы берёте", "say": "Ellos toman." }
+            {
+              "who": "yo",
+              "end": "o",
+              "ru": "я беру",
+              "say": "Yo tomo."
+            },
+            {
+              "who": "tú",
+              "end": "as",
+              "ru": "ты берёшь",
+              "say": "Tú tomas."
+            },
+            {
+              "who": "él, ella, usted",
+              "end": "a",
+              "ru": "он, она берёт; Вы берёте",
+              "say": "Él toma."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "end": "amos",
+              "ru": "мы берём",
+              "say": "Nosotros tomamos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "end": "áis",
+              "ru": "вы берёте",
+              "say": "Vosotros tomáis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "end": "an",
+              "ru": "они берут; Вы берёте",
+              "say": "Ellos toman."
+            }
           ]
         },
-        { "type": "endings", "items": ["-o", "-as", "-a", "-amos", "-áis", "-an"] },
+        {
+          "type": "endings",
+          "items": [
+            "-o",
+            "-as",
+            "-a",
+            "-amos",
+            "-áis",
+            "-an"
+          ]
+        },
         {
           "type": "note",
           "title": "Ударение",
-          "items": ["Всё по правилу: t__o__mo, t__o__mas, tom__a__mos, t__o__man. Только в tom__á__is правило нарушено — поэтому там знак."]
+          "items": [
+            "Всё по правилу: t__o__mo, t__o__mas, tom__a__mos, t__o__man. Только в tom__á__is правило нарушено — поэтому там знак."
+          ]
         },
         {
           "type": "drill",
           "title": "Попробуй сам",
-          "verbs": ["hablar", "trabajar", "estudiar", "cantar", "bailar", "comprar", "escuchar", "viajar", "buscar", "esperar"],
-          "persons": ["yo", "tú", "él|ella", "usted", "nosotros", "vosotros", "ellos|ellas", "ustedes"]
+          "endings": [
+            "o",
+            "as",
+            "a",
+            "amos",
+            "áis",
+            "an"
+          ],
+          "persons": [
+            "yo",
+            "tú",
+            "él|ella",
+            "usted",
+            "nosotros",
+            "vosotros",
+            "ellos|ellas",
+            "ustedes"
+          ],
+          "verbs": [
+            {
+              "es": "hablar",
+              "ru": "говорить",
+              "forms": [
+                "hablo",
+                "hablas",
+                "habla",
+                "hablamos",
+                "habláis",
+                "hablan"
+              ],
+              "ruForms": [
+                "говорю",
+                "говоришь",
+                "говорит",
+                "говорим",
+                "говорите",
+                "говорят"
+              ]
+            },
+            {
+              "es": "trabajar",
+              "ru": "работать",
+              "forms": [
+                "trabajo",
+                "trabajas",
+                "trabaja",
+                "trabajamos",
+                "trabajáis",
+                "trabajan"
+              ],
+              "ruForms": [
+                "работаю",
+                "работаешь",
+                "работает",
+                "работаем",
+                "работаете",
+                "работают"
+              ]
+            },
+            {
+              "es": "estudiar",
+              "ru": "учиться",
+              "forms": [
+                "estudio",
+                "estudias",
+                "estudia",
+                "estudiamos",
+                "estudiáis",
+                "estudian"
+              ],
+              "ruForms": [
+                "учусь",
+                "учишься",
+                "учится",
+                "учимся",
+                "учитесь",
+                "учатся"
+              ]
+            },
+            {
+              "es": "cantar",
+              "ru": "петь",
+              "forms": [
+                "canto",
+                "cantas",
+                "canta",
+                "cantamos",
+                "cantáis",
+                "cantan"
+              ],
+              "ruForms": [
+                "пою",
+                "поёшь",
+                "поёт",
+                "поём",
+                "поёте",
+                "поют"
+              ]
+            },
+            {
+              "es": "bailar",
+              "ru": "танцевать",
+              "forms": [
+                "bailo",
+                "bailas",
+                "baila",
+                "bailamos",
+                "bailáis",
+                "bailan"
+              ],
+              "ruForms": [
+                "танцую",
+                "танцуешь",
+                "танцует",
+                "танцуем",
+                "танцуете",
+                "танцуют"
+              ]
+            },
+            {
+              "es": "comprar",
+              "ru": "покупать",
+              "forms": [
+                "compro",
+                "compras",
+                "compra",
+                "compramos",
+                "compráis",
+                "compran"
+              ],
+              "ruForms": [
+                "покупаю",
+                "покупаешь",
+                "покупает",
+                "покупаем",
+                "покупаете",
+                "покупают"
+              ]
+            },
+            {
+              "es": "escuchar",
+              "ru": "слушать",
+              "forms": [
+                "escucho",
+                "escuchas",
+                "escucha",
+                "escuchamos",
+                "escucháis",
+                "escuchan"
+              ],
+              "ruForms": [
+                "слушаю",
+                "слушаешь",
+                "слушает",
+                "слушаем",
+                "слушаете",
+                "слушают"
+              ]
+            },
+            {
+              "es": "viajar",
+              "ru": "путешествовать",
+              "forms": [
+                "viajo",
+                "viajas",
+                "viaja",
+                "viajamos",
+                "viajáis",
+                "viajan"
+              ],
+              "ruForms": [
+                "путешествую",
+                "путешествуешь",
+                "путешествует",
+                "путешествуем",
+                "путешествуете",
+                "путешествуют"
+              ]
+            },
+            {
+              "es": "buscar",
+              "ru": "искать",
+              "forms": [
+                "busco",
+                "buscas",
+                "busca",
+                "buscamos",
+                "buscáis",
+                "buscan"
+              ],
+              "ruForms": [
+                "ищу",
+                "ищешь",
+                "ищет",
+                "ищем",
+                "ищете",
+                "ищут"
+              ]
+            },
+            {
+              "es": "esperar",
+              "ru": "ждать",
+              "forms": [
+                "espero",
+                "esperas",
+                "espera",
+                "esperamos",
+                "esperáis",
+                "esperan"
+              ],
+              "ruForms": [
+                "жду",
+                "ждёшь",
+                "ждёт",
+                "ждём",
+                "ждёте",
+                "ждут"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -300,14 +1048,45 @@
           "mark": "✅",
           "title": "Утверждение",
           "text": "Порядок слов как в русском: **кто** + **что делает**.",
-          "tiles": [{ "t": "Él", "role": "who" }, { "t": "habla", "role": "verb" }, { "t": ".", "role": "mark" }],
+          "tiles": [
+            {
+              "t": "Él",
+              "role": "who"
+            },
+            {
+              "t": "habla",
+              "role": "verb"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
           "examples": [
-            { "es": "Él habla.", "ru": "Он говорит." },
-            { "es": "Nosotros trabajamos.", "ru": "Мы работаем." },
-            { "es": "Yo estudio.", "ru": "Я учусь." },
-            { "es": "Ella canta.", "ru": "Она поёт." },
-            { "es": "Ellos viajan.", "ru": "Они путешествуют." },
-            { "es": "Tú escuchas.", "ru": "Ты слушаешь." }
+            {
+              "es": "Él habla.",
+              "ru": "Он говорит."
+            },
+            {
+              "es": "Nosotros trabajamos.",
+              "ru": "Мы работаем."
+            },
+            {
+              "es": "Yo estudio.",
+              "ru": "Я учусь."
+            },
+            {
+              "es": "Ella canta.",
+              "ru": "Она поёт."
+            },
+            {
+              "es": "Ellos viajan.",
+              "ru": "Они путешествуют."
+            },
+            {
+              "es": "Tú escuchas.",
+              "ru": "Ты слушаешь."
+            }
           ]
         },
         {
@@ -315,14 +1094,49 @@
           "mark": "❌",
           "title": "Отрицание",
           "text": "Поставь **no** прямо перед глаголом.",
-          "tiles": [{ "t": "Él", "role": "who" }, { "t": "no", "role": "neg" }, { "t": "habla", "role": "verb" }, { "t": ".", "role": "mark" }],
+          "tiles": [
+            {
+              "t": "Él",
+              "role": "who"
+            },
+            {
+              "t": "no",
+              "role": "neg"
+            },
+            {
+              "t": "habla",
+              "role": "verb"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
           "examples": [
-            { "es": "Él no habla.", "ru": "Он не говорит." },
-            { "es": "Yo no trabajo.", "ru": "Я не работаю." },
-            { "es": "Tú no tomas.", "ru": "Ты не берёшь." },
-            { "es": "Ella no baila.", "ru": "Она не танцует." },
-            { "es": "Nosotros no compramos.", "ru": "Мы не покупаем." },
-            { "es": "Ellos no esperan.", "ru": "Они не ждут." }
+            {
+              "es": "Él no habla.",
+              "ru": "Он не говорит."
+            },
+            {
+              "es": "Yo no trabajo.",
+              "ru": "Я не работаю."
+            },
+            {
+              "es": "Tú no tomas.",
+              "ru": "Ты не берёшь."
+            },
+            {
+              "es": "Ella no baila.",
+              "ru": "Она не танцует."
+            },
+            {
+              "es": "Nosotros no compramos.",
+              "ru": "Мы не покупаем."
+            },
+            {
+              "es": "Ellos no esperan.",
+              "ru": "Они не ждут."
+            }
           ]
         },
         {
@@ -330,14 +1144,49 @@
           "mark": "❓",
           "title": "Вопрос",
           "text": "Слова те же — меняется только голос: в конце он идёт вверх. На письме вопрос берут в знаки: **¿** в начале и **?** в конце.",
-          "tiles": [{ "t": "¿", "role": "mark" }, { "t": "Él", "role": "who" }, { "t": "habla", "role": "verb" }, { "t": "?", "role": "mark" }],
+          "tiles": [
+            {
+              "t": "¿",
+              "role": "mark"
+            },
+            {
+              "t": "Él",
+              "role": "who"
+            },
+            {
+              "t": "habla",
+              "role": "verb"
+            },
+            {
+              "t": "?",
+              "role": "mark"
+            }
+          ],
           "examples": [
-            { "es": "¿Él habla?", "ru": "Он говорит?" },
-            { "es": "¿Usted trabaja?", "ru": "Вы работаете? (вежливо)" },
-            { "es": "¿Tú estudias?", "ru": "Ты учишься?" },
-            { "es": "¿Ellos bailan?", "ru": "Они танцуют?" },
-            { "es": "¿Vosotros cantáis?", "ru": "Вы поёте? (друзьям)" },
-            { "es": "¿Ustedes viajan?", "ru": "Вы путешествуете? (вежливо)" }
+            {
+              "es": "¿Él habla?",
+              "ru": "Он говорит?"
+            },
+            {
+              "es": "¿Usted trabaja?",
+              "ru": "Вы работаете? (вежливо)"
+            },
+            {
+              "es": "¿Tú estudias?",
+              "ru": "Ты учишься?"
+            },
+            {
+              "es": "¿Ellos bailan?",
+              "ru": "Они танцуют?"
+            },
+            {
+              "es": "¿Vosotros cantáis?",
+              "ru": "Вы поёте? (друзьям)"
+            },
+            {
+              "es": "¿Ustedes viajan?",
+              "ru": "Вы путешествуете? (вежливо)"
+            }
           ]
         },
         {
@@ -345,11 +1194,41 @@
           "mark": "🤔",
           "title": "Вопрос с отрицанием",
           "text": "Всё вместе: **no** перед глаголом и знаки **¿…?**",
-          "tiles": [{ "t": "¿", "role": "mark" }, { "t": "Tú", "role": "who" }, { "t": "no", "role": "neg" }, { "t": "trabajas", "role": "verb" }, { "t": "?", "role": "mark" }],
+          "tiles": [
+            {
+              "t": "¿",
+              "role": "mark"
+            },
+            {
+              "t": "Tú",
+              "role": "who"
+            },
+            {
+              "t": "no",
+              "role": "neg"
+            },
+            {
+              "t": "trabajas",
+              "role": "verb"
+            },
+            {
+              "t": "?",
+              "role": "mark"
+            }
+          ],
           "examples": [
-            { "es": "¿Tú no trabajas?", "ru": "Ты не работаешь?" },
-            { "es": "¿Ella no canta?", "ru": "Она не поёт?" },
-            { "es": "¿Usted no habla?", "ru": "Вы не говорите?" }
+            {
+              "es": "¿Tú no trabajas?",
+              "ru": "Ты не работаешь?"
+            },
+            {
+              "es": "¿Ella no canta?",
+              "ru": "Она не поёт?"
+            },
+            {
+              "es": "¿Usted no habla?",
+              "ru": "Вы не говорите?"
+            }
           ]
         },
         {
@@ -363,27 +1242,166 @@
         {
           "type": "examples",
           "items": [
-            { "es": "Trabajo.", "ru": "Я работаю." },
-            { "es": "¿Hablas?", "ru": "Ты говоришь?" },
-            { "es": "No trabajo.", "ru": "Я не работаю." },
-            { "es": "Cantamos.", "ru": "Мы поём." },
-            { "es": "¿Estudias?", "ru": "Ты учишься?" }
+            {
+              "es": "Trabajo.",
+              "ru": "Я работаю."
+            },
+            {
+              "es": "¿Hablas?",
+              "ru": "Ты говоришь?"
+            },
+            {
+              "es": "No trabajo.",
+              "ru": "Я не работаю."
+            },
+            {
+              "es": "Cantamos.",
+              "ru": "Мы поём."
+            },
+            {
+              "es": "¿Estudias?",
+              "ru": "Ты учишься?"
+            }
           ]
         },
         {
           "type": "check",
           "title": "Собери фразу",
           "items": [
-            { "kind": "build", "ru": "Он не говорит.", "answer": ["Él", "no", "habla"], "extra": ["hablas"], "say": "Él no habla." },
-            { "kind": "build", "ru": "Ты работаешь?", "answer": ["Tú", "trabajas"], "extra": ["trabaja", "no"], "question": true, "say": "¿Tú trabajas?" },
-            { "kind": "build", "ru": "Мы не отдыхаем.", "answer": ["Nosotros", "no", "descansamos"], "extra": ["descansan"], "say": "Nosotros no descansamos." },
-            { "kind": "build", "ru": "Она поёт.", "answer": ["Ella", "canta"], "extra": ["cantas", "Yo"], "say": "Ella canta." },
-            { "kind": "build", "ru": "Вы работаете? (вежливо, одному)", "answer": ["Usted", "trabaja"], "extra": ["trabajáis", "Tú"], "question": true, "say": "¿Usted trabaja?" },
-            { "kind": "build", "ru": "Они не покупают.", "answer": ["Ellos", "no", "compran"], "extra": ["compramos"], "say": "Ellos no compran." },
-            { "kind": "build", "ru": "Я учусь.", "answer": ["Yo", "estudio"], "extra": ["estudia", "no"], "say": "Yo estudio." },
-            { "kind": "build", "ru": "Вы танцуете? (друзьям)", "answer": ["Vosotros", "bailáis"], "extra": ["bailan", "bailamos"], "question": true, "say": "¿Vosotros bailáis?" },
-            { "kind": "build", "ru": "Ты не слушаешь.", "answer": ["Tú", "no", "escuchas"], "extra": ["escucha"], "say": "Tú no escuchas." },
-            { "kind": "build", "ru": "Они путешествуют?", "answer": ["Ellos", "viajan"], "extra": ["viaja", "no"], "question": true, "say": "¿Ellos viajan?" }
+            {
+              "kind": "build",
+              "ru": "Он не говорит.",
+              "answer": [
+                "Él",
+                "no",
+                "habla"
+              ],
+              "extra": [
+                "hablas"
+              ],
+              "say": "Él no habla."
+            },
+            {
+              "kind": "build",
+              "ru": "Ты работаешь?",
+              "answer": [
+                "Tú",
+                "trabajas"
+              ],
+              "extra": [
+                "trabaja",
+                "no"
+              ],
+              "question": true,
+              "say": "¿Tú trabajas?"
+            },
+            {
+              "kind": "build",
+              "ru": "Мы не отдыхаем.",
+              "answer": [
+                "Nosotros",
+                "no",
+                "descansamos"
+              ],
+              "extra": [
+                "descansan"
+              ],
+              "say": "Nosotros no descansamos."
+            },
+            {
+              "kind": "build",
+              "ru": "Она поёт.",
+              "answer": [
+                "Ella",
+                "canta"
+              ],
+              "extra": [
+                "cantas",
+                "Yo"
+              ],
+              "say": "Ella canta."
+            },
+            {
+              "kind": "build",
+              "ru": "Вы работаете? (вежливо, одному)",
+              "answer": [
+                "Usted",
+                "trabaja"
+              ],
+              "extra": [
+                "trabajáis",
+                "Tú"
+              ],
+              "question": true,
+              "say": "¿Usted trabaja?"
+            },
+            {
+              "kind": "build",
+              "ru": "Они не покупают.",
+              "answer": [
+                "Ellos",
+                "no",
+                "compran"
+              ],
+              "extra": [
+                "compramos"
+              ],
+              "say": "Ellos no compran."
+            },
+            {
+              "kind": "build",
+              "ru": "Я учусь.",
+              "answer": [
+                "Yo",
+                "estudio"
+              ],
+              "extra": [
+                "estudia",
+                "no"
+              ],
+              "say": "Yo estudio."
+            },
+            {
+              "kind": "build",
+              "ru": "Вы танцуете? (друзьям)",
+              "answer": [
+                "Vosotros",
+                "bailáis"
+              ],
+              "extra": [
+                "bailan",
+                "bailamos"
+              ],
+              "question": true,
+              "say": "¿Vosotros bailáis?"
+            },
+            {
+              "kind": "build",
+              "ru": "Ты не слушаешь.",
+              "answer": [
+                "Tú",
+                "no",
+                "escuchas"
+              ],
+              "extra": [
+                "escucha"
+              ],
+              "say": "Tú no escuchas."
+            },
+            {
+              "kind": "build",
+              "ru": "Они путешествуют?",
+              "answer": [
+                "Ellos",
+                "viajan"
+              ],
+              "extra": [
+                "viaja",
+                "no"
+              ],
+              "question": true,
+              "say": "¿Ellos viajan?"
+            }
           ]
         }
       ]
@@ -402,16 +1420,111 @@
               "icon": "🔤",
               "title": "Чтение: какой звук",
               "items": [
-                { "sound": "х", "letters": ["j", "g + e, i"], "examples": ["==j==ugar", "==g==ente"] },
-                { "sound": "с", "letters": ["z", "c + e, i"], "examples": ["==z==apato", "==c==inco"] },
-                { "sound": "к", "letters": ["c + a, o, u", "qu + e, i"], "examples": ["==c==antar", "==qu==eso"] },
-                { "sound": "г", "letters": ["g + a, o, u", "gu + e, i"], "examples": ["pa==g==ar", "==gu==itarra"] },
-                { "sound": "й", "letters": ["ll"], "examples": ["==ll==amar", "e==ll==a"] },
-                { "sound": "нь", "letters": ["ñ"], "examples": ["Espa==ñ==a", "ma==ñ==ana"] },
-                { "sound": "ч", "letters": ["ch"], "examples": ["o==ch==o", "escu==ch==ar"] },
-                { "sound": "б", "letters": ["v"], "examples": ["==v==ivir", "nue==v==e"] },
-                { "sound": "рр", "letters": ["rr", "r в начале"], "examples": ["pe==rr==o", "==r==uso"] },
-                { "sound": "🔇", "letters": ["h"], "examples": ["==h==ola", "==h==ablar"] }
+                {
+                  "sound": "х",
+                  "letters": [
+                    "j",
+                    "g + e, i"
+                  ],
+                  "examples": [
+                    "==j==ugar",
+                    "==g==ente"
+                  ]
+                },
+                {
+                  "sound": "с",
+                  "letters": [
+                    "z",
+                    "c + e, i"
+                  ],
+                  "examples": [
+                    "==z==apato",
+                    "==c==inco"
+                  ]
+                },
+                {
+                  "sound": "к",
+                  "letters": [
+                    "c + a, o, u",
+                    "qu + e, i"
+                  ],
+                  "examples": [
+                    "==c==antar",
+                    "==qu==eso"
+                  ]
+                },
+                {
+                  "sound": "г",
+                  "letters": [
+                    "g + a, o, u",
+                    "gu + e, i"
+                  ],
+                  "examples": [
+                    "pa==g==ar",
+                    "==gu==itarra"
+                  ]
+                },
+                {
+                  "sound": "й",
+                  "letters": [
+                    "ll"
+                  ],
+                  "examples": [
+                    "==ll==amar",
+                    "e==ll==a"
+                  ]
+                },
+                {
+                  "sound": "нь",
+                  "letters": [
+                    "ñ"
+                  ],
+                  "examples": [
+                    "Espa==ñ==a",
+                    "ma==ñ==ana"
+                  ]
+                },
+                {
+                  "sound": "ч",
+                  "letters": [
+                    "ch"
+                  ],
+                  "examples": [
+                    "o==ch==o",
+                    "escu==ch==ar"
+                  ]
+                },
+                {
+                  "sound": "б",
+                  "letters": [
+                    "v"
+                  ],
+                  "examples": [
+                    "==v==ivir",
+                    "nue==v==e"
+                  ]
+                },
+                {
+                  "sound": "рр",
+                  "letters": [
+                    "rr",
+                    "r в начале"
+                  ],
+                  "examples": [
+                    "pe==rr==o",
+                    "==r==uso"
+                  ]
+                },
+                {
+                  "sound": "🔇",
+                  "letters": [
+                    "h"
+                  ],
+                  "examples": [
+                    "==h==ola",
+                    "==h==ablar"
+                  ]
+                }
               ],
               "note": "**h** не читается никогда, а **u** молчит в **que, qui, gue, gui**."
             },
@@ -420,20 +1533,96 @@
               "icon": "🎯",
               "title": "Ударение",
               "rows": [
-                { "ends": ["гласная", "n", "s"], "at": "penult", "text": "предпоследний слог", "examples": ["h__o__la", "gr__a__cias", "nos__o__tros"] },
-                { "ends": ["r", "l", "d"], "at": "last", "text": "последний слог", "examples": ["habl__a__r", "trabaj__a__r", "españ__o__l"] },
-                { "ends": ["á", "é", "í", "ó", "ú"], "at": "mark", "text": "там, где знак", "examples": ["adi__ó__s", "Mosc__ú__"] }
+                {
+                  "ends": [
+                    "гласная",
+                    "n",
+                    "s"
+                  ],
+                  "at": "penult",
+                  "text": "предпоследний слог",
+                  "examples": [
+                    "h__o__la",
+                    "gr__a__cias",
+                    "nos__o__tros"
+                  ]
+                },
+                {
+                  "ends": [
+                    "r",
+                    "l",
+                    "d"
+                  ],
+                  "at": "last",
+                  "text": "последний слог",
+                  "examples": [
+                    "habl__a__r",
+                    "trabaj__a__r",
+                    "españ__o__l"
+                  ]
+                },
+                {
+                  "ends": [
+                    "á",
+                    "é",
+                    "í",
+                    "ó",
+                    "ú"
+                  ],
+                  "at": "mark",
+                  "text": "там, где знак",
+                  "examples": [
+                    "adi__ó__s",
+                    "Mosc__ú__"
+                  ]
+                }
               ]
             },
             {
               "kind": "table",
               "icon": "🔁",
               "title": "Кто + окончание",
-              "cols": ["один", "несколько"],
+              "cols": [
+                "один",
+                "несколько"
+              ],
               "rows": [
-                [{ "who": "yo", "ru": "я", "form": "tom==o==" }, { "who": "nosotros, nosotras", "ru": "мы", "form": "tom==amos==" }],
-                [{ "who": "tú", "ru": "ты", "form": "tom==as==" }, { "who": "vosotros, vosotras", "ru": "вы", "form": "tom==áis==" }],
-                [{ "who": "él, ella, usted", "ru": "он, она, Вы", "form": "tom==a==" }, { "who": "ellos, ellas, ustedes", "ru": "они, Вы", "form": "tom==an==" }]
+                [
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "tom==o=="
+                  },
+                  {
+                    "who": "nosotros, nosotras",
+                    "ru": "мы",
+                    "form": "tom==amos=="
+                  }
+                ],
+                [
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "tom==as=="
+                  },
+                  {
+                    "who": "vosotros, vosotras",
+                    "ru": "вы",
+                    "form": "tom==áis=="
+                  }
+                ],
+                [
+                  {
+                    "who": "él, ella, usted",
+                    "ru": "он, она, Вы",
+                    "form": "tom==a=="
+                  },
+                  {
+                    "who": "ellos, ellas, ustedes",
+                    "ru": "они, Вы",
+                    "form": "tom==an=="
+                  }
+                ]
               ],
               "note": "**usted**, **ustedes** — вежливое «Вы», а глагол — как у **él** и **ellos**."
             },
@@ -442,9 +1631,68 @@
               "icon": "💬",
               "title": "Фразы",
               "rows": [
-                { "mark": "✅", "tiles": [{ "t": "Él", "role": "who" }, { "t": "habla", "role": "verb" }, { "t": ".", "role": "mark" }], "ru": "Он говорит." },
-                { "mark": "❌", "tiles": [{ "t": "Él", "role": "who" }, { "t": "no", "role": "neg" }, { "t": "habla", "role": "verb" }, { "t": ".", "role": "mark" }], "ru": "Он не говорит." },
-                { "mark": "❓", "tiles": [{ "t": "¿", "role": "mark" }, { "t": "Él", "role": "who" }, { "t": "habla", "role": "verb" }, { "t": "?", "role": "mark" }], "ru": "Он говорит?" }
+                {
+                  "mark": "✅",
+                  "tiles": [
+                    {
+                      "t": "Él",
+                      "role": "who"
+                    },
+                    {
+                      "t": "habla",
+                      "role": "verb"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Он говорит."
+                },
+                {
+                  "mark": "❌",
+                  "tiles": [
+                    {
+                      "t": "Él",
+                      "role": "who"
+                    },
+                    {
+                      "t": "no",
+                      "role": "neg"
+                    },
+                    {
+                      "t": "habla",
+                      "role": "verb"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Он не говорит."
+                },
+                {
+                  "mark": "❓",
+                  "tiles": [
+                    {
+                      "t": "¿",
+                      "role": "mark"
+                    },
+                    {
+                      "t": "Él",
+                      "role": "who"
+                    },
+                    {
+                      "t": "habla",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "?",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Он говорит?"
+                }
               ],
               "note": "Местоимение можно пропустить: **Hablo.** — Я говорю."
             }

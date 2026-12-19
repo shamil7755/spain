@@ -1,0 +1,537 @@
+{
+  "lessonNumber": 6,
+  "title": "Существительные. Артикли. Предлоги направления",
+  "intro": "Артикли un и el, род и множественное число, куда и откуда (a, de, al, del), где что находится — и главное различие урока: estar или hay. Нажимай на испанские слова со значком 🔊 — они озвучены.",
+  "sections": [
+    {
+      "id": "art",
+      "icon": "🏷️",
+      "short": "Артикли",
+      "title": "Артикли: un, una и el, la",
+      "blocks": [
+        {"type": "p", "text": "Перед испанским существительным почти всегда стоит маленькое слово — **артикль**. В русском таких слов нет. Артикль подсказывает три вещи: род (мужской или женский), число (один предмет или несколько) и знаем ли мы уже, о каком предмете речь."},
+        {"type": "rule", "text": "**Неопределённый артикль: un, una.** Предмет «какой-то, один из многих»: о нём говорят впервые, или собеседник его не знает. **un** — мужской род, **una** — женский.", "examples": [
+          {"es": "Marta trabaja en ==un== hospital.", "ru": "Марта работает в больнице (а не в кафе или магазине)."},
+          {"es": "Juan lee ==un== libro.", "ru": "Хуан читает книгу (а не журнал и не газету)."},
+          {"es": "Ella busca ==una== farmacia.", "ru": "Она ищет аптеку (какую-нибудь)."},
+          {"es": "Pedro trabaja en ==una== tienda.", "ru": "Педро работает в магазине."},
+          {"es": "Compro ==un== sofá.", "ru": "Я покупаю диван."}
+        ]},
+        {"type": "sheet", "cards": [
+          {"kind": "table", "icon": "🎲", "title": "Какой-то: un, una, unos, unas", "cols": ["один", "несколько"], "rows": [
+            [{"who": "мужской род", "ru": "какой-то музей", "form": "==un== museo"}, {"who": "мужской род", "ru": "какие-то музеи", "form": "==unos== museos"}],
+            [{"who": "женский род", "ru": "какой-то магазин", "form": "==una== tienda"}, {"who": "женский род", "ru": "какие-то магазины", "form": "==unas== tiendas"}]
+          ]}
+        ]},
+        {"type": "rule", "text": "**unos, unas** — «какие-то, несколько, некоторые».", "examples": [
+          {"es": "Marta lee ==unas== revistas.", "ru": "Марта читает какие-то журналы."},
+          {"es": "Pedro compra ==unas== manzanas.", "ru": "Педро покупает несколько яблок."},
+          {"es": "Ana busca ==unos== sillones.", "ru": "Ана ищет кресла (какие-нибудь)."},
+          {"es": "Vendo ==unos== libros.", "ru": "Я продаю несколько книг."}
+        ]},
+        {"type": "rule", "text": "**Определённый артикль: el, la.** Предмет «тот самый»: о нём уже говорили, он один такой, или и так ясно, о каком речь. **el** — мужской род, **la** — женский.", "examples": [
+          {"es": "Yo voy a ==la== cafetería.", "ru": "Я иду в кафе (в наше, знакомое)."},
+          {"es": "==El== parque está enfrente de ==la== universidad.", "ru": "Парк находится напротив университета."},
+          {"es": "¿Dónde está ==el== museo?", "ru": "Где музей?"},
+          {"es": "Abro ==la== ventana.", "ru": "Я открываю окно."},
+          {"es": "Cierro ==la== puerta.", "ru": "Я закрываю дверь."},
+          {"es": "==La== farmacia está cerca.", "ru": "Аптека рядом."}
+        ]},
+        {"type": "sheet", "cards": [
+          {"kind": "table", "icon": "👉", "title": "Тот самый: el, la, los, las", "cols": ["один", "несколько"], "rows": [
+            [{"who": "мужской род", "ru": "театр", "form": "==el== teatro"}, {"who": "мужской род", "ru": "театры", "form": "==los== teatros"}],
+            [{"who": "женский род", "ru": "аптека", "form": "==la== farmacia"}, {"who": "женский род", "ru": "аптеки", "form": "==las== farmacias"}]
+          ]}
+        ]},
+        {"type": "rule", "text": "В первый раз — **un, una**. Дальше это уже знакомый предмет — **el, la**.", "examples": [
+          {"es": "Pedro compra ==un== sofá.", "ru": "Педро покупает диван (какой-то)."},
+          {"es": "==El== sofá está en el salón.", "ru": "Диван (тот, что он купил) стоит в гостиной."},
+          {"es": "Busco ==un== hotel.", "ru": "Я ищу отель (какой-нибудь)."},
+          {"es": "==El== hotel está en la plaza.", "ru": "Отель — на площади (тот, что я нашёл)."}
+        ]},
+        {"type": "note", "title": "Важно", "items": [
+          "По-русски артикль не переводят: **un banco** и **el banco** — просто «банк». Разница в смысле: «какой-то банк» или «тот самый банк».",
+          "**el** без знака — артикль, **él** со знаком — «он»: **El** banco está cerca. — Банк рядом. **Él** trabaja en un banco. — Он работает в банке.",
+          "Артикль ставят почти всегда. Когда его нет — тема урока 7. Одно исключение запомни уже сейчас: **a casa** — домой, **en casa** — дома (подробно — в разделе «Куда»)."
+        ]},
+        {"type": "check", "items": [
+          {"kind": "gap", "before": "Juan busca", "after": "farmacia.", "options": ["una", "un", "la"], "answer": 0, "ru": "Хуан ищет ==аптеку== (какую-нибудь).", "explain": "Аптека «какая-нибудь» — неопределённый артикль. **farmacia** — женский род: **una**.", "say": "Juan busca una farmacia."},
+          {"kind": "gap", "after": "teatro está cerca.", "options": ["El", "La", "Un"], "answer": 0, "ru": "==Театр== (тот самый) рядом.", "explain": "Театр знакомый — **el**: teatro мужского рода. «Un teatro está…» так не говорят — почему, узнаешь в разделе про hay.", "say": "El teatro está cerca."},
+          {"kind": "gap", "before": "Marta trabaja en", "after": "hospital.", "options": ["un", "una", "unos"], "answer": 0, "ru": "Марта работает в ==больнице==.", "explain": "**hospital** — мужской род: **un hospital**. По-русски «больница» — женского рода, а по-испански нет.", "say": "Marta trabaja en un hospital."},
+          {"kind": "gap", "before": "Pedro compra", "after": "manzanas.", "options": ["unas", "unos", "una"], "answer": 0, "ru": "Педро покупает ==несколько== яблок.", "explain": "Яблок несколько, **manzana** — женский род: **unas**.", "say": "Pedro compra unas manzanas."},
+          {"kind": "gap", "before": "¿Dónde está", "after": "museo?", "options": ["el", "la", "un"], "answer": 0, "ru": "Где ==музей==?", "explain": "Спрашиваем про известный музей — **el**: museo мужского рода.", "say": "¿Dónde está el museo?"},
+          {"kind": "choice", "q": "Что значит **unos libros**?", "options": ["какие-то книги", "те самые книги", "одна книга"], "answer": 0, "explain": "**unos, unas** — «какие-то, несколько». «Те самые книги» — **los libros**.", "say": "unos libros"},
+          {"kind": "gap", "after": "sofá está en el salón.", "options": ["El", "La", "Una"], "answer": 0, "ru": "==Диван== стоит в гостиной.", "explain": "**sofá** кончается на -á, но он мужского рода: **el sofá**.", "say": "El sofá está en el salón."},
+          {"kind": "choice", "q": "Какое слово значит «он»?", "options": ["el", "él"], "answer": 1, "explain": "**él** со знаком — «он». **el** без знака — артикль: el banco.", "say": "él"},
+          {"kind": "gap", "before": "Voy a", "after": "cafetería.", "options": ["la", "el", "una"], "answer": 0, "ru": "Я иду ==в кафе== (в наше, знакомое).", "explain": "**cafetería** — женский род, кафе знакомое: **la**.", "say": "Voy a la cafetería."},
+          {"kind": "choice", "q": "Ты впервые говоришь о банке: «Педро работает в банке». Как сказать «в банке»?", "options": ["en un banco", "en el banco"], "answer": 0, "explain": "Впервые, «какой-то банк» — **un**. Когда банк уже знаком — **el banco**.", "say": "Pedro trabaja en un banco."}
+        ]}
+      ]
+    },
+    {
+      "id": "noun",
+      "icon": "⚖️",
+      "short": "Род, число",
+      "title": "Род и множественное число",
+      "blocks": [
+        {"type": "p", "text": "У каждого испанского существительного есть род — мужской или женский. Даже у стола и окна. От рода зависит артикль: **el, los, un, unos** — мужской род, **la, las, una, unas** — женский. Род почти всегда видно по окончанию."},
+        {"type": "rule", "text": "Кончается на **-o** — **мужской** род: **el**, **un**."},
+        {"type": "pairs", "rows": [
+          {"es": "el dormitorio", "ru": "спальня"},
+          {"es": "el armario", "ru": "шкаф"},
+          {"es": "el frigorífico", "ru": "холодильник"},
+          {"es": "el horno", "ru": "плита, духовка"},
+          {"es": "el banco", "ru": "банк"},
+          {"es": "el museo", "ru": "музей"},
+          {"es": "el teatro", "ru": "театр"},
+          {"es": "el mercado", "ru": "рынок"},
+          {"es": "el supermercado", "ru": "супермаркет"},
+          {"es": "el colegio", "ru": "школа"},
+          {"es": "el ayuntamiento", "ru": "мэрия"},
+          {"es": "el aparcamiento", "ru": "парковка"}
+        ]},
+        {"type": "rule", "text": "Кончается на **-a** — **женский** род: **la**, **una**."},
+        {"type": "pairs", "rows": [
+          {"es": "la casa", "ru": "дом"},
+          {"es": "la cocina", "ru": "кухня"},
+          {"es": "la cama", "ru": "кровать"},
+          {"es": "la mesa", "ru": "стол"},
+          {"es": "la silla", "ru": "стул"},
+          {"es": "la mesilla", "ru": "тумбочка"},
+          {"es": "la estantería", "ru": "полка"},
+          {"es": "la ventana", "ru": "окно"},
+          {"es": "la puerta", "ru": "дверь"},
+          {"es": "la plaza", "ru": "площадь"},
+          {"es": "la tienda", "ru": "магазин"},
+          {"es": "la cafetería", "ru": "кафе"},
+          {"es": "la farmacia", "ru": "аптека"},
+          {"es": "la gasolinera", "ru": "заправка"}
+        ]},
+        {"type": "note", "title": "Исключения", "items": [
+          "Мужской род, хотя на **-a**: **el sofá** — диван, **el día** — день, **el mapa** — карта, **el problema** — проблема.",
+          "Женский род, хотя на **-o**: **la mano** — рука, **la foto** — фото, **la radio** — радио.",
+          "Вот почему **¡Buenos días!**: día — мужской род. А tarde и noche — женский: **¡Buenas tardes!**, **¡Buenas noches!**"
+        ]},
+        {"type": "rule", "text": "Кончается на **-ión** или **-dad** — тоже **женский** род."},
+        {"type": "pairs", "rows": [
+          {"es": "la habitación", "ru": "комната"},
+          {"es": "la televisión", "ru": "телевизор"},
+          {"es": "la estación", "ru": "вокзал"},
+          {"es": "la universidad", "ru": "университет"},
+          {"es": "la ciudad", "ru": "город"}
+        ]},
+        {"type": "rule", "text": "Кончается на **-e** или на **согласную** — бывает и мужской, и женский род. Такие слова просто запоминай вместе с артиклем."},
+        {"type": "pairs", "rows": [
+          {"es": "el parque", "ru": "парк"},
+          {"es": "el restaurante", "ru": "ресторан"},
+          {"es": "el hotel", "ru": "отель"},
+          {"es": "el hospital", "ru": "больница"},
+          {"es": "el bar", "ru": "бар"},
+          {"es": "el salón", "ru": "гостиная"},
+          {"es": "el sillón", "ru": "кресло"},
+          {"es": "la catedral", "ru": "собор"},
+          {"es": "la noche", "ru": "ночь"}
+        ]},
+        {"type": "note", "title": "Совет", "items": [
+          "Учи слово сразу с артиклем: не «parque», а **el parque**. В карточках урока слова так и записаны.",
+          "Не переноси русский род: стол — **la mesa**, вокзал — **la estación**, больница — **el hospital**, школа — **el colegio**."
+        ]},
+        {"type": "rule", "text": "**Множественное число.** Кончается на гласную — добавь **-s**. Артикль тоже во множественном: el → **los**, la → **las**.", "examples": [
+          {"es": "la casa → las casa==s==", "ru": "дом → дома", "say": "la casa, las casas"},
+          {"es": "el parque → los parque==s==", "ru": "парк → парки", "say": "el parque, los parques"},
+          {"es": "el banco → los banco==s==", "ru": "банк → банки", "say": "el banco, los bancos"},
+          {"es": "la silla → las silla==s==", "ru": "стул → стулья", "say": "la silla, las sillas"},
+          {"es": "el sofá → los sofá==s==", "ru": "диван → диваны", "say": "el sofá, los sofás"}
+        ]},
+        {"type": "rule", "text": "Кончается на согласную — добавь **-es**.", "examples": [
+          {"es": "el hotel → los hotel==es==", "ru": "отель → отели", "say": "el hotel, los hoteles"},
+          {"es": "el hospital → los hospital==es==", "ru": "больница → больницы", "say": "el hospital, los hospitales"},
+          {"es": "el bar → los bar==es==", "ru": "бар → бары", "say": "el bar, los bares"},
+          {"es": "la catedral → las catedral==es==", "ru": "собор → соборы", "say": "la catedral, las catedrales"},
+          {"es": "la universidad → las universidad==es==", "ru": "университет → университеты", "say": "la universidad, las universidades"}
+        ]},
+        {"type": "rule", "text": "Со словами на **-ión**, **-ón** знак ударения пропадает: ударный слог тот же, но слово стало длиннее и читается по правилу без знака.", "examples": [
+          {"es": "el sill__ó__n → los sill__o__nes", "ru": "кресло → кресла", "say": "el sillón, los sillones"},
+          {"es": "el sal__ó__n → los sal__o__nes", "ru": "гостиная → гостиные", "say": "el salón, los salones"},
+          {"es": "la estaci__ó__n → las estaci__o__nes", "ru": "вокзал → вокзалы", "say": "la estación, las estaciones"},
+          {"es": "la habitaci__ó__n → las habitaci__o__nes", "ru": "комната → комнаты", "say": "la habitación, las habitaciones"},
+          {"es": "la televisi__ó__n → las televisi__o__nes", "ru": "телевизор → телевизоры", "say": "la televisión, las televisiones"}
+        ]},
+        {"type": "note", "title": "Почему так", "items": [
+          "**sillón** кончается на **n**, а ударение на последнем слоге — против правила из урока 1, поэтому нужен знак.",
+          "**sillones** кончается на **s**, ударение на предпоследнем слоге — всё по правилу, знак не нужен."
+        ]},
+        {"type": "check", "items": [
+          {"kind": "gap", "after": "museo", "options": ["el", "la"], "answer": 0, "ru": "==музей==", "explain": "На **-o** — мужской род.", "say": "el museo"},
+          {"kind": "gap", "after": "universidad", "options": ["el", "la"], "answer": 1, "ru": "==университет==", "explain": "На **-dad** — женский род.", "say": "la universidad"},
+          {"kind": "gap", "after": "sofá", "options": ["la", "el"], "answer": 1, "ru": "==диван==", "explain": "Исключение: на -á, но мужской род — **el sofá**.", "say": "el sofá"},
+          {"kind": "gap", "after": "estación", "options": ["el", "la"], "answer": 1, "ru": "==вокзал==", "explain": "На **-ión** — женский род: **la estación**.", "say": "la estación"},
+          {"kind": "gap", "after": "hotel", "options": ["el", "la"], "answer": 0, "ru": "==отель==", "explain": "На согласную — род надо запомнить: **el hotel**.", "say": "el hotel"},
+          {"kind": "gap", "after": "mano", "options": ["el", "la"], "answer": 1, "ru": "==рука==", "explain": "Исключение: на -o, но женский род — **la mano**.", "say": "la mano"},
+          {"kind": "choice", "q": "Множественное число от **el parque**:", "options": ["los parques", "los parquees", "las parques"], "answer": 0, "explain": "На гласную — добавь **-s**. И артикль: el → **los**.", "say": "los parques"},
+          {"kind": "choice", "q": "Множественное число от **el hospital**:", "options": ["los hospitals", "los hospitales", "las hospitales"], "answer": 1, "explain": "На согласную — добавь **-es**: hospital**es**.", "say": "los hospitales"},
+          {"kind": "choice", "q": "Как правильно «кресла»?", "options": ["los sillónes", "los sillones", "los sillóns"], "answer": 1, "explain": "Добавили **-es**. Ударение осталось на **o**, но слово кончается на **s** и читается по правилу — знак не нужен.", "say": "los sillones"},
+          {"kind": "gap", "after": "días", "options": ["Buenos", "Buenas"], "answer": 0, "ru": "==Добрый== день!", "explain": "**día** — мужской род, хоть и на -a: **buenos días**. А tarde и noche — женский: buenas tardes, buenas noches.", "say": "¡Buenos días!"}
+        ]}
+      ]
+    },
+    {
+      "id": "dir",
+      "icon": "🧭",
+      "short": "Куда",
+      "title": "Куда и откуда: a, de, al, del",
+      "blocks": [
+        {"type": "p", "text": "Направление показывают два коротких предлога: **a** — «куда?» и **de** — «откуда?»."},
+        {"type": "rule", "text": "**a** — куда? По-русски «в», «на», «к».", "examples": [
+          {"es": "Yo voy ==a== casa.", "ru": "Я иду домой."},
+          {"es": "Voy ==a== la plaza.", "ru": "Я иду на площадь."},
+          {"es": "¿Vas ==a== la universidad?", "ru": "Ты идёшь в университет?"},
+          {"es": "Ellos van ==a== Madrid.", "ru": "Они едут в Мадрид."}
+        ]},
+        {"type": "rule", "text": "**de** — откуда? По-русски «из», «с», «от».", "examples": [
+          {"es": "Nosotros salimos ==de== casa a las seis.", "ru": "Мы выходим из дома в шесть."},
+          {"es": "Vengo ==de== la tienda.", "ru": "Я иду из магазина."},
+          {"es": "Ella viene ==de== la estación.", "ru": "Она идёт с вокзала."},
+          {"es": "Juan viene ==de== Barcelona.", "ru": "Хуан едет из Барселоны."}
+        ]},
+        {"type": "note", "title": "Важно", "items": [
+          "**casa** в смысле «мой дом, жильё» — без артикля: **a casa** — домой, **de casa** — из дома, **en casa** — дома.",
+          "Если это просто здание — артикль нужен: **La casa está cerca.** — Дом рядом."
+        ]},
+        {"type": "rule", "text": "**a + el = al**, **de + el = del** — сливаются в одно слово. Всегда: «a el», «de el» — ошибка.", "examples": [
+          {"es": "Voy ==al== cine.", "ru": "Я иду в кино."},
+          {"es": "Vengo ==del== cine.", "ru": "Я иду из кино."},
+          {"es": "Vamos ==al== parque.", "ru": "Мы идём в парк."},
+          {"es": "Él viene ==del== mercado.", "ru": "Он идёт с рынка."},
+          {"es": "Vamos ==a la== estación.", "ru": "Мы едем на вокзал."},
+          {"es": "Salgo ==de la== tienda.", "ru": "Я выхожу из магазина."}
+        ]},
+        {"type": "note", "title": "Важно", "items": [
+          "Сливается только **el**. С остальными артиклями — раздельно: **a la, a los, a las, de la, de los, de las**."
+        ]},
+        {"type": "p", "text": "Три глагола движения. **ir** и **venir** — неправильные, их формы были в уроке 5. **llegar** — обычный глагол на -ar из урока 1."},
+        {"type": "conj", "verb": "ir", "ru": "идти, ехать", "sub": "окончания почти как у глаголов на -ar, но **yo voy**, а **vais** без знака", "rows": [
+          {"who": "yo", "form": "v==oy==", "ru": "я иду", "say": "Yo voy."},
+          {"who": "tú", "form": "v==as==", "ru": "ты идёшь", "say": "Tú vas."},
+          {"who": "él, ella, usted", "form": "v==a==", "ru": "он, она идёт; Вы идёте", "say": "Él va."},
+          {"who": "nosotros, nosotras", "form": "v==amos==", "ru": "мы идём", "say": "Nosotros vamos."},
+          {"who": "vosotros, vosotras", "form": "v==ais==", "ru": "вы идёте", "say": "Vosotros vais."},
+          {"who": "ellos, ellas, ustedes", "form": "v==an==", "ru": "они идут; Вы идёте", "say": "Ellos van."}
+        ]},
+        {"type": "conj", "verb": "venir", "ru": "приходить, идти откуда-то", "sub": "**yo** — с **g**, под ударением **e → ie**", "rows": [
+          {"who": "yo", "form": "ven==g==o", "ru": "я иду, прихожу", "say": "Yo vengo."},
+          {"who": "tú", "form": "v==ie==nes", "ru": "ты идёшь, приходишь", "say": "Tú vienes."},
+          {"who": "él, ella, usted", "form": "v==ie==ne", "ru": "он, она идёт; Вы идёте", "say": "Él viene."},
+          {"who": "nosotros, nosotras", "form": "venimos", "ru": "мы идём, приходим", "say": "Nosotros venimos."},
+          {"who": "vosotros, vosotras", "form": "venís", "ru": "вы идёте, приходите", "say": "Vosotros venís."},
+          {"who": "ellos, ellas, ustedes", "form": "v==ie==nen", "ru": "они идут; Вы идёте", "say": "Ellos vienen."}
+        ]},
+        {"type": "rule", "text": "**ir a** — идти или ехать куда-то.", "examples": [
+          {"es": "Yo voy ==al== parque.", "ru": "Я иду в парк."},
+          {"es": "Ella va ==al== supermercado.", "ru": "Она идёт в супермаркет."},
+          {"es": "¿Vais ==al== teatro?", "ru": "Вы идёте в театр? (друзьям)"},
+          {"es": "¿==Adónde== vas?", "ru": "Куда ты идёшь?"}
+        ]},
+        {"type": "rule", "text": "**venir de** — идти, приходить откуда-то.", "examples": [
+          {"es": "¿==De dónde== vienes?", "ru": "Откуда ты идёшь?"},
+          {"es": "Vengo ==del== banco.", "ru": "Я иду из банка."},
+          {"es": "Ella viene ==de la== universidad.", "ru": "Она идёт из университета."},
+          {"es": "Venimos ==del== hospital.", "ru": "Мы идём из больницы."}
+        ]},
+        {"type": "rule", "text": "**llegar a** — приходить, приезжать, добираться куда-то.", "examples": [
+          {"es": "Yo llego ==a== casa.", "ru": "Я прихожу домой."},
+          {"es": "Llegamos ==al== hotel.", "ru": "Мы приезжаем в отель."},
+          {"es": "Ella llega ==a la== plaza.", "ru": "Она приходит на площадь."},
+          {"es": "¿Cuándo llegas ==a== Madrid?", "ru": "Когда ты приезжаешь в Мадрид?"}
+        ]},
+        {"type": "note", "title": "Вопросы «куда?» и «откуда?»", "items": [
+          "**¿Adónde?** (a + dónde) — куда? **¿De dónde?** — откуда? **¿Dónde?** — где? Предлог стоит перед вопросительным словом. «Куда» можно писать и раздельно: **¿A dónde?**",
+          "Сначала вопросительное слово, потом глагол: **¿De dónde vienes (tú)?** В курсе написано «¿De dónde tu vienes?» — такой порядок слышно на Карибах, а «ты» пишется со знаком: **tú**.",
+          "**ir** — и «идти», и «ехать»: **Voy a Madrid.** — Я еду в Мадрид."
+        ]},
+        {"type": "check", "items": [
+          {"kind": "gap", "before": "Voy", "after": "parque.", "options": ["al", "a el", "del"], "answer": 0, "ru": "Я иду ==в парк==.", "explain": "a + el = **al**. «a el» раздельно не пишут.", "say": "Voy al parque."},
+          {"kind": "gap", "before": "Vengo", "after": "banco.", "options": ["del", "de el", "al"], "answer": 0, "ru": "Я иду ==из банка==.", "explain": "Откуда — **de**, и de + el = **del**.", "say": "Vengo del banco."},
+          {"kind": "gap", "before": "Vamos", "after": "plaza.", "options": ["a la", "al", "de la"], "answer": 0, "ru": "Мы идём ==на площадь==.", "explain": "С **la** не сливается: **a la** plaza.", "say": "Vamos a la plaza."},
+          {"kind": "gap", "before": "Ella viene", "after": "farmacia.", "options": ["de la", "del", "a la"], "answer": 0, "ru": "Она идёт ==из аптеки==.", "explain": "Откуда — **de**. farmacia — женский род: **de la**.", "say": "Ella viene de la farmacia."},
+          {"kind": "gap", "before": "Yo voy a", "options": ["casa", "la casa", "el casa"], "answer": 0, "ru": "Я иду ==домой==.", "explain": "«Домой» — **a casa**, без артикля.", "say": "Yo voy a casa."},
+          {"kind": "gap", "before": "Llegamos", "after": "hotel.", "options": ["al", "del", "a"], "answer": 0, "ru": "Мы приезжаем ==в отель==.", "explain": "Куда — **a**, и a + el = **al**.", "say": "Llegamos al hotel."},
+          {"kind": "gap", "before": "¿De dónde", "after": "tú?", "options": ["vienes", "vas", "vengo"], "answer": 0, "ru": "Откуда ты ==идёшь==?", "explain": "Откуда — **venir de**. С tú — **vienes**.", "say": "¿De dónde vienes tú?"},
+          {"kind": "choice", "q": "Как сказать «Я иду **в** банк»?", "options": ["Voy al banco.", "Vengo del banco.", "Voy del banco."], "answer": 0, "explain": "Куда — **ir a**: voy **al** banco. **Vengo del banco** — «я иду из банка».", "say": "Voy al banco."},
+          {"kind": "choice", "q": "Как по-испански «куда?»", "options": ["¿adónde?", "¿de dónde?", "¿dónde?"], "answer": 0, "explain": "a + dónde = **adónde** — куда? **¿De dónde?** — откуда? **¿Dónde?** — где?", "say": "¿Adónde?"},
+          {"kind": "gap", "before": "Salimos", "after": "casa a las seis.", "options": ["de", "del", "de la"], "answer": 0, "ru": "Мы выходим ==из дома== в шесть.", "explain": "Из дома — **de casa**: без артикля, значит, и сливать не с чем.", "say": "Salimos de casa a las seis."}
+        ]}
+      ]
+    },
+    {
+      "id": "place",
+      "icon": "📍",
+      "short": "Где",
+      "title": "Где: предлоги места",
+      "blocks": [
+        {"type": "p", "text": "Где что находится? Для этого есть предлоги места. Почти все кончаются на **de** — значит, перед **el** снова получится **del**."},
+        {"type": "pairs", "rows": [
+          {"es": "al lado de", "ru": "рядом с, сбоку от — вплотную"},
+          {"es": "cerca de", "ru": "близко от, недалеко от"},
+          {"es": "lejos de", "ru": "далеко от"},
+          {"es": "a la derecha de", "ru": "справа от"},
+          {"es": "a la izquierda de", "ru": "слева от"},
+          {"es": "enfrente de", "ru": "напротив"},
+          {"es": "detrás de", "ru": "за, позади"},
+          {"es": "entre", "ru": "между"},
+          {"es": "en", "ru": "в, на"}
+        ]},
+        {"type": "rule", "text": "Предлог + место. Перед **el** — **del**, перед **la** — **de la**.", "examples": [
+          {"es": "El banco está ==al lado de== la plaza.", "ru": "Банк рядом с площадью."},
+          {"es": "La farmacia está ==cerca del== hotel.", "ru": "Аптека недалеко от отеля."},
+          {"es": "El hospital está ==lejos de== la estación.", "ru": "Больница далеко от вокзала."},
+          {"es": "El bar está ==a la derecha del== teatro.", "ru": "Бар справа от театра."},
+          {"es": "La tienda está ==a la izquierda de== la farmacia.", "ru": "Магазин слева от аптеки."},
+          {"es": "El museo está ==enfrente del== ayuntamiento.", "ru": "Музей напротив мэрии."},
+          {"es": "El aparcamiento está ==detrás del== supermercado.", "ru": "Парковка за супермаркетом."}
+        ]},
+        {"type": "rule", "text": "**entre** — между: **entre** … **y** … Без **de**.", "examples": [
+          {"es": "El banco está ==entre== la farmacia y el bar.", "ru": "Банк между аптекой и баром."},
+          {"es": "La mesilla está ==entre== la cama y la ventana.", "ru": "Тумбочка между кроватью и окном."},
+          {"es": "El sofá está ==entre== los sillones.", "ru": "Диван между креслами."}
+        ]},
+        {"type": "rule", "text": "**en** — в, на: внутри или на поверхности. Тоже без **de**.", "examples": [
+          {"es": "El libro está ==en== la mesa.", "ru": "Книга лежит на столе."},
+          {"es": "Ana está ==en== la cocina.", "ru": "Ана на кухне."},
+          {"es": "La televisión está ==en== el salón.", "ru": "Телевизор стоит в гостиной."},
+          {"es": "Estoy ==en== casa.", "ru": "Я дома."},
+          {"es": "Trabajo ==en== un hospital.", "ru": "Я работаю в больнице."}
+        ]},
+        {"type": "rule", "text": "Если не говоришь, от чего, **de** не нужен: просто **cerca**, **lejos**, **al lado**, **a la derecha**.", "examples": [
+          {"es": "El banco está ==cerca==.", "ru": "Банк рядом."},
+          {"es": "El hotel está ==lejos==.", "ru": "Отель далеко."},
+          {"es": "La farmacia está ==a la derecha==.", "ru": "Аптека справа."},
+          {"es": "El bar está ==al lado==.", "ru": "Бар по соседству."}
+        ]},
+        {"type": "note", "title": "Важно", "items": [
+          "Куда — **a**, где — **en**. По-русски в обоих случаях «в»: **Voy al banco.** — Я иду в банк. **Estoy en el banco.** — Я в банке.",
+          "**en** не сливается: **en el** пишется раздельно. Сливаются только **al** и **del**.",
+          "**cerca de** — недалеко, в том же районе. **al lado de** — совсем рядом, бок о бок.",
+          "**enfrente de** — напротив, лицом к лицу (часто через улицу). «Перед, спереди» — **delante de**, пара к **detrás de**."
+        ]},
+        {"type": "check", "items": [
+          {"kind": "gap", "before": "El banco está", "after": "la plaza.", "options": ["al lado de", "al lado del", "al lado"], "answer": 0, "ru": "Банк ==рядом с== площадью.", "explain": "plaza — женский род: **de la**, ничего не сливается.", "say": "El banco está al lado de la plaza."},
+          {"kind": "gap", "before": "La farmacia está cerca", "after": "hotel.", "options": ["del", "de la", "de el"], "answer": 0, "ru": "Аптека недалеко ==от отеля==.", "explain": "de + el = **del**.", "say": "La farmacia está cerca del hotel."},
+          {"kind": "gap", "before": "El bar está", "after": "la farmacia y el banco.", "options": ["entre", "en", "enfrente de"], "answer": 0, "ru": "Бар ==между== аптекой и банком.", "explain": "Между — **entre … y …**, без de.", "say": "El bar está entre la farmacia y el banco."},
+          {"kind": "gap", "before": "La televisión está", "after": "el salón.", "options": ["en", "a", "de"], "answer": 0, "ru": "Телевизор ==в== гостиной.", "explain": "Где? — **en**. **a** отвечает на вопрос «куда?».", "say": "La televisión está en el salón."},
+          {"kind": "choice", "q": "Что значит **detrás de la casa**?", "options": ["за домом", "перед домом", "в доме"], "answer": 0, "explain": "**detrás de** — за, позади. «Перед домом» — delante de la casa, «в доме» — en la casa.", "say": "detrás de la casa"},
+          {"kind": "gap", "before": "El hotel está a la", "after": "del museo.", "options": ["derecha", "lado", "cerca"], "answer": 0, "ru": "Отель ==справа== от музея.", "explain": "Справа — **a la derecha de**, слева — **a la izquierda de**.", "say": "El hotel está a la derecha del museo."},
+          {"kind": "choice", "q": "Как сказать «Я в банке»?", "options": ["Estoy en el banco.", "Estoy al banco.", "Voy al banco."], "answer": 0, "explain": "Где? — **en el**. **al banco** — «в банк», это куда.", "say": "Estoy en el banco."},
+          {"kind": "gap", "before": "El hospital está", "after": "de aquí.", "options": ["lejos", "entre", "en"], "answer": 0, "ru": "Больница ==далеко== отсюда.", "explain": "**lejos de aquí** — далеко отсюда.", "say": "El hospital está lejos de aquí."},
+          {"kind": "gap", "before": "El parque está", "after": "la universidad.", "options": ["enfrente de", "enfrente del", "en"], "answer": 0, "ru": "Парк ==напротив== университета.", "explain": "universidad — женский род: **de la**, не сливается.", "say": "El parque está enfrente de la universidad."},
+          {"kind": "choice", "q": "Какой предлог **не** сливается с **el**?", "options": ["en", "a", "de"], "answer": 0, "explain": "Сливаются только a + el = **al** и de + el = **del**. **en el** — раздельно.", "say": "en el banco"}
+        ]}
+      ]
+    },
+    {
+      "id": "hay",
+      "icon": "🔍",
+      "short": "estar, hay",
+      "title": "Есть или находится: hay и estar",
+      "blocks": [
+        {"type": "p", "text": "По-русски мы говорим «рядом **есть** банк» и «банк — рядом». По-испански это два разных глагола: **hay** и **estar**. Это главное правило урока."},
+        {"type": "rule", "text": "**estar** — где находится **известный** предмет, «тот самый». Перед предметом — **el, la, los, las**, имя или местоимение.", "examples": [
+          {"es": "==El== banco ==está== cerca de la plaza.", "ru": "Банк недалеко от площади."},
+          {"es": "¿Dónde ==está la== farmacia?", "ru": "Где аптека?"},
+          {"es": "==Los== libros ==están== en la mesa.", "ru": "Книги лежат на столе."},
+          {"es": "==La== silla ==está== detrás de la puerta.", "ru": "Стул стоит за дверью."},
+          {"es": "María ==está== en el hotel.", "ru": "Мария в отеле."},
+          {"es": "Nosotros ==estamos== en el museo.", "ru": "Мы в музее."}
+        ]},
+        {"type": "conj", "verb": "estar", "ru": "находиться, быть", "sub": "как глагол на -ar, но **yo estoy** и ударение на окончании: est__á__s, est__á__, est__á__n", "rows": [
+          {"who": "yo", "form": "est==oy==", "ru": "я нахожусь", "say": "Yo estoy aquí."},
+          {"who": "tú", "form": "est==ás==", "ru": "ты находишься", "say": "Tú estás aquí."},
+          {"who": "él, ella, usted", "form": "est==á==", "ru": "он, она находится; Вы находитесь", "say": "Él está aquí."},
+          {"who": "nosotros, nosotras", "form": "est==amos==", "ru": "мы находимся", "say": "Nosotros estamos aquí."},
+          {"who": "vosotros, vosotras", "form": "est==áis==", "ru": "вы находитесь", "say": "Vosotros estáis aquí."},
+          {"who": "ellos, ellas, ustedes", "form": "est==án==", "ru": "они находятся; Вы находитесь", "say": "Ellos están aquí."}
+        ]},
+        {"type": "note", "title": "Совет", "items": [
+          "**estar** заменяет русские «находится», «стоит», «лежит», «висит»: **El sofá está en el salón.** — Диван стоит в гостиной.",
+          "Предметов несколько — **están**: **Las sillas están en la cocina.** — Стулья на кухне."
+        ]},
+        {"type": "rule", "text": "**hay** — «есть, имеется» **какой-то** предмет: о нём говорим впервые. После **hay** — **un, una, unos, unas** или число.", "examples": [
+          {"es": "Cerca del teatro ==hay un== banco.", "ru": "Рядом с театром есть банк."},
+          {"es": "==Hay una== farmacia en la plaza.", "ru": "На площади есть аптека."},
+          {"es": "¿==Hay un== supermercado cerca?", "ru": "Рядом есть супермаркет?"},
+          {"es": "En la habitación ==hay una== cama y ==una== mesa.", "ru": "В комнате кровать и стол."},
+          {"es": "==Hay unas== tiendas cerca.", "ru": "Рядом есть несколько магазинов."},
+          {"es": "En el salón ==hay dos== sillones.", "ru": "В гостиной два кресла."}
+        ]},
+        {"type": "note", "title": "Важно", "items": [
+          "**hay** не меняется: **hay** un banco, **hay** dos bancos. Это особая форма глагола **haber** — «имеется».",
+          "Не путай: «Банк рядом» — **El banco está cerca.** «Рядом есть банк» — **Hay un banco cerca.**",
+          "**estar** — с **el, la, los, las**. **hay** — с **un, una, unos, unas** и числами. «Hay el banco» и «Un banco está» — так не говорят.",
+          "«Здесь нет аптеки»: после **no hay** артикль обычно не ставят — **No hay farmacia aquí.**"
+        ]},
+        {"type": "p", "text": "**Числа 1–10.** После **hay** часто стоит число — сколько чего есть."},
+        {"type": "pairs", "rows": [
+          {"es": "uno", "ru": "один"},
+          {"es": "dos", "ru": "два"},
+          {"es": "tres", "ru": "три"},
+          {"es": "cuatro", "ru": "четыре"},
+          {"es": "cinco", "ru": "пять"},
+          {"es": "seis", "ru": "шесть"},
+          {"es": "siete", "ru": "семь"},
+          {"es": "ocho", "ru": "восемь"},
+          {"es": "nueve", "ru": "девять"},
+          {"es": "diez", "ru": "десять"}
+        ]},
+        {"type": "rule", "text": "**hay** + число + слово во множественном числе. Число стоит вместо артикля.", "examples": [
+          {"es": "Hay ==tres== sillas en la cocina.", "ru": "На кухне три стула."},
+          {"es": "En la plaza hay ==cuatro== bares.", "ru": "На площади четыре бара."},
+          {"es": "En la ciudad hay ==diez== hoteles.", "ru": "В городе десять отелей."},
+          {"es": "Hay ==dos== camas en el dormitorio.", "ru": "В спальне две кровати."},
+          {"es": "En el salón hay ==ocho== sillas.", "ru": "В гостиной восемь стульев."}
+        ]},
+        {"type": "note", "title": "Важно", "items": [
+          "**uno** — так считают: uno, dos, tres. Перед словом мужского рода — **un**: **un** banco. Перед женским — **una**: **una** silla.",
+          "Поэтому **Hay un banco** — и «есть банк», и «есть один банк»."
+        ]},
+        {"type": "check", "items": [
+          {"kind": "gap", "after": "un banco cerca.", "options": ["Hay", "Está"], "answer": 0, "ru": "Рядом ==есть== банк.", "explain": "**un banco** — какой-то банк, впервые: **hay**.", "say": "Hay un banco cerca."},
+          {"kind": "gap", "before": "El banco", "after": "cerca.", "options": ["está", "hay"], "answer": 0, "ru": "Банк (==находится==) рядом.", "explain": "**el banco** — известный банк: **está**.", "say": "El banco está cerca."},
+          {"kind": "gap", "before": "En la plaza", "after": "una farmacia.", "options": ["hay", "está"], "answer": 0, "ru": "На площади ==есть== аптека.", "explain": "**una farmacia** — какая-то аптека: **hay**.", "say": "En la plaza hay una farmacia."},
+          {"kind": "gap", "before": "Los libros", "after": "en la mesa.", "options": ["están", "está", "hay"], "answer": 0, "ru": "Книги ==лежат== на столе.", "explain": "Книги известные, и их несколько: **están**.", "say": "Los libros están en la mesa."},
+          {"kind": "gap", "before": "Hay", "after": "hotel en la plaza.", "options": ["un", "el", "una"], "answer": 0, "ru": "На площади есть ==отель==.", "explain": "После **hay** — неопределённый артикль: **un hotel**.", "say": "Hay un hotel en la plaza."},
+          {"kind": "gap", "before": "¿Dónde", "after": "el hospital?", "options": ["está", "hay", "es"], "answer": 0, "ru": "Где (==находится==) больница?", "explain": "Где находится известное — **estar**. **es** (от ser) для места здания не подходит.", "say": "¿Dónde está el hospital?"},
+          {"kind": "gap", "before": "En el salón hay", "after": "sillones.", "options": ["dos", "los", "un"], "answer": 0, "ru": "В гостиной ==два== кресла.", "explain": "Сколько — число: **dos sillones**.", "say": "En el salón hay dos sillones."},
+          {"kind": "gap", "before": "Yo", "after": "en casa.", "options": ["estoy", "hay", "está"], "answer": 0, "ru": "Я ==дома==.", "explain": "Кто где — **estar**: yo **estoy**. **hay** не меняется по лицам.", "say": "Yo estoy en casa."},
+          {"kind": "choice", "q": "Как спросить «Здесь рядом есть аптека?»", "options": ["¿Hay una farmacia cerca?", "¿Está una farmacia cerca?", "¿Hay la farmacia cerca?"], "answer": 0, "explain": "Какая-нибудь аптека — **hay una**.", "say": "¿Hay una farmacia cerca?"},
+          {"kind": "gap", "before": "En la cocina hay", "after": "sillas.", "options": ["tres", "las", "una"], "answer": 0, "ru": "На кухне ==три== стула.", "explain": "**tres sillas** — число вместо артикля.", "say": "En la cocina hay tres sillas."}
+        ]}
+      ]
+    },
+    {
+      "id": "phrases",
+      "icon": "💬",
+      "short": "Фразы",
+      "title": "Строим фразы",
+      "blocks": [
+        {"type": "pattern", "mark": "✅", "title": "Где находится: estar", "text": "**Что** (с el, la, los, las) + **está / están** + **где**.", "tiles": [
+          {"t": "El banco", "role": "who", "cap": "что"}, {"t": "está", "role": "verb", "cap": "находится"}, {"t": "cerca de la plaza", "role": "obj", "cap": "где"}, {"t": ".", "role": "mark"}
+        ], "examples": [
+          {"es": "La farmacia está al lado del hotel.", "ru": "Аптека рядом с отелем."},
+          {"es": "El museo está lejos de la estación.", "ru": "Музей далеко от вокзала."},
+          {"es": "Los sillones están en el salón.", "ru": "Кресла стоят в гостиной."},
+          {"es": "El frigorífico está en la cocina.", "ru": "Холодильник стоит на кухне."},
+          {"es": "El colegio está detrás del parque.", "ru": "Школа за парком."},
+          {"es": "Yo estoy en la cafetería.", "ru": "Я в кафе."}
+        ]},
+        {"type": "pattern", "mark": "✅", "title": "Что где есть: hay", "text": "**hay** + **un, una, unos, unas** или число + **что**. Место — в начале или в конце.", "tiles": [
+          {"t": "En la plaza", "role": "obj", "cap": "где"}, {"t": "hay", "role": "verb", "cap": "есть"}, {"t": "un hotel", "role": "who", "cap": "что"}, {"t": ".", "role": "mark"}
+        ], "examples": [
+          {"es": "En la plaza hay un hotel.", "ru": "На площади есть отель."},
+          {"es": "Hay una gasolinera cerca.", "ru": "Рядом есть заправка."},
+          {"es": "Cerca del parque hay un museo.", "ru": "Рядом с парком есть музей."},
+          {"es": "En la cocina hay una mesa y cuatro sillas.", "ru": "На кухне стол и четыре стула."},
+          {"es": "Hay unos bares en la plaza.", "ru": "На площади есть несколько баров."},
+          {"es": "En el dormitorio hay dos camas.", "ru": "В спальне две кровати."}
+        ]},
+        {"type": "pattern", "mark": "✅", "title": "Куда и откуда", "text": "**ir a** — куда, **venir de** — откуда, **llegar a** — куда добираешься.", "tiles": [
+          {"t": "Yo", "role": "who"}, {"t": "voy", "role": "verb"}, {"t": "al parque", "role": "obj", "cap": "куда"}, {"t": ".", "role": "mark"}
+        ], "examples": [
+          {"es": "Ella va a la farmacia.", "ru": "Она идёт в аптеку."},
+          {"es": "Tú vas al restaurante.", "ru": "Ты идёшь в ресторан."},
+          {"es": "Vamos a casa.", "ru": "Мы идём домой."},
+          {"es": "Vengo del mercado.", "ru": "Я иду с рынка."},
+          {"es": "Ellos vienen de la estación.", "ru": "Они едут с вокзала."},
+          {"es": "Llego a la universidad.", "ru": "Я прихожу в университет."}
+        ]},
+        {"type": "pattern", "mark": "❌", "title": "Отрицание", "text": "**no** — прямо перед глаголом: **no está**, **no hay**, **no voy**.", "tiles": [
+          {"t": "El hotel", "role": "who", "cap": "что"}, {"t": "no", "role": "neg"}, {"t": "está", "role": "verb", "cap": "находится"}, {"t": "lejos", "role": "obj", "cap": "где"}, {"t": ".", "role": "mark"}
+        ], "examples": [
+          {"es": "El hotel no está lejos.", "ru": "Отель недалеко."},
+          {"es": "La farmacia no está en la plaza.", "ru": "Аптека не на площади."},
+          {"es": "No voy al teatro.", "ru": "Я не иду в театр."},
+          {"es": "Ellos no van al museo.", "ru": "Они не идут в музей."},
+          {"es": "No estamos en casa.", "ru": "Нас нет дома."},
+          {"es": "No hay farmacia aquí.", "ru": "Здесь нет аптеки."}
+        ]},
+        {"type": "pattern", "mark": "❓", "title": "Вопрос", "text": "Где — **¿Dónde está…?** Есть ли — **¿Hay…?** Куда — **¿Adónde…?** Откуда — **¿De dónde…?**", "tiles": [
+          {"t": "¿", "role": "mark"}, {"t": "Dónde", "role": "q"}, {"t": "está", "role": "verb", "cap": "находится"}, {"t": "el banco", "role": "who", "cap": "что"}, {"t": "?", "role": "mark"}
+        ], "examples": [
+          {"es": "¿Dónde está el banco?", "ru": "Где банк?"},
+          {"es": "¿Hay un bar cerca?", "ru": "Рядом есть бар?"},
+          {"es": "¿Qué hay en la plaza?", "ru": "Что есть на площади?"},
+          {"es": "¿El hotel está lejos?", "ru": "Отель далеко?"},
+          {"es": "¿Adónde vais?", "ru": "Куда вы идёте? (друзьям)"},
+          {"es": "¿De dónde viene usted?", "ru": "Откуда Вы идёте? (вежливо)"}
+        ]},
+        {"type": "note", "title": "Совет", "items": [
+          "В вопросе с **dónde** глагол стоит сразу за ним: **¿Dónde está el banco?** — не «¿Dónde el banco está?».",
+          "Местоимение часто пропускают: **Voy al parque.** — Я иду в парк."
+        ]},
+        {"type": "check", "title": "Собери фразу", "items": [
+          {"kind": "build", "ru": "Аптека напротив отеля.", "answer": ["La", "farmacia", "está", "enfrente", "del", "hotel"], "extra": ["hay", "de"], "say": "La farmacia está enfrente del hotel."},
+          {"kind": "build", "ru": "Рядом есть бар?", "answer": ["Hay", "un", "bar", "cerca"], "extra": ["el", "está"], "question": true, "say": "¿Hay un bar cerca?"},
+          {"kind": "build", "ru": "Я иду в парк.", "answer": ["Voy", "al", "parque"], "extra": ["del", "a"], "say": "Voy al parque."},
+          {"kind": "build", "ru": "Где вокзал?", "answer": ["Dónde", "está", "la", "estación"], "extra": ["hay", "el"], "question": true, "say": "¿Dónde está la estación?"},
+          {"kind": "build", "ru": "В гостиной два кресла.", "answer": ["En", "el", "salón", "hay", "dos", "sillones"], "extra": ["están", "sillón"], "say": "En el salón hay dos sillones."},
+          {"kind": "build", "ru": "Мы идём домой.", "answer": ["Vamos", "a", "casa"], "extra": ["al", "vais"], "say": "Vamos a casa."},
+          {"kind": "build", "ru": "Она идёт из банка.", "answer": ["Ella", "viene", "del", "banco"], "extra": ["va", "al"], "say": "Ella viene del banco."},
+          {"kind": "build", "ru": "Книги лежат на столе.", "answer": ["Los", "libros", "están", "en", "la", "mesa"], "extra": ["hay", "está"], "say": "Los libros están en la mesa."},
+          {"kind": "build", "ru": "Мы не в музее.", "answer": ["No", "estamos", "en", "el", "museo"], "extra": ["al", "hay"], "say": "No estamos en el museo."},
+          {"kind": "build", "ru": "Откуда ты идёшь?", "answer": ["De", "dónde", "vienes"], "extra": ["vas", "adónde"], "question": true, "say": "¿De dónde vienes?"}
+        ]}
+      ]
+    },
+    {
+      "id": "sum",
+      "icon": "📋",
+      "short": "Итог",
+      "title": "Шпаргалка",
+      "blocks": [
+        {"type": "sheet", "cards": [
+          {"kind": "table", "icon": "🏷️", "title": "Артикли", "cols": ["один", "несколько"], "rows": [
+            [{"who": "мужской род", "ru": "какой-то", "form": "==un== banco"}, {"who": "мужской род", "ru": "какие-то", "form": "==unos== bancos"}],
+            [{"who": "женский род", "ru": "какая-то", "form": "==una== plaza"}, {"who": "женский род", "ru": "какие-то", "form": "==unas== plazas"}],
+            [{"who": "мужской род", "ru": "тот самый", "form": "==el== banco"}, {"who": "мужской род", "ru": "те самые", "form": "==los== bancos"}],
+            [{"who": "женский род", "ru": "та самая", "form": "==la== plaza"}, {"who": "женский род", "ru": "те самые", "form": "==las== plazas"}]
+          ], "note": "Впервые, «какой-то» — **un, una**. Уже знаем, «тот самый» — **el, la**."},
+          {"kind": "pairs", "icon": "⚖️", "title": "Род и число", "rows": [
+            {"es": "el banc==o==", "ru": "**-o** — мужской род"},
+            {"es": "la cas==a==", "ru": "**-a** — женский род"},
+            {"es": "la estac==ión==, la universi==dad==", "ru": "**-ión, -dad** — женский род"},
+            {"es": "el sofá, el día, la mano", "ru": "исключения"},
+            {"es": "el parque, el hotel, la catedral", "ru": "**-e**, согласная — запомни род"},
+            {"es": "casa → casa==s==", "ru": "гласная + **-s**"},
+            {"es": "hotel → hotel==es==", "ru": "согласная + **-es**"},
+            {"es": "sill__ó__n → sill__o__nes", "ru": "знак ударения пропал"}
+          ]},
+          {"kind": "pairs", "icon": "🧭", "title": "Куда, откуда, где", "rows": [
+            {"es": "voy ==al== parque", "ru": "иду в парк: a + el = **al**"},
+            {"es": "vengo ==del== banco", "ru": "иду из банка: de + el = **del**"},
+            {"es": "voy ==a la== plaza", "ru": "с **la** не сливается"},
+            {"es": "llego ==a casa==", "ru": "прихожу домой: casa без артикля"},
+            {"es": "estoy ==en== el banco", "ru": "я в банке: где — **en**"},
+            {"es": "¿adónde? ¿de dónde? ¿dónde?", "ru": "куда? откуда? где?"}
+          ]},
+          {"kind": "pairs", "icon": "📍", "title": "Предлоги места", "rows": [
+            {"es": "al lado de", "ru": "рядом с, сбоку"},
+            {"es": "cerca de", "ru": "недалеко от"},
+            {"es": "lejos de", "ru": "далеко от"},
+            {"es": "a la derecha de", "ru": "справа от"},
+            {"es": "a la izquierda de", "ru": "слева от"},
+            {"es": "enfrente de", "ru": "напротив"},
+            {"es": "detrás de", "ru": "за, позади"},
+            {"es": "entre … y …", "ru": "между"},
+            {"es": "en", "ru": "в, на"}
+          ], "note": "Перед **el** — **del**: cerca **del** hotel. Перед **la** — **de la**."},
+          {"kind": "formulas", "icon": "🔍", "title": "estar или hay", "rows": [
+            {"mark": "✅", "tiles": [{"t": "El banco", "role": "who"}, {"t": "está", "role": "verb"}, {"t": "cerca", "role": "obj"}, {"t": ".", "role": "mark"}], "ru": "Банк рядом."},
+            {"mark": "✅", "tiles": [{"t": "Hay", "role": "verb"}, {"t": "un banco", "role": "who"}, {"t": "cerca", "role": "obj"}, {"t": ".", "role": "mark"}], "ru": "Рядом есть банк."},
+            {"mark": "✅", "tiles": [{"t": "En el salón", "role": "obj"}, {"t": "hay", "role": "verb"}, {"t": "dos sillones", "role": "who"}, {"t": ".", "role": "mark"}], "ru": "В гостиной два кресла."},
+            {"mark": "❌", "tiles": [{"t": "El banco", "role": "who"}, {"t": "no", "role": "neg"}, {"t": "está", "role": "verb"}, {"t": "lejos", "role": "obj"}, {"t": ".", "role": "mark"}], "ru": "Банк недалеко."},
+            {"mark": "❓", "tiles": [{"t": "¿", "role": "mark"}, {"t": "Dónde", "role": "q"}, {"t": "está", "role": "verb"}, {"t": "el banco", "role": "who"}, {"t": "?", "role": "mark"}], "ru": "Где банк?"}
+          ], "note": "**el, la** + **está** · **un, una** или число + **hay**. **hay** не меняется."}
+        ]}
+      ]
+    }
+  ]
+}

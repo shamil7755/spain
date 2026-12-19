@@ -1,0 +1,1814 @@
+{
+  "lessonNumber": 13,
+  "title": "Будущее время. Правильные глаголы",
+  "intro": "Как сказать «я буду говорить», «мы поедем», «ты напишешь»: к глаголу целиком добавь окончание — и будущее готово. Ещё в уроке: слова «завтра», «на следующей неделе», «через несколько дней», обороты и «со мной, с тобой». Пробуй сам в «Проверь себя» и «Попробуй сам».",
+  "sections": [
+    {
+      "id": "verb",
+      "icon": "🔮",
+      "short": "Глагол",
+      "title": "Будущее: глагол + окончание",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Будущее время строится проще всех: бери глагол **целиком** — hablar, comer, vivir — и добавляй окончание. Отбрасывать -ar, -er, -ir не нужно."
+        },
+        {
+          "type": "conj",
+          "verb": "hablar",
+          "ru": "говорить",
+          "stem": "hablar",
+          "sub": "весь глагол **hablar** + окончание",
+          "rows": [
+            {
+              "who": "yo",
+              "end": "é",
+              "ru": "я буду говорить",
+              "say": "Yo hablaré."
+            },
+            {
+              "who": "tú",
+              "end": "ás",
+              "ru": "ты будешь говорить",
+              "say": "Tú hablarás."
+            },
+            {
+              "who": "él, ella, usted",
+              "end": "á",
+              "ru": "он, она будет говорить; Вы будете говорить",
+              "say": "Él hablará."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "end": "emos",
+              "ru": "мы будем говорить",
+              "say": "Nosotros hablaremos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "end": "éis",
+              "ru": "вы будете говорить",
+              "say": "Vosotros hablaréis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "end": "án",
+              "ru": "они будут говорить; Вы будете говорить",
+              "say": "Ellos hablarán."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "comer",
+          "ru": "есть",
+          "stem": "comer",
+          "sub": "весь глагол **comer** + те же окончания",
+          "rows": [
+            {
+              "who": "yo",
+              "end": "é",
+              "ru": "я буду есть",
+              "say": "Yo comeré."
+            },
+            {
+              "who": "tú",
+              "end": "ás",
+              "ru": "ты будешь есть",
+              "say": "Tú comerás."
+            },
+            {
+              "who": "él, ella, usted",
+              "end": "á",
+              "ru": "он, она будет есть; Вы будете есть",
+              "say": "Él comerá."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "end": "emos",
+              "ru": "мы будем есть",
+              "say": "Nosotros comeremos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "end": "éis",
+              "ru": "вы будете есть",
+              "say": "Vosotros comeréis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "end": "án",
+              "ru": "они будут есть; Вы будете есть",
+              "say": "Ellos comerán."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "vivir",
+          "ru": "жить",
+          "stem": "vivir",
+          "sub": "весь глагол **vivir** + те же окончания",
+          "rows": [
+            {
+              "who": "yo",
+              "end": "é",
+              "ru": "я буду жить",
+              "say": "Yo viviré."
+            },
+            {
+              "who": "tú",
+              "end": "ás",
+              "ru": "ты будешь жить",
+              "say": "Tú vivirás."
+            },
+            {
+              "who": "él, ella, usted",
+              "end": "á",
+              "ru": "он, она будет жить; Вы будете жить",
+              "say": "Él vivirá."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "end": "emos",
+              "ru": "мы будем жить",
+              "say": "Nosotros viviremos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "end": "éis",
+              "ru": "вы будете жить",
+              "say": "Vosotros viviréis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "end": "án",
+              "ru": "они будут жить; Вы будете жить",
+              "say": "Ellos vivirán."
+            }
+          ]
+        },
+        {
+          "type": "endings",
+          "items": [
+            "-é",
+            "-ás",
+            "-á",
+            "-emos",
+            "-éis",
+            "-án"
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Окончания **одни на всех**: у глаголов на -ar, -er и -ir они одинаковые.",
+            "Ударение всегда на окончании. Поэтому знак стоит во всех формах, **кроме nosotros**: hablar__é__, hablar__á__s, hablar__á__, hablar__e__mos, hablar__é__is, hablar__á__n.",
+            "Без знака смысл меняется: **habla** — он говорит, **habló** — он говорил, **hablará** — он будет говорить."
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Глаголы, которые в настоящем и прошедшем меняются (ir — voy, fui; ser — soy, fui), в будущем идут **по правилу**: глагол + окончание.",
+          "examples": [
+            {
+              "es": "Mañana ==ir==é al cine.",
+              "ru": "Завтра я пойду в кино. (ir: voy, fui)"
+            },
+            {
+              "es": "==Ser==é astronauta.",
+              "ru": "Я буду космонавтом. (ser: soy, fui)"
+            },
+            {
+              "es": "==Estar==emos en casa.",
+              "ru": "Мы будем дома. (estar: estoy, estuve)"
+            },
+            {
+              "es": "Te ==dar==é un regalo.",
+              "ru": "Я подарю тебе подарок. (dar: doy, di)"
+            },
+            {
+              "es": "==Ver==éis el mar.",
+              "ru": "Вы увидите море. (ver: veo, vi)"
+            },
+            {
+              "es": "==Jugar==án al tenis.",
+              "ru": "Они будут играть в теннис. (jugar: juego)"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Совет",
+          "items": [
+            "По-русски будущее бывает двух видов: «буду писать» и «напишу». В испанском форма одна: **escribiré** — и то и другое. Переводи по смыслу.",
+            "Особая основа есть только у десятка глаголов: tener → **tendr**é, hacer → **har**é… Они — в уроке 14."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "Escribiré una carta.",
+              "ru": "Я напишу письмо."
+            },
+            {
+              "es": "Compraremos un coche.",
+              "ru": "Мы купим машину."
+            },
+            {
+              "es": "¿Leerás el artículo?",
+              "ru": "Ты прочитаешь статью?"
+            },
+            {
+              "es": "Ellos venderán la casa.",
+              "ru": "Они продадут дом."
+            },
+            {
+              "es": "Ella estudiará en Madrid.",
+              "ru": "Она будет учиться в Мадриде."
+            },
+            {
+              "es": "¿Abriréis la ventana?",
+              "ru": "Вы откроете окно? (друзьям)"
+            }
+          ]
+        },
+        {
+          "type": "drill",
+          "title": "Попробуй сам",
+          "sub": "весь глагол + окончание будущего",
+          "endings": [
+            "é",
+            "ás",
+            "á",
+            "emos",
+            "éis",
+            "án"
+          ],
+          "persons": [
+            "yo",
+            "tú",
+            "él|ella",
+            "usted",
+            "nosotros",
+            "vosotros",
+            "ellos|ellas",
+            "ustedes"
+          ],
+          "verbs": [
+            {
+              "es": "hablar",
+              "ru": "говорить",
+              "forms": [
+                "hablaré",
+                "hablarás",
+                "hablará",
+                "hablaremos",
+                "hablaréis",
+                "hablarán"
+              ],
+              "ruForms": [
+                "буду говорить",
+                "будешь говорить",
+                "будет говорить",
+                "будем говорить",
+                "будете говорить",
+                "будут говорить"
+              ]
+            },
+            {
+              "es": "trabajar",
+              "ru": "работать",
+              "forms": [
+                "trabajaré",
+                "trabajarás",
+                "trabajará",
+                "trabajaremos",
+                "trabajaréis",
+                "trabajarán"
+              ],
+              "ruForms": [
+                "буду работать",
+                "будешь работать",
+                "будет работать",
+                "будем работать",
+                "будете работать",
+                "будут работать"
+              ]
+            },
+            {
+              "es": "viajar",
+              "ru": "путешествовать",
+              "forms": [
+                "viajaré",
+                "viajarás",
+                "viajará",
+                "viajaremos",
+                "viajaréis",
+                "viajarán"
+              ],
+              "ruForms": [
+                "буду путешествовать",
+                "будешь путешествовать",
+                "будет путешествовать",
+                "будем путешествовать",
+                "будете путешествовать",
+                "будут путешествовать"
+              ]
+            },
+            {
+              "es": "comer",
+              "ru": "есть",
+              "forms": [
+                "comeré",
+                "comerás",
+                "comerá",
+                "comeremos",
+                "comeréis",
+                "comerán"
+              ],
+              "ruForms": [
+                "буду есть",
+                "будешь есть",
+                "будет есть",
+                "будем есть",
+                "будете есть",
+                "будут есть"
+              ]
+            },
+            {
+              "es": "beber",
+              "ru": "пить",
+              "forms": [
+                "beberé",
+                "beberás",
+                "beberá",
+                "beberemos",
+                "beberéis",
+                "beberán"
+              ],
+              "ruForms": [
+                "буду пить",
+                "будешь пить",
+                "будет пить",
+                "будем пить",
+                "будете пить",
+                "будут пить"
+              ]
+            },
+            {
+              "es": "leer",
+              "ru": "читать",
+              "forms": [
+                "leeré",
+                "leerás",
+                "leerá",
+                "leeremos",
+                "leeréis",
+                "leerán"
+              ],
+              "ruForms": [
+                "буду читать",
+                "будешь читать",
+                "будет читать",
+                "будем читать",
+                "будете читать",
+                "будут читать"
+              ]
+            },
+            {
+              "es": "vivir",
+              "ru": "жить",
+              "forms": [
+                "viviré",
+                "vivirás",
+                "vivirá",
+                "viviremos",
+                "viviréis",
+                "vivirán"
+              ],
+              "ruForms": [
+                "буду жить",
+                "будешь жить",
+                "будет жить",
+                "будем жить",
+                "будете жить",
+                "будут жить"
+              ]
+            },
+            {
+              "es": "escribir",
+              "ru": "писать",
+              "forms": [
+                "escribiré",
+                "escribirás",
+                "escribirá",
+                "escribiremos",
+                "escribiréis",
+                "escribirán"
+              ],
+              "ruForms": [
+                "буду писать",
+                "будешь писать",
+                "будет писать",
+                "будем писать",
+                "будете писать",
+                "будут писать"
+              ]
+            },
+            {
+              "es": "ir",
+              "ru": "идти, ехать",
+              "forms": [
+                "iré",
+                "irás",
+                "irá",
+                "iremos",
+                "iréis",
+                "irán"
+              ],
+              "ruForms": [
+                "пойду",
+                "пойдёшь",
+                "пойдёт",
+                "пойдём",
+                "пойдёте",
+                "пойдут"
+              ]
+            },
+            {
+              "es": "ser",
+              "ru": "быть",
+              "forms": [
+                "seré",
+                "serás",
+                "será",
+                "seremos",
+                "seréis",
+                "serán"
+              ],
+              "ruForms": [
+                "буду",
+                "будешь",
+                "будет",
+                "будем",
+                "будете",
+                "будут"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "ending",
+              "who": "yo",
+              "stem": "hablar",
+              "options": [
+                "é",
+                "o",
+                "á"
+              ],
+              "answer": 0,
+              "ru": "я буду говорить",
+              "explain": "**-o** — это настоящее: hablo — я говорю.",
+              "say": "Yo hablaré."
+            },
+            {
+              "kind": "ending",
+              "who": "nosotros",
+              "stem": "comer",
+              "options": [
+                "éis",
+                "emos",
+                "án"
+              ],
+              "answer": 1,
+              "ru": "мы будем есть",
+              "explain": "У **nosotros** — единственная форма без знака: comer__e__mos.",
+              "say": "Nosotros comeremos."
+            },
+            {
+              "kind": "ending",
+              "who": "ellos",
+              "stem": "vivir",
+              "options": [
+                "á",
+                "án",
+                "emos"
+              ],
+              "answer": 1,
+              "ru": "они будут жить",
+              "say": "Ellos vivirán."
+            },
+            {
+              "kind": "ending",
+              "who": "tú",
+              "stem": "escribir",
+              "options": [
+                "ás",
+                "á",
+                "éis"
+              ],
+              "answer": 0,
+              "ru": "ты будешь писать",
+              "say": "Tú escribirás."
+            },
+            {
+              "kind": "ending",
+              "who": "vosotros",
+              "stem": "viajar",
+              "options": [
+                "án",
+                "ás",
+                "éis"
+              ],
+              "answer": 2,
+              "ru": "вы будете путешествовать",
+              "say": "Vosotros viajaréis."
+            },
+            {
+              "kind": "ending",
+              "who": "usted",
+              "stem": "trabajar",
+              "options": [
+                "ás",
+                "á",
+                "éis"
+              ],
+              "answer": 1,
+              "ru": "Вы будете работать (вежливо)",
+              "explain": "С **usted** — как с **él**.",
+              "say": "Usted trabajará."
+            },
+            {
+              "kind": "stress",
+              "word": "ha·bla·ré",
+              "answer": 2,
+              "ru": "я буду говорить",
+              "explain": "В будущем ударение всегда на окончании.",
+              "say": "hablaré"
+            },
+            {
+              "kind": "stress",
+              "word": "co·me·re·mos",
+              "answer": 2,
+              "ru": "мы будем есть",
+              "explain": "Кончается на **s** → предпоследний слог. Знак не нужен.",
+              "say": "comeremos"
+            },
+            {
+              "kind": "choice",
+              "q": "Что значит **trabajará**?",
+              "options": [
+                "он работает",
+                "он работал",
+                "он будет работать"
+              ],
+              "answer": 2,
+              "explain": "trabaja — работает, trabajó — работал, trabajará — будет работать.",
+              "say": "trabajará"
+            },
+            {
+              "kind": "choice",
+              "q": "Как сказать «мы пойдём»?",
+              "options": [
+                "vamos",
+                "iremos",
+                "fuimos"
+              ],
+              "answer": 1,
+              "explain": "**ir** в будущем — по правилу: ir + emos. vamos — идём, fuimos — ходили.",
+              "say": "iremos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "icon": "⏰",
+      "short": "Когда",
+      "title": "Когда? Слова будущего",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Эти слова сразу говорят: речь о будущем. Обычно их ставят в начало или в конец фразы — правильно и так, и так."
+        },
+        {
+          "type": "pairs",
+          "rows": [
+            {
+              "es": "mañana",
+              "ru": "завтра"
+            },
+            {
+              "es": "la semana que viene",
+              "ru": "на следующей неделе"
+            },
+            {
+              "es": "el mes que viene",
+              "ru": "в следующем месяце"
+            },
+            {
+              "es": "el año que viene",
+              "ru": "в следующем году"
+            },
+            {
+              "es": "dentro de unos días",
+              "ru": "через несколько дней"
+            },
+            {
+              "es": "más tarde",
+              "ru": "позже"
+            },
+            {
+              "es": "pronto",
+              "ru": "скоро"
+            },
+            {
+              "es": "después",
+              "ru": "потом"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Слово времени + глагол в будущем:",
+          "examples": [
+            {
+              "es": "Mañana iremos al cine.",
+              "ru": "Завтра мы пойдём в кино."
+            },
+            {
+              "es": "Yo te escribiré la semana que viene.",
+              "ru": "Я напишу тебе на следующей неделе."
+            },
+            {
+              "es": "El año que viene él viajará por Argentina.",
+              "ru": "В следующем году он будет путешествовать по Аргентине."
+            },
+            {
+              "es": "El mes que viene compraremos un coche.",
+              "ru": "В следующем месяце мы купим машину."
+            },
+            {
+              "es": "Dentro de unos días volveré a casa.",
+              "ru": "Через несколько дней я вернусь домой."
+            },
+            {
+              "es": "Te llamaré más tarde.",
+              "ru": "Я позвоню тебе позже."
+            },
+            {
+              "es": "Pronto terminaré el artículo.",
+              "ru": "Скоро я закончу статью."
+            },
+            {
+              "es": "Trabajaremos y después descansaremos.",
+              "ru": "Мы поработаем, а потом отдохнём."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "**que viene** — «который идёт к нам»: la semana que viene — неделя, которая наступает. Так можно с любым сроком: **el verano que viene** — следующим летом, **el lunes que viene** — в следующий понедельник.",
+            "**dentro de** + срок = «через»: dentro de dos días — через два дня, dentro de un año — через год. Наоборот, «назад» — **hace**: hace dos años — два года назад (урок 8).",
+            "**mañana** значит ещё и «утро»: mañana por la mañana — завтра утром."
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**siempre** — всегда, **nunca** — никогда. Если **nunca** стоит перед глаголом, **no** не нужно. Если после глагола — нужно **no** перед глаголом.",
+          "examples": [
+            {
+              "es": "Nunca fumaré.",
+              "ru": "Я никогда не буду курить."
+            },
+            {
+              "es": "No fumaré nunca.",
+              "ru": "Я никогда не буду курить."
+            },
+            {
+              "es": "Nunca venderemos la casa.",
+              "ru": "Мы никогда не продадим дом."
+            },
+            {
+              "es": "Él no comprenderá nunca el problema.",
+              "ru": "Он никогда не поймёт эту проблему."
+            },
+            {
+              "es": "Siempre te ayudaré.",
+              "ru": "Я всегда буду тебе помогать."
+            },
+            {
+              "es": "Ella siempre recordará este día.",
+              "ru": "Она всегда будет помнить этот день."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Совет",
+          "items": [
+            "По-русски «никогда **не**» — всегда с «не». По-испански **nunca** впереди — уже отрицание: «Nunca no fumaré» — ошибка."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "",
+              "after": "iremos al mar.",
+              "options": [
+                "Ayer",
+                "El año que viene",
+                "Hace un año"
+              ],
+              "answer": 1,
+              "ru": "==В следующем году== мы поедем на море.",
+              "explain": "ayer и hace un año — про прошлое, а iremos — будущее.",
+              "say": "El año que viene iremos al mar."
+            },
+            {
+              "kind": "gap",
+              "before": "Te llamaré más",
+              "after": "",
+              "options": [
+                "tarde",
+                "después",
+                "nunca"
+              ],
+              "answer": 0,
+              "ru": "Я позвоню тебе ==позже==.",
+              "say": "Te llamaré más tarde."
+            },
+            {
+              "kind": "gap",
+              "before": "Volveremos",
+              "after": "unos días.",
+              "options": [
+                "hace",
+                "dentro de",
+                "que viene"
+              ],
+              "answer": 1,
+              "ru": "Мы вернёмся ==через== несколько дней.",
+              "explain": "«через» — **dentro de**, «назад» — **hace**.",
+              "say": "Volveremos dentro de unos días."
+            },
+            {
+              "kind": "gap",
+              "before": "Compraré un coche el mes",
+              "after": "",
+              "options": [
+                "que viene",
+                "pasado",
+                "pronto"
+              ],
+              "answer": 0,
+              "ru": "Я куплю машину в ==следующем== месяце.",
+              "explain": "el mes pasado — в прошлом месяце (урок 8).",
+              "say": "Compraré un coche el mes que viene."
+            },
+            {
+              "kind": "gap",
+              "before": "Nunca",
+              "after": "en casa.",
+              "options": [
+                "fumaré",
+                "no fumaré",
+                "fumará"
+              ],
+              "answer": 0,
+              "ru": "Я ==никогда не буду курить== дома.",
+              "explain": "**nunca** перед глаголом — без **no**.",
+              "say": "Nunca fumaré en casa."
+            },
+            {
+              "kind": "gap",
+              "before": "",
+              "after": "beberé café nunca.",
+              "options": [
+                "No",
+                "Nunca",
+                "Siempre"
+              ],
+              "answer": 0,
+              "ru": "Я ==никогда не== буду пить кофе.",
+              "explain": "**nunca** после глагола — тогда **no** перед глаголом.",
+              "say": "No beberé café nunca."
+            },
+            {
+              "kind": "choice",
+              "q": "Как сказать «скоро»?",
+              "options": [
+                "pronto",
+                "tarde",
+                "después"
+              ],
+              "answer": 0,
+              "explain": "tarde — поздно, después — потом.",
+              "say": "pronto"
+            },
+            {
+              "kind": "choice",
+              "q": "**El lunes que viene** — это…",
+              "options": [
+                "в прошлый понедельник",
+                "в следующий понедельник",
+                "каждый понедельник"
+              ],
+              "answer": 1,
+              "explain": "**que viene** — «который наступает».",
+              "say": "el lunes que viene"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fixed",
+      "icon": "🎾",
+      "short": "Обороты",
+      "title": "Устойчивые сочетания",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Три оборота урока. Запоминай их целиком — предлоги здесь не такие, как в русском."
+        },
+        {
+          "type": "pairs",
+          "rows": [
+            {
+              "es": "estar de vacaciones",
+              "ru": "быть в отпуске"
+            },
+            {
+              "es": "jugar al tenis",
+              "ru": "играть в теннис"
+            },
+            {
+              "es": "para siempre",
+              "ru": "навсегда"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**estar de vacaciones** — быть в отпуске. Меняется только **estar**: estaré, estarás, estará…",
+          "examples": [
+            {
+              "es": "El mes que viene estaré de vacaciones.",
+              "ru": "В следующем месяце я буду в отпуске."
+            },
+            {
+              "es": "¿Cuándo estarás de vacaciones?",
+              "ru": "Когда ты будешь в отпуске?"
+            },
+            {
+              "es": "Dentro de unos días estaremos de vacaciones.",
+              "ru": "Через несколько дней мы будем в отпуске."
+            },
+            {
+              "es": "Mis padres estarán de vacaciones en el mar.",
+              "ru": "Мои родители будут отдыхать на море."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**jugar a** + игра. А **a + el** сливаются в **al**: jugar **al** tenis. В будущем jugar — по правилу: jugaré.",
+          "examples": [
+            {
+              "es": "Mañana jugaremos al tenis.",
+              "ru": "Завтра мы будем играть в теннис."
+            },
+            {
+              "es": "¿Jugarás al tenis conmigo?",
+              "ru": "Ты сыграешь со мной в теннис?"
+            },
+            {
+              "es": "Ellos jugarán al tenis más tarde.",
+              "ru": "Они поиграют в теннис позже."
+            },
+            {
+              "es": "Nunca jugaré al tenis con él.",
+              "ru": "Я никогда не буду играть с ним в теннис."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**para siempre** — навсегда. Обычно в конце фразы.",
+          "examples": [
+            {
+              "es": "Viviremos aquí para siempre.",
+              "ru": "Мы будем жить здесь всегда."
+            },
+            {
+              "es": "Recordaré este día para siempre.",
+              "ru": "Я навсегда запомню этот день."
+            },
+            {
+              "es": "Guardaré la carta para siempre.",
+              "ru": "Я сохраню письмо навсегда."
+            },
+            {
+              "es": "¿Vivirás en España para siempre?",
+              "ru": "Ты будешь жить в Испании всегда?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "В отпуске — **de** vacaciones, не «en vacaciones». И **vacaciones** всегда во множественном числе.",
+            "**siempre** — всегда (каждый раз), **para siempre** — навсегда (раз и до конца).",
+            "**jugar** — про игры и спорт. Играть на гитаре — другой глагол, **tocar**: он будет в уроке 14."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "Mañana estaré",
+              "after": "vacaciones.",
+              "options": [
+                "en",
+                "de",
+                "a"
+              ],
+              "answer": 1,
+              "ru": "Завтра я буду ==в отпуске==.",
+              "explain": "Оборот целиком: **estar de vacaciones**.",
+              "say": "Mañana estaré de vacaciones."
+            },
+            {
+              "kind": "gap",
+              "before": "¿Jugarás",
+              "after": "tenis?",
+              "options": [
+                "el",
+                "al",
+                "a"
+              ],
+              "answer": 1,
+              "ru": "Ты будешь играть ==в теннис==?",
+              "explain": "**a + el = al**: jugar al tenis.",
+              "say": "¿Jugarás al tenis?"
+            },
+            {
+              "kind": "gap",
+              "before": "Viviremos en Madrid",
+              "after": "",
+              "options": [
+                "siempre para",
+                "para siempre",
+                "nunca"
+              ],
+              "answer": 1,
+              "ru": "Мы будем жить в Мадриде ==всегда==.",
+              "say": "Viviremos en Madrid para siempre."
+            },
+            {
+              "kind": "choice",
+              "q": "Как сказать «Мы будем в отпуске»?",
+              "options": [
+                "Estaremos de vacaciones.",
+                "Seremos de vacaciones.",
+                "Estaremos en vacaciones."
+              ],
+              "answer": 0,
+              "explain": "Где мы — **estar**, и оборот с **de**.",
+              "say": "Estaremos de vacaciones."
+            },
+            {
+              "kind": "choice",
+              "q": "Что значит **para siempre**?",
+              "options": [
+                "всегда, каждый раз",
+                "навсегда",
+                "никогда"
+              ],
+              "answer": 1,
+              "explain": "«всегда, каждый раз» — просто **siempre**.",
+              "say": "para siempre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "con",
+      "icon": "👫",
+      "short": "Со мной",
+      "title": "Со мной, с тобой: conmigo, contigo",
+      "blocks": [
+        {
+          "type": "rule",
+          "text": "Предлог **con** — «с». С **yo** и **tú** он сливается в одно слово:",
+          "examples": [
+            {
+              "es": "con + yo = ==conmigo==",
+              "ru": "со мной",
+              "say": "conmigo"
+            },
+            {
+              "es": "con + tú = ==contigo==",
+              "ru": "с тобой",
+              "say": "contigo"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "С остальными местоимениями — как обычно, отдельными словами:"
+        },
+        {
+          "type": "pairs",
+          "rows": [
+            {
+              "es": "con él, con ella",
+              "ru": "с ним, с ней"
+            },
+            {
+              "es": "con usted",
+              "ru": "с Вами (вежливо, одному)"
+            },
+            {
+              "es": "con nosotros, con nosotras",
+              "ru": "с нами"
+            },
+            {
+              "es": "con vosotros, con vosotras",
+              "ru": "с вами"
+            },
+            {
+              "es": "con ellos, con ellas",
+              "ru": "с ними"
+            },
+            {
+              "es": "con ustedes",
+              "ru": "с Вами (вежливо, нескольким)"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "¿Tú jugarás al tenis ==conmigo==?",
+              "ru": "Ты сыграешь со мной в теннис?"
+            },
+            {
+              "es": "Mañana él irá al cine ==contigo==.",
+              "ru": "Завтра он пойдёт с тобой в кино."
+            },
+            {
+              "es": "¿Viajarás ==conmigo==?",
+              "ru": "Ты поедешь со мной?"
+            },
+            {
+              "es": "Hablaré ==contigo== más tarde.",
+              "ru": "Я поговорю с тобой позже."
+            },
+            {
+              "es": "¿Quién estudiará ==contigo==?",
+              "ru": "Кто будет учиться с тобой?"
+            },
+            {
+              "es": "Ella no bailará ==conmigo==.",
+              "ru": "Она не будет танцевать со мной."
+            },
+            {
+              "es": "Ellos vivirán con nosotros.",
+              "ru": "Они будут жить с нами."
+            },
+            {
+              "es": "Mañana hablaremos con usted.",
+              "ru": "Завтра мы поговорим с Вами."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Нельзя «con yo», «con tú» — только **conmigo** и **contigo**.",
+            "**conmigo**, **contigo** обычно стоят в конце фразы или сразу после глагола: Viajarás conmigo. — Ты поедешь со мной."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "¿Irás al cine",
+              "after": "",
+              "options": [
+                "con yo",
+                "conmigo",
+                "con me"
+              ],
+              "answer": 1,
+              "ru": "Ты пойдёшь в кино ==со мной==?",
+              "say": "¿Irás al cine conmigo?"
+            },
+            {
+              "kind": "gap",
+              "before": "Mañana hablaré",
+              "after": "",
+              "options": [
+                "contigo",
+                "con tú",
+                "con te"
+              ],
+              "answer": 0,
+              "ru": "Завтра я поговорю ==с тобой==.",
+              "say": "Mañana hablaré contigo."
+            },
+            {
+              "kind": "gap",
+              "before": "Ana viajará",
+              "after": "",
+              "options": [
+                "con él",
+                "conél",
+                "con lo"
+              ],
+              "answer": 0,
+              "ru": "Ана поедет ==с ним==.",
+              "explain": "Слитно — только **conmigo** и **contigo**. Остальные — отдельно.",
+              "say": "Ana viajará con él."
+            },
+            {
+              "kind": "gap",
+              "before": "¿Bailarás",
+              "after": "",
+              "options": [
+                "contigo",
+                "conmigo",
+                "con yo"
+              ],
+              "answer": 1,
+              "ru": "Ты потанцуешь ==со мной==?",
+              "explain": "«со мной» — **conmigo**, «с тобой» — **contigo**.",
+              "say": "¿Bailarás conmigo?"
+            },
+            {
+              "kind": "choice",
+              "q": "Как сказать «с Вами» (вежливо, одному)?",
+              "options": [
+                "contigo",
+                "con usted",
+                "con vosotros"
+              ],
+              "answer": 1,
+              "explain": "**contigo** — только «с тобой».",
+              "say": "con usted"
+            },
+            {
+              "kind": "choice",
+              "q": "Как сказать «Они будут жить с нами»?",
+              "options": [
+                "Ellos vivirán con nosotros.",
+                "Ellos vivirán connosotros.",
+                "Ellos vivirán conmigo."
+              ],
+              "answer": 0,
+              "explain": "С **nosotros** — отдельно: con nosotros.",
+              "say": "Ellos vivirán con nosotros."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases",
+      "icon": "💬",
+      "short": "Фразы",
+      "title": "Строим фразы",
+      "blocks": [
+        {
+          "type": "pattern",
+          "mark": "✅",
+          "title": "Утверждение",
+          "text": "**Когда** + **кто** + **что сделает**. Слово времени можно поставить и в конец.",
+          "tiles": [
+            {
+              "t": "Mañana",
+              "role": "obj",
+              "cap": "когда"
+            },
+            {
+              "t": "yo",
+              "role": "who"
+            },
+            {
+              "t": "trabajaré",
+              "role": "verb"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "Mañana yo trabajaré.",
+              "ru": "Завтра я буду работать."
+            },
+            {
+              "es": "La semana que viene viajaremos.",
+              "ru": "На следующей неделе мы будем путешествовать."
+            },
+            {
+              "es": "Ella escribirá un artículo.",
+              "ru": "Она напишет статью."
+            },
+            {
+              "es": "Pronto comeremos.",
+              "ru": "Скоро мы будем есть."
+            },
+            {
+              "es": "El año que viene ellos vivirán en Madrid.",
+              "ru": "В следующем году они будут жить в Мадриде."
+            },
+            {
+              "es": "Te llamaré mañana.",
+              "ru": "Я позвоню тебе завтра."
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "❌",
+          "title": "Отрицание",
+          "text": "**no** — прямо перед глаголом. Если перед глаголом есть **te**, **le**…, то **no** ставь перед ними.",
+          "tiles": [
+            {
+              "t": "Yo",
+              "role": "who"
+            },
+            {
+              "t": "no",
+              "role": "neg"
+            },
+            {
+              "t": "trabajaré",
+              "role": "verb"
+            },
+            {
+              "t": "mañana",
+              "role": "obj",
+              "cap": "когда"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "Yo no trabajaré mañana.",
+              "ru": "Я не буду работать завтра."
+            },
+            {
+              "es": "Ella no comerá carne.",
+              "ru": "Она не будет есть мясо."
+            },
+            {
+              "es": "No te escribiré.",
+              "ru": "Я не буду тебе писать."
+            },
+            {
+              "es": "Nosotros no venderemos el coche.",
+              "ru": "Мы не продадим машину."
+            },
+            {
+              "es": "Ellos no jugarán al tenis.",
+              "ru": "Они не будут играть в теннис."
+            },
+            {
+              "es": "Nunca beberé cerveza.",
+              "ru": "Я никогда не буду пить пиво."
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "❓",
+          "title": "Вопрос",
+          "text": "Те же слова в знаках **¿…?** — голос в конце идёт вверх.",
+          "tiles": [
+            {
+              "t": "¿",
+              "role": "mark"
+            },
+            {
+              "t": "Tú",
+              "role": "who"
+            },
+            {
+              "t": "viajarás",
+              "role": "verb"
+            },
+            {
+              "t": "el año que viene",
+              "role": "obj",
+              "cap": "когда"
+            },
+            {
+              "t": "?",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¿Tú viajarás el año que viene?",
+              "ru": "Ты будешь путешествовать в следующем году?"
+            },
+            {
+              "es": "¿Comerás conmigo?",
+              "ru": "Ты поешь со мной?"
+            },
+            {
+              "es": "¿Usted estará en casa mañana?",
+              "ru": "Вы будете дома завтра? (вежливо)"
+            },
+            {
+              "es": "¿Ellos llegarán pronto?",
+              "ru": "Они скоро приедут?"
+            },
+            {
+              "es": "¿Leeréis el artículo?",
+              "ru": "Вы прочитаете статью? (друзьям)"
+            },
+            {
+              "es": "¿No beberás café?",
+              "ru": "Ты не будешь пить кофе?"
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "🔎",
+          "title": "Вопрос со словом",
+          "text": "Вопросительное слово — первым, сразу за ним глагол. Местоимение — после глагола или вовсе без него.",
+          "tiles": [
+            {
+              "t": "¿",
+              "role": "mark"
+            },
+            {
+              "t": "Cuándo",
+              "role": "q"
+            },
+            {
+              "t": "volverás",
+              "role": "verb"
+            },
+            {
+              "t": "tú",
+              "role": "who"
+            },
+            {
+              "t": "?",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¿Cuándo volverás tú?",
+              "ru": "Когда ты вернёшься?"
+            },
+            {
+              "es": "¿Dónde vivirás el año que viene?",
+              "ru": "Где ты будешь жить в следующем году?"
+            },
+            {
+              "es": "¿Qué comeremos mañana?",
+              "ru": "Что мы будем есть завтра?"
+            },
+            {
+              "es": "¿Quién pagará la cena?",
+              "ru": "Кто заплатит за ужин?"
+            },
+            {
+              "es": "¿Cómo viajaréis?",
+              "ru": "Как вы поедете? (друзьям)"
+            },
+            {
+              "es": "¿Por qué no estudiará él?",
+              "ru": "Почему он не будет учиться?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Совет",
+          "items": [
+            "Местоимение часто пропускают: окончание и так говорит, кто. **Viajaremos.** — Мы будем путешествовать.",
+            "«Заплатить за ужин» — без предлога: **pagar la cena**."
+          ]
+        },
+        {
+          "type": "check",
+          "title": "Собери фразу",
+          "items": [
+            {
+              "kind": "build",
+              "ru": "Я буду работать.",
+              "answer": [
+                "Yo",
+                "trabajaré"
+              ],
+              "extra": [
+                "trabajo",
+                "trabajará"
+              ],
+              "say": "Yo trabajaré."
+            },
+            {
+              "kind": "build",
+              "ru": "Мы будем жить в Мадриде.",
+              "answer": [
+                "Nosotros",
+                "viviremos",
+                "en",
+                "Madrid"
+              ],
+              "extra": [
+                "vivimos",
+                "viviréis"
+              ],
+              "say": "Nosotros viviremos en Madrid."
+            },
+            {
+              "kind": "build",
+              "ru": "Ты напишешь письмо?",
+              "answer": [
+                "Tú",
+                "escribirás",
+                "una",
+                "carta"
+              ],
+              "extra": [
+                "escribes",
+                "escribirá"
+              ],
+              "question": true,
+              "say": "¿Tú escribirás una carta?"
+            },
+            {
+              "kind": "build",
+              "ru": "Она не будет есть мясо.",
+              "answer": [
+                "Ella",
+                "no",
+                "comerá",
+                "carne"
+              ],
+              "extra": [
+                "come",
+                "comeré"
+              ],
+              "say": "Ella no comerá carne."
+            },
+            {
+              "kind": "build",
+              "ru": "Когда ты вернёшься?",
+              "answer": [
+                "Cuándo",
+                "volverás"
+              ],
+              "extra": [
+                "vuelves",
+                "volverá"
+              ],
+              "question": true,
+              "say": "¿Cuándo volverás?"
+            },
+            {
+              "kind": "build",
+              "ru": "Я никогда не буду курить.",
+              "answer": [
+                "Nunca",
+                "fumaré"
+              ],
+              "extra": [
+                "fumo",
+                "fumará"
+              ],
+              "say": "Nunca fumaré."
+            },
+            {
+              "kind": "build",
+              "ru": "Мы будем играть в теннис.",
+              "answer": [
+                "Nosotros",
+                "jugaremos",
+                "al",
+                "tenis"
+              ],
+              "extra": [
+                "el",
+                "jugamos"
+              ],
+              "say": "Nosotros jugaremos al tenis."
+            },
+            {
+              "kind": "build",
+              "ru": "Ты пойдёшь со мной?",
+              "answer": [
+                "Irás",
+                "conmigo"
+              ],
+              "extra": [
+                "contigo",
+                "vas"
+              ],
+              "question": true,
+              "say": "¿Irás conmigo?"
+            },
+            {
+              "kind": "build",
+              "ru": "Они будут в отпуске.",
+              "answer": [
+                "Ellos",
+                "estarán",
+                "de",
+                "vacaciones"
+              ],
+              "extra": [
+                "en",
+                "están"
+              ],
+              "say": "Ellos estarán de vacaciones."
+            },
+            {
+              "kind": "build",
+              "ru": "Вы будете путешествовать? (вежливо, одному)",
+              "answer": [
+                "Usted",
+                "viajará"
+              ],
+              "extra": [
+                "viajarás",
+                "viajaréis"
+              ],
+              "question": true,
+              "say": "¿Usted viajará?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "icon": "📋",
+      "short": "Итог",
+      "title": "Шпаргалка",
+      "blocks": [
+        {
+          "type": "sheet",
+          "cards": [
+            {
+              "kind": "table",
+              "icon": "🔮",
+              "title": "Будущее: весь глагол + окончание",
+              "cols": [
+                "один",
+                "несколько"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "hablar==é=="
+                  },
+                  {
+                    "who": "nosotros, nosotras",
+                    "ru": "мы",
+                    "form": "hablar==emos=="
+                  }
+                ],
+                [
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "hablar==ás=="
+                  },
+                  {
+                    "who": "vosotros, vosotras",
+                    "ru": "вы",
+                    "form": "hablar==éis=="
+                  }
+                ],
+                [
+                  {
+                    "who": "él, ella, usted",
+                    "ru": "он, она, Вы",
+                    "form": "hablar==á=="
+                  },
+                  {
+                    "who": "ellos, ellas, ustedes",
+                    "ru": "они, Вы",
+                    "form": "hablar==án=="
+                  }
+                ]
+              ],
+              "note": "Так же у -er и -ir: comer==é==, vivir==é==. И у ir, ser, estar, dar, ver: ir==é==, ser==é==, estar==é==. Знак — везде, кроме **nosotros**."
+            },
+            {
+              "kind": "formulas",
+              "icon": "💬",
+              "title": "Фразы",
+              "rows": [
+                {
+                  "mark": "✅",
+                  "tiles": [
+                    {
+                      "t": "Mañana",
+                      "role": "obj"
+                    },
+                    {
+                      "t": "trabajaré",
+                      "role": "verb"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Завтра я буду работать."
+                },
+                {
+                  "mark": "❌",
+                  "tiles": [
+                    {
+                      "t": "No",
+                      "role": "neg"
+                    },
+                    {
+                      "t": "trabajaré",
+                      "role": "verb"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Я не буду работать."
+                },
+                {
+                  "mark": "🚫",
+                  "tiles": [
+                    {
+                      "t": "Nunca",
+                      "role": "neg"
+                    },
+                    {
+                      "t": "fumaré",
+                      "role": "verb"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Я никогда не буду курить."
+                },
+                {
+                  "mark": "❓",
+                  "tiles": [
+                    {
+                      "t": "¿",
+                      "role": "mark"
+                    },
+                    {
+                      "t": "Trabajarás",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "mañana",
+                      "role": "obj"
+                    },
+                    {
+                      "t": "?",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Ты будешь работать завтра?"
+                },
+                {
+                  "mark": "🔎",
+                  "tiles": [
+                    {
+                      "t": "¿",
+                      "role": "mark"
+                    },
+                    {
+                      "t": "Cuándo",
+                      "role": "q"
+                    },
+                    {
+                      "t": "volverás",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "?",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Когда ты вернёшься?"
+                }
+              ],
+              "note": "**nunca** перед глаголом — без **no**: Nunca fumaré = No fumaré nunca."
+            },
+            {
+              "kind": "pairs",
+              "icon": "⏰",
+              "title": "Когда",
+              "rows": [
+                {
+                  "es": "mañana",
+                  "ru": "завтра"
+                },
+                {
+                  "es": "la semana que viene",
+                  "ru": "на следующей неделе"
+                },
+                {
+                  "es": "el mes que viene",
+                  "ru": "в следующем месяце"
+                },
+                {
+                  "es": "el año que viene",
+                  "ru": "в следующем году"
+                },
+                {
+                  "es": "dentro de unos días",
+                  "ru": "через несколько дней"
+                },
+                {
+                  "es": "más tarde",
+                  "ru": "позже"
+                },
+                {
+                  "es": "pronto",
+                  "ru": "скоро"
+                },
+                {
+                  "es": "después",
+                  "ru": "потом"
+                },
+                {
+                  "es": "siempre · nunca",
+                  "ru": "всегда · никогда"
+                }
+              ]
+            },
+            {
+              "kind": "pairs",
+              "icon": "🎾",
+              "title": "Обороты",
+              "rows": [
+                {
+                  "es": "estar de vacaciones",
+                  "ru": "быть в отпуске"
+                },
+                {
+                  "es": "jugar al tenis",
+                  "ru": "играть в теннис"
+                },
+                {
+                  "es": "para siempre",
+                  "ru": "навсегда"
+                },
+                {
+                  "es": "==conmigo==",
+                  "ru": "со мной (con + yo)"
+                },
+                {
+                  "es": "==contigo==",
+                  "ru": "с тобой (con + tú)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

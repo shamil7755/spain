@@ -1,0 +1,441 @@
+{
+  "lessonNumber": 7,
+  "title": "Без артикля. Мой, этот, много",
+  "intro": "Шесть случаев, когда артикль **не нужен**: профессия и национальность, материал, «что вообще», а ещё после **mi**, **este**, **dos** и **mucho**. Нажимай на испанские слова со значком 🔊 — их можно послушать.",
+  "sections": [
+    {
+      "id": "job",
+      "icon": "💼",
+      "short": "Кто он",
+      "title": "Профессия и национальность",
+      "blocks": [
+        {"type": "p", "text": "Артикли **el, la, un, una** ты уже знаешь. Но часто испанцы их **не ставят** — об этом весь урок. Вот шесть случаев, когда артикль не нужен:"},
+        {"type": "examples", "items": [
+          {"es": "Pedro es ==estudiante==.", "ru": "**профессия, национальность**: Педро — студент."},
+          {"es": "La mesa es de ==madera==.", "ru": "**материал**: стол из дерева."},
+          {"es": "No como ==carne==.", "ru": "**что вообще**: я не ем мясо."},
+          {"es": "==Mi== amiga es rusa.", "ru": "**чей**: моя подруга — русская."},
+          {"es": "==Este== anillo es de oro.", "ru": "**этот, тот**: это кольцо — из золота."},
+          {"es": "Tengo ==dos== llaves.", "ru": "**сколько**: у меня два ключа."}
+        ]},
+        {"type": "rule", "text": "**Профессия, род занятий, национальность и вера** после **ser** — без артикля. Как в русском: «Педро — студент», без лишних слов.", "examples": [
+          {"es": "Pedro es estudiante.", "ru": "Педро — студент."},
+          {"es": "María y Carlos son abogados.", "ru": "Мария и Карлос — адвокаты."},
+          {"es": "Ellos son rusos.", "ru": "Они русские."},
+          {"es": "Soy médico.", "ru": "Я врач."},
+          {"es": "Ella es periodista.", "ru": "Она журналистка."},
+          {"es": "¿Eres camarero?", "ru": "Ты официант?"},
+          {"es": "Laura no es profesora.", "ru": "Лаура не преподаватель."},
+          {"es": "Juan es católico.", "ru": "Хуан — католик."}
+        ]},
+        {"type": "note", "title": "Важно", "items": [
+          "Появилось **прилагательное** — артикль возвращается: Es médico. → Es ==un== médico muy bueno. — Он очень хороший врач.",
+          "Профессия меняется по роду: abogad==o== → abogad==a==, profesor → profesor==a==. На **-e** и **-ista** — одно слово на оба рода: el estudiante, la estudiante, el periodista, la periodista."
+        ]},
+        {"type": "rule", "text": "**Национальность** — как прилагательное: меняется по роду и числу. На **-o** → меняй на **-a**: ruso → rusa. На согласную → добавь **-a**: español → española."},
+        {"type": "sheet", "cards": [
+          {"kind": "table", "icon": "🌍", "title": "Национальности", "cols": ["он", "она"], "rows": [
+            [{"who": "Rusia", "ru": "русский", "form": "rus==o=="}, {"who": "Rusia", "ru": "русская", "form": "rus==a=="}],
+            [{"who": "España", "ru": "испанец", "form": "español"}, {"who": "España", "ru": "испанка", "form": "español==a=="}],
+            [{"who": "Inglaterra", "ru": "англичанин", "form": "ingl==é==s"}, {"who": "Inglaterra", "ru": "англичанка", "form": "ingl==e==s==a=="}],
+            [{"who": "Francia", "ru": "француз", "form": "franc==é==s"}, {"who": "Francia", "ru": "француженка", "form": "franc==e==s==a=="}],
+            [{"who": "Italia", "ru": "итальянец", "form": "italian==o=="}, {"who": "Italia", "ru": "итальянка", "form": "italian==a=="}],
+            [{"who": "Alemania", "ru": "немец", "form": "alem==á==n"}, {"who": "Alemania", "ru": "немка", "form": "alem==a==n==a=="}]
+          ], "note": "Они: rus==os==, español==es==, ingles==es==, frances==es==, italian==os==, aleman==es==. Только женщины: rus==as==, español==as==, ingles==as==…"}
+        ]},
+        {"type": "note", "title": "Запомни", "items": [
+          "Знак ударения уходит: ingl__é__s → ingl__e__sa, ingl__e__ses; alem__á__n → alem__a__na, alem__a__nes. Слово стало длиннее — и ударение само встаёт куда надо, по правилу из урока 1.",
+          "Мужчина и женщина вместе — мужской род: Pedro y Ana son español==es==.",
+          "Пишется с маленькой буквы: ruso, española. С большой — только страна: Rusia, España."
+        ]},
+        {"type": "examples", "items": [
+          {"es": "Soy ruso.", "ru": "Я русский."},
+          {"es": "Soy rusa.", "ru": "Я русская."},
+          {"es": "Ella es española.", "ru": "Она испанка."},
+          {"es": "Ellos son ingleses.", "ru": "Они англичане."},
+          {"es": "Marta es francesa.", "ru": "Марта — француженка."},
+          {"es": "¿Sois italianos?", "ru": "Вы итальянцы? (друзьям)"},
+          {"es": "Clara y Pablo son alemanes.", "ru": "Клара и Пабло — немцы."},
+          {"es": "No somos inglesas.", "ru": "Мы не англичанки."}
+        ]},
+        {"type": "note", "title": "Совет", "items": [
+          "Откуда ты? — **¿De dónde eres?** Можно ответить страной или национальностью: **Soy de Rusia.** = **Soy ruso.**"
+        ]},
+        {"type": "check", "items": [
+          {"kind": "choice", "q": "Как сказать «Я студент»?", "options": ["Soy estudiante.", "Soy un estudiante.", "Soy el estudiante."], "answer": 0, "explain": "Профессия после **ser** — без артикля.", "say": "Soy estudiante."},
+          {"kind": "gap", "before": "Ella es", "options": ["rusa", "ruso", "una rusa"], "answer": 0, "ru": "Она ==русская==.", "explain": "Она — значит женский род: **rusa**. И без артикля.", "say": "Ella es rusa."},
+          {"kind": "gap", "before": "Ellos son", "options": ["ingleses", "inglés", "ingléses"], "answer": 0, "ru": "Они ==англичане==.", "explain": "Во множественном знак уходит: inglés → **ingleses**.", "say": "Ellos son ingleses."},
+          {"kind": "gap", "before": "Es", "after": "médico muy bueno.", "options": ["un", "el", "una"], "answer": 0, "ru": "Он очень хороший врач.", "explain": "Есть прилагательное — нужен **un**.", "say": "Es un médico muy bueno."},
+          {"kind": "choice", "q": "Пабло и Мария — испанцы. Как сказать «Они испанцы»?", "options": ["Son españoles.", "Son españolas.", "Son unos españoles."], "answer": 0, "explain": "Мужчина и женщина вместе — мужской род. И без артикля.", "say": "Son españoles."},
+          {"kind": "choice", "q": "Где ошибка?", "options": ["Soy rusa.", "Ana es abogada.", "Él es un periodista."], "answer": 2, "explain": "Профессия — без артикля: **Él es periodista.**", "say": "Él es periodista."},
+          {"kind": "gap", "before": "No somos", "options": ["españolas", "españoles", "unas españolas"], "answer": 0, "ru": "Мы не ==испанки==.", "explain": "Испанки — только женщины: **españolas**.", "say": "No somos españolas."},
+          {"kind": "choice", "q": "Как спросить «Откуда ты?»", "options": ["¿De dónde eres?", "¿De qué eres?", "¿Dónde eres?"], "answer": 0, "explain": "«Откуда» — **de dónde**. А **de qué** — «из чего».", "say": "¿De dónde eres?"}
+        ]}
+      ]
+    },
+    {
+      "id": "what",
+      "icon": "🍞",
+      "short": "Вообще",
+      "title": "Что вообще и из чего",
+      "blocks": [
+        {"type": "rule", "text": "**Что вообще** — без артикля. Это когда говоришь не о конкретной вещи, а о том, что ты вообще ешь, пьёшь, носишь, ищешь:", "examples": [
+          {"es": "Ernesto no come carne.", "ru": "Эрнесто не ест мясо."},
+          {"es": "Yo no tengo coche.", "ru": "У меня нет машины."},
+          {"es": "Buscamos piso.", "ru": "Мы ищем квартиру."},
+          {"es": "José escribe novelas.", "ru": "Хосе пишет романы."},
+          {"es": "Lola siempre lleva pendientes.", "ru": "Лола всегда носит серьги."},
+          {"es": "Bebo café.", "ru": "Я пью кофе."},
+          {"es": "¿Compras pan?", "ru": "Ты покупаешь хлеб?"},
+          {"es": "Estudio química.", "ru": "Я изучаю химию."}
+        ]},
+        {"type": "note", "title": "Новые слова", "items": [
+          "**llevar** — носить (на себе): одежду, серьги, кольцо. Спрягается как tomar: llevo, llevas, lleva…",
+          "**siempre** — всегда."
+        ]},
+        {"type": "rule", "text": "**Конкретная вещь** — та самая, о которой уже знаем, — с **el, la, los, las**. Сравни:", "examples": [
+          {"es": "Bebo agua.", "ru": "Я пью воду (вообще)."},
+          {"es": "==El== agua está en la mesa.", "ru": "Вода (та самая) — на столе."},
+          {"es": "Busco piso.", "ru": "Ищу квартиру (какую-нибудь)."},
+          {"es": "Busco ==el== piso de Ana.", "ru": "Ищу квартиру Аны (конкретную)."}
+        ]},
+        {"type": "rule", "text": "Описываешь вещь — **какую именно**? Тогда ставь **un, una, unos, unas**:", "examples": [
+          {"es": "Lola lleva pendientes.", "ru": "Лола носит серьги."},
+          {"es": "Lola lleva ==unos== pendientes muy originales.", "ru": "Лола носит очень оригинальные серьги."},
+          {"es": "Tengo coche.", "ru": "У меня есть машина."},
+          {"es": "Tengo ==un== coche muy bueno.", "ru": "У меня очень хорошая машина."}
+        ]},
+        {"type": "rule", "text": "**Из чего** сделано: **de** + материал, без артикля.", "examples": [
+          {"es": "La mesa es ==de madera==.", "ru": "Стол из дерева."},
+          {"es": "La casa es ==de piedra==.", "ru": "Дом из камня."},
+          {"es": "El anillo es ==de oro==.", "ru": "Кольцо из золота."},
+          {"es": "una pulsera ==de plata==", "ru": "серебряный браслет"},
+          {"es": "una llave ==de metal==", "ru": "металлический ключ"},
+          {"es": "La ventana es ==de vidrio==.", "ru": "Окно из стекла."},
+          {"es": "La pared no es ==de piedra==.", "ru": "Стена не из камня."}
+        ]},
+        {"type": "note", "title": "Совет", "items": [
+          "По-русски чаще говорят прилагательным: «деревянный стол», «золотое кольцо». По-испански — через **de**: una mesa **de madera**, un anillo **de oro**.",
+          "Спросить, из чего, — **¿De qué es?**: ¿De qué es la mesa? — Из чего стол?",
+          "Не путай: **de qué** — из чего, **de dónde** — откуда."
+        ]},
+        {"type": "check", "items": [
+          {"kind": "gap", "before": "No como", "options": ["carne", "la carne", "una carne"], "answer": 0, "ru": "Я не ем ==мясо==.", "explain": "Мясо вообще — без артикля.", "say": "No como carne."},
+          {"kind": "gap", "before": "La mesa es de", "options": ["madera", "la madera", "una madera"], "answer": 0, "ru": "Стол ==из дерева==.", "explain": "Материал после **de** — без артикля.", "say": "La mesa es de madera."},
+          {"kind": "gap", "before": "José escribe", "options": ["novelas", "las novelas", "la novela"], "answer": 0, "ru": "Хосе пишет ==романы==.", "explain": "Романы вообще — без артикля. **las novelas** — уже какие-то определённые.", "say": "José escribe novelas."},
+          {"kind": "choice", "q": "«У меня очень хорошая машина». Как правильно?", "options": ["Tengo un coche muy bueno.", "Tengo coche muy bueno.", "Tengo el coche muy bueno."], "answer": 0, "explain": "Описываешь машину — ставь **un**.", "say": "Tengo un coche muy bueno."},
+          {"kind": "gap", "before": "Lleva una pulsera de", "options": ["plata", "la plata", "platas"], "answer": 0, "ru": "Она носит ==серебряный== браслет.", "explain": "Серебряный — **de plata**, без артикля.", "say": "Lleva una pulsera de plata."},
+          {"kind": "choice", "q": "Как спросить «Из чего кольцо?»", "options": ["¿De qué es el anillo?", "¿De dónde es el anillo?", "¿Qué es el anillo?"], "answer": 0, "explain": "**de qué** — из чего, **de dónde** — откуда.", "say": "¿De qué es el anillo?"},
+          {"kind": "gap", "before": "¿Bebes", "after": "en casa?", "options": ["cerveza", "la cerveza", "las cervezas"], "answer": 0, "ru": "Ты пьёшь ==пиво== дома?", "explain": "Пиво вообще — без артикля.", "say": "¿Bebes cerveza en casa?"},
+          {"kind": "choice", "q": "Где речь о **той самой** воде, а не о воде вообще?", "options": ["Bebo agua.", "El agua está en la mesa.", "No bebo agua."], "answer": 1, "explain": "Конкретная вода — с артиклем: **el agua**.", "say": "El agua está en la mesa."}
+        ]}
+      ]
+    },
+    {
+      "id": "poss",
+      "icon": "🔑",
+      "short": "Чей",
+      "title": "Чей это: mi, tu, su, nuestro",
+      "blocks": [
+        {"type": "p", "text": "«Мой», «твой», «наш» стоят перед существительным, и **артикль тогда не нужен**: mi casa, а не «la mi casa»."},
+        {"type": "sheet", "cards": [
+          {"kind": "table", "icon": "🔑", "title": "Чей", "cols": ["один предмет", "несколько"], "rows": [
+            [{"who": "yo", "ru": "мой, моя", "form": "mi"}, {"who": "yo", "ru": "мои", "form": "mi==s=="}],
+            [{"who": "tú", "ru": "твой, твоя", "form": "tu"}, {"who": "tú", "ru": "твои", "form": "tu==s=="}],
+            [{"who": "él, ella, usted", "ru": "его, её, Ваш", "form": "su"}, {"who": "él, ella, usted", "ru": "его, её, Ваши", "form": "su==s=="}],
+            [{"who": "nosotros, nosotras", "ru": "наш, наша", "form": "nuestr==o==, nuestr==a=="}, {"who": "nosotros, nosotras", "ru": "наши", "form": "nuestr==os==, nuestr==as=="}],
+            [{"who": "vosotros, vosotras", "ru": "ваш, ваша", "form": "vuestr==o==, vuestr==a=="}, {"who": "vosotros, vosotras", "ru": "ваши", "form": "vuestr==os==, vuestr==as=="}],
+            [{"who": "ellos, ellas, ustedes", "ru": "их, Ваш", "form": "su"}, {"who": "ellos, ellas, ustedes", "ru": "их, Ваши", "form": "su==s=="}]
+          ]}
+        ]},
+        {"type": "rule", "text": "**mi, tu, su** меняются только по числу. Род не важен: **mi** amigo, **mi** amiga — **mis** amigos, **mis** amigas.", "examples": [
+          {"es": "Ella es ==mi== hermana.", "ru": "Она моя сестра."},
+          {"es": "==mi== amigo, ==mi== amiga", "ru": "мой друг, моя подруга"},
+          {"es": "==mis== llaves", "ru": "мои ключи"},
+          {"es": "¿Dónde está ==tu== coche?", "ru": "Где твоя машина?"},
+          {"es": "==Tus== pendientes son de oro.", "ru": "Твои серьги из золота."}
+        ]},
+        {"type": "rule", "text": "**nuestro** и **vuestro** меняются и по роду, и по числу — как ruso, rusa, rusos, rusas:", "examples": [
+          {"es": "==Nuestra== amiga trabaja en un banco.", "ru": "Наша подруга работает в банке."},
+          {"es": "==nuestro== piso, ==nuestra== casa", "ru": "наша квартира, наш дом"},
+          {"es": "==nuestros== amigos, ==nuestras== llaves", "ru": "наши друзья, наши ключи"},
+          {"es": "¿==Vuestro== piso está aquí?", "ru": "Ваша квартира здесь? (друзьям)"},
+          {"es": "==Vuestras== llaves están en la mesa.", "ru": "Ваши ключи на столе. (друзьям)"}
+        ]},
+        {"type": "note", "title": "Важно", "items": [
+          "Род — по **испанскому** слову, не по русскому: **nuestro** piso — наша квартира, **nuestra** casa — наш дом.",
+          "**tu** — «твой», без знака. **tú** — «ты», со знаком: **Tú** buscas **tu** llave. — Ты ищешь свой ключ."
+        ]},
+        {"type": "rule", "text": "**su** — это «его», «её», «их» и вежливое «Ваш». Чей именно — понятно из разговора:", "examples": [
+          {"es": "Pedro y ==su== amigo son rusos.", "ru": "Педро и его друг — русские."},
+          {"es": "Ana y ==su== amiga son españolas.", "ru": "Ана и её подруга — испанки."},
+          {"es": "Ellos venden ==su== piso.", "ru": "Они продают свою квартиру."},
+          {"es": "Señora, ¿es ==su== llave?", "ru": "Сеньора, это Ваш ключ?"}
+        ]},
+        {"type": "note", "title": "Совет", "items": [
+          "Непонятно, чей? Скажи через **de**: el coche **de él** — его машина, el coche **de ella** — её машина, el coche **de usted** — Ваша машина. **de él** не сливается: **del** — только с артиклем el."
+        ]},
+        {"type": "rule", "text": "Русского **«свой»** в испанском нет. Бери слово по хозяину: я → **mi**, ты → **tu**, он → **su**, мы → **nuestro**…", "examples": [
+          {"es": "Vendo ==mi== coche.", "ru": "Я продаю свою машину."},
+          {"es": "¿Vendes ==tu== coche?", "ru": "Ты продаёшь свою машину?"},
+          {"es": "Pedro vende ==su== coche.", "ru": "Педро продаёт свою машину."},
+          {"es": "Buscamos ==nuestras== llaves.", "ru": "Мы ищем свои ключи."}
+        ]},
+        {"type": "check", "items": [
+          {"kind": "gap", "after": "amiga es rusa.", "options": ["Mi", "Mis", "La mi"], "answer": 0, "ru": "==Моя== подруга — русская.", "explain": "Одна подруга — **mi**. Артикль с mi не ставят.", "say": "Mi amiga es rusa."},
+          {"kind": "gap", "before": "¿Dónde están", "after": "llaves?", "options": ["tus", "tu", "tú"], "answer": 0, "ru": "Где ==твои== ключи?", "explain": "Ключей много — **tus**. А **tú** со знаком — это «ты».", "say": "¿Dónde están tus llaves?"},
+          {"kind": "gap", "after": "coche es alemán.", "options": ["Nuestro", "Nuestra", "Nuestros"], "answer": 0, "ru": "==Наша== машина немецкая.", "explain": "**coche** мужского рода — значит **nuestro**, хоть по-русски «наша».", "say": "Nuestro coche es alemán."},
+          {"kind": "gap", "after": "casa es de piedra.", "options": ["Nuestra", "Nuestro", "Nuestras"], "answer": 0, "ru": "==Наш== дом из камня.", "explain": "**casa** женского рода — **nuestra**.", "say": "Nuestra casa es de piedra."},
+          {"kind": "choice", "q": "**su llave** — чей это ключ?", "options": ["только «его»", "только «их»", "его, её, их или Ваш — по смыслу"], "answer": 2, "explain": "**su** подходит для él, ella, usted, ellos, ellas, ustedes.", "say": "su llave"},
+          {"kind": "gap", "before": "Vendo", "after": "coche.", "options": ["mi", "su", "tu"], "answer": 0, "ru": "Я продаю ==свою== машину.", "explain": "«Свой» — по хозяину: я → **mi**.", "say": "Vendo mi coche."},
+          {"kind": "gap", "before": "¿Es", "after": "amigo?", "options": ["vuestro", "vuestra", "vosotros"], "answer": 0, "ru": "Это ==ваш== друг? (друзьям)", "explain": "**amigo** — мужской род: **vuestro**.", "say": "¿Es vuestro amigo?"},
+          {"kind": "choice", "q": "Где правильно?", "options": ["Tú buscas tu llave.", "Tu buscas tú llave.", "Tú buscas tú llave."], "answer": 0, "explain": "**tú** — «ты», **tu** — «твой».", "say": "Tú buscas tu llave."}
+        ]}
+      ]
+    },
+    {
+      "id": "dem",
+      "icon": "👉",
+      "short": "Этот",
+      "title": "Этот, тот: este, ese, aquel",
+      "blocks": [
+        {"type": "p", "text": "«Этот» и «тот» тоже ставят **вместо артикля**: este banco, а не «el este banco». Таких слов три — по расстоянию. Все меняются по роду и числу."},
+        {"type": "sheet", "cards": [
+          {"kind": "table", "icon": "👉", "title": "Этот, тот", "cols": ["один", "несколько"], "rows": [
+            [{"who": "aquí · у меня", "ru": "этот", "form": "est==e=="}, {"who": "aquí · у меня", "ru": "эти", "form": "est==os=="}],
+            [{"who": "aquí · у меня", "ru": "эта", "form": "est==a=="}, {"who": "aquí · у меня", "ru": "эти", "form": "est==as=="}],
+            [{"who": "ahí · у тебя", "ru": "тот", "form": "es==e=="}, {"who": "ahí · у тебя", "ru": "те", "form": "es==os=="}],
+            [{"who": "ahí · у тебя", "ru": "та", "form": "es==a=="}, {"who": "ahí · у тебя", "ru": "те", "form": "es==as=="}],
+            [{"who": "allí · далеко", "ru": "вон тот", "form": "aquel"}, {"who": "allí · далеко", "ru": "вон те", "form": "aquel==los=="}],
+            [{"who": "allí · далеко", "ru": "вон та", "form": "aquel==la=="}, {"who": "allí · далеко", "ru": "вон те", "form": "aquel==las=="}]
+          ]}
+        ]},
+        {"type": "rule", "text": "**este** — рядом со мной, там, где **aquí**:", "examples": [
+          {"es": "Laura trabaja en ==este== banco.", "ru": "Лаура работает в этом банке."},
+          {"es": "==Esta== llave es de metal.", "ru": "Этот ключ из металла."},
+          {"es": "==Estos== pendientes son de plata.", "ru": "Эти серьги из серебра."},
+          {"es": "Vivo en ==esta== calle.", "ru": "Я живу на этой улице."}
+        ]},
+        {"type": "rule", "text": "**ese** — рядом с тобой, с собеседником, там, где **ahí**:", "examples": [
+          {"es": "==Ese== anillo es de oro.", "ru": "То кольцо (у тебя) из золота."},
+          {"es": "¿==Esa== pulsera es de plata?", "ru": "Тот браслет (у тебя) из серебра?"},
+          {"es": "¿De qué son ==esos== pendientes?", "ru": "Из чего те серьги (у тебя)?"},
+          {"es": "==Esas== llaves no son de metal.", "ru": "Те ключи (у тебя) не из металла."}
+        ]},
+        {"type": "rule", "text": "**aquel** — далеко и от меня, и от тебя, там, где **allí**. По-русски — «вон тот»:", "examples": [
+          {"es": "==Aquella== casa en la esquina es de madera.", "ru": "Вон тот дом на углу — из дерева."},
+          {"es": "==Aquel== coche es alemán.", "ru": "Вон та машина — немецкая."},
+          {"es": "==Aquellos== estudiantes son ingleses.", "ru": "Вон те студенты — англичане."},
+          {"es": "==Aquellas== casas son de piedra.", "ru": "Вон те дома из камня."}
+        ]},
+        {"type": "note", "title": "Важно", "items": [
+          "Форма — по **испанскому** роду: **esta** llave — этот ключ, **este** coche — эта машина.",
+          "Мужской род — **este, ese, aquel** (без -o!), а во множественном — **estos, esos, aquellos**.",
+          "Просто «это», без существительного, — **esto**: ¿Qué es esto? — Что это? С существительным — только **este**: este anillo."
+        ]},
+        {"type": "check", "items": [
+          {"kind": "gap", "after": "llave es de metal.", "options": ["Esta", "Este", "Estas"], "answer": 0, "ru": "==Этот== ключ из металла.", "explain": "**llave** женского рода — **esta**.", "say": "Esta llave es de metal."},
+          {"kind": "gap", "after": "pendientes son de oro.", "options": ["Estos", "Estas", "Este"], "answer": 0, "ru": "==Эти== серьги из золота.", "explain": "**los pendientes** — мужской род, их много: **estos**.", "say": "Estos pendientes son de oro."},
+          {"kind": "gap", "after": "casa es de piedra.", "options": ["Aquella", "Aquel", "Aquellas"], "answer": 0, "ru": "==Вон тот== дом из камня.", "explain": "Далеко — **aquel**; **casa** женского рода — **aquella**.", "say": "Aquella casa es de piedra."},
+          {"kind": "choice", "q": "Подруга держит браслет в руке. Как спросить «Тот браслет из серебра?»", "options": ["¿Esa pulsera es de plata?", "¿Esta pulsera es de plata?", "¿Aquella pulsera es de plata?"], "answer": 0, "explain": "Вещь рядом с собеседником — **ese, esa**.", "say": "¿Esa pulsera es de plata?"},
+          {"kind": "gap", "before": "Laura trabaja en", "after": "banco.", "options": ["este", "esta", "esto"], "answer": 0, "ru": "Лаура работает в ==этом== банке.", "explain": "**banco** мужского рода — **este** (не esto).", "say": "Laura trabaja en este banco."},
+          {"kind": "choice", "q": "Дом далеко, в конце улицы. Как сказать «вон тот дом»?", "options": ["aquella casa", "esa casa", "esta casa"], "answer": 0, "explain": "Далеко от обоих — **aquel, aquella**.", "say": "aquella casa"},
+          {"kind": "gap", "after": "coches son alemanes.", "options": ["Aquellos", "Aquellas", "Aquel"], "answer": 0, "ru": "==Вон те== машины немецкие.", "explain": "**coche** мужского рода, их много — **aquellos**.", "say": "Aquellos coches son alemanes."},
+          {"kind": "choice", "q": "Где ошибка?", "options": ["este coche", "esta calle", "esto anillo"], "answer": 2, "explain": "С существительным — **este**: este anillo.", "say": "este anillo"}
+        ]}
+      ]
+    },
+    {
+      "id": "much",
+      "icon": "🔢",
+      "short": "Сколько",
+      "title": "Сколько: числа, mucho, poco",
+      "blocks": [
+        {"type": "rule", "text": "Перед **числом** артикль не нужен:", "examples": [
+          {"es": "En la mesa hay ==dos== libros.", "ru": "На столе две книги."},
+          {"es": "Ana compra ==cuatro== manzanas.", "ru": "Ана покупает четыре яблока."},
+          {"es": "Tengo ==dos== llaves.", "ru": "У меня два ключа."},
+          {"es": "Pedro tiene ==tres== coches.", "ru": "У Педро три машины."}
+        ]},
+        {"type": "note", "title": "Подсказка", "items": [
+          "Числа 1–10 — из урока 6: uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez.",
+          "**uno** перед существительным — **un** (мужской род) или **una** (женский): un coche, una llave."
+        ]},
+        {"type": "rule", "text": "**mucho** — много, **poco** — мало. Тоже без артикля — и **меняются** по роду и числу, как ruso, rusa:", "examples": [
+          {"es": "much==o== café", "ru": "много кофе"},
+          {"es": "much==a== agua", "ru": "много воды"},
+          {"es": "much==os== libros", "ru": "много книг"},
+          {"es": "much==as== tiendas", "ru": "много магазинов"},
+          {"es": "poc==o== pan", "ru": "мало хлеба"},
+          {"es": "poc==a== leche", "ru": "мало молока"},
+          {"es": "poc==os== amigos", "ru": "мало друзей"},
+          {"es": "poc==as== casas", "ru": "мало домов"}
+        ]},
+        {"type": "examples", "items": [
+          {"es": "Bebo mucha agua.", "ru": "Я пью много воды."},
+          {"es": "Tengo pocos amigos.", "ru": "У меня мало друзей."},
+          {"es": "En mi barrio hay muchas tiendas.", "ru": "В моём районе много магазинов."},
+          {"es": "Hay poca leche.", "ru": "Молока мало."}
+        ]},
+        {"type": "note", "title": "Важно", "items": [
+          "**agua** — женского рода, хоть и **el agua** (так легче произнести): **mucha** agua, **poca** agua, **esta** agua.",
+          "После глагола **mucho** и **poco** не меняются: Trabajo **mucho**. — Я много работаю. Ella come **poco**. — Она мало ест."
+        ]},
+        {"type": "rule", "text": "Спросить «сколько?» — **¿cuánto?** Меняется так же, как mucho:", "examples": [
+          {"es": "¿Cuánt==o== pan compras?", "ru": "Сколько хлеба ты покупаешь?"},
+          {"es": "¿Cuánt==a== agua bebes?", "ru": "Сколько воды ты пьёшь?"},
+          {"es": "¿Cuánt==os== amigos tienes?", "ru": "Сколько у тебя друзей?"},
+          {"es": "¿Cuánt==as== llaves tienes?", "ru": "Сколько у тебя ключей?"}
+        ]},
+        {"type": "check", "items": [
+          {"kind": "gap", "before": "Bebo", "after": "agua.", "options": ["mucha", "mucho", "muchas"], "answer": 0, "ru": "Я пью ==много== воды.", "explain": "**agua** женского рода — **mucha**.", "say": "Bebo mucha agua."},
+          {"kind": "gap", "before": "Tengo", "after": "amigos.", "options": ["muchos", "mucho", "muchas"], "answer": 0, "ru": "У меня ==много== друзей.", "explain": "**amigos** — мужской род, их много: **muchos**.", "say": "Tengo muchos amigos."},
+          {"kind": "gap", "before": "En mi barrio hay", "after": "tiendas.", "options": ["pocas", "pocos", "poca"], "answer": 0, "ru": "В моём районе ==мало== магазинов.", "explain": "**tiendas** — женский род, их много: **pocas**.", "say": "En mi barrio hay pocas tiendas."},
+          {"kind": "gap", "before": "Comes", "after": "pan.", "options": ["poco", "poca", "pocos"], "answer": 0, "ru": "Ты ешь ==мало== хлеба.", "explain": "**pan** мужского рода — **poco**.", "say": "Comes poco pan."},
+          {"kind": "choice", "q": "«На столе две книги». Как правильно?", "options": ["En la mesa hay dos libros.", "En la mesa hay los dos libros.", "En la mesa hay dos libro."], "answer": 0, "explain": "Перед числом артикль не нужен, а книг две — **libros**.", "say": "En la mesa hay dos libros."},
+          {"kind": "gap", "before": "Trabajo", "options": ["mucho", "mucha", "muchos"], "answer": 0, "ru": "Я ==много== работаю.", "explain": "После глагола **mucho** не меняется.", "say": "Trabajo mucho."},
+          {"kind": "gap", "before": "Tengo", "after": "llave.", "options": ["una", "un", "uno"], "answer": 0, "ru": "У меня ==один== ключ.", "explain": "**llave** женского рода — **una**.", "say": "Tengo una llave."},
+          {"kind": "gap", "before": "¿", "after": "llaves tienes?", "options": ["Cuántas", "Cuántos", "Cuánta"], "answer": 0, "ru": "==Сколько== у тебя ключей?", "explain": "**llaves** — женский род, их много: **cuántas**.", "say": "¿Cuántas llaves tienes?"}
+        ]}
+      ]
+    },
+    {
+      "id": "phrases",
+      "icon": "💬",
+      "short": "Фразы",
+      "title": "Строим фразы",
+      "blocks": [
+        {"type": "pattern", "mark": "✅", "title": "Кто он", "text": "**ser** + профессия или национальность — артикля нет.", "tiles": [
+          {"t": "Mi amiga", "role": "who"},
+          {"t": "es", "role": "verb", "cap": "является"},
+          {"t": "rusa", "role": "obj", "cap": "кто"},
+          {"t": ".", "role": "mark"}
+        ], "examples": [
+          {"es": "Mi amiga es rusa.", "ru": "Моя подруга — русская."},
+          {"es": "Pedro es estudiante.", "ru": "Педро — студент."},
+          {"es": "Somos españoles.", "ru": "Мы испанцы."},
+          {"es": "Laura es abogada.", "ru": "Лаура — адвокат."},
+          {"es": "Ellos son alemanes.", "ru": "Они немцы."},
+          {"es": "Soy profesor.", "ru": "Я преподаватель."}
+        ]},
+        {"type": "pattern", "mark": "✅", "title": "Из чего", "text": "**ser de** + материал — тоже без артикля.", "tiles": [
+          {"t": "El anillo", "role": "who", "cap": "что"},
+          {"t": "es", "role": "verb", "cap": "является"},
+          {"t": "de oro", "role": "obj", "cap": "из чего"},
+          {"t": ".", "role": "mark"}
+        ], "examples": [
+          {"es": "El anillo es de oro.", "ru": "Кольцо из золота."},
+          {"es": "Mi mesa es de madera.", "ru": "Мой стол из дерева."},
+          {"es": "Esta casa es de piedra.", "ru": "Этот дом из камня."},
+          {"es": "Tu pulsera es de plata.", "ru": "Твой браслет из серебра."},
+          {"es": "La llave es de metal.", "ru": "Ключ из металла."},
+          {"es": "Aquella ventana es de vidrio.", "ru": "Вон то окно из стекла."}
+        ]},
+        {"type": "pattern", "mark": "❌", "title": "Отрицание", "text": "**no** — прямо перед глаголом, как всегда.", "tiles": [
+          {"t": "Ella", "role": "who"},
+          {"t": "no", "role": "neg"},
+          {"t": "come", "role": "verb"},
+          {"t": "carne", "role": "obj", "cap": "что вообще"},
+          {"t": ".", "role": "mark"}
+        ], "examples": [
+          {"es": "Ella no come carne.", "ru": "Она не ест мясо."},
+          {"es": "No tengo coche.", "ru": "У меня нет машины."},
+          {"es": "No somos ingleses.", "ru": "Мы не англичане."},
+          {"es": "Mi anillo no es de oro.", "ru": "Моё кольцо не из золота."},
+          {"es": "Ellos no beben cerveza.", "ru": "Они не пьют пиво."},
+          {"es": "Este coche no es alemán.", "ru": "Эта машина не немецкая."}
+        ]},
+        {"type": "pattern", "mark": "❓", "title": "Вопрос", "text": "Слова те же, а голос в конце идёт вверх. На письме — знаки **¿…?**", "tiles": [
+          {"t": "¿", "role": "mark"},
+          {"t": "Tu amigo", "role": "who"},
+          {"t": "es", "role": "verb", "cap": "является"},
+          {"t": "ruso", "role": "obj", "cap": "кто"},
+          {"t": "?", "role": "mark"}
+        ], "examples": [
+          {"es": "¿Tu amigo es ruso?", "ru": "Твой друг русский?"},
+          {"es": "¿Eres estudiante?", "ru": "Ты студент?"},
+          {"es": "¿Bebes leche?", "ru": "Ты пьёшь молоко?"},
+          {"es": "¿Este anillo es de oro?", "ru": "Это кольцо из золота?"},
+          {"es": "¿Tenéis coche?", "ru": "У вас есть машина? (друзьям)"},
+          {"es": "¿Usted es italiano?", "ru": "Вы итальянец? (вежливо)"}
+        ]},
+        {"type": "pattern", "mark": "❓", "title": "Вопрос со словом", "text": "Вопросительное слово — в начале: **de qué** — из чего, **de dónde** — откуда, **cuántos** — сколько.", "tiles": [
+          {"t": "¿", "role": "mark"},
+          {"t": "De qué", "role": "q"},
+          {"t": "es", "role": "verb", "cap": "является"},
+          {"t": "la mesa", "role": "who", "cap": "что"},
+          {"t": "?", "role": "mark"}
+        ], "examples": [
+          {"es": "¿De qué es la mesa?", "ru": "Из чего стол?"},
+          {"es": "¿De qué son tus pendientes?", "ru": "Из чего твои серьги?"},
+          {"es": "¿De dónde es tu amiga?", "ru": "Откуда твоя подруга?"},
+          {"es": "¿Dónde están mis llaves?", "ru": "Где мои ключи?"},
+          {"es": "¿Cuántos coches tiene Pedro?", "ru": "Сколько машин у Педро?"},
+          {"es": "¿Cuánta leche bebes?", "ru": "Сколько молока ты пьёшь?"}
+        ]},
+        {"type": "note", "title": "Совет", "items": [
+          "Местоимение часто пропускают: **Soy rusa.** — Я русская. **¿Eres estudiante?** — Ты студент?",
+          "В вопросе глагол можно поставить вперёд: **¿Es ruso tu amigo?** — то же, что ¿Tu amigo es ruso?"
+        ]},
+        {"type": "check", "title": "Собери фразу", "items": [
+          {"kind": "build", "ru": "Она испанка.", "answer": ["Ella", "es", "española"], "extra": ["español", "una"], "say": "Ella es española."},
+          {"kind": "build", "ru": "Мой друг — русский.", "answer": ["Mi", "amigo", "es", "ruso"], "extra": ["rusa", "el"], "say": "Mi amigo es ruso."},
+          {"kind": "build", "ru": "Кольцо из серебра.", "answer": ["El", "anillo", "es", "de", "plata"], "extra": ["la", "del"], "say": "El anillo es de plata."},
+          {"kind": "build", "ru": "Я не ем мясо.", "answer": ["No", "como", "carne"], "extra": ["la", "come"], "say": "No como carne."},
+          {"kind": "build", "ru": "Вон тот дом из камня.", "answer": ["Aquella", "casa", "es", "de", "piedra"], "extra": ["aquel", "esta"], "say": "Aquella casa es de piedra."},
+          {"kind": "build", "ru": "Мы пьём много воды.", "answer": ["Bebemos", "mucha", "agua"], "extra": ["mucho", "la"], "say": "Bebemos mucha agua."},
+          {"kind": "build", "ru": "Твои серьги из золота?", "answer": ["Tus", "pendientes", "son", "de", "oro"], "extra": ["tu", "es"], "question": true, "say": "¿Tus pendientes son de oro?"},
+          {"kind": "build", "ru": "У меня два ключа.", "answer": ["Tengo", "dos", "llaves"], "extra": ["las", "llave"], "say": "Tengo dos llaves."},
+          {"kind": "build", "ru": "Наша машина немецкая.", "answer": ["Nuestro", "coche", "es", "alemán"], "extra": ["nuestra", "alemana"], "say": "Nuestro coche es alemán."},
+          {"kind": "build", "ru": "Из чего этот ключ?", "answer": ["De", "qué", "es", "esta", "llave"], "extra": ["este", "dónde"], "question": true, "say": "¿De qué es esta llave?"}
+        ]}
+      ]
+    },
+    {
+      "id": "sum",
+      "icon": "📋",
+      "short": "Итог",
+      "title": "Шпаргалка",
+      "blocks": [
+        {"type": "sheet", "cards": [
+          {"kind": "formulas", "icon": "🚫", "title": "Без артикля", "rows": [
+            {"mark": "💼", "tiles": [{"t": "Pedro", "role": "who"}, {"t": "es", "role": "verb"}, {"t": "estudiante", "role": "obj"}, {"t": ".", "role": "mark"}], "ru": "Профессия: Педро — студент."},
+            {"mark": "🌍", "tiles": [{"t": "Ella", "role": "who"}, {"t": "es", "role": "verb"}, {"t": "rusa", "role": "obj"}, {"t": ".", "role": "mark"}], "ru": "Национальность: она русская."},
+            {"mark": "🪵", "tiles": [{"t": "La mesa", "role": "who"}, {"t": "es", "role": "verb"}, {"t": "de madera", "role": "obj"}, {"t": ".", "role": "mark"}], "ru": "Материал: стол из дерева."},
+            {"mark": "🍞", "tiles": [{"t": "No", "role": "neg"}, {"t": "como", "role": "verb"}, {"t": "carne", "role": "obj"}, {"t": ".", "role": "mark"}], "ru": "Что вообще: я не ем мясо."},
+            {"mark": "🔑", "tiles": [{"t": "mi", "role": "q"}, {"t": "casa", "role": "obj"}], "ru": "Чей: мой дом."},
+            {"mark": "👉", "tiles": [{"t": "este", "role": "q"}, {"t": "anillo", "role": "obj"}], "ru": "Этот, тот: это кольцо."},
+            {"mark": "🔢", "tiles": [{"t": "dos", "role": "q"}, {"t": "llaves", "role": "obj"}, {"t": "·", "role": "mark"}, {"t": "mucha", "role": "q"}, {"t": "agua", "role": "obj"}], "ru": "Сколько: два ключа, много воды."}
+          ], "note": "Нужна «та самая» вещь — **el, la**: El agua está en la mesa. Описываешь вещь — **un, una**: Es **un** médico muy bueno."},
+          {"kind": "table", "icon": "🌍", "title": "Национальности", "cols": ["он", "она"], "rows": [
+            [{"who": "Rusia", "ru": "русский", "form": "rus==o=="}, {"who": "Rusia", "ru": "русская", "form": "rus==a=="}],
+            [{"who": "España", "ru": "испанец", "form": "español"}, {"who": "España", "ru": "испанка", "form": "español==a=="}],
+            [{"who": "Inglaterra", "ru": "англичанин", "form": "ingl==é==s"}, {"who": "Inglaterra", "ru": "англичанка", "form": "ingl==e==s==a=="}],
+            [{"who": "Francia", "ru": "француз", "form": "franc==é==s"}, {"who": "Francia", "ru": "француженка", "form": "franc==e==s==a=="}],
+            [{"who": "Italia", "ru": "итальянец", "form": "italian==o=="}, {"who": "Italia", "ru": "итальянка", "form": "italian==a=="}],
+            [{"who": "Alemania", "ru": "немец", "form": "alem==á==n"}, {"who": "Alemania", "ru": "немка", "form": "alem==a==n==a=="}]
+          ], "note": "Они: rus==os==, español==es==, ingles==es==… Знак уходит: inglés → inglesa, ingleses. С маленькой буквы."},
+          {"kind": "table", "icon": "🔑", "title": "Чей", "cols": ["один предмет", "несколько"], "rows": [
+            [{"who": "yo", "ru": "мой, моя", "form": "mi"}, {"who": "yo", "ru": "мои", "form": "mi==s=="}],
+            [{"who": "tú", "ru": "твой, твоя", "form": "tu"}, {"who": "tú", "ru": "твои", "form": "tu==s=="}],
+            [{"who": "él, ella, usted", "ru": "его, её, Ваш", "form": "su"}, {"who": "él, ella, usted", "ru": "его, её, Ваши", "form": "su==s=="}],
+            [{"who": "nosotros, nosotras", "ru": "наш, наша", "form": "nuestr==o==, nuestr==a=="}, {"who": "nosotros, nosotras", "ru": "наши", "form": "nuestr==os==, nuestr==as=="}],
+            [{"who": "vosotros, vosotras", "ru": "ваш, ваша", "form": "vuestr==o==, vuestr==a=="}, {"who": "vosotros, vosotras", "ru": "ваши", "form": "vuestr==os==, vuestr==as=="}],
+            [{"who": "ellos, ellas, ustedes", "ru": "их, Ваш", "form": "su"}, {"who": "ellos, ellas, ustedes", "ru": "их, Ваши", "form": "su==s=="}]
+          ], "note": "Род — по испанскому слову: **nuestro** coche — наша машина. «Свой» — по хозяину: Vendo **mi** coche. — Я продаю свою машину."},
+          {"kind": "table", "icon": "👉", "title": "Этот, тот", "cols": ["один", "несколько"], "rows": [
+            [{"who": "aquí · у меня", "ru": "этот, эта", "form": "est==e==, est==a=="}, {"who": "aquí · у меня", "ru": "эти", "form": "est==os==, est==as=="}],
+            [{"who": "ahí · у тебя", "ru": "тот, та", "form": "es==e==, es==a=="}, {"who": "ahí · у тебя", "ru": "те", "form": "es==os==, es==as=="}],
+            [{"who": "allí · далеко", "ru": "вон тот, вон та", "form": "aquel, aquel==la=="}, {"who": "allí · далеко", "ru": "вон те", "form": "aquel==los==, aquel==las=="}]
+          ], "note": "Мужской род — **este**, а не «esto»: este anillo. Просто «это» — **esto**: ¿Qué es esto?"},
+          {"kind": "table", "icon": "🔢", "title": "Много, мало", "cols": ["мужской род", "женский род"], "rows": [
+            [{"who": "el café", "ru": "много кофе", "form": "much==o== café"}, {"who": "el agua", "ru": "много воды", "form": "much==a== agua"}],
+            [{"who": "los libros", "ru": "много книг", "form": "much==os== libros"}, {"who": "las tiendas", "ru": "много магазинов", "form": "much==as== tiendas"}],
+            [{"who": "el pan", "ru": "мало хлеба", "form": "poc==o== pan"}, {"who": "la leche", "ru": "мало молока", "form": "poc==a== leche"}],
+            [{"who": "los amigos", "ru": "мало друзей", "form": "poc==os== amigos"}, {"who": "las casas", "ru": "мало домов", "form": "poc==as== casas"}]
+          ], "note": "**el agua** — женского рода: mucha agua. Так же меняется **¿cuánto?**: cuántos libros, cuántas llaves. После глагола — без изменений: Trabajo **mucho**."}
+        ]}
+      ]
+    }
+  ]
+}

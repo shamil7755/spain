@@ -1,0 +1,2919 @@
+{
+  "lessonNumber": 10,
+  "title": "Прошедшее время. Неправильные глаголы",
+  "intro": "Неправильные глаголы в прошедшем — **tuve, hice, dije, fui** — собраны по группам, чтобы запомнить их разом; ещё здесь дни недели и обороты tener que, tener ganas de. Нажимай на испанские слова со значком 🔊 — они озвучены.",
+  "sections": [
+    {
+      "id": "u",
+      "icon": "🧱",
+      "short": "На u",
+      "title": "Новая основа с u: tuve, pude, supe",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "В уроках 8 и 9 прошедшее строилось по правилу: hablé, comí, viví. Но самые нужные глаголы — неправильные. Хорошая новость: почти все они устроены одинаково — у глагола **новая основа**, а окончания у всех **общие**:"
+        },
+        {
+          "type": "endings",
+          "items": [
+            "-e",
+            "-iste",
+            "-o",
+            "-imos",
+            "-isteis",
+            "-ieron"
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Знака ударения у этих форм **нет**: tuve, tuvo. Ударение падает на основу: t__u__ve, t__u__vo. У правильных — на окончание, и там знак: com__í__, comi__ó__.",
+            "**-e** — «я», **-o** — «он»: tuv**e** — я имел, tuv**o** — он имел. Не путай с настоящим временем, где -o — это «я»: hablo — я говорю."
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Первая группа — с **u** в основе: tener → **tuv-**, estar → **estuv-**, poder → **pud-**, poner → **pus-**, saber → **sup-**.",
+          "examples": [
+            {
+              "es": "Ayer tuve fiebre.",
+              "ru": "Вчера у меня была температура."
+            },
+            {
+              "es": "El sábado estuve en casa.",
+              "ru": "В субботу я был дома."
+            },
+            {
+              "es": "No pude venir.",
+              "ru": "Я не смог прийти."
+            },
+            {
+              "es": "¿Dónde pusiste el bolso?",
+              "ru": "Куда ты положил сумку?"
+            },
+            {
+              "es": "Ayer supe la verdad.",
+              "ru": "Вчера я узнал правду."
+            },
+            {
+              "es": "Estuvimos en el parque.",
+              "ru": "Мы были в парке."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "tener",
+          "ru": "иметь",
+          "sub": "основа **tuv-** + общие окончания",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "t==u==ve",
+              "ru": "я имел(а)",
+              "say": "Yo tuve."
+            },
+            {
+              "who": "tú",
+              "form": "t==u==viste",
+              "ru": "ты имел(а)",
+              "say": "Tú tuviste."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "t==u==vo",
+              "ru": "он, она имел(а); Вы имели",
+              "say": "Él tuvo."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "t==u==vimos",
+              "ru": "мы имели",
+              "say": "Nosotros tuvimos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "t==u==visteis",
+              "ru": "вы имели",
+              "say": "Vosotros tuvisteis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "t==u==vieron",
+              "ru": "они, Вы имели",
+              "say": "Ellos tuvieron."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "estar",
+          "ru": "быть, находиться",
+          "sub": "основа **estuv-**",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "est==u==ve",
+              "ru": "я был(а)",
+              "say": "Yo estuve."
+            },
+            {
+              "who": "tú",
+              "form": "est==u==viste",
+              "ru": "ты был(а)",
+              "say": "Tú estuviste."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "est==u==vo",
+              "ru": "он, она был(а); Вы были",
+              "say": "Él estuvo."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "est==u==vimos",
+              "ru": "мы были",
+              "say": "Nosotros estuvimos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "est==u==visteis",
+              "ru": "вы были",
+              "say": "Vosotros estuvisteis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "est==u==vieron",
+              "ru": "они, Вы были",
+              "say": "Ellos estuvieron."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "poder",
+          "ru": "мочь",
+          "sub": "основа **pud-**",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "p==u==de",
+              "ru": "я смог(ла)",
+              "say": "Yo pude."
+            },
+            {
+              "who": "tú",
+              "form": "p==u==diste",
+              "ru": "ты смог(ла)",
+              "say": "Tú pudiste."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "p==u==do",
+              "ru": "он, она смог(ла); Вы смогли",
+              "say": "Él pudo."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "p==u==dimos",
+              "ru": "мы смогли",
+              "say": "Nosotros pudimos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "p==u==disteis",
+              "ru": "вы смогли",
+              "say": "Vosotros pudisteis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "p==u==dieron",
+              "ru": "они, Вы смогли",
+              "say": "Ellos pudieron."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "poner",
+          "ru": "класть, ставить",
+          "sub": "основа **pus-**",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "p==u==se",
+              "ru": "я положил(а)",
+              "say": "Yo puse."
+            },
+            {
+              "who": "tú",
+              "form": "p==u==siste",
+              "ru": "ты положил(а)",
+              "say": "Tú pusiste."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "p==u==so",
+              "ru": "он, она положил(а); Вы положили",
+              "say": "Él puso."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "p==u==simos",
+              "ru": "мы положили",
+              "say": "Nosotros pusimos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "p==u==sisteis",
+              "ru": "вы положили",
+              "say": "Vosotros pusisteis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "p==u==sieron",
+              "ru": "они, Вы положили",
+              "say": "Ellos pusieron."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "saber",
+          "ru": "знать",
+          "sub": "основа **sup-**; в прошедшем — «узнать»",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "s==u==pe",
+              "ru": "я узнал(а)",
+              "say": "Yo supe."
+            },
+            {
+              "who": "tú",
+              "form": "s==u==piste",
+              "ru": "ты узнал(а)",
+              "say": "Tú supiste."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "s==u==po",
+              "ru": "он, она узнал(а); Вы узнали",
+              "say": "Él supo."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "s==u==pimos",
+              "ru": "мы узнали",
+              "say": "Nosotros supimos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "s==u==pisteis",
+              "ru": "вы узнали",
+              "say": "Vosotros supisteis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "s==u==pieron",
+              "ru": "они, Вы узнали",
+              "say": "Ellos supieron."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Совет",
+          "items": [
+            "**estar** — «был где-то»: Estuve en casa. — Я был дома.",
+            "**poder** в прошедшем — «смог»: No pude venir. — Я не смог прийти.",
+            "**saber** в прошедшем обычно значит «узнал»: Supe la verdad. — Я узнал правду.",
+            "В курсе у poner перевод «делал» — это опечатка: poner — «класть, ставить»."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "Yo",
+              "after": "fiebre el martes.",
+              "options": [
+                "tuve",
+                "tuvo",
+                "tengo"
+              ],
+              "answer": 0,
+              "ru": "Во вторник у меня ==была== температура.",
+              "explain": "**-e** — я: tuve. А **tuvo** — он.",
+              "say": "Yo tuve fiebre el martes."
+            },
+            {
+              "kind": "gap",
+              "before": "El lunes ella",
+              "after": "en casa.",
+              "options": [
+                "estuve",
+                "estuvo",
+                "está"
+              ],
+              "answer": 1,
+              "ru": "В понедельник она ==была== дома.",
+              "explain": "**-o** — он, она: estuvo.",
+              "say": "El lunes ella estuvo en casa."
+            },
+            {
+              "kind": "gap",
+              "before": "Nosotros no",
+              "after": "venir.",
+              "options": [
+                "pudieron",
+                "podemos",
+                "pudimos"
+              ],
+              "answer": 2,
+              "ru": "Мы не ==смогли== прийти.",
+              "explain": "Основа pud- + -imos. А **podemos** — «можем», это настоящее.",
+              "say": "Nosotros no pudimos venir."
+            },
+            {
+              "kind": "gap",
+              "before": "¿Dónde",
+              "after": "las llaves?",
+              "options": [
+                "pusiste",
+                "puso",
+                "pones"
+              ],
+              "answer": 0,
+              "ru": "Куда ты ==положил== ключи?",
+              "explain": "**-iste** — ты: pusiste.",
+              "say": "¿Dónde pusiste las llaves?"
+            },
+            {
+              "kind": "gap",
+              "before": "Ellos",
+              "after": "la verdad.",
+              "options": [
+                "sabieron",
+                "supieron",
+                "supimos"
+              ],
+              "answer": 1,
+              "ru": "Они ==узнали== правду.",
+              "explain": "saber — неправильный: основа sup-. Формы «sabieron» нет.",
+              "say": "Ellos supieron la verdad."
+            },
+            {
+              "kind": "stress",
+              "word": "tu·vo",
+              "answer": 0,
+              "ru": "он имел",
+              "explain": "Неправильная форма: ударение на основу, знака нет.",
+              "say": "tuvo"
+            },
+            {
+              "kind": "stress",
+              "word": "ha·bló",
+              "answer": 1,
+              "ru": "он говорил",
+              "explain": "Правильный глагол: ударение на окончание, там и знак.",
+              "say": "habló"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ij",
+      "icon": "🧩",
+      "short": "На i и j",
+      "title": "Основа с i и j: hice, quise, dije",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ещё две группы — с **i** и с **j** в основе. Окончания те же: -e, -iste, -o, -imos, -isteis, -ieron. И тоже без знака ударения."
+        },
+        {
+          "type": "rule",
+          "text": "Группа **i**: hacer → **hic-**, querer → **quis-**, venir → **vin-**.",
+          "examples": [
+            {
+              "es": "¿Qué hiciste el domingo?",
+              "ru": "Что ты делал в воскресенье?"
+            },
+            {
+              "es": "No hice nada especial.",
+              "ru": "Я не делал ничего особенного."
+            },
+            {
+              "es": "Él hizo los deberes.",
+              "ru": "Он сделал домашнюю работу."
+            },
+            {
+              "es": "No quise comer.",
+              "ru": "Я не захотел есть."
+            },
+            {
+              "es": "Mis padres vinieron el sábado.",
+              "ru": "Мои родители приехали в субботу."
+            },
+            {
+              "es": "¿Por qué no viniste?",
+              "ru": "Почему ты не пришёл?"
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "hacer",
+          "ru": "делать",
+          "sub": "основа **hic-**, но «он» — **hizo**",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "h==i==ce",
+              "ru": "я делал(а)",
+              "say": "Yo hice."
+            },
+            {
+              "who": "tú",
+              "form": "h==i==ciste",
+              "ru": "ты делал(а)",
+              "say": "Tú hiciste."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "h==iz==o",
+              "ru": "он, она делал(а); Вы делали",
+              "say": "Él hizo."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "h==i==cimos",
+              "ru": "мы делали",
+              "say": "Nosotros hicimos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "h==i==cisteis",
+              "ru": "вы делали",
+              "say": "Vosotros hicisteis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "h==i==cieron",
+              "ru": "они, Вы делали",
+              "say": "Ellos hicieron."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "querer",
+          "ru": "хотеть, любить",
+          "sub": "основа **quis-**",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "qu==i==se",
+              "ru": "я хотел(а)",
+              "say": "Yo quise."
+            },
+            {
+              "who": "tú",
+              "form": "qu==i==siste",
+              "ru": "ты хотел(а)",
+              "say": "Tú quisiste."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "qu==i==so",
+              "ru": "он, она хотел(а); Вы хотели",
+              "say": "Él quiso."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "qu==i==simos",
+              "ru": "мы хотели",
+              "say": "Nosotros quisimos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "qu==i==sisteis",
+              "ru": "вы хотели",
+              "say": "Vosotros quisisteis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "qu==i==sieron",
+              "ru": "они, Вы хотели",
+              "say": "Ellos quisieron."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "venir",
+          "ru": "приходить",
+          "sub": "основа **vin-**",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "v==i==ne",
+              "ru": "я пришёл, пришла",
+              "say": "Yo vine."
+            },
+            {
+              "who": "tú",
+              "form": "v==i==niste",
+              "ru": "ты пришёл, пришла",
+              "say": "Tú viniste."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "v==i==no",
+              "ru": "он пришёл, она пришла; Вы пришли",
+              "say": "Él vino."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "v==i==nimos",
+              "ru": "мы пришли",
+              "say": "Nosotros vinimos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "v==i==nisteis",
+              "ru": "вы пришли",
+              "say": "Vosotros vinisteis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "v==i==nieron",
+              "ru": "они, Вы пришли",
+              "say": "Ellos vinieron."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "**hizo** пишется через **z**: в «hico» буква c перед o читалась бы как «к».",
+            "**querer** — «хотеть» и «любить»: No quise comer. — Я не захотел есть. Lo quise mucho. — Я очень его любила.",
+            "**venir** — «прийти, приехать» сюда, к тому, кто говорит: Mis padres vinieron. — Родители приехали (к нам)."
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Группа **j**: decir → **dij-**, traer → **traj-**, traducir → **traduj-**. У «они» после j окончание **-eron** — без i.",
+          "examples": [
+            {
+              "es": "Dije la verdad.",
+              "ru": "Я сказал правду."
+            },
+            {
+              "es": "¿Qué te dijo?",
+              "ru": "Что он тебе сказал?"
+            },
+            {
+              "es": "Ellos no dijeron nada.",
+              "ru": "Они ничего не сказали."
+            },
+            {
+              "es": "Traje un regalo.",
+              "ru": "Я принёс подарок."
+            },
+            {
+              "es": "¿Quién trajo los documentos?",
+              "ru": "Кто принёс документы?"
+            },
+            {
+              "es": "Traduje el documento.",
+              "ru": "Я перевёл документ."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "decir",
+          "ru": "сказать",
+          "sub": "основа **dij-**; «они» — dij**eron**",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "di==j==e",
+              "ru": "я сказал(а)",
+              "say": "Yo dije."
+            },
+            {
+              "who": "tú",
+              "form": "di==j==iste",
+              "ru": "ты сказал(а)",
+              "say": "Tú dijiste."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "di==j==o",
+              "ru": "он, она сказал(а); Вы сказали",
+              "say": "Él dijo."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "di==j==imos",
+              "ru": "мы сказали",
+              "say": "Nosotros dijimos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "di==j==isteis",
+              "ru": "вы сказали",
+              "say": "Vosotros dijisteis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "di==j==eron",
+              "ru": "они, Вы сказали",
+              "say": "Ellos dijeron."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "traer",
+          "ru": "приносить",
+          "sub": "основа **traj-**; «они» — traj**eron**",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "tra==j==e",
+              "ru": "я принёс, принесла",
+              "say": "Yo traje."
+            },
+            {
+              "who": "tú",
+              "form": "tra==j==iste",
+              "ru": "ты принёс, принесла",
+              "say": "Tú trajiste."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "tra==j==o",
+              "ru": "он принёс, она принесла; Вы принесли",
+              "say": "Él trajo."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "tra==j==imos",
+              "ru": "мы принесли",
+              "say": "Nosotros trajimos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "tra==j==isteis",
+              "ru": "вы принесли",
+              "say": "Vosotros trajisteis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "tra==j==eron",
+              "ru": "они, Вы принесли",
+              "say": "Ellos trajeron."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "traducir",
+          "ru": "переводить",
+          "sub": "основа **traduj-**; «они» — traduj**eron**",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "tradu==j==e",
+              "ru": "я перевёл, перевела",
+              "say": "Yo traduje."
+            },
+            {
+              "who": "tú",
+              "form": "tradu==j==iste",
+              "ru": "ты перевёл, перевела",
+              "say": "Tú tradujiste."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "tradu==j==o",
+              "ru": "он перевёл, она перевела; Вы перевели",
+              "say": "Él tradujo."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "tradu==j==imos",
+              "ru": "мы перевели",
+              "say": "Nosotros tradujimos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "tradu==j==isteis",
+              "ru": "вы перевели",
+              "say": "Vosotros tradujisteis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "tradu==j==eron",
+              "ru": "они, Вы перевели",
+              "say": "Ellos tradujeron."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "После **j** — **-eron**, без i: dijeron, trajeron, tradujeron. «dijieron» — ошибка.",
+            "Так же меняются все глаголы на **-ducir**: producir → produje, produjeron.",
+            "В курсе у traducir написано tradijiste и перевод «приходил» — правильно **tradujiste**, «переводить»."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "¿Qué",
+              "after": "el sábado?",
+              "options": [
+                "hizo",
+                "hiciste",
+                "haces"
+              ],
+              "answer": 1,
+              "ru": "Что ты ==делал== в субботу?",
+              "explain": "**-iste** — ты: hiciste.",
+              "say": "¿Qué hiciste el sábado?"
+            },
+            {
+              "kind": "gap",
+              "before": "Él no",
+              "after": "nada.",
+              "options": [
+                "hico",
+                "hice",
+                "hizo"
+              ],
+              "answer": 2,
+              "ru": "Он ничего не ==сделал==.",
+              "explain": "«Он» — **hizo**, через z.",
+              "say": "Él no hizo nada."
+            },
+            {
+              "kind": "gap",
+              "before": "Mis amigos",
+              "after": "a las nueve.",
+              "options": [
+                "vinieron",
+                "vinimos",
+                "vienen"
+              ],
+              "answer": 0,
+              "ru": "Мои друзья ==пришли== в девять.",
+              "explain": "**-ieron** — они: vinieron.",
+              "say": "Mis amigos vinieron a las nueve."
+            },
+            {
+              "kind": "gap",
+              "before": "Yo no",
+              "after": "comer.",
+              "options": [
+                "quiso",
+                "quise",
+                "quiero"
+              ],
+              "answer": 1,
+              "ru": "Я не ==захотел== есть.",
+              "explain": "**-e** — я: quise.",
+              "say": "Yo no quise comer."
+            },
+            {
+              "kind": "gap",
+              "before": "Ellos",
+              "after": "la verdad.",
+              "options": [
+                "dijieron",
+                "dicen",
+                "dijeron"
+              ],
+              "answer": 2,
+              "ru": "Они ==сказали== правду.",
+              "explain": "После j — **-eron**, без i.",
+              "say": "Ellos dijeron la verdad."
+            },
+            {
+              "kind": "gap",
+              "before": "¿Quién",
+              "after": "el regalo?",
+              "options": [
+                "trajo",
+                "traje",
+                "trajó"
+              ],
+              "answer": 0,
+              "ru": "Кто ==принёс== подарок?",
+              "explain": "«Он» — trajo, и знака нет.",
+              "say": "¿Quién trajo el regalo?"
+            },
+            {
+              "kind": "choice",
+              "q": "Как сказать «я перевёл»?",
+              "options": [
+                "tradujo",
+                "traduje",
+                "traducí"
+              ],
+              "answer": 1,
+              "explain": "**-e** — я. traducir — неправильный: основа traduj-.",
+              "say": "traduje"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fui",
+      "icon": "⭐",
+      "short": "fui, di",
+      "title": "Особые: ser, ir, dar, ver",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Четыре коротких глагола живут по своим правилам. Формы у них короткие, и знака ударения нет: fui, fue, di, dio, vi, vio."
+        },
+        {
+          "type": "rule",
+          "text": "**ser** (быть) и **ir** (идти, ехать) в прошедшем **совпадают**: fui — и «я был», и «я ходил». Что именно — понятно по фразе.",
+          "examples": [
+            {
+              "es": "Fui al cine.",
+              "ru": "Я ходил в кино."
+            },
+            {
+              "es": "El sábado fuimos al parque.",
+              "ru": "В субботу мы ходили в парк."
+            },
+            {
+              "es": "¿Fuiste al médico?",
+              "ru": "Ты ходил к врачу?"
+            },
+            {
+              "es": "Mi padre fue director.",
+              "ru": "Мой отец был директором."
+            },
+            {
+              "es": "La fiesta fue el viernes.",
+              "ru": "Вечеринка была в пятницу."
+            },
+            {
+              "es": "Fue un día especial.",
+              "ru": "Это был особенный день."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "ser, ir",
+          "ru": "быть; идти, ехать",
+          "sub": "одни формы на двоих",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "==fu==i",
+              "ru": "я был(а) / ходил(а)",
+              "say": "Yo fui."
+            },
+            {
+              "who": "tú",
+              "form": "==fu==iste",
+              "ru": "ты был(а) / ходил(а)",
+              "say": "Tú fuiste."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "==fu==e",
+              "ru": "он, она был(а) / ходил(а); Вы были / ходили",
+              "say": "Él fue."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "==fu==imos",
+              "ru": "мы были / ходили",
+              "say": "Nosotros fuimos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "==fu==isteis",
+              "ru": "вы были / ходили",
+              "say": "Vosotros fuisteis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "==fu==eron",
+              "ru": "они, Вы были / ходили",
+              "say": "Ellos fueron."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Совет",
+          "items": [
+            "Есть «куда» (**a**, **al**) — это ir: Fui **a**l cine. — Я ходил в кино. Профессия, событие, «какой» — это ser: Fui director. Fue un día especial.",
+            "«Я был дома» — **Estuve** en casa: находиться где-то — это estar. А Fui a casa — «я пошёл домой».",
+            "Куда? — **¿Adónde?** (a + dónde): ¿Adónde fuiste? — Куда ты ходил?",
+            "Не путай: **fui** — я, **fue** — он, она, Вы."
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**dar** (давать) — глагол на -ar, но в прошедшем у него окончания **-er, -ir**: di, diste, dio. И без знака.",
+          "examples": [
+            {
+              "es": "Te di un regalo.",
+              "ru": "Я подарил тебе подарок."
+            },
+            {
+              "es": "Mis padres me dieron un bolso.",
+              "ru": "Родители подарили мне сумку."
+            },
+            {
+              "es": "El sábado dimos una fiesta.",
+              "ru": "В субботу мы устроили вечеринку."
+            },
+            {
+              "es": "¿Quién te dio la llave?",
+              "ru": "Кто дал тебе ключ?"
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "dar",
+          "ru": "давать",
+          "sub": "окончания как у -er, -ir, без знака",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "d==i==",
+              "ru": "я дал(а)",
+              "say": "Yo di."
+            },
+            {
+              "who": "tú",
+              "form": "d==iste==",
+              "ru": "ты дал(а)",
+              "say": "Tú diste."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "d==io==",
+              "ru": "он, она дал(а); Вы дали",
+              "say": "Él dio."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "d==imos==",
+              "ru": "мы дали",
+              "say": "Nosotros dimos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "d==isteis==",
+              "ru": "вы дали",
+              "say": "Vosotros disteis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "d==ieron==",
+              "ru": "они, Вы дали",
+              "say": "Ellos dieron."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**ver** (видеть) — правильный глагол на -er, но **vi** и **vio** — без знака, как di и dio.",
+          "examples": [
+            {
+              "es": "Vi a María en el cine.",
+              "ru": "Я видел Марию в кино."
+            },
+            {
+              "es": "¿Viste al director?",
+              "ru": "Ты видел директора?"
+            },
+            {
+              "es": "Ella no vio el bolso.",
+              "ru": "Она не видела сумку."
+            },
+            {
+              "es": "El domingo vimos a tus padres.",
+              "ru": "В воскресенье мы видели твоих родителей."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "ver",
+          "ru": "видеть",
+          "sub": "как у -er, но vi, vio — без знака",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "v==i==",
+              "ru": "я видел(а)",
+              "say": "Yo vi."
+            },
+            {
+              "who": "tú",
+              "form": "v==iste==",
+              "ru": "ты видел(а)",
+              "say": "Tú viste."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "v==io==",
+              "ru": "он, она видел(а); Вы видели",
+              "say": "Él vio."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "v==imos==",
+              "ru": "мы видели",
+              "say": "Nosotros vimos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "v==isteis==",
+              "ru": "вы видели",
+              "say": "Vosotros visteis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "v==ieron==",
+              "ru": "они, Вы видели",
+              "say": "Ellos vieron."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Формы в один слог пишутся **без знака**: fui, fue, di, dio, vi, vio.",
+            "В курсе написано dió, dísteis — правильно **dio**, **disteis**. Встретишь где-то fué или vió — это тоже ошибка."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "Ayer yo",
+              "after": "al cine.",
+              "options": [
+                "estuve",
+                "fui",
+                "fue"
+              ],
+              "answer": 1,
+              "ru": "Вчера я ==ходил== в кино.",
+              "explain": "Куда-то (**a**l cine) — это ir: fui.",
+              "say": "Ayer yo fui al cine."
+            },
+            {
+              "kind": "gap",
+              "before": "La fiesta",
+              "after": "el sábado.",
+              "options": [
+                "fui",
+                "fue",
+                "dio"
+              ],
+              "answer": 1,
+              "ru": "Вечеринка ==была== в субботу.",
+              "explain": "Событие было — это ser: fue.",
+              "say": "La fiesta fue el sábado."
+            },
+            {
+              "kind": "gap",
+              "before": "El martes",
+              "after": "en casa.",
+              "options": [
+                "fui",
+                "estuve",
+                "fue"
+              ],
+              "answer": 1,
+              "ru": "Во вторник я ==был== дома.",
+              "explain": "Находиться где-то — это estar: estuve.",
+              "say": "El martes estuve en casa."
+            },
+            {
+              "kind": "gap",
+              "before": "Mis padres me",
+              "after": "un regalo.",
+              "options": [
+                "dio",
+                "daron",
+                "dieron"
+              ],
+              "answer": 2,
+              "ru": "Родители ==подарили== мне подарок.",
+              "explain": "dar берёт окончания -er, -ir: dieron.",
+              "say": "Mis padres me dieron un regalo."
+            },
+            {
+              "kind": "choice",
+              "q": "Как правильно пишется «он дал»?",
+              "options": [
+                "dió",
+                "dio",
+                "dó"
+              ],
+              "answer": 1,
+              "explain": "Один слог — знак не нужен: **dio**.",
+              "say": "dio"
+            },
+            {
+              "kind": "gap",
+              "before": "Ayer",
+              "after": "a María.",
+              "options": [
+                "ví",
+                "vi",
+                "vio"
+              ],
+              "answer": 1,
+              "ru": "Вчера я ==видел== Марию.",
+              "explain": "Один слог — без знака: **vi**.",
+              "say": "Ayer vi a María."
+            },
+            {
+              "kind": "choice",
+              "q": "**Fui al médico.** Что это значит?",
+              "options": [
+                "Я был врачом.",
+                "Я ходил к врачу.",
+                "Он ходил к врачу."
+              ],
+              "answer": 1,
+              "explain": "После fui — **a**l, «куда»: значит, это ir. «Я был врачом» — Fui médico.",
+              "say": "Fui al médico."
+            }
+          ]
+        },
+        {
+          "type": "drill",
+          "title": "Попробуй сам",
+          "sub": "прошедшее время — выбери форму целиком",
+          "persons": [
+            "yo",
+            "tú",
+            "él|ella",
+            "usted",
+            "nosotros",
+            "vosotros",
+            "ellos|ellas",
+            "ustedes"
+          ],
+          "verbs": [
+            {
+              "es": "tener",
+              "ru": "иметь",
+              "forms": [
+                "tuve",
+                "tuviste",
+                "tuvo",
+                "tuvimos",
+                "tuvisteis",
+                "tuvieron"
+              ],
+              "ruForms": [
+                "имел|имела",
+                "имел|имела",
+                "имел|имела",
+                "имели",
+                "имели",
+                "имели"
+              ]
+            },
+            {
+              "es": "estar",
+              "ru": "быть, находиться",
+              "forms": [
+                "estuve",
+                "estuviste",
+                "estuvo",
+                "estuvimos",
+                "estuvisteis",
+                "estuvieron"
+              ],
+              "ruForms": [
+                "был|была",
+                "был|была",
+                "был|была",
+                "были",
+                "были",
+                "были"
+              ]
+            },
+            {
+              "es": "poder",
+              "ru": "мочь",
+              "forms": [
+                "pude",
+                "pudiste",
+                "pudo",
+                "pudimos",
+                "pudisteis",
+                "pudieron"
+              ],
+              "ruForms": [
+                "смог|смогла",
+                "смог|смогла",
+                "смог|смогла",
+                "смогли",
+                "смогли",
+                "смогли"
+              ]
+            },
+            {
+              "es": "poner",
+              "ru": "класть",
+              "forms": [
+                "puse",
+                "pusiste",
+                "puso",
+                "pusimos",
+                "pusisteis",
+                "pusieron"
+              ],
+              "ruForms": [
+                "положил|положила",
+                "положил|положила",
+                "положил|положила",
+                "положили",
+                "положили",
+                "положили"
+              ]
+            },
+            {
+              "es": "hacer",
+              "ru": "делать",
+              "forms": [
+                "hice",
+                "hiciste",
+                "hizo",
+                "hicimos",
+                "hicisteis",
+                "hicieron"
+              ],
+              "ruForms": [
+                "делал|делала",
+                "делал|делала",
+                "делал|делала",
+                "делали",
+                "делали",
+                "делали"
+              ]
+            },
+            {
+              "es": "querer",
+              "ru": "хотеть",
+              "forms": [
+                "quise",
+                "quisiste",
+                "quiso",
+                "quisimos",
+                "quisisteis",
+                "quisieron"
+              ],
+              "ruForms": [
+                "хотел|хотела",
+                "хотел|хотела",
+                "хотел|хотела",
+                "хотели",
+                "хотели",
+                "хотели"
+              ]
+            },
+            {
+              "es": "venir",
+              "ru": "приходить",
+              "forms": [
+                "vine",
+                "viniste",
+                "vino",
+                "vinimos",
+                "vinisteis",
+                "vinieron"
+              ],
+              "ruForms": [
+                "пришёл|пришла",
+                "пришёл|пришла",
+                "пришёл|пришла",
+                "пришли",
+                "пришли",
+                "пришли"
+              ]
+            },
+            {
+              "es": "decir",
+              "ru": "сказать",
+              "forms": [
+                "dije",
+                "dijiste",
+                "dijo",
+                "dijimos",
+                "dijisteis",
+                "dijeron"
+              ],
+              "ruForms": [
+                "сказал|сказала",
+                "сказал|сказала",
+                "сказал|сказала",
+                "сказали",
+                "сказали",
+                "сказали"
+              ]
+            },
+            {
+              "es": "ir",
+              "ru": "идти, ходить",
+              "forms": [
+                "fui",
+                "fuiste",
+                "fue",
+                "fuimos",
+                "fuisteis",
+                "fueron"
+              ],
+              "ruForms": [
+                "ходил|ходила",
+                "ходил|ходила",
+                "ходил|ходила",
+                "ходили",
+                "ходили",
+                "ходили"
+              ]
+            },
+            {
+              "es": "dar",
+              "ru": "давать",
+              "forms": [
+                "di",
+                "diste",
+                "dio",
+                "dimos",
+                "disteis",
+                "dieron"
+              ],
+              "ruForms": [
+                "дал|дала",
+                "дал|дала",
+                "дал|дала",
+                "дали",
+                "дали",
+                "дали"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ei",
+      "icon": "🔀",
+      "short": "e→i, o→u",
+      "title": "Меняются только он и они: pidió, durmió",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Эти глаголы на -ir почти правильные: окончания обычные, как у vivir — -í, -iste, -ió, -imos, -isteis, -ieron. Меняются только «он» и «они»: в основе **e → i** или **o → u**."
+        },
+        {
+          "type": "rule",
+          "text": "**e → i**: pedir → p==i==dió, p==i==dieron; mentir → m==i==ntió, m==i==ntieron.",
+          "examples": [
+            {
+              "es": "Pedí la cuenta.",
+              "ru": "Я попросил счёт."
+            },
+            {
+              "es": "Él pidió la cuenta.",
+              "ru": "Он попросил счёт."
+            },
+            {
+              "es": "Ellos pidieron un café.",
+              "ru": "Они заказали кофе."
+            },
+            {
+              "es": "¿Por qué mentiste?",
+              "ru": "Почему ты солгал?"
+            },
+            {
+              "es": "Ella no mintió.",
+              "ru": "Она не солгала."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "pedir",
+          "ru": "просить",
+          "sub": "e → i только у «он» и «они»",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "pedí",
+              "ru": "я попросил(а)",
+              "say": "Yo pedí."
+            },
+            {
+              "who": "tú",
+              "form": "pediste",
+              "ru": "ты попросил(а)",
+              "say": "Tú pediste."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "p==i==dió",
+              "ru": "он, она попросил(а); Вы попросили",
+              "say": "Él pidió."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "pedimos",
+              "ru": "мы попросили",
+              "say": "Nosotros pedimos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "pedisteis",
+              "ru": "вы попросили",
+              "say": "Vosotros pedisteis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "p==i==dieron",
+              "ru": "они, Вы попросили",
+              "say": "Ellos pidieron."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "mentir",
+          "ru": "лгать",
+          "sub": "e → i только у «он» и «они»",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "mentí",
+              "ru": "я солгал(а)",
+              "say": "Yo mentí."
+            },
+            {
+              "who": "tú",
+              "form": "mentiste",
+              "ru": "ты солгал(а)",
+              "say": "Tú mentiste."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "m==i==ntió",
+              "ru": "он, она солгал(а); Вы солгали",
+              "say": "Él mintió."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "mentimos",
+              "ru": "мы солгали",
+              "say": "Nosotros mentimos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "mentisteis",
+              "ru": "вы солгали",
+              "say": "Vosotros mentisteis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "m==i==ntieron",
+              "ru": "они, Вы солгали",
+              "say": "Ellos mintieron."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**o → u**: dormir → d==u==rmió, d==u==rmieron.",
+          "examples": [
+            {
+              "es": "Dormí mal.",
+              "ru": "Я плохо спал."
+            },
+            {
+              "es": "¿Dormiste bien?",
+              "ru": "Ты хорошо спал?"
+            },
+            {
+              "es": "El niño durmió bien.",
+              "ru": "Ребёнок хорошо спал."
+            },
+            {
+              "es": "Ellos durmieron ocho horas.",
+              "ru": "Они спали восемь часов."
+            },
+            {
+              "es": "No dormimos nada.",
+              "ru": "Мы совсем не спали."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "dormir",
+          "ru": "спать",
+          "sub": "o → u только у «он» и «они»",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "dormí",
+              "ru": "я спал(а)",
+              "say": "Yo dormí."
+            },
+            {
+              "who": "tú",
+              "form": "dormiste",
+              "ru": "ты спал(а)",
+              "say": "Tú dormiste."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "d==u==rmió",
+              "ru": "он, она спал(а); Вы спали",
+              "say": "Él durmió."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "dormimos",
+              "ru": "мы спали",
+              "say": "Nosotros dormimos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "dormisteis",
+              "ru": "вы спали",
+              "say": "Vosotros dormisteis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "d==u==rmieron",
+              "ru": "они, Вы спали",
+              "say": "Ellos durmieron."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Ударение — как у правильных, на окончании, и там знак: ped__í__, pidi__ó__, durmi__ó__.",
+            "**pedir** в кафе — «заказать»: Pedí un café. — Я заказал кофе.",
+            "В курсе написано dormísteis, pedísteis, mentísteis — правильно без знака: **dormisteis**, **pedisteis**, **mentisteis**. А перевод «приходил» у dormir — опечатка: dormir — «спать»."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "Mi padre",
+              "after": "la cuenta.",
+              "options": [
+                "pedió",
+                "pidió",
+                "pidí"
+              ],
+              "answer": 1,
+              "ru": "Мой отец ==попросил== счёт.",
+              "explain": "У «он» — e → i: pidió.",
+              "say": "Mi padre pidió la cuenta."
+            },
+            {
+              "kind": "gap",
+              "before": "Yo",
+              "after": "un café.",
+              "options": [
+                "pedí",
+                "pidí",
+                "pidió"
+              ],
+              "answer": 0,
+              "ru": "Я ==заказал== кофе.",
+              "explain": "У «я» основа не меняется: pedí.",
+              "say": "Yo pedí un café."
+            },
+            {
+              "kind": "gap",
+              "before": "Ellos",
+              "after": "mal.",
+              "options": [
+                "dormieron",
+                "durmieron",
+                "durmimos"
+              ],
+              "answer": 1,
+              "ru": "Они плохо ==спали==.",
+              "explain": "У «они» — o → u: durmieron.",
+              "say": "Ellos durmieron mal."
+            },
+            {
+              "kind": "gap",
+              "before": "¿Tú",
+              "after": "bien?",
+              "options": [
+                "durmiste",
+                "dormiste",
+                "durmió"
+              ],
+              "answer": 1,
+              "ru": "Ты хорошо ==спал==?",
+              "explain": "У «ты» основа не меняется: dormiste.",
+              "say": "¿Tú dormiste bien?"
+            },
+            {
+              "kind": "gap",
+              "before": "¿Por qué",
+              "after": "él?",
+              "options": [
+                "mentió",
+                "mintió",
+                "mintí"
+              ],
+              "answer": 1,
+              "ru": "Почему он ==солгал==?",
+              "explain": "У «он» — e → i: mintió.",
+              "say": "¿Por qué mintió él?"
+            },
+            {
+              "kind": "stress",
+              "word": "dur·mió",
+              "answer": 1,
+              "ru": "он спал",
+              "explain": "Как у правильных: ударение на окончании, со знаком.",
+              "say": "durmió"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "days",
+      "icon": "📅",
+      "short": "Обороты",
+      "title": "Дни недели и обороты",
+      "blocks": [
+        {
+          "type": "pairs",
+          "rows": [
+            {
+              "es": "el lunes",
+              "ru": "понедельник"
+            },
+            {
+              "es": "el martes",
+              "ru": "вторник"
+            },
+            {
+              "es": "el miércoles",
+              "ru": "среда"
+            },
+            {
+              "es": "el jueves",
+              "ru": "четверг"
+            },
+            {
+              "es": "el viernes",
+              "ru": "пятница"
+            },
+            {
+              "es": "el sábado",
+              "ru": "суббота"
+            },
+            {
+              "es": "el domingo",
+              "ru": "воскресенье"
+            },
+            {
+              "es": "el fin de semana",
+              "ru": "выходные"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Дни недели пишутся **с маленькой буквы**, и все они мужского рода: **el** lunes, **el** sábado.",
+            "«Сегодня понедельник» — **Hoy es lunes.** После es артикль не нужен."
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "«В понедельник» — **el lunes**, без предлога. «В выходные» — **el fin de semana**.",
+          "examples": [
+            {
+              "es": "El miércoles fui al cine.",
+              "ru": "В среду я ходил в кино."
+            },
+            {
+              "es": "El fin de semana no estuve en casa.",
+              "ru": "В выходные меня не было дома."
+            },
+            {
+              "es": "El lunes tuve fiebre.",
+              "ru": "В понедельник у меня была температура."
+            },
+            {
+              "es": "Mis padres vinieron el domingo.",
+              "ru": "Мои родители приехали в воскресенье."
+            },
+            {
+              "es": "¿Qué hiciste el viernes?",
+              "ru": "Что ты делал в пятницу?"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "«По понедельникам», то есть каждую неделю, — **los lunes**. Дни на -s во множественном не меняются: el lunes — los lunes. А суббота и воскресенье получают -s: los sábados, los domingos.",
+          "examples": [
+            {
+              "es": "Los lunes trabajo mucho.",
+              "ru": "По понедельникам я много работаю."
+            },
+            {
+              "es": "Los viernes no trabajamos.",
+              "ru": "По пятницам мы не работаем."
+            },
+            {
+              "es": "Los sábados voy al cine.",
+              "ru": "По субботам я хожу в кино."
+            },
+            {
+              "es": "Los domingos descanso.",
+              "ru": "По воскресеньям я отдыхаю."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**tener que** + инфинитив — «нужно, пришлось».",
+          "examples": [
+            {
+              "es": "Tuve que ir al médico.",
+              "ru": "Мне нужно было пойти к врачу."
+            },
+            {
+              "es": "Tuvimos que trabajar el sábado.",
+              "ru": "Нам пришлось работать в субботу."
+            },
+            {
+              "es": "¿Tuviste que esperar?",
+              "ru": "Тебе пришлось ждать?"
+            },
+            {
+              "es": "Ella tuvo que volver a casa.",
+              "ru": "Ей пришлось вернуться домой."
+            },
+            {
+              "es": "Ellos tuvieron que traducir el documento.",
+              "ru": "Им пришлось перевести документ."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**tener ganas de** + инфинитив — «хотеться».",
+          "examples": [
+            {
+              "es": "No tuve ganas de comer.",
+              "ru": "Мне не хотелось есть."
+            },
+            {
+              "es": "Tuve ganas de bailar.",
+              "ru": "Мне захотелось танцевать."
+            },
+            {
+              "es": "Él no tuvo ganas de trabajar.",
+              "ru": "Ему не хотелось работать."
+            },
+            {
+              "es": "¿Tuviste ganas de cantar?",
+              "ru": "Тебе хотелось петь?"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**tener fiebre** — «иметь температуру», то есть «у меня температура».",
+          "examples": [
+            {
+              "es": "Yo tuve fiebre durante dos días.",
+              "ru": "У меня была температура в течение двух дней."
+            },
+            {
+              "es": "El niño tuvo fiebre.",
+              "ru": "У ребёнка была температура."
+            },
+            {
+              "es": "¿Tuviste fiebre?",
+              "ru": "У тебя была температура?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "После **que** и **de** — инфинитив, он не меняется: tuve que **ir** (не fui), tuve ganas de **comer**. Меняется только tener.",
+            "По-русски «**мне** пришлось», «**мне** хотелось», «**у меня** температура». По-испански — «**я** имел»: **Tuve** que ir. **Tuve** fiebre."
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**mucho** при глаголе — «очень, много». Ставь его **после** глагола.",
+          "examples": [
+            {
+              "es": "Lo quise mucho.",
+              "ru": "Я очень его любила."
+            },
+            {
+              "es": "Trabajé mucho.",
+              "ru": "Я много работал."
+            },
+            {
+              "es": "Ayer dormí mucho.",
+              "ru": "Вчера я много спал."
+            },
+            {
+              "es": "Mis padres me ayudaron mucho.",
+              "ru": "Родители мне очень помогли."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Совет",
+          "items": [
+            "«Очень» перед признаком — **muy**: muy bien, muy especial. При глаголе — **mucho**, после глагола.",
+            "В курсе пример — Le quise mucho. В Испании о мужчине так тоже говорят: **le** вместо **lo**."
+          ]
+        },
+        {
+          "type": "pairs",
+          "rows": [
+            {
+              "es": "dar una fiesta",
+              "ru": "устраивать вечеринку"
+            },
+            {
+              "es": "dar un regalo",
+              "ru": "дарить подарок"
+            },
+            {
+              "es": "nada especial",
+              "ru": "ничего особенного"
+            },
+            {
+              "es": "durante",
+              "ru": "в течение"
+            },
+            {
+              "es": "mal",
+              "ru": "плохо"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "Mis padres dieron una fiesta.",
+              "ru": "Мои родители устроили вечеринку."
+            },
+            {
+              "es": "¿Quién te dio el regalo?",
+              "ru": "Кто подарил тебе подарок?"
+            },
+            {
+              "es": "¿Qué hiciste el fin de semana?",
+              "ru": "Что ты делал в выходные?"
+            },
+            {
+              "es": "Nada especial.",
+              "ru": "Ничего особенного."
+            },
+            {
+              "es": "Estuve en Madrid durante una semana.",
+              "ru": "Я был в Мадриде неделю."
+            },
+            {
+              "es": "Lo hice mal.",
+              "ru": "Я сделал это плохо."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "**nada** после глагола — и перед глаголом ещё **no**: **No** hice **nada** especial. — Я **не** делал **ничего** особенного."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "gap",
+              "after": "lunes fui al médico.",
+              "options": [
+                "En el",
+                "El",
+                "Los"
+              ],
+              "answer": 1,
+              "ru": "==В понедельник== я ходил к врачу.",
+              "explain": "Без предлога: **el lunes**. **Los lunes** — «по понедельникам».",
+              "say": "El lunes fui al médico."
+            },
+            {
+              "kind": "choice",
+              "q": "Как сказать «по субботам»?",
+              "options": [
+                "el sábado",
+                "los sábados",
+                "en sábado"
+              ],
+              "answer": 1,
+              "explain": "Каждую неделю — **los**: los sábados.",
+              "say": "los sábados"
+            },
+            {
+              "kind": "gap",
+              "before": "Tuve que",
+              "after": "al médico.",
+              "options": [
+                "fui",
+                "ir",
+                "voy"
+              ],
+              "answer": 1,
+              "ru": "Мне пришлось ==пойти== к врачу.",
+              "explain": "После tener que — инфинитив: ir.",
+              "say": "Tuve que ir al médico."
+            },
+            {
+              "kind": "gap",
+              "before": "No tuve ganas",
+              "after": "comer.",
+              "options": [
+                "que",
+                "a",
+                "de"
+              ],
+              "answer": 2,
+              "ru": "Мне не ==хотелось== есть.",
+              "explain": "tener ganas **de** + инфинитив.",
+              "say": "No tuve ganas de comer."
+            },
+            {
+              "kind": "gap",
+              "after": "que trabajar el domingo.",
+              "options": [
+                "Tuvimos",
+                "Tuvieron",
+                "Tenemos"
+              ],
+              "answer": 0,
+              "ru": "==Нам пришлось== работать в воскресенье.",
+              "explain": "«Нам» — значит, «мы»: tuvimos.",
+              "say": "Tuvimos que trabajar el domingo."
+            },
+            {
+              "kind": "gap",
+              "before": "Ayer trabajé",
+              "after": "en casa.",
+              "options": [
+                "muy",
+                "mucho",
+                "mucha"
+              ],
+              "answer": 1,
+              "ru": "Вчера я ==много== работал дома.",
+              "explain": "При глаголе — **mucho**, после глагола.",
+              "say": "Ayer trabajé mucho en casa."
+            },
+            {
+              "kind": "gap",
+              "before": "No hice",
+              "after": "especial.",
+              "options": [
+                "nada",
+                "no",
+                "mucho"
+              ],
+              "answer": 0,
+              "ru": "Я не делал ==ничего== особенного.",
+              "explain": "**no** … **nada** — «ничего не».",
+              "say": "No hice nada especial."
+            },
+            {
+              "kind": "gap",
+              "before": "Yo tuve fiebre",
+              "after": "dos días.",
+              "options": [
+                "hace",
+                "durante",
+                "hasta"
+              ],
+              "answer": 1,
+              "ru": "У меня была температура ==в течение== двух дней.",
+              "explain": "**hace** — «назад», **hasta** — «до», **durante** — «в течение».",
+              "say": "Yo tuve fiebre durante dos días."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases",
+      "icon": "💬",
+      "short": "Фразы",
+      "title": "Строим фразы",
+      "blocks": [
+        {
+          "type": "pattern",
+          "mark": "✅",
+          "title": "Утверждение",
+          "text": "**Кто** + глагол в прошедшем + остальное. «Когда» — в начале или в конце фразы.",
+          "tiles": [
+            {
+              "t": "Ella",
+              "role": "who"
+            },
+            {
+              "t": "fue",
+              "role": "verb",
+              "cap": "делал"
+            },
+            {
+              "t": "al cine",
+              "role": "obj",
+              "cap": "куда"
+            },
+            {
+              "t": "el lunes",
+              "role": "obj",
+              "cap": "когда"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "Ella fue al cine el lunes.",
+              "ru": "Она ходила в кино в понедельник."
+            },
+            {
+              "es": "Yo tuve fiebre.",
+              "ru": "У меня была температура."
+            },
+            {
+              "es": "Nosotros hicimos los deberes.",
+              "ru": "Мы сделали домашнюю работу."
+            },
+            {
+              "es": "Mis padres trajeron un regalo.",
+              "ru": "Мои родители принесли подарок."
+            },
+            {
+              "es": "Él dijo la verdad.",
+              "ru": "Он сказал правду."
+            },
+            {
+              "es": "Tú pusiste el bolso en la mesa.",
+              "ru": "Ты положил сумку на стол."
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "❌",
+          "title": "Отрицание",
+          "text": "**no** — прямо перед глаголом.",
+          "tiles": [
+            {
+              "t": "Él",
+              "role": "who"
+            },
+            {
+              "t": "no",
+              "role": "neg"
+            },
+            {
+              "t": "pudo",
+              "role": "verb",
+              "cap": "делал"
+            },
+            {
+              "t": "venir",
+              "role": "obj",
+              "cap": "что делать"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "Él no pudo venir.",
+              "ru": "Он не смог прийти."
+            },
+            {
+              "es": "No estuve en casa.",
+              "ru": "Меня не было дома."
+            },
+            {
+              "es": "Ellos no trajeron nada.",
+              "ru": "Они ничего не принесли."
+            },
+            {
+              "es": "Ella no quiso comer.",
+              "ru": "Она не захотела есть."
+            },
+            {
+              "es": "No fuimos al médico.",
+              "ru": "Мы не ходили к врачу."
+            },
+            {
+              "es": "Usted no durmió bien.",
+              "ru": "Вы плохо спали. (вежливо)"
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "❓",
+          "title": "Вопрос",
+          "text": "Слова те же, а голос в конце идёт вверх. На письме — знаки **¿…?**",
+          "tiles": [
+            {
+              "t": "¿",
+              "role": "mark"
+            },
+            {
+              "t": "Fuiste",
+              "role": "verb",
+              "cap": "делал"
+            },
+            {
+              "t": "al cine",
+              "role": "obj",
+              "cap": "куда"
+            },
+            {
+              "t": "?",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¿Fuiste al cine?",
+              "ru": "Ты ходил в кино?"
+            },
+            {
+              "es": "¿Estuvisteis en Madrid?",
+              "ru": "Вы были в Мадриде? (друзьям)"
+            },
+            {
+              "es": "¿Usted pidió la cuenta?",
+              "ru": "Вы попросили счёт? (вежливо)"
+            },
+            {
+              "es": "¿Dijiste la verdad?",
+              "ru": "Ты сказал правду?"
+            },
+            {
+              "es": "¿Vinieron tus padres?",
+              "ru": "Твои родители приехали?"
+            },
+            {
+              "es": "¿Hiciste los deberes?",
+              "ru": "Ты сделал домашнюю работу?"
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "🔎",
+          "title": "Вопрос со словом",
+          "text": "Вопросительное слово — первым, сразу за ним глагол.",
+          "tiles": [
+            {
+              "t": "¿",
+              "role": "mark"
+            },
+            {
+              "t": "Qué",
+              "role": "q"
+            },
+            {
+              "t": "hiciste",
+              "role": "verb",
+              "cap": "делал"
+            },
+            {
+              "t": "el domingo",
+              "role": "obj",
+              "cap": "когда"
+            },
+            {
+              "t": "?",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¿Qué hicisteis el sábado?",
+              "ru": "Что вы делали в субботу? (друзьям)"
+            },
+            {
+              "es": "¿Dónde estuviste ayer?",
+              "ru": "Где ты был вчера?"
+            },
+            {
+              "es": "¿Quién te dio el bolso?",
+              "ru": "Кто дал тебе сумку?"
+            },
+            {
+              "es": "¿Por qué no vino él?",
+              "ru": "Почему он не пришёл?"
+            },
+            {
+              "es": "¿Cuándo fuiste al médico?",
+              "ru": "Когда ты ходил к врачу?"
+            },
+            {
+              "es": "¿Qué te dijeron tus padres?",
+              "ru": "Что тебе сказали родители?"
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "➕",
+          "title": "Пришлось, хотелось",
+          "text": "**tener que** или **tener ganas de** + инфинитив. Меняется только tener.",
+          "tiles": [
+            {
+              "t": "Tuve que",
+              "role": "verb",
+              "cap": "пришлось"
+            },
+            {
+              "t": "ir",
+              "role": "obj",
+              "cap": "что делать"
+            },
+            {
+              "t": "al médico",
+              "role": "obj",
+              "cap": "куда"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "Tuvimos que esperar.",
+              "ru": "Нам пришлось ждать."
+            },
+            {
+              "es": "Él tuvo que trabajar el domingo.",
+              "ru": "Ему пришлось работать в воскресенье."
+            },
+            {
+              "es": "No tuve ganas de salir.",
+              "ru": "Мне не хотелось выходить."
+            },
+            {
+              "es": "¿Tuviste que pagar?",
+              "ru": "Тебе пришлось платить?"
+            },
+            {
+              "es": "Ellas tuvieron ganas de bailar.",
+              "ru": "Им захотелось танцевать. (только женщины)"
+            },
+            {
+              "es": "¿Por qué tuviste que volver?",
+              "ru": "Почему тебе пришлось вернуться?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Совет",
+          "items": [
+            "Местоимение часто пропускают — окончание и так показывает, кто: **Fui** al cine. — Я ходил в кино.",
+            "«Когда» — в начале или в конце: **El lunes** fui al cine = Fui al cine **el lunes**.",
+            "В вопросе со словом местоимение ставят после глагола: ¿Qué hiciste **tú**? В курсе бывает ¿Qué tú hiciste? — так говорят на Карибах."
+          ]
+        },
+        {
+          "type": "check",
+          "title": "Собери фразу",
+          "items": [
+            {
+              "kind": "build",
+              "ru": "В среду я ходил в кино.",
+              "answer": [
+                "El",
+                "miércoles",
+                "fui",
+                "al",
+                "cine"
+              ],
+              "extra": [
+                "fue",
+                "en"
+              ],
+              "say": "El miércoles fui al cine."
+            },
+            {
+              "kind": "build",
+              "ru": "Он не сказал правду.",
+              "answer": [
+                "Él",
+                "no",
+                "dijo",
+                "la",
+                "verdad"
+              ],
+              "extra": [
+                "dije",
+                "dijeron"
+              ],
+              "say": "Él no dijo la verdad."
+            },
+            {
+              "kind": "build",
+              "ru": "Мне пришлось пойти к врачу.",
+              "answer": [
+                "Tuve",
+                "que",
+                "ir",
+                "al",
+                "médico"
+              ],
+              "extra": [
+                "fui",
+                "de"
+              ],
+              "say": "Tuve que ir al médico."
+            },
+            {
+              "kind": "build",
+              "ru": "Что ты делал в воскресенье?",
+              "answer": [
+                "Qué",
+                "hiciste",
+                "el",
+                "domingo"
+              ],
+              "extra": [
+                "hizo",
+                "en"
+              ],
+              "question": true,
+              "say": "¿Qué hiciste el domingo?"
+            },
+            {
+              "kind": "build",
+              "ru": "Родители подарили мне подарок.",
+              "answer": [
+                "Mis",
+                "padres",
+                "me",
+                "dieron",
+                "un",
+                "regalo"
+              ],
+              "extra": [
+                "dio",
+                "dimos"
+              ],
+              "say": "Mis padres me dieron un regalo."
+            },
+            {
+              "kind": "build",
+              "ru": "Мы не смогли прийти.",
+              "answer": [
+                "No",
+                "pudimos",
+                "venir"
+              ],
+              "extra": [
+                "pudieron",
+                "vinimos"
+              ],
+              "say": "No pudimos venir."
+            },
+            {
+              "kind": "build",
+              "ru": "Он попросил счёт.",
+              "answer": [
+                "Él",
+                "pidió",
+                "la",
+                "cuenta"
+              ],
+              "extra": [
+                "pedí",
+                "pide"
+              ],
+              "say": "Él pidió la cuenta."
+            },
+            {
+              "kind": "build",
+              "ru": "Ты хорошо спал?",
+              "answer": [
+                "Dormiste",
+                "bien"
+              ],
+              "extra": [
+                "durmió",
+                "mal"
+              ],
+              "question": true,
+              "say": "¿Dormiste bien?"
+            },
+            {
+              "kind": "build",
+              "ru": "Мне не хотелось есть.",
+              "answer": [
+                "No",
+                "tuve",
+                "ganas",
+                "de",
+                "comer"
+              ],
+              "extra": [
+                "que",
+                "tuvo"
+              ],
+              "say": "No tuve ganas de comer."
+            },
+            {
+              "kind": "build",
+              "ru": "Кто принёс документы?",
+              "answer": [
+                "Quién",
+                "trajo",
+                "los",
+                "documentos"
+              ],
+              "extra": [
+                "traje",
+                "trajeron"
+              ],
+              "question": true,
+              "say": "¿Quién trajo los documentos?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "icon": "📋",
+      "short": "Итог",
+      "title": "Шпаргалка",
+      "blocks": [
+        {
+          "type": "sheet",
+          "cards": [
+            {
+              "kind": "table",
+              "icon": "🧱",
+              "title": "Новая основа: u, i, j",
+              "cols": [
+                "tener",
+                "hacer",
+                "decir"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "t==u==ve"
+                  },
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "h==i==ce"
+                  },
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "di==j==e"
+                  }
+                ],
+                [
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "t==u==viste"
+                  },
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "h==i==ciste"
+                  },
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "di==j==iste"
+                  }
+                ],
+                [
+                  {
+                    "who": "él",
+                    "ru": "он, она, Вы",
+                    "form": "t==u==vo"
+                  },
+                  {
+                    "who": "él",
+                    "ru": "он, она, Вы",
+                    "form": "h==iz==o"
+                  },
+                  {
+                    "who": "él",
+                    "ru": "он, она, Вы",
+                    "form": "di==j==o"
+                  }
+                ],
+                [
+                  {
+                    "who": "nosotros",
+                    "ru": "мы",
+                    "form": "t==u==vimos"
+                  },
+                  {
+                    "who": "nosotros",
+                    "ru": "мы",
+                    "form": "h==i==cimos"
+                  },
+                  {
+                    "who": "nosotros",
+                    "ru": "мы",
+                    "form": "di==j==imos"
+                  }
+                ],
+                [
+                  {
+                    "who": "vosotros",
+                    "ru": "вы",
+                    "form": "t==u==visteis"
+                  },
+                  {
+                    "who": "vosotros",
+                    "ru": "вы",
+                    "form": "h==i==cisteis"
+                  },
+                  {
+                    "who": "vosotros",
+                    "ru": "вы",
+                    "form": "di==j==isteis"
+                  }
+                ],
+                [
+                  {
+                    "who": "ellos",
+                    "ru": "они, Вы",
+                    "form": "t==u==vieron"
+                  },
+                  {
+                    "who": "ellos",
+                    "ru": "они, Вы",
+                    "form": "h==i==cieron"
+                  },
+                  {
+                    "who": "ellos",
+                    "ru": "они, Вы",
+                    "form": "di==j==eron"
+                  }
+                ]
+              ],
+              "note": "Окончания общие: -e, -iste, -o, -imos, -isteis, -ieron (после j — -eron). Знака нет. Так же: estuve, pude, puse, supe · quise, vine · traje, traduje."
+            },
+            {
+              "kind": "table",
+              "icon": "⭐",
+              "title": "fui, di, vi",
+              "cols": [
+                "ser, ir",
+                "dar",
+                "ver"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "==fu==i"
+                  },
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "d==i=="
+                  },
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "v==i=="
+                  }
+                ],
+                [
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "==fu==iste"
+                  },
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "d==iste=="
+                  },
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "v==iste=="
+                  }
+                ],
+                [
+                  {
+                    "who": "él",
+                    "ru": "он, она, Вы",
+                    "form": "==fu==e"
+                  },
+                  {
+                    "who": "él",
+                    "ru": "он, она, Вы",
+                    "form": "d==io=="
+                  },
+                  {
+                    "who": "él",
+                    "ru": "он, она, Вы",
+                    "form": "v==io=="
+                  }
+                ],
+                [
+                  {
+                    "who": "nosotros",
+                    "ru": "мы",
+                    "form": "==fu==imos"
+                  },
+                  {
+                    "who": "nosotros",
+                    "ru": "мы",
+                    "form": "d==imos=="
+                  },
+                  {
+                    "who": "nosotros",
+                    "ru": "мы",
+                    "form": "v==imos=="
+                  }
+                ],
+                [
+                  {
+                    "who": "vosotros",
+                    "ru": "вы",
+                    "form": "==fu==isteis"
+                  },
+                  {
+                    "who": "vosotros",
+                    "ru": "вы",
+                    "form": "d==isteis=="
+                  },
+                  {
+                    "who": "vosotros",
+                    "ru": "вы",
+                    "form": "v==isteis=="
+                  }
+                ],
+                [
+                  {
+                    "who": "ellos",
+                    "ru": "они, Вы",
+                    "form": "==fu==eron"
+                  },
+                  {
+                    "who": "ellos",
+                    "ru": "они, Вы",
+                    "form": "d==ieron=="
+                  },
+                  {
+                    "who": "ellos",
+                    "ru": "они, Вы",
+                    "form": "v==ieron=="
+                  }
+                ]
+              ],
+              "note": "**fui** — и «я был», и «я ходил». Формы в один слог — без знака: fue, dio, vio."
+            },
+            {
+              "kind": "pairs",
+              "icon": "🔀",
+              "title": "Меняются только он и они",
+              "rows": [
+                {
+                  "es": "pedir → p==i==dió, p==i==dieron",
+                  "ru": "просить, заказать"
+                },
+                {
+                  "es": "mentir → m==i==ntió, m==i==ntieron",
+                  "ru": "лгать"
+                },
+                {
+                  "es": "dormir → d==u==rmió, d==u==rmieron",
+                  "ru": "спать"
+                }
+              ],
+              "note": "Остальные лица — по правилу: pedí, pediste, dormimos…"
+            },
+            {
+              "kind": "formulas",
+              "icon": "💬",
+              "title": "Фразы",
+              "rows": [
+                {
+                  "mark": "✅",
+                  "tiles": [
+                    {
+                      "t": "El lunes",
+                      "role": "obj"
+                    },
+                    {
+                      "t": "fui",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "al cine",
+                      "role": "obj"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "В понедельник я ходил в кино."
+                },
+                {
+                  "mark": "❌",
+                  "tiles": [
+                    {
+                      "t": "No",
+                      "role": "neg"
+                    },
+                    {
+                      "t": "pude",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "venir",
+                      "role": "obj"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Я не смог прийти."
+                },
+                {
+                  "mark": "❓",
+                  "tiles": [
+                    {
+                      "t": "¿",
+                      "role": "mark"
+                    },
+                    {
+                      "t": "Qué",
+                      "role": "q"
+                    },
+                    {
+                      "t": "hiciste",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "?",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Что ты делал?"
+                },
+                {
+                  "mark": "➕",
+                  "tiles": [
+                    {
+                      "t": "Tuve que",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "ir",
+                      "role": "obj"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Мне пришлось пойти."
+                }
+              ],
+              "note": "Местоимение можно пропустить: **Fui** al cine. — Я ходил в кино."
+            },
+            {
+              "kind": "pairs",
+              "icon": "📅",
+              "title": "Дни и обороты",
+              "rows": [
+                {
+                  "es": "el lunes",
+                  "ru": "в понедельник"
+                },
+                {
+                  "es": "los lunes",
+                  "ru": "по понедельникам"
+                },
+                {
+                  "es": "el fin de semana",
+                  "ru": "в выходные"
+                },
+                {
+                  "es": "tener que + инф.",
+                  "ru": "нужно, пришлось"
+                },
+                {
+                  "es": "tener ganas de + инф.",
+                  "ru": "хотеться"
+                },
+                {
+                  "es": "tener fiebre",
+                  "ru": "у меня температура"
+                },
+                {
+                  "es": "mucho — после глагола",
+                  "ru": "очень, много"
+                },
+                {
+                  "es": "dar una fiesta",
+                  "ru": "устраивать вечеринку"
+                },
+                {
+                  "es": "dar un regalo",
+                  "ru": "дарить подарок"
+                },
+                {
+                  "es": "nada especial",
+                  "ru": "ничего особенного"
+                }
+              ],
+              "note": "Дни недели — с маленькой буквы и без предлога: **el** lunes."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

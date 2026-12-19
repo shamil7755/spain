@@ -1,0 +1,120 @@
+import type { LessonPractice, PracticePhrase } from './types'
+
+/*
+ * Разбор фраз практики на слова-плитки. Без импортов во время выполнения: файл читают и
+ * скрипты проверки в Node.
+ */
+
+export type Rand = () => number
+
+export function shuffle<T>(items: readonly T[], rand: Rand = Math.random): T[] {
+  const a = [...items]
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1))
+    ;[a[i], a[j]] = [a[j]!, a[i]!]
+  }
+  return a
+}
+
+/** Имена и страны: с большой буквы и на плитке. Остальные слова в начале фразы — с маленькой. */
+const KNOWN_PROPER = new Set(
+  (
+    'María José Juan Pedro Ana Carlos Lucía Elena Pablo Marta Luis Sofía Miguel Carmen Antonio Laura Javier ' +
+    'Isabel Manuel Teresa Diego Rosa Andrés Paula Jorge Clara Raúl Alicia Tomás Inés Sergio Pilar Óscar ' +
+    'Madrid Barcelona Sevilla Valencia Málaga Granada Toledo España Rusia México Moscú Perú Cuba Argentina ' +
+    'Colombia Chile Londres París Roma Europa América Tokio Lima Inglaterra Francia Italia Alemania Japón China'
+  ).split(' ')
+)
+
+export type Sentence = {
+  /** Знак в начале: ¿ или ¡ (или пусто). */
+  open: '' | '¿' | '¡'
+  /** Знак в конце: ? ! или точка. */
+  close: '.' | '?' | '!'
+  /** Слова, как в строке ответа: «Sí,», «Yo», «como». */
+  words: string[]
+  /** Те же слова, как на плитках: без запятой, первое — с маленькой буквы (кроме имён). */
+  keys: string[]
+}
+
+function lowerFirst(word: string): string {
+  return word ? word[0]!.toLowerCase() + word.slice(1) : word
+}
+
+function isUpper(word: string): boolean {
+  return !!word && word[0] !== word[0]!.toLowerCase()
+}
+
+/** Имена урока: слова с большой буквы не в начале фразы + известные имена. */
+export function properNouns(practice: LessonPractice): Set<string> {
+  const out = new Set(KNOWN_PROPER)
+  for (const p of practice.phrases) {
+    for (const es of [p.es, ...(p.alt ?? [])]) {
+      const words = splitWords(es)
+      words.slice(1).forEach((w) => {
+        const key = stripComma(w)
+        if (isUpper(key)) out.add(key)
+      })
+    }
+  }
+  return out
+}
+
+function stripComma(word: string): string {
+  return word.replace(/[,;:]+$/, '')
+}
+
+function splitWords(es: string): string[] {
+  return es
+    .trim()
+    .replace(/^[¿¡]/, '')
+    .replace(/[.?!…]+$/, '')
+    .split(/\s+/)
+    .filter(Boolean)
+}
+
+export function parseSentence(es: string, proper: ReadonlySet<string>): Sentence {
+  const text = es.trim()
+  const open = text.startsWith('¿') ? '¿' : text.startsWith('¡') ? '¡' : ''
+  const close = text.endsWith('?') ? '?' : text.endsWith('!') ? '!' : '.'
+  const words = splitWords(text)
+  const keys = words.map((w, i) => {
+    const key = stripComma(w)
+    return i === 0 && !proper.has(key) ? lowerFirst(key) : key
+  })
+  return { open, close, words, keys }
+}
+
+/** Плитка-ловушка: «Yo» → «yo», имена — как есть. */
+export function extraKey(word: string, proper: ReadonlySet<string>): string {
+  const key = stripComma(word.trim())
+  return proper.has(key) ? key : lowerFirst(key)
+}
+
+export type ParsedPhrase = {
+  index: number
+  phrase: PracticePhrase
+  /** Основной ответ и другие верные варианты. */
+  answers: Sentence[]
+  /** Плитки: слова ответа и ловушки, без повторов-ловушек. */
+  tiles: string[]
+}
+
+export function parsePractice(practice: LessonPractice): ParsedPhrase[] {
+  const proper = properNouns(practice)
+  return practice.phrases.map((phrase, index) => {
+    const main = parseSentence(phrase.es, proper)
+    const alts = (phrase.alt ?? []).map((a) => parseSentence(a, proper))
+    const extra = (phrase.extra ?? []).map((w) => extraKey(w, proper)).filter((w) => w && !main.keys.includes(w))
+    return { index, phrase, answers: [main, ...alts], tiles: [...main.keys, ...new Set(extra)] }
+  })
+}
+
+/** Подпись набора фраз: поменялись фразы — прогресс начинается заново. */
+export function practiceSignature(practice: LessonPractice): string {
+  let h = 0
+  for (const p of practice.phrases) {
+    for (const ch of p.es + '|' + p.ru) h = (Math.imul(h, 31) + ch.charCodeAt(0)) | 0
+  }
+  return `${practice.phrases.length}:${(h >>> 0).toString(36)}`
+}

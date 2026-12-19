@@ -1,0 +1,1949 @@
+{
+  "lessonNumber": 12,
+  "title": "Прилагательные. Сравнение",
+  "intro": "Как описать вещь или человека: цвета, одежда и прилагательные. Где ставить прилагательное, как оно меняется по роду и числу, как сравнивать — больше, меньше, такой же — и как сказать «самый». Испанские примеры со значком 🔊 можно послушать.",
+  "sections": [
+    {
+      "id": "words",
+      "icon": "🎨",
+      "short": "Слова",
+      "title": "Цвета, одежда, прилагательные",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Сначала слова урока. Прилагательные проще запоминать парами: большой — маленький, дорогой — дешёвый."
+        },
+        {
+          "type": "pairs",
+          "rows": [
+            {
+              "es": "blanco",
+              "ru": "белый"
+            },
+            {
+              "es": "negro",
+              "ru": "чёрный"
+            },
+            {
+              "es": "rojo",
+              "ru": "красный"
+            },
+            {
+              "es": "verde",
+              "ru": "зелёный"
+            },
+            {
+              "es": "azul",
+              "ru": "синий, голубой"
+            },
+            {
+              "es": "gris",
+              "ru": "серый"
+            },
+            {
+              "es": "marrón",
+              "ru": "коричневый"
+            }
+          ]
+        },
+        {
+          "type": "pairs",
+          "rows": [
+            {
+              "es": "la falda",
+              "ru": "юбка"
+            },
+            {
+              "es": "la camisa",
+              "ru": "рубашка"
+            },
+            {
+              "es": "el vestido",
+              "ru": "платье"
+            },
+            {
+              "es": "el traje",
+              "ru": "костюм"
+            },
+            {
+              "es": "el jersey",
+              "ru": "свитер"
+            },
+            {
+              "es": "el abrigo",
+              "ru": "пальто"
+            },
+            {
+              "es": "los pantalones",
+              "ru": "брюки, штаны"
+            },
+            {
+              "es": "los zapatos",
+              "ru": "туфли, ботинки"
+            }
+          ]
+        },
+        {
+          "type": "pairs",
+          "rows": [
+            {
+              "es": "grande — pequeño",
+              "ru": "большой — маленький"
+            },
+            {
+              "es": "caro — barato",
+              "ru": "дорогой — дешёвый"
+            },
+            {
+              "es": "bonito — feo",
+              "ru": "красивый — некрасивый"
+            },
+            {
+              "es": "cómodo — incómodo",
+              "ru": "удобный — неудобный"
+            },
+            {
+              "es": "ancho — estrecho",
+              "ru": "широкий — узкий"
+            },
+            {
+              "es": "largo — corto",
+              "ru": "длинный — короткий"
+            },
+            {
+              "es": "alto — bajo",
+              "ru": "высокий — низкий"
+            },
+            {
+              "es": "gordo — delgado",
+              "ru": "толстый — худой"
+            },
+            {
+              "es": "fácil — difícil",
+              "ru": "лёгкий — трудный"
+            },
+            {
+              "es": "interesante — aburrido",
+              "ru": "интересный — скучный"
+            },
+            {
+              "es": "trabajador — vago",
+              "ru": "трудолюбивый — ленивый"
+            }
+          ]
+        },
+        {
+          "type": "pairs",
+          "rows": [
+            {
+              "es": "guapo",
+              "ru": "красивый (о человеке)"
+            },
+            {
+              "es": "elegante",
+              "ru": "элегантный"
+            },
+            {
+              "es": "fuerte",
+              "ru": "сильный"
+            },
+            {
+              "es": "hablador",
+              "ru": "болтливый"
+            },
+            {
+              "es": "inteligente",
+              "ru": "умный"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "**bonito** — красивый о вещах: un vestido bonito. **guapo** — о людях: un chico guapo.",
+            "**largo** — «длинный», а не «большой»: una falda larga — длинная юбка.",
+            "**bajo** — и «низкий», и «невысокий» о человеке: Pedro es bajo."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "choice",
+              "q": "Как сказать «узкий»?",
+              "options": [
+                "ancho",
+                "estrecho",
+                "corto"
+              ],
+              "answer": 1,
+              "say": "estrecho"
+            },
+            {
+              "kind": "choice",
+              "q": "Противоположность **caro**?",
+              "options": [
+                "barato",
+                "bonito",
+                "largo"
+              ],
+              "answer": 0,
+              "say": "barato"
+            },
+            {
+              "kind": "choice",
+              "q": "**aburrido** — это…",
+              "options": [
+                "трудный",
+                "ленивый",
+                "скучный"
+              ],
+              "answer": 2,
+              "say": "aburrido"
+            },
+            {
+              "kind": "choice",
+              "q": "Как сказать «короткий»?",
+              "options": [
+                "largo",
+                "bajo",
+                "corto"
+              ],
+              "answer": 2,
+              "explain": "**largo** — «длинный».",
+              "say": "corto"
+            },
+            {
+              "kind": "choice",
+              "q": "**gris** — какой цвет?",
+              "options": [
+                "серый",
+                "синий",
+                "зелёный"
+              ],
+              "answer": 0,
+              "say": "gris"
+            },
+            {
+              "kind": "choice",
+              "q": "Противоположность **trabajador**?",
+              "options": [
+                "hablador",
+                "vago",
+                "fuerte"
+              ],
+              "answer": 1,
+              "say": "vago"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "place",
+      "icon": "📍",
+      "short": "Место",
+      "title": "Прилагательное — после слова",
+      "blocks": [
+        {
+          "type": "rule",
+          "text": "Прилагательное обычно ставят **после** существительного — наоборот, чем в русском.",
+          "examples": [
+            {
+              "es": "los pantalones ==negros==",
+              "ru": "чёрные брюки"
+            },
+            {
+              "es": "la camisa ==blanca==",
+              "ru": "белая рубашка"
+            },
+            {
+              "es": "un vestido ==rojo==",
+              "ru": "красное платье"
+            },
+            {
+              "es": "unos zapatos ==caros==",
+              "ru": "дорогие туфли"
+            },
+            {
+              "es": "un traje ==elegante==",
+              "ru": "элегантный костюм"
+            },
+            {
+              "es": "una chica ==inteligente==",
+              "ru": "умная девушка"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "После **es**, **son** — порядок как в русском: что + es + какое.",
+          "examples": [
+            {
+              "es": "La camisa es ==blanca==.",
+              "ru": "Рубашка белая."
+            },
+            {
+              "es": "El abrigo es ==caro==.",
+              "ru": "Пальто дорогое."
+            },
+            {
+              "es": "Los zapatos son ==cómodos==.",
+              "ru": "Туфли удобные."
+            },
+            {
+              "es": "Mi amiga es ==alta==.",
+              "ru": "Моя подруга высокая."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "«Очень» — **muy**, прямо перед прилагательным. Muy не меняется.",
+          "examples": [
+            {
+              "es": "La falda es ==muy== bonita.",
+              "ru": "Юбка очень красивая."
+            },
+            {
+              "es": "Es un traje ==muy== elegante.",
+              "ru": "Это очень элегантный костюм."
+            },
+            {
+              "es": "Los pantalones son ==muy== largos.",
+              "ru": "Брюки очень длинные."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "**muy** — перед прилагательным: muy caro. **mucho** — после глагола: Trabaja mucho. «Mucho caro» — ошибка.",
+            "Два прилагательных — через **y**: una falda corta y bonita — короткая и красивая юбка."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "choice",
+              "q": "Как сказать «чёрные брюки»?",
+              "options": [
+                "los negros pantalones",
+                "los pantalones negros"
+              ],
+              "answer": 1,
+              "explain": "Цвет — после слова.",
+              "say": "los pantalones negros"
+            },
+            {
+              "kind": "choice",
+              "q": "Как сказать «испанский друг»?",
+              "options": [
+                "un amigo español",
+                "un español amigo"
+              ],
+              "answer": 0,
+              "explain": "Национальность — тоже после слова.",
+              "say": "un amigo español"
+            },
+            {
+              "kind": "gap",
+              "before": "El abrigo es",
+              "after": "caro.",
+              "options": [
+                "mucho",
+                "muy"
+              ],
+              "answer": 1,
+              "ru": "Пальто ==очень== дорогое.",
+              "say": "El abrigo es muy caro."
+            },
+            {
+              "kind": "gap",
+              "before": "Pedro trabaja",
+              "after": "en casa.",
+              "options": [
+                "muy",
+                "mucho"
+              ],
+              "answer": 1,
+              "ru": "Педро ==много== работает дома.",
+              "explain": "После глагола — **mucho**.",
+              "say": "Pedro trabaja mucho en casa."
+            },
+            {
+              "kind": "gap",
+              "before": "La falda es",
+              "after": "bonita.",
+              "options": [
+                "muy",
+                "mucha"
+              ],
+              "answer": 0,
+              "ru": "Юбка ==очень== красивая.",
+              "explain": "**muy** не меняется: muy bonito, muy bonita, muy bonitos.",
+              "say": "La falda es muy bonita."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agree",
+      "icon": "🔁",
+      "short": "Род, число",
+      "title": "Согласование: род и число",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Как и в русском, прилагательное подстраивается под слово: белая рубашка, белые брюки. Род смотри по **испанскому** слову: el coche — мужского рода, поэтому «красная машина» — el coche roj**o**."
+        },
+        {
+          "type": "rule",
+          "text": "**На -o.** Женский род — **-a**, много — **+s**.",
+          "examples": [
+            {
+              "es": "El chico es delgad==o==.",
+              "ru": "Мальчик худой."
+            },
+            {
+              "es": "La chica es delgad==a==.",
+              "ru": "Девочка худая."
+            },
+            {
+              "es": "Los chicos son delgad==os==.",
+              "ru": "Мальчики худые."
+            },
+            {
+              "es": "Las chicas son delgad==as==.",
+              "ru": "Девочки худые."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**На -or.** Женский род — **-ora**, много — **-ores**, **-oras**.",
+          "examples": [
+            {
+              "es": "El chico es hablador.",
+              "ru": "Мальчик болтливый."
+            },
+            {
+              "es": "La chica es hablador==a==.",
+              "ru": "Девочка болтливая."
+            },
+            {
+              "es": "Los chicos son hablador==es==.",
+              "ru": "Мальчики болтливые."
+            },
+            {
+              "es": "Las chicas son hablador==as==.",
+              "ru": "Девочки болтливые."
+            },
+            {
+              "es": "Mi madre es trabajador==a==.",
+              "ru": "Моя мама трудолюбивая."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Так же меняются **национальности** на согласную: español → español**a**, inglés → ingles**a**, francés → frances**a**, alemán → aleman**a**.",
+          "examples": [
+            {
+              "es": "Mi amigo es inglés.",
+              "ru": "Мой друг — англичанин."
+            },
+            {
+              "es": "Mi amiga es ingles==a==.",
+              "ru": "Моя подруга — англичанка."
+            },
+            {
+              "es": "Ellos son ingles==es==.",
+              "ru": "Они англичане."
+            },
+            {
+              "es": "Ana es español==a==.",
+              "ru": "Анна — испанка."
+            },
+            {
+              "es": "Ellas son frances==as==.",
+              "ru": "Они француженки."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**На -e и на другие согласные** (gris, azul, fácil…) — одна форма для обоих родов. Много: после **e** — **+s**, после согласной — **+es**.",
+          "examples": [
+            {
+              "es": "El abrigo es gris.",
+              "ru": "Пальто серое."
+            },
+            {
+              "es": "La falda es gris.",
+              "ru": "Юбка серая."
+            },
+            {
+              "es": "Los abrigos son gris==es==.",
+              "ru": "Пальто серые."
+            },
+            {
+              "es": "Las faldas son gris==es==.",
+              "ru": "Юбки серые."
+            },
+            {
+              "es": "El vestido es verde.",
+              "ru": "Платье зелёное."
+            },
+            {
+              "es": "La camisa es verde.",
+              "ru": "Рубашка зелёная."
+            },
+            {
+              "es": "Los vestidos son verde==s==.",
+              "ru": "Платья зелёные."
+            },
+            {
+              "es": "Las camisas son verde==s==.",
+              "ru": "Рубашки зелёные."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Ударение",
+          "items": [
+            "Знак может пропасть, когда слово стало длиннее: ingl__é__s → ingl__e__sa, ingl__e__ses; marr__ó__n → marr__o__nes. Ударение остаётся на месте — теперь его ставит правило из урока 1.",
+            "А fácil и difícil знак сохраняют: f__á__ciles, dif__í__ciles."
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Мужчины и женщины вместе — мужской род: **Pedro y Ana son altos.**",
+            "Род — по испанскому слову: **el abrigo negro** — чёрное пальто, **el coche rojo** — красная машина.",
+            "**muy** и **más** не меняются: muy alta, más caros."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "Tengo una falda",
+              "after": "y un jersey azul.",
+              "options": [
+                "rojo",
+                "roja",
+                "rojas"
+              ],
+              "answer": 1,
+              "ru": "У меня ==красная== юбка и синий свитер.",
+              "say": "Tengo una falda roja y un jersey azul."
+            },
+            {
+              "kind": "gap",
+              "before": "Los pantalones",
+              "after": "son caros.",
+              "options": [
+                "negro",
+                "negras",
+                "negros"
+              ],
+              "answer": 2,
+              "ru": "==Чёрные== брюки дорогие.",
+              "say": "Los pantalones negros son caros."
+            },
+            {
+              "kind": "gap",
+              "before": "Las camisas",
+              "after": "son bonitas.",
+              "options": [
+                "gris",
+                "grises"
+              ],
+              "answer": 1,
+              "ru": "==Серые== рубашки красивые.",
+              "explain": "gris кончается на согласную: много — **+es**.",
+              "say": "Las camisas grises son bonitas."
+            },
+            {
+              "kind": "gap",
+              "before": "Ana es muy",
+              "options": [
+                "hablador",
+                "habladora",
+                "habladoras"
+              ],
+              "answer": 1,
+              "ru": "Анна очень ==болтливая==.",
+              "say": "Ana es muy habladora."
+            },
+            {
+              "kind": "gap",
+              "before": "Ellas son",
+              "options": [
+                "ingleses",
+                "inglesas",
+                "inglés"
+              ],
+              "answer": 1,
+              "ru": "Они ==англичанки==.",
+              "say": "Ellas son inglesas."
+            },
+            {
+              "kind": "gap",
+              "before": "Mi coche",
+              "after": "está en la calle.",
+              "options": [
+                "roja",
+                "rojo"
+              ],
+              "answer": 1,
+              "ru": "Моя ==красная== машина стоит на улице.",
+              "explain": "**el coche** — мужского рода, хотя «машина» по-русски женского.",
+              "say": "Mi coche rojo está en la calle."
+            },
+            {
+              "kind": "gap",
+              "before": "Pedro y Ana son",
+              "options": [
+                "altas",
+                "altos",
+                "alto"
+              ],
+              "answer": 1,
+              "ru": "Педро и Анна ==высокие==.",
+              "explain": "Есть хоть один мужчина — мужской род.",
+              "say": "Pedro y Ana son altos."
+            },
+            {
+              "kind": "gap",
+              "before": "Los zapatos",
+              "after": "son cómodos.",
+              "options": [
+                "marrón",
+                "marrones"
+              ],
+              "answer": 1,
+              "ru": "==Коричневые== туфли удобные.",
+              "explain": "marrón + **es** → marrones: знак пропадает.",
+              "say": "Los zapatos marrones son cómodos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comp",
+      "icon": "⚖️",
+      "short": "Сравнение",
+      "title": "Больше, меньше, такой же",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Сравниваем две вещи или двух людей. Схем три — и прилагательное в них всё так же согласуется: Estas faldas son más car**as**."
+        },
+        {
+          "type": "rule",
+          "text": "**más** + прилагательное + **que** — «более …, чем». По-русски чаще одним словом: длиннее, дороже, выше.",
+          "examples": [
+            {
+              "es": "Estos pantalones son ==más== grandes ==que== aquellos.",
+              "ru": "Эти брюки больше, чем те."
+            },
+            {
+              "es": "El abrigo es ==más== caro ==que== el jersey.",
+              "ru": "Пальто дороже свитера."
+            },
+            {
+              "es": "Ana es ==más== alta ==que== Laura.",
+              "ru": "Анна выше Лауры."
+            },
+            {
+              "es": "Esta falda es ==más== bonita ==que== aquella.",
+              "ru": "Эта юбка красивее той."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**menos** + прилагательное + **que** — «менее …, чем». По-русски так говорят редко — чаще «не такой …» или слово-противоположность.",
+          "examples": [
+            {
+              "es": "Estos pantalones son ==menos== grandes ==que== aquellos.",
+              "ru": "Эти брюки меньше, чем те (дословно: менее большие)."
+            },
+            {
+              "es": "El jersey es ==menos== caro ==que== el abrigo.",
+              "ru": "Свитер дешевле пальто."
+            },
+            {
+              "es": "Este libro es ==menos== interesante ==que== aquel.",
+              "ru": "Эта книга не такая интересная, как та."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**tan** + прилагательное + **como** — «такой же …, как».",
+          "examples": [
+            {
+              "es": "Estos pantalones son ==tan== grandes ==como== aquellos.",
+              "ru": "Эти брюки такие же большие, как те."
+            },
+            {
+              "es": "Ana es ==tan== alta ==como== Laura.",
+              "ru": "Анна такая же высокая, как Лаура."
+            },
+            {
+              "es": "El jersey es ==tan== caro ==como== el abrigo.",
+              "ru": "Свитер такой же дорогой, как пальто."
+            },
+            {
+              "es": "Pedro no es ==tan== alto ==como== Juan.",
+              "ru": "Педро не такой высокий, как Хуан."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "**que** — после más и menos, **como** — после tan. «Más … como» — ошибка.",
+            "После que и como — **yo**, **tú**: Eres más alto **que yo**. — Ты выше меня.",
+            "В курсе написано «más grandes, que aquellos» — запятая перед que и como не нужна."
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Если и так ясно, с чем сравниваем, вторую часть не говорят. Перед словом тогда обычно **un, una, unos, unas**: «туфли подешевле» — **unos zapatos más baratos**.",
+          "examples": [
+            {
+              "es": "Él necesita unos zapatos ==más== baratos.",
+              "ru": "Ему нужны туфли подешевле."
+            },
+            {
+              "es": "Busco una falda ==más== corta.",
+              "ru": "Я ищу юбку покороче."
+            },
+            {
+              "es": "¿Tiene un jersey ==más== grande?",
+              "ru": "У Вас есть свитер побольше?"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Сравниваешь две похожие вещи — второй раз слово не повторяют, но **артикль остаётся**.",
+          "examples": [
+            {
+              "es": "Los pantalones negros son más largos que ==los== azules.",
+              "ru": "Чёрные брюки длиннее, чем синие."
+            },
+            {
+              "es": "La camisa blanca es más cara que ==la== roja.",
+              "ru": "Белая рубашка дороже красной."
+            },
+            {
+              "es": "El vestido verde es más bonito que ==el== negro.",
+              "ru": "Зелёное платье красивее чёрного."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Четыре особых слова — **без más**: **mayor** — старше (вместо más viejo), **menor** — младше (вместо más joven), **mejor** — лучше (вместо más bueno), **peor** — хуже (вместо más malo). Много: mayor**es**, menor**es**, mejor**es**, peor**es**.",
+          "examples": [
+            {
+              "es": "Eva es ==mayor== que Javi.",
+              "ru": "Эва старше Хави."
+            },
+            {
+              "es": "Javi es ==menor== que Eva.",
+              "ru": "Хави младше Эвы."
+            },
+            {
+              "es": "Este coche es ==mejor== que aquel.",
+              "ru": "Эта машина лучше той."
+            },
+            {
+              "es": "Este abrigo es ==peor== que aquel.",
+              "ru": "Это пальто хуже того."
+            },
+            {
+              "es": "Mis hermanos son ==mayores== que yo.",
+              "ru": "Мои братья старше меня."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "**mayor** и **menor** — о возрасте. О размере — **más grande**, **más pequeño**.",
+            "«Лучше» — **mejor**, «хуже» — **peor**. «Más mejor» — ошибка."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "Ana es más alta",
+              "after": "Laura.",
+              "options": [
+                "como",
+                "que",
+                "de"
+              ],
+              "answer": 1,
+              "ru": "Анна выше, ==чем== Лаура.",
+              "say": "Ana es más alta que Laura."
+            },
+            {
+              "kind": "gap",
+              "before": "El jersey es tan caro",
+              "after": "el abrigo.",
+              "options": [
+                "que",
+                "de",
+                "como"
+              ],
+              "answer": 2,
+              "ru": "Свитер такой же дорогой, ==как== пальто.",
+              "say": "El jersey es tan caro como el abrigo."
+            },
+            {
+              "kind": "gap",
+              "before": "Eva es",
+              "after": "que Javi.",
+              "options": [
+                "mayor",
+                "menor",
+                "mejor"
+              ],
+              "answer": 0,
+              "ru": "Эва ==старше== Хави.",
+              "say": "Eva es mayor que Javi."
+            },
+            {
+              "kind": "gap",
+              "before": "Este coche es",
+              "after": "que aquel.",
+              "options": [
+                "mayor",
+                "mejor",
+                "peor"
+              ],
+              "answer": 1,
+              "ru": "Эта машина ==лучше== той.",
+              "say": "Este coche es mejor que aquel."
+            },
+            {
+              "kind": "gap",
+              "before": "Estos zapatos son",
+              "after": "que aquellos.",
+              "options": [
+                "peor",
+                "mejores",
+                "peores"
+              ],
+              "answer": 2,
+              "ru": "Эти туфли ==хуже== тех.",
+              "explain": "Туфель много: peor + **es**.",
+              "say": "Estos zapatos son peores que aquellos."
+            },
+            {
+              "kind": "gap",
+              "before": "Busco una falda",
+              "after": "corta.",
+              "options": [
+                "más",
+                "tan",
+                "que"
+              ],
+              "answer": 0,
+              "ru": "Я ищу юбку ==покороче==.",
+              "say": "Busco una falda más corta."
+            },
+            {
+              "kind": "gap",
+              "before": "La camisa blanca es más cara que",
+              "after": "roja.",
+              "options": [
+                "el",
+                "la",
+                "una"
+              ],
+              "answer": 1,
+              "ru": "Белая рубашка дороже ==красной==.",
+              "explain": "Слово camisa не повторяем, а артикль **la** оставляем.",
+              "say": "La camisa blanca es más cara que la roja."
+            },
+            {
+              "kind": "gap",
+              "before": "Mi hermano es más alto que",
+              "options": [
+                "mí",
+                "me",
+                "yo"
+              ],
+              "answer": 2,
+              "ru": "Мой брат выше ==меня==.",
+              "explain": "После que — **yo**, а не mí.",
+              "say": "Mi hermano es más alto que yo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "super",
+      "icon": "🏆",
+      "short": "Самый",
+      "title": "Самый: el más … de",
+      "blocks": [
+        {
+          "type": "rule",
+          "text": "**el, la, los, las** + **más** + прилагательное — «самый». «Из», «в» после него — **de**.",
+          "examples": [
+            {
+              "es": "Laura es ==la más== guapa ==de== sus hermanas.",
+              "ru": "Лаура самая красивая из сестёр."
+            },
+            {
+              "es": "Este coche es ==el más== caro.",
+              "ru": "Эта машина самая дорогая."
+            },
+            {
+              "es": "Pedro es ==el más== alto ==de== la clase.",
+              "ru": "Педро самый высокий в классе."
+            },
+            {
+              "es": "Estos zapatos son ==los más== cómodos.",
+              "ru": "Эти туфли самые удобные."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**el, la… + menos** — «наименее», самый не…",
+          "examples": [
+            {
+              "es": "José es ==el menos== trabajador ==de== la clase.",
+              "ru": "Хосе наименее трудолюбивый в классе."
+            },
+            {
+              "es": "Esta camisa es ==la menos== cara.",
+              "ru": "Эта рубашка самая недорогая."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Со словом: артикль + **слово** + más + прилагательное.",
+          "examples": [
+            {
+              "es": "Es ==la== falda ==más== cara ==de== la tienda.",
+              "ru": "Это самая дорогая юбка в магазине."
+            },
+            {
+              "es": "Es ==el== alumno ==más== inteligente ==de== la clase.",
+              "ru": "Это самый умный ученик в классе."
+            },
+            {
+              "es": "Es ==la== película ==más== aburrida ==del== año.",
+              "ru": "Это самый скучный фильм года."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Особые слова и тут без más: **el mayor** — самый старший, **el menor** — самый младший, **el mejor** — лучший, **el peor** — худший. Артикль — по слову: la mayor, **los** mejor**es**, **las** peor**es**.",
+          "examples": [
+            {
+              "es": "Eva es ==la mayor== de sus hermanas.",
+              "ru": "Эва — самая старшая из сестёр."
+            },
+            {
+              "es": "Julián es ==el mejor== alumno de la clase.",
+              "ru": "Хулиан — лучший ученик в классе."
+            },
+            {
+              "es": "Javi es ==el menor== de la familia.",
+              "ru": "Хави — самый младший в семье."
+            },
+            {
+              "es": "Son ==los mejores== zapatos de la tienda.",
+              "ru": "Это лучшие туфли в магазине."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "**mejor** и **peor** стоят **перед** словом: el mejor alumno, la peor película. А más + прилагательное — после: el alumno más alto.",
+            "«В классе», «в магазине», «из сестёр» после «самый» — всё через **de**. de + el = **del**: la peor película **del** año.",
+            "Артикль — по слову: **la** más alta, **los** más caros."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "Laura es",
+              "after": "más guapa de sus hermanas.",
+              "options": [
+                "el",
+                "la",
+                "las"
+              ],
+              "answer": 1,
+              "ru": "Лаура ==самая== красивая из сестёр.",
+              "say": "Laura es la más guapa de sus hermanas."
+            },
+            {
+              "kind": "gap",
+              "before": "Pedro es el más alto",
+              "after": "la clase.",
+              "options": [
+                "que",
+                "de",
+                "como"
+              ],
+              "answer": 1,
+              "ru": "Педро самый высокий ==в== классе.",
+              "explain": "После «самый» — **de**: de la clase.",
+              "say": "Pedro es el más alto de la clase."
+            },
+            {
+              "kind": "gap",
+              "before": "Julián es el",
+              "after": "alumno de la clase.",
+              "options": [
+                "más",
+                "mayor",
+                "mejor"
+              ],
+              "answer": 2,
+              "ru": "Хулиан — ==лучший== ученик в классе.",
+              "say": "Julián es el mejor alumno de la clase."
+            },
+            {
+              "kind": "gap",
+              "before": "Eva es la",
+              "after": "de sus hermanas.",
+              "options": [
+                "mayor",
+                "menor",
+                "mejor"
+              ],
+              "answer": 0,
+              "ru": "Эва — ==самая старшая== из сестёр.",
+              "say": "Eva es la mayor de sus hermanas."
+            },
+            {
+              "kind": "gap",
+              "before": "Estos zapatos son",
+              "after": "más cómodos.",
+              "options": [
+                "las",
+                "los",
+                "el"
+              ],
+              "answer": 1,
+              "ru": "Эти туфли ==самые== удобные.",
+              "say": "Estos zapatos son los más cómodos."
+            },
+            {
+              "kind": "gap",
+              "before": "Es la película más aburrida",
+              "after": "año.",
+              "options": [
+                "de el",
+                "de la",
+                "del"
+              ],
+              "answer": 2,
+              "ru": "Это самый скучный фильм ==года==.",
+              "explain": "de + el = **del**.",
+              "say": "Es la película más aburrida del año."
+            },
+            {
+              "kind": "choice",
+              "q": "Как сказать «самая дешёвая юбка»?",
+              "options": [
+                "la más falda barata",
+                "la falda más barata",
+                "la falda barata más"
+              ],
+              "answer": 1,
+              "say": "la falda más barata"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases",
+      "icon": "💬",
+      "short": "Фразы",
+      "title": "Строим фразы",
+      "blocks": [
+        {
+          "type": "pattern",
+          "mark": "✅",
+          "title": "Какой?",
+          "text": "**Что** + **es / son** + **какое**. Прилагательное — в том же роде и числе.",
+          "tiles": [
+            {
+              "t": "La camisa",
+              "role": "who",
+              "cap": "что"
+            },
+            {
+              "t": "es",
+              "role": "verb",
+              "cap": "есть"
+            },
+            {
+              "t": "blanca",
+              "role": "obj",
+              "cap": "какая"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "La camisa es blanca.",
+              "ru": "Рубашка белая."
+            },
+            {
+              "es": "Los zapatos son negros.",
+              "ru": "Туфли чёрные."
+            },
+            {
+              "es": "El abrigo es muy caro.",
+              "ru": "Пальто очень дорогое."
+            },
+            {
+              "es": "Mi amiga es alta y delgada.",
+              "ru": "Моя подруга высокая и худая."
+            },
+            {
+              "es": "Las faldas son cortas.",
+              "ru": "Юбки короткие."
+            },
+            {
+              "es": "Tengo un vestido rojo.",
+              "ru": "У меня красное платье."
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "❌",
+          "title": "Не такой",
+          "text": "**no** — перед es, son.",
+          "tiles": [
+            {
+              "t": "La falda",
+              "role": "who",
+              "cap": "что"
+            },
+            {
+              "t": "no",
+              "role": "neg"
+            },
+            {
+              "t": "es",
+              "role": "verb",
+              "cap": "есть"
+            },
+            {
+              "t": "cara",
+              "role": "obj",
+              "cap": "какая"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "La falda no es cara.",
+              "ru": "Юбка недорогая."
+            },
+            {
+              "es": "El jersey no es bonito.",
+              "ru": "Свитер некрасивый."
+            },
+            {
+              "es": "Los zapatos no son cómodos.",
+              "ru": "Туфли неудобные."
+            },
+            {
+              "es": "Mi hermano no es vago.",
+              "ru": "Мой брат не ленивый."
+            },
+            {
+              "es": "Las películas no son aburridas.",
+              "ru": "Фильмы не скучные."
+            },
+            {
+              "es": "No es un problema difícil.",
+              "ru": "Это несложная проблема."
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "❓",
+          "title": "Вопрос",
+          "text": "Знаки **¿…?** Глагол можно поставить и вперёд: ¿Es caro el abrigo?",
+          "tiles": [
+            {
+              "t": "¿",
+              "role": "mark"
+            },
+            {
+              "t": "El abrigo",
+              "role": "who",
+              "cap": "что"
+            },
+            {
+              "t": "es",
+              "role": "verb",
+              "cap": "есть"
+            },
+            {
+              "t": "caro",
+              "role": "obj",
+              "cap": "какое"
+            },
+            {
+              "t": "?",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¿El abrigo es caro?",
+              "ru": "Пальто дорогое?"
+            },
+            {
+              "es": "¿Es caro el abrigo?",
+              "ru": "Пальто дорогое? (так тоже можно)"
+            },
+            {
+              "es": "¿Los pantalones son cómodos?",
+              "ru": "Брюки удобные?"
+            },
+            {
+              "es": "¿De qué color es la falda?",
+              "ru": "Какого цвета юбка?"
+            },
+            {
+              "es": "¿Cómo es tu vestido?",
+              "ru": "Какое у тебя платье?"
+            },
+            {
+              "es": "¿Quién es más alto?",
+              "ru": "Кто выше?"
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "➕",
+          "title": "Больше, меньше",
+          "text": "**más / menos** + прилагательное + **que**.",
+          "tiles": [
+            {
+              "t": "Ana",
+              "role": "who",
+              "cap": "кто"
+            },
+            {
+              "t": "es",
+              "role": "verb",
+              "cap": "есть"
+            },
+            {
+              "t": "más",
+              "role": "q",
+              "cap": "более"
+            },
+            {
+              "t": "alta",
+              "role": "obj",
+              "cap": "какая"
+            },
+            {
+              "t": "que",
+              "role": "q",
+              "cap": "чем"
+            },
+            {
+              "t": "Laura",
+              "role": "who",
+              "cap": "кто"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "Ana es más alta que Laura.",
+              "ru": "Анна выше Лауры."
+            },
+            {
+              "es": "El abrigo es más caro que el jersey.",
+              "ru": "Пальто дороже свитера."
+            },
+            {
+              "es": "El jersey es menos caro que el abrigo.",
+              "ru": "Свитер дешевле пальто."
+            },
+            {
+              "es": "Mi hermano es mayor que yo.",
+              "ru": "Мой брат старше меня."
+            },
+            {
+              "es": "Esta camisa es mejor que aquella.",
+              "ru": "Эта рубашка лучше той."
+            },
+            {
+              "es": "Las faldas rojas son más caras que las verdes.",
+              "ru": "Красные юбки дороже зелёных."
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "🟰",
+          "title": "Такой же",
+          "text": "**tan** + прилагательное + **como**.",
+          "tiles": [
+            {
+              "t": "Ana",
+              "role": "who",
+              "cap": "кто"
+            },
+            {
+              "t": "es",
+              "role": "verb",
+              "cap": "есть"
+            },
+            {
+              "t": "tan",
+              "role": "q",
+              "cap": "такая же"
+            },
+            {
+              "t": "alta",
+              "role": "obj",
+              "cap": "какая"
+            },
+            {
+              "t": "como",
+              "role": "q",
+              "cap": "как"
+            },
+            {
+              "t": "Laura",
+              "role": "who",
+              "cap": "кто"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "Ana es tan alta como Laura.",
+              "ru": "Анна такая же высокая, как Лаура."
+            },
+            {
+              "es": "Esta falda es tan corta como aquella.",
+              "ru": "Эта юбка такая же короткая, как та."
+            },
+            {
+              "es": "El jersey es tan bonito como el abrigo.",
+              "ru": "Свитер такой же красивый, как пальто."
+            },
+            {
+              "es": "Mi hermano no es tan alto como yo.",
+              "ru": "Мой брат не такой высокий, как я."
+            },
+            {
+              "es": "Los zapatos negros son tan cómodos como los marrones.",
+              "ru": "Чёрные туфли такие же удобные, как коричневые."
+            },
+            {
+              "es": "La química es tan difícil como la física.",
+              "ru": "Химия такая же трудная, как физика."
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "🏆",
+          "title": "Самый",
+          "text": "**el / la / los / las + más** + прилагательное (+ **de**).",
+          "tiles": [
+            {
+              "t": "Laura",
+              "role": "who",
+              "cap": "кто"
+            },
+            {
+              "t": "es",
+              "role": "verb",
+              "cap": "есть"
+            },
+            {
+              "t": "la más",
+              "role": "q",
+              "cap": "самая"
+            },
+            {
+              "t": "guapa",
+              "role": "obj",
+              "cap": "какая"
+            },
+            {
+              "t": "de la clase",
+              "role": "obj",
+              "cap": "где"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "Laura es la más guapa de la clase.",
+              "ru": "Лаура самая красивая в классе."
+            },
+            {
+              "es": "Este abrigo es el más caro.",
+              "ru": "Это пальто самое дорогое."
+            },
+            {
+              "es": "Julián es el mejor de la clase.",
+              "ru": "Хулиан — лучший в классе."
+            },
+            {
+              "es": "Laura es la menor de la familia.",
+              "ru": "Лаура — самая младшая в семье."
+            },
+            {
+              "es": "Estos zapatos son los más baratos.",
+              "ru": "Эти туфли самые дешёвые."
+            },
+            {
+              "es": "Es la falda más bonita de la tienda.",
+              "ru": "Это самая красивая юбка в магазине."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Совет",
+          "items": [
+            "Прилагательное смотрит на своё слово: **la** camis==a== blanc==a==, **los** zapat==os== negr==os==.",
+            "Пары не путай: **más / menos … que**, **tan … como**, **el más … de**."
+          ]
+        },
+        {
+          "type": "check",
+          "title": "Собери фразу",
+          "items": [
+            {
+              "kind": "build",
+              "ru": "Рубашка белая.",
+              "answer": [
+                "La",
+                "camisa",
+                "es",
+                "blanca"
+              ],
+              "extra": [
+                "blanco",
+                "son"
+              ],
+              "say": "La camisa es blanca."
+            },
+            {
+              "kind": "build",
+              "ru": "Я покупаю красную юбку.",
+              "answer": [
+                "Compro",
+                "una",
+                "falda",
+                "roja"
+              ],
+              "extra": [
+                "rojo",
+                "un"
+              ],
+              "say": "Compro una falda roja."
+            },
+            {
+              "kind": "build",
+              "ru": "Пальто не дорогое.",
+              "answer": [
+                "El",
+                "abrigo",
+                "no",
+                "es",
+                "caro"
+              ],
+              "extra": [
+                "cara",
+                "la"
+              ],
+              "say": "El abrigo no es caro."
+            },
+            {
+              "kind": "build",
+              "ru": "Туфли удобные?",
+              "answer": [
+                "Los",
+                "zapatos",
+                "son",
+                "cómodos"
+              ],
+              "extra": [
+                "cómodo",
+                "es"
+              ],
+              "question": true,
+              "say": "¿Los zapatos son cómodos?"
+            },
+            {
+              "kind": "build",
+              "ru": "Анна выше Лауры.",
+              "answer": [
+                "Ana",
+                "es",
+                "más",
+                "alta",
+                "que",
+                "Laura"
+              ],
+              "extra": [
+                "como",
+                "alto"
+              ],
+              "say": "Ana es más alta que Laura."
+            },
+            {
+              "kind": "build",
+              "ru": "Свитер такой же дорогой, как пальто.",
+              "answer": [
+                "El",
+                "jersey",
+                "es",
+                "tan",
+                "caro",
+                "como",
+                "el",
+                "abrigo"
+              ],
+              "extra": [
+                "que"
+              ],
+              "say": "El jersey es tan caro como el abrigo."
+            },
+            {
+              "kind": "build",
+              "ru": "Моя сестра младше меня.",
+              "answer": [
+                "Mi",
+                "hermana",
+                "es",
+                "menor",
+                "que",
+                "yo"
+              ],
+              "extra": [
+                "más",
+                "mí"
+              ],
+              "say": "Mi hermana es menor que yo."
+            },
+            {
+              "kind": "build",
+              "ru": "Карлос — лучший ученик в классе.",
+              "answer": [
+                "Carlos",
+                "es",
+                "el",
+                "mejor",
+                "alumno",
+                "de",
+                "la",
+                "clase"
+              ],
+              "extra": [
+                "más"
+              ],
+              "say": "Carlos es el mejor alumno de la clase."
+            },
+            {
+              "kind": "build",
+              "ru": "Эти туфли самые дешёвые.",
+              "answer": [
+                "Estos",
+                "zapatos",
+                "son",
+                "los",
+                "más",
+                "baratos"
+              ],
+              "extra": [
+                "las",
+                "baratas"
+              ],
+              "say": "Estos zapatos son los más baratos."
+            },
+            {
+              "kind": "build",
+              "ru": "Это самая красивая юбка в магазине.",
+              "answer": [
+                "Es",
+                "la",
+                "falda",
+                "más",
+                "bonita",
+                "de",
+                "la",
+                "tienda"
+              ],
+              "extra": [
+                "bonito",
+                "que"
+              ],
+              "say": "Es la falda más bonita de la tienda."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "icon": "📋",
+      "short": "Итог",
+      "title": "Шпаргалка",
+      "blocks": [
+        {
+          "type": "sheet",
+          "cards": [
+            {
+              "kind": "table",
+              "icon": "🔁",
+              "title": "Род и число",
+              "cols": [
+                "один",
+                "много"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "el",
+                    "ru": "худой",
+                    "form": "delgad==o=="
+                  },
+                  {
+                    "who": "los",
+                    "ru": "худые",
+                    "form": "delgad==os=="
+                  }
+                ],
+                [
+                  {
+                    "who": "la",
+                    "ru": "худая",
+                    "form": "delgad==a=="
+                  },
+                  {
+                    "who": "las",
+                    "ru": "худые",
+                    "form": "delgad==as=="
+                  }
+                ],
+                [
+                  {
+                    "who": "el",
+                    "ru": "болтливый",
+                    "form": "hablador"
+                  },
+                  {
+                    "who": "los",
+                    "ru": "болтливые",
+                    "form": "hablador==es=="
+                  }
+                ],
+                [
+                  {
+                    "who": "la",
+                    "ru": "болтливая",
+                    "form": "hablador==a=="
+                  },
+                  {
+                    "who": "las",
+                    "ru": "болтливые",
+                    "form": "hablador==as=="
+                  }
+                ],
+                [
+                  {
+                    "who": "el, la",
+                    "ru": "зелёный",
+                    "form": "verde"
+                  },
+                  {
+                    "who": "los, las",
+                    "ru": "зелёные",
+                    "form": "verde==s=="
+                  }
+                ],
+                [
+                  {
+                    "who": "el, la",
+                    "ru": "серый",
+                    "form": "gris"
+                  },
+                  {
+                    "who": "los, las",
+                    "ru": "серые",
+                    "form": "gris==es=="
+                  }
+                ]
+              ],
+              "note": "Национальности — как hablador: inglés, ingl==esa==, ingl==eses==, ingl==esas==."
+            },
+            {
+              "kind": "formulas",
+              "icon": "⚖️",
+              "title": "Сравнение",
+              "rows": [
+                {
+                  "mark": "➕",
+                  "tiles": [
+                    {
+                      "t": "Ana",
+                      "role": "who"
+                    },
+                    {
+                      "t": "es",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "más",
+                      "role": "q"
+                    },
+                    {
+                      "t": "alta",
+                      "role": "obj"
+                    },
+                    {
+                      "t": "que",
+                      "role": "q"
+                    },
+                    {
+                      "t": "Laura",
+                      "role": "who"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Анна выше Лауры."
+                },
+                {
+                  "mark": "➖",
+                  "tiles": [
+                    {
+                      "t": "El jersey",
+                      "role": "who"
+                    },
+                    {
+                      "t": "es",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "menos",
+                      "role": "q"
+                    },
+                    {
+                      "t": "caro",
+                      "role": "obj"
+                    },
+                    {
+                      "t": "que",
+                      "role": "q"
+                    },
+                    {
+                      "t": "el abrigo",
+                      "role": "who"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Свитер дешевле пальто."
+                },
+                {
+                  "mark": "🟰",
+                  "tiles": [
+                    {
+                      "t": "Ana",
+                      "role": "who"
+                    },
+                    {
+                      "t": "es",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "tan",
+                      "role": "q"
+                    },
+                    {
+                      "t": "alta",
+                      "role": "obj"
+                    },
+                    {
+                      "t": "como",
+                      "role": "q"
+                    },
+                    {
+                      "t": "Laura",
+                      "role": "who"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Анна такая же высокая, как Лаура."
+                },
+                {
+                  "mark": "🏆",
+                  "tiles": [
+                    {
+                      "t": "Laura",
+                      "role": "who"
+                    },
+                    {
+                      "t": "es",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "la más",
+                      "role": "q"
+                    },
+                    {
+                      "t": "guapa",
+                      "role": "obj"
+                    },
+                    {
+                      "t": "de la clase",
+                      "role": "obj"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Лаура самая красивая в классе."
+                }
+              ],
+              "note": "Без второй части: **unos zapatos más baratos** — туфли подешевле."
+            },
+            {
+              "kind": "pairs",
+              "icon": "⭐",
+              "title": "Особые формы",
+              "rows": [
+                {
+                  "es": "mejor — el mejor",
+                  "ru": "лучше — лучший"
+                },
+                {
+                  "es": "peor — el peor",
+                  "ru": "хуже — худший"
+                },
+                {
+                  "es": "mayor — el mayor",
+                  "ru": "старше — самый старший"
+                },
+                {
+                  "es": "menor — el menor",
+                  "ru": "младше — самый младший"
+                }
+              ],
+              "note": "Без más! Много: mejor==es==, peor==es==, mayor==es==, menor==es==."
+            },
+            {
+              "kind": "pairs",
+              "icon": "🎨",
+              "title": "Цвета",
+              "rows": [
+                {
+                  "es": "blanco, blanca",
+                  "ru": "белый, белая"
+                },
+                {
+                  "es": "negro, negra",
+                  "ru": "чёрный, чёрная"
+                },
+                {
+                  "es": "rojo, roja",
+                  "ru": "красный, красная"
+                },
+                {
+                  "es": "verde",
+                  "ru": "зелёный, зелёная"
+                },
+                {
+                  "es": "azul",
+                  "ru": "синий, синяя"
+                },
+                {
+                  "es": "gris",
+                  "ru": "серый, серая"
+                },
+                {
+                  "es": "marrón",
+                  "ru": "коричневый, коричневая"
+                }
+              ],
+              "note": "Много: verdes, azules, grises, marrones (без знака)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

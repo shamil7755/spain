@@ -25,7 +25,7 @@
     python tools/eleven_words.py install файл.json --theory 1
         лучшие варианты ложатся в src/assets/theory-audio/lesson-01/ (имя — theory_key)
 
-Практика урока (lessons/lesson-XX/practice.json: все фразы «кто + (no) + глагол») — так же:
+Практика урока (lessons/lesson-XX/practice.json: 100 фраз урока) — так же:
     python tools/eleven_words.py texts --practice 1
     python tools/eleven_words.py install файл.json --practice 1
         записи ложатся туда же, в src/assets/theory-audio/lesson-01/: приложение ищет звук фразы там
@@ -381,32 +381,34 @@ def theory_says(lesson: int) -> list:
     return out
 
 
+PERSON_FORM = {
+    "yo": 0, "tú": 1, "él": 2, "ella": 2, "usted": 2, "nosotros": 3, "nosotras": 3,
+    "vosotros": 4, "vosotras": 4, "ellos": 5, "ellas": 5, "ustedes": 5,
+}
+
+
 def drill_says(lesson: int, block: dict) -> list:
-    """«Попробуй сам» с выбором глагола: «Yo hablo.», «Usted habla.» — каждый глагол с каждым
-    лицом блока («él|ella» — оба). Как в drillBlock (src/section1/theory/theoryView.ts)."""
-    practice = json.loads((LESSONS / f"lesson-{lesson:02d}" / "practice.json").read_text("utf-8"))
-    persons = {p["es"]: p for p in practice["persons"]}
+    """«Попробуй сам» с выбором глагола: что звучит после ответа — шаблон say блока
+    («{Who} {form}.» по умолчанию) для каждого глагола и каждого лица («él|ella» — оба).
+    Как в drillBlock (src/section1/theory/theoryView.ts)."""
+    template = block.get("say") or "{Who} {form}."
     out = []
     for verb in block["verbs"]:
         for spec in block["persons"]:
             for es in spec.split("|"):
-                person = persons[es]
-                out.append(f"{es[0].upper()}{es[1:]} {verb[:-2]}{practice['endings'][person['end']]}.")
+                form = verb["forms"][PERSON_FORM[es]]
+                values = {"Who": es[:1].upper() + es[1:], "who": es, "form": form, "Form": form[:1].upper() + form[1:]}
+                out.append(re.sub(r"\{(\w+)\}", lambda m: values.get(m.group(1), m.group(0)), template))
     return out
 
 
 def practice_says(lesson: int) -> list:
-    """Все фразы практики урока — как allPhrases в src/section1/practice/generate.ts:
-    каждый глагол × каждое лицо × «Él habla.», «Él no habla.», «¿Él habla?» (у yo без вопроса)."""
+    """Все 100 фраз практики урока (поле es; варианты alt не озвучиваются)."""
     data = json.loads((LESSONS / f"lesson-{lesson:02d}" / "practice.json").read_text("utf-8"))
     out = []
-    for verb in data["verbs"]:
-        for p in data["persons"]:
-            who = p["es"][0].upper() + p["es"][1:]
-            form = verb["es"][:-2] + data["endings"][p["end"]]
-            out += [f"{who} {form}.", f"{who} no {form}."]
-            if not p.get("noQuestion"):
-                out.append(f"¿{who} {form}?")
+    for p in data["phrases"]:
+        if p["es"] not in out:
+            out.append(p["es"])
     return out
 
 

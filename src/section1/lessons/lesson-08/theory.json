@@ -1,0 +1,2208 @@
+{
+  "lessonNumber": 8,
+  "title": "Прошедшее время. Глаголы на -ar",
+  "intro": "Как рассказать, что было: вчера работал, в прошлом году путешествовал. В уроке — прошедшее время глаголов на -ar, слова «когда» (ayer, hace dos años…) и предлоги de, a, con, en, por. Испанские слова со значком 🔊 можно послушать.",
+  "sections": [
+    {
+      "id": "verb",
+      "icon": "⏪",
+      "short": "Глагол",
+      "title": "Прошедшее время: глаголы на -ar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Это время для того, что уже **случилось и закончилось**: вчера, на прошлой неделе, в 1995 году. По-русски его переводят и «говорил», и «поговорил» — смотри по смыслу. Испанское название — **pretérito indefinido**."
+        },
+        {
+          "type": "p",
+          "text": "Как и в настоящем времени, отбрось **-ar** и добавь к основе окончание. Только окончания теперь другие:"
+        },
+        {
+          "type": "conj",
+          "verb": "hablar",
+          "ru": "говорить",
+          "stem": "habl",
+          "rows": [
+            {
+              "who": "yo",
+              "end": "é",
+              "ru": "я говорил, говорила",
+              "say": "Yo hablé."
+            },
+            {
+              "who": "tú",
+              "end": "aste",
+              "ru": "ты говорил, говорила",
+              "say": "Tú hablaste."
+            },
+            {
+              "who": "él, ella, usted",
+              "end": "ó",
+              "ru": "он говорил, она говорила; Вы говорили",
+              "say": "Él habló."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "end": "amos",
+              "ru": "мы говорили",
+              "say": "Nosotros hablamos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "end": "asteis",
+              "ru": "вы говорили",
+              "say": "Vosotros hablasteis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "end": "aron",
+              "ru": "они говорили; Вы говорили",
+              "say": "Ellos hablaron."
+            }
+          ]
+        },
+        {
+          "type": "endings",
+          "items": [
+            "-é",
+            "-aste",
+            "-ó",
+            "-amos",
+            "-asteis",
+            "-aron"
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Ударение решает",
+          "items": [
+            "**hablo** — я говорю (сейчас), **habló** — он говорил (раньше). Слова отличаются только ударением, поэтому знак над **é** и **ó** обязателен.",
+            "В остальных формах знака нет, ударение — по правилу: habl__a__ste, habl__a__mos, habl__a__steis, habl__a__ron.",
+            "В курсе написано **hablásteis** — правильно **hablasteis**, без знака."
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Окончания одинаковые у всех правильных глаголов на -ar:",
+          "examples": [
+            {
+              "es": "Ayer trabaj==é== mucho.",
+              "ru": "Вчера я много работал."
+            },
+            {
+              "es": "¿Compr==aste== pan?",
+              "ru": "Ты купила хлеб?"
+            },
+            {
+              "es": "Ella cant==ó== en el concierto.",
+              "ru": "Она пела на концерте."
+            },
+            {
+              "es": "Bail==amos== salsa.",
+              "ru": "Мы танцевали сальсу."
+            },
+            {
+              "es": "¿Viaj==asteis== a Argentina?",
+              "ru": "Вы ездили в Аргентину? (друзьям)"
+            },
+            {
+              "es": "Ellos lleg==aron== ayer.",
+              "ru": "Они приехали вчера."
+            },
+            {
+              "es": "Usted pag==ó== la cuenta.",
+              "ru": "Вы оплатили счёт."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Форма **мы** одна для настоящего и прошедшего: **hablamos** — и «говорим», и «говорили». Какое время, подскажут смысл и слова вроде **ayer** (вчера).",
+          "examples": [
+            {
+              "es": "Ahora trabajamos en Madrid.",
+              "ru": "Сейчас мы работаем в Мадриде."
+            },
+            {
+              "es": "El año pasado trabajamos en Inglaterra.",
+              "ru": "В прошлом году мы работали в Англии."
+            },
+            {
+              "es": "Bailamos salsa.",
+              "ru": "Мы танцуем сальсу — или танцевали: без слова времени не понять."
+            },
+            {
+              "es": "Anteayer bailamos salsa.",
+              "ru": "Позавчера мы танцевали сальсу."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Чередование из урока 4 в прошедшем пропадает: cuento — **conté**, pienso — **pensé**, cierro — **cerré**.",
+            "Почти все глаголы на -ar в прошедшем правильные. Исключения — **estar** и **dar**: их разберём в уроке 10."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "ending",
+              "who": "yo",
+              "stem": "trabaj",
+              "options": [
+                "é",
+                "ó",
+                "o"
+              ],
+              "answer": 0,
+              "ru": "я работал",
+              "say": "Yo trabajé."
+            },
+            {
+              "kind": "ending",
+              "who": "ella",
+              "stem": "cant",
+              "options": [
+                "aste",
+                "ó",
+                "o"
+              ],
+              "answer": 1,
+              "ru": "она пела",
+              "explain": "**canto** — я пою, **cantó** — она пела.",
+              "say": "Ella cantó."
+            },
+            {
+              "kind": "ending",
+              "who": "nosotros",
+              "stem": "viaj",
+              "options": [
+                "aron",
+                "amos",
+                "asteis"
+              ],
+              "answer": 1,
+              "ru": "мы путешествовали",
+              "say": "Nosotros viajamos."
+            },
+            {
+              "kind": "ending",
+              "who": "ustedes",
+              "stem": "escuch",
+              "options": [
+                "asteis",
+                "aron",
+                "amos"
+              ],
+              "answer": 1,
+              "ru": "Вы слушали",
+              "explain": "С **ustedes** — как с **ellos**.",
+              "say": "Ustedes escucharon."
+            },
+            {
+              "kind": "ending",
+              "who": "vosotros",
+              "stem": "llam",
+              "options": [
+                "asteis",
+                "ásteis",
+                "áis"
+              ],
+              "answer": 0,
+              "ru": "вы позвонили",
+              "explain": "Без знака: llam__a__steis. **llamáis** — это настоящее время: вы звоните.",
+              "say": "Vosotros llamasteis."
+            },
+            {
+              "kind": "choice",
+              "q": "«Он говорил» — это…",
+              "options": [
+                "él hablo",
+                "él habló"
+              ],
+              "answer": 1,
+              "explain": "**hablo** (ударение на «а») — я говорю сейчас, **habló** (ударение на «о») — он говорил.",
+              "say": "Él habló."
+            },
+            {
+              "kind": "choice",
+              "q": "Что значит **Trabajamos mucho**?",
+              "options": [
+                "Мы много работаем.",
+                "Мы много работали.",
+                "И то и другое"
+              ],
+              "answer": 2,
+              "explain": "Форма на **-amos** одна для настоящего и прошедшего. Время подскажет ситуация.",
+              "say": "Trabajamos mucho."
+            },
+            {
+              "kind": "choice",
+              "q": "«Я рассказал» (contar) — это…",
+              "options": [
+                "cuenté",
+                "conté",
+                "contó"
+              ],
+              "answer": 1,
+              "explain": "В прошедшем o → ue не меняется: **conté**.",
+              "say": "Conté."
+            }
+          ]
+        },
+        {
+          "type": "drill",
+          "title": "Попробуй сам",
+          "endings": [
+            "é",
+            "aste",
+            "ó",
+            "amos",
+            "asteis",
+            "aron"
+          ],
+          "persons": [
+            "yo",
+            "tú",
+            "él|ella",
+            "usted",
+            "nosotros",
+            "vosotros",
+            "ellos|ellas",
+            "ustedes"
+          ],
+          "verbs": [
+            {
+              "es": "hablar",
+              "ru": "говорить",
+              "forms": [
+                "hablé",
+                "hablaste",
+                "habló",
+                "hablamos",
+                "hablasteis",
+                "hablaron"
+              ],
+              "ruForms": [
+                "говорил|говорила",
+                "говорил|говорила",
+                "говорил|говорила",
+                "говорили",
+                "говорили",
+                "говорили"
+              ]
+            },
+            {
+              "es": "trabajar",
+              "ru": "работать",
+              "forms": [
+                "trabajé",
+                "trabajaste",
+                "trabajó",
+                "trabajamos",
+                "trabajasteis",
+                "trabajaron"
+              ],
+              "ruForms": [
+                "работал|работала",
+                "работал|работала",
+                "работал|работала",
+                "работали",
+                "работали",
+                "работали"
+              ]
+            },
+            {
+              "es": "comprar",
+              "ru": "покупать",
+              "forms": [
+                "compré",
+                "compraste",
+                "compró",
+                "compramos",
+                "comprasteis",
+                "compraron"
+              ],
+              "ruForms": [
+                "купил|купила",
+                "купил|купила",
+                "купил|купила",
+                "купили",
+                "купили",
+                "купили"
+              ]
+            },
+            {
+              "es": "bailar",
+              "ru": "танцевать",
+              "forms": [
+                "bailé",
+                "bailaste",
+                "bailó",
+                "bailamos",
+                "bailasteis",
+                "bailaron"
+              ],
+              "ruForms": [
+                "танцевал|танцевала",
+                "танцевал|танцевала",
+                "танцевал|танцевала",
+                "танцевали",
+                "танцевали",
+                "танцевали"
+              ]
+            },
+            {
+              "es": "viajar",
+              "ru": "путешествовать",
+              "forms": [
+                "viajé",
+                "viajaste",
+                "viajó",
+                "viajamos",
+                "viajasteis",
+                "viajaron"
+              ],
+              "ruForms": [
+                "путешествовал|путешествовала",
+                "путешествовал|путешествовала",
+                "путешествовал|путешествовала",
+                "путешествовали",
+                "путешествовали",
+                "путешествовали"
+              ]
+            },
+            {
+              "es": "escuchar",
+              "ru": "слушать",
+              "forms": [
+                "escuché",
+                "escuchaste",
+                "escuchó",
+                "escuchamos",
+                "escuchasteis",
+                "escucharon"
+              ],
+              "ruForms": [
+                "слушал|слушала",
+                "слушал|слушала",
+                "слушал|слушала",
+                "слушали",
+                "слушали",
+                "слушали"
+              ]
+            },
+            {
+              "es": "estudiar",
+              "ru": "учиться",
+              "forms": [
+                "estudié",
+                "estudiaste",
+                "estudió",
+                "estudiamos",
+                "estudiasteis",
+                "estudiaron"
+              ],
+              "ruForms": [
+                "учился|училась",
+                "учился|училась",
+                "учился|училась",
+                "учились",
+                "учились",
+                "учились"
+              ]
+            },
+            {
+              "es": "llamar",
+              "ru": "звонить",
+              "forms": [
+                "llamé",
+                "llamaste",
+                "llamó",
+                "llamamos",
+                "llamasteis",
+                "llamaron"
+              ],
+              "ruForms": [
+                "позвонил|позвонила",
+                "позвонил|позвонила",
+                "позвонил|позвонила",
+                "позвонили",
+                "позвонили",
+                "позвонили"
+              ]
+            },
+            {
+              "es": "cantar",
+              "ru": "петь",
+              "forms": [
+                "canté",
+                "cantaste",
+                "cantó",
+                "cantamos",
+                "cantasteis",
+                "cantaron"
+              ],
+              "ruForms": [
+                "пел|пела",
+                "пел|пела",
+                "пел|пела",
+                "пели",
+                "пели",
+                "пели"
+              ]
+            },
+            {
+              "es": "contar",
+              "ru": "рассказывать",
+              "forms": [
+                "conté",
+                "contaste",
+                "contó",
+                "contamos",
+                "contasteis",
+                "contaron"
+              ],
+              "ruForms": [
+                "рассказал|рассказала",
+                "рассказал|рассказала",
+                "рассказал|рассказала",
+                "рассказали",
+                "рассказали",
+                "рассказали"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yo",
+      "icon": "✍️",
+      "short": "Особое yo",
+      "title": "Особая форма yo: busqué, pagué, empecé",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "В форме **yo** окончание **-é** начинается с **e**. А перед **e** буквы c и g звучат иначе (урок 1: **ce** — «се», **ge** — «хе»). Чтобы звук не поменялся, на письме меняют букву."
+        },
+        {
+          "type": "rule",
+          "text": "**-car → -qué**: вместо c пишут **qu** — звук «к» остаётся.",
+          "examples": [
+            {
+              "es": "bus==qu==é",
+              "ru": "я искал, искала (buscar)"
+            },
+            {
+              "es": "practi==qu==é",
+              "ru": "я практиковал, практиковала (practicar)"
+            },
+            {
+              "es": "Ayer bus==qu==é un hotel.",
+              "ru": "Вчера я искал отель."
+            },
+            {
+              "es": "Practi==qu==é deporte el año pasado.",
+              "ru": "В прошлом году я занимался спортом."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**-gar → -gué**: после g вставляют **u** — звук «г» остаётся.",
+          "examples": [
+            {
+              "es": "pa==gu==é",
+              "ru": "я заплатил, заплатила (pagar)"
+            },
+            {
+              "es": "lle==gu==é",
+              "ru": "я пришёл, пришла (llegar)"
+            },
+            {
+              "es": "ju==gu==é",
+              "ru": "я играл, играла (jugar)"
+            },
+            {
+              "es": "Pa==gu==é la cuenta.",
+              "ru": "Я оплатил счёт."
+            },
+            {
+              "es": "Lle==gu==é a casa a las nueve.",
+              "ru": "Я пришёл домой в девять."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**-zar → -cé**: перед e испанцы пишут не z, а **c**. Звук тот же.",
+          "examples": [
+            {
+              "es": "empe==c==é",
+              "ru": "я начал, начала (empezar)"
+            },
+            {
+              "es": "Empe==c==é a las ocho.",
+              "ru": "Я начал в восемь."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "buscar",
+          "ru": "искать",
+          "sub": "c → **qu** только в форме yo",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "bus==qu==é",
+              "ru": "я искал, искала",
+              "say": "Yo busqué."
+            },
+            {
+              "who": "tú",
+              "form": "buscaste",
+              "ru": "ты искал, искала",
+              "say": "Tú buscaste."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "buscó",
+              "ru": "он искал, она искала; Вы искали",
+              "say": "Él buscó."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "buscamos",
+              "ru": "мы искали",
+              "say": "Nosotros buscamos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "buscasteis",
+              "ru": "вы искали",
+              "say": "Vosotros buscasteis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "buscaron",
+              "ru": "они искали; Вы искали",
+              "say": "Ellos buscaron."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Буква меняется **только в yo**. В других формах после c и g стоит a или o — там и так всё читается верно: buscó, pagaste, empezamos.",
+            "Это правило письма, а не новое окончание: окончание то же — **-é**."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "choice",
+              "q": "Как пишется «я заплатил»?",
+              "options": [
+                "pagé",
+                "pagué",
+                "pagó"
+              ],
+              "answer": 1,
+              "explain": "**pagé** читалось бы «пахэ». Буква **u** сохраняет звук «г».",
+              "say": "Pagué."
+            },
+            {
+              "kind": "choice",
+              "q": "Как пишется «я искал»?",
+              "options": [
+                "buscé",
+                "busqué",
+                "buscó"
+              ],
+              "answer": 1,
+              "explain": "**c** перед e читается «с». Чтобы осталось «к», пишут **qu**.",
+              "say": "Busqué."
+            },
+            {
+              "kind": "choice",
+              "q": "А «он искал»?",
+              "options": [
+                "busqué",
+                "buscó",
+                "busquó"
+              ],
+              "answer": 1,
+              "explain": "Перед **ó** буква c и так читается «к» — ничего не меняем.",
+              "say": "Buscó."
+            },
+            {
+              "kind": "choice",
+              "q": "Как пишется «я начал»?",
+              "options": [
+                "empezé",
+                "empecé",
+                "empezó"
+              ],
+              "answer": 1,
+              "explain": "Перед **e** вместо z пишут **c**.",
+              "say": "Empecé."
+            },
+            {
+              "kind": "gap",
+              "before": "Ayer",
+              "after": "a casa a las diez.",
+              "options": [
+                "llegué",
+                "llegé",
+                "llegó"
+              ],
+              "answer": 0,
+              "ru": "Вчера я ==пришёл== домой в десять.",
+              "say": "Ayer llegué a casa a las diez."
+            },
+            {
+              "kind": "gap",
+              "before": "¿Tú",
+              "after": "la cuenta?",
+              "options": [
+                "pagaste",
+                "pagué",
+                "pagó"
+              ],
+              "answer": 0,
+              "ru": "Ты ==оплатил== счёт?",
+              "explain": "После g здесь идёт **a** — u не нужна: pag**a**ste.",
+              "say": "¿Tú pagaste la cuenta?"
+            }
+          ]
+        },
+        {
+          "type": "drill",
+          "title": "Попробуй сам",
+          "persons": [
+            "yo",
+            "tú",
+            "él|ella",
+            "usted",
+            "nosotros",
+            "vosotros",
+            "ellos|ellas",
+            "ustedes"
+          ],
+          "sub": "в форме **yo** меняется буква — выбери форму целиком",
+          "verbs": [
+            {
+              "es": "buscar",
+              "ru": "искать",
+              "forms": [
+                "busqué",
+                "buscaste",
+                "buscó",
+                "buscamos",
+                "buscasteis",
+                "buscaron"
+              ],
+              "ruForms": [
+                "искал|искала",
+                "искал|искала",
+                "искал|искала",
+                "искали",
+                "искали",
+                "искали"
+              ]
+            },
+            {
+              "es": "pagar",
+              "ru": "платить",
+              "forms": [
+                "pagué",
+                "pagaste",
+                "pagó",
+                "pagamos",
+                "pagasteis",
+                "pagaron"
+              ],
+              "ruForms": [
+                "заплатил|заплатила",
+                "заплатил|заплатила",
+                "заплатил|заплатила",
+                "заплатили",
+                "заплатили",
+                "заплатили"
+              ]
+            },
+            {
+              "es": "practicar",
+              "ru": "практиковать",
+              "forms": [
+                "practiqué",
+                "practicaste",
+                "practicó",
+                "practicamos",
+                "practicasteis",
+                "practicaron"
+              ],
+              "ruForms": [
+                "практиковал|практиковала",
+                "практиковал|практиковала",
+                "практиковал|практиковала",
+                "практиковали",
+                "практиковали",
+                "практиковали"
+              ]
+            },
+            {
+              "es": "llegar",
+              "ru": "приходить",
+              "forms": [
+                "llegué",
+                "llegaste",
+                "llegó",
+                "llegamos",
+                "llegasteis",
+                "llegaron"
+              ],
+              "ruForms": [
+                "пришёл|пришла",
+                "пришёл|пришла",
+                "пришёл|пришла",
+                "пришли",
+                "пришли",
+                "пришли"
+              ]
+            },
+            {
+              "es": "empezar",
+              "ru": "начинать",
+              "forms": [
+                "empecé",
+                "empezaste",
+                "empezó",
+                "empezamos",
+                "empezasteis",
+                "empezaron"
+              ],
+              "ruForms": [
+                "начал|начала",
+                "начал|начала",
+                "начал|начала",
+                "начали",
+                "начали",
+                "начали"
+              ]
+            },
+            {
+              "es": "jugar",
+              "ru": "играть",
+              "forms": [
+                "jugué",
+                "jugaste",
+                "jugó",
+                "jugamos",
+                "jugasteis",
+                "jugaron"
+              ],
+              "ruForms": [
+                "играл|играла",
+                "играл|играла",
+                "играл|играла",
+                "играли",
+                "играли",
+                "играли"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "icon": "🕰️",
+      "short": "Когда",
+      "title": "Когда это было: слова времени",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "С прошедшим временем почти всегда говорят «когда»: вчера, на прошлой неделе, год назад. Сначала — слова-кирпичики:"
+        },
+        {
+          "type": "pairs",
+          "rows": [
+            {
+              "es": "el día",
+              "ru": "день"
+            },
+            {
+              "es": "la hora",
+              "ru": "час"
+            },
+            {
+              "es": "la semana",
+              "ru": "неделя"
+            },
+            {
+              "es": "el mes",
+              "ru": "месяц"
+            },
+            {
+              "es": "el año",
+              "ru": "год"
+            },
+            {
+              "es": "la primavera",
+              "ru": "весна"
+            },
+            {
+              "es": "el verano",
+              "ru": "лето"
+            },
+            {
+              "es": "el otoño",
+              "ru": "осень"
+            },
+            {
+              "es": "el invierno",
+              "ru": "зима"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Род",
+          "items": [
+            "**el día** — мужского рода, хотя кончается на -a.",
+            "**el invierno** (зима) и **el otoño** (осень) — мужского рода, хотя по-русски они женского. **la primavera** (весна) — женского."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Из них складываются обстоятельства времени. Запомни их как готовые блоки:"
+        },
+        {
+          "type": "pairs",
+          "rows": [
+            {
+              "es": "ayer",
+              "ru": "вчера"
+            },
+            {
+              "es": "anteayer",
+              "ru": "позавчера"
+            },
+            {
+              "es": "la semana pasada",
+              "ru": "на прошлой неделе"
+            },
+            {
+              "es": "el mes pasado",
+              "ru": "в прошлом месяце"
+            },
+            {
+              "es": "el invierno pasado",
+              "ru": "прошлой зимой"
+            },
+            {
+              "es": "la primavera pasada",
+              "ru": "прошлой весной"
+            },
+            {
+              "es": "el verano pasado",
+              "ru": "прошлым летом"
+            },
+            {
+              "es": "el otoño pasado",
+              "ru": "прошлой осенью"
+            },
+            {
+              "es": "el año pasado",
+              "ru": "в прошлом году"
+            },
+            {
+              "es": "hace dos años",
+              "ru": "два года назад"
+            },
+            {
+              "es": "en 1995",
+              "ru": "в 1995 году"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**pasado** — прошлый. Стоит **после** слова и согласуется с ним: el … pasad**o**, la … pasad**a**. Предлог не нужен — ни en, ни a.",
+          "examples": [
+            {
+              "es": "La semana pasad==a== trabajé mucho.",
+              "ru": "На прошлой неделе я много работал."
+            },
+            {
+              "es": "El mes pasad==o== compramos un coche.",
+              "ru": "В прошлом месяце мы купили машину."
+            },
+            {
+              "es": "El verano pasad==o== viajé por Argentina.",
+              "ru": "Прошлым летом я путешествовал по Аргентине."
+            },
+            {
+              "es": "La primavera pasad==a== estudiamos mucho.",
+              "ru": "Прошлой весной мы много учились."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**hace** + срок — «… назад». **hace** ставят **перед** сроком.",
+          "examples": [
+            {
+              "es": "hace una semana",
+              "ru": "неделю назад"
+            },
+            {
+              "es": "hace tres días",
+              "ru": "три дня назад"
+            },
+            {
+              "es": "hace cinco meses",
+              "ru": "пять месяцев назад"
+            },
+            {
+              "es": "hace una hora",
+              "ru": "час назад"
+            },
+            {
+              "es": "Viajé a Inglaterra hace dos años.",
+              "ru": "Я ездил в Англию два года назад."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**en** + год — «в … году».",
+          "examples": [
+            {
+              "es": "Compré el coche en 2019.",
+              "ru": "Я купил машину в 2019 году."
+            },
+            {
+              "es": "Llegaron a Madrid en 2010.",
+              "ru": "Они приехали в Мадрид в 2010 году."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Совет",
+          "items": [
+            "Слово времени ставь в начало или в конец фразы: **Ayer trabajé.** = **Trabajé ayer.**",
+            "Множественное число — по правилу урока 6: día → días, mes → mes**es**, año → años."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "choice",
+              "q": "Как сказать «на прошлой неделе»?",
+              "options": [
+                "la semana pasada",
+                "la semana pasado",
+                "el semana pasado"
+              ],
+              "answer": 0,
+              "explain": "**semana** — женского рода: **la** semana pasad**a**.",
+              "say": "la semana pasada"
+            },
+            {
+              "kind": "choice",
+              "q": "«Прошлой зимой» — это…",
+              "options": [
+                "la invierno pasada",
+                "el invierno pasado"
+              ],
+              "answer": 1,
+              "explain": "**invierno** по-испански мужского рода, хотя «зима» — женского.",
+              "say": "el invierno pasado"
+            },
+            {
+              "kind": "choice",
+              "q": "«Прошлой весной» — это…",
+              "options": [
+                "el primavera pasado",
+                "la primavera pasada"
+              ],
+              "answer": 1,
+              "explain": "**primavera** — женского рода, как и в русском.",
+              "say": "la primavera pasada"
+            },
+            {
+              "kind": "choice",
+              "q": "Как сказать «три года назад»?",
+              "options": [
+                "hace tres años",
+                "tres años hace",
+                "pasado tres años"
+              ],
+              "answer": 0,
+              "explain": "**hace** всегда стоит перед сроком.",
+              "say": "hace tres años"
+            },
+            {
+              "kind": "choice",
+              "q": "Что значит **anteayer**?",
+              "options": [
+                "вчера",
+                "позавчера",
+                "на прошлой неделе"
+              ],
+              "answer": 1,
+              "say": "anteayer"
+            },
+            {
+              "kind": "gap",
+              "before": "Trabajé en Madrid",
+              "after": "1995.",
+              "options": [
+                "en",
+                "hace",
+                "el"
+              ],
+              "answer": 0,
+              "ru": "Я работал в Мадриде ==в== 1995 году.",
+              "say": "Trabajé en Madrid en 1995."
+            },
+            {
+              "kind": "gap",
+              "before": "Compramos el coche",
+              "after": "un mes.",
+              "options": [
+                "hace",
+                "en",
+                "pasado"
+              ],
+              "answer": 0,
+              "ru": "Мы купили машину месяц ==назад==.",
+              "say": "Compramos el coche hace un mes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prep",
+      "icon": "🧭",
+      "short": "Предлоги",
+      "title": "Предлоги: de, a, con, en, por",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "В этом уроке пять предлогов. У **de** и **a** по несколько значений — разберём каждое."
+        },
+        {
+          "type": "rule",
+          "text": "**de** — «откуда?»: из кино, из Англии, с концерта.",
+          "examples": [
+            {
+              "es": "María viene del cine.",
+              "ru": "Мария идёт из кино."
+            },
+            {
+              "es": "Ella llegó de Inglaterra.",
+              "ru": "Она приехала из Англии."
+            },
+            {
+              "es": "Llegamos del concierto a las diez.",
+              "ru": "Мы пришли с концерта в десять."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**de** — «чей?». По-русски это родительный падеж.",
+          "examples": [
+            {
+              "es": "el libro de María",
+              "ru": "книга Марии"
+            },
+            {
+              "es": "el trabajo de Pedro",
+              "ru": "работа Педро"
+            },
+            {
+              "es": "el coche de mi amigo",
+              "ru": "машина моего друга"
+            },
+            {
+              "es": "la cuenta del hotel",
+              "ru": "счёт за отель"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**de** — «чего?»: что внутри.",
+          "examples": [
+            {
+              "es": "el vaso de agua",
+              "ru": "стакан воды"
+            },
+            {
+              "es": "la taza de café",
+              "ru": "чашка кофе"
+            },
+            {
+              "es": "un vaso de leche",
+              "ru": "стакан молока"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**de** — «когда был? какой?»: вместо русского прилагательного.",
+          "examples": [
+            {
+              "es": "el concierto de ayer",
+              "ru": "вчерашний концерт"
+            },
+            {
+              "es": "el torneo del año pasado",
+              "ru": "прошлогодний турнир"
+            },
+            {
+              "es": "las noticias de anteayer",
+              "ru": "позавчерашние новости"
+            },
+            {
+              "es": "la fiesta de ayer",
+              "ru": "вчерашняя вечеринка"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Подсказка",
+          "items": [
+            "Главное слово — первым, слово с **de** — после: **la taza de café**, **el coche de Pedro**.",
+            "**de + el = del** (урок 6): del cine, del hotel, del año pasado."
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**a** — «куда?».",
+          "examples": [
+            {
+              "es": "Ellos no llegaron a casa.",
+              "ru": "Они не пришли домой."
+            },
+            {
+              "es": "Viajé a Argentina.",
+              "ru": "Я ездил в Аргентину."
+            },
+            {
+              "es": "Llegamos al hotel.",
+              "ru": "Мы приехали в отель."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**a** — «во сколько?»: время по часам.",
+          "examples": [
+            {
+              "es": "Ellos llegaron a casa a las nueve.",
+              "ru": "Они пришли домой в девять."
+            },
+            {
+              "es": "a la una",
+              "ru": "в час"
+            },
+            {
+              "es": "a las dos",
+              "ru": "в два"
+            },
+            {
+              "es": "El concierto empezó a las ocho.",
+              "ru": "Концерт начался в восемь."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Перед числом часов — артикль женского рода: подразумевается **la hora**. **a la una** — в час, со всеми остальными — **las**: a las dos, a las nueve.",
+            "Не путай: **a las nueve** — в девять часов, **en 1995** — в 1995 году.",
+            "**a + el = al**: Llegamos **al** hotel."
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**con** — «с»: как в русском.",
+          "examples": [
+            {
+              "es": "Yo hablé con María.",
+              "ru": "Я говорил с Марией."
+            },
+            {
+              "es": "Ella me ayudó con los deberes.",
+              "ru": "Она помогла мне с домашней работой."
+            },
+            {
+              "es": "Bailé con Pedro.",
+              "ru": "Я танцевала с Педро."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**en** — «где?»: в каком месте или на каком событии. По-русски — «в» или «на».",
+          "examples": [
+            {
+              "es": "Yo descansé en un hotel.",
+              "ru": "Я отдыхал в отеле."
+            },
+            {
+              "es": "Ella cantó en el concierto.",
+              "ru": "Она пела на концерте."
+            },
+            {
+              "es": "Bailamos en la fiesta.",
+              "ru": "Мы танцевали на вечеринке."
+            },
+            {
+              "es": "Descansaron en el campo.",
+              "ru": "Они отдыхали в деревне."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**por** — «по»: движение по месту.",
+          "examples": [
+            {
+              "es": "El verano pasado yo viajé por Argentina.",
+              "ru": "Прошлым летом я путешествовал по Аргентине."
+            },
+            {
+              "es": "Ayer paseamos por el parque.",
+              "ru": "Вчера мы гуляли по парку."
+            },
+            {
+              "es": "Paseé por Madrid.",
+              "ru": "Я погулял по Мадриду."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "**Viajé a Argentina** — съездил в Аргентину (куда?). **Viajé por Argentina** — ездил по Аргентине (где?).",
+            "В вопросе предлог идёт первым: **¿Con quién…?** — С кем…? **¿De dónde…?** — Откуда…? **¿A qué hora…?** — Во сколько…?",
+            "В курсе написано **el parqué** — это паркет. Парк — **el parque** (урок 6)."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "Tomé una taza",
+              "after": "café.",
+              "options": [
+                "de",
+                "en",
+                "a"
+              ],
+              "answer": 0,
+              "ru": "Я выпил чашку ==кофе==.",
+              "say": "Tomé una taza de café."
+            },
+            {
+              "kind": "gap",
+              "before": "Ayer hablé",
+              "after": "Pedro.",
+              "options": [
+                "con",
+                "de",
+                "a"
+              ],
+              "answer": 0,
+              "ru": "Вчера я говорил ==с== Педро.",
+              "say": "Ayer hablé con Pedro."
+            },
+            {
+              "kind": "gap",
+              "before": "Llegaron a casa",
+              "after": "las diez.",
+              "options": [
+                "a",
+                "en",
+                "de"
+              ],
+              "answer": 0,
+              "ru": "Они пришли домой ==в== десять.",
+              "say": "Llegaron a casa a las diez."
+            },
+            {
+              "kind": "gap",
+              "before": "Paseamos",
+              "after": "el parque.",
+              "options": [
+                "por",
+                "a",
+                "de"
+              ],
+              "answer": 0,
+              "ru": "Мы гуляли ==по== парку.",
+              "say": "Paseamos por el parque."
+            },
+            {
+              "kind": "gap",
+              "before": "Ella cantó",
+              "after": "el concierto.",
+              "options": [
+                "en",
+                "a",
+                "por"
+              ],
+              "answer": 0,
+              "ru": "Она пела ==на== концерте.",
+              "say": "Ella cantó en el concierto."
+            },
+            {
+              "kind": "gap",
+              "before": "Llegamos",
+              "after": "concierto a las diez.",
+              "options": [
+                "del",
+                "de el",
+                "en"
+              ],
+              "answer": 0,
+              "ru": "Мы пришли ==с== концерта в десять.",
+              "explain": "**de + el = del**. Отдельно «de el» не пишут.",
+              "say": "Llegamos del concierto a las diez."
+            },
+            {
+              "kind": "gap",
+              "before": "Llegué a casa a",
+              "after": "una.",
+              "options": [
+                "la",
+                "las",
+                "el"
+              ],
+              "answer": 0,
+              "ru": "Я пришёл домой ==в час==.",
+              "explain": "**una** — одна, поэтому **la**: a la una. С другими числами — **las**.",
+              "say": "Llegué a casa a la una."
+            },
+            {
+              "kind": "choice",
+              "q": "Как спросить «Во сколько ты пришёл?»",
+              "options": [
+                "¿A qué hora llegaste?",
+                "¿En qué hora llegaste?",
+                "¿Qué hora llegaste?"
+              ],
+              "answer": 0,
+              "explain": "«Во сколько» — **a qué hora**: предлог стоит первым.",
+              "say": "¿A qué hora llegaste?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "combo",
+      "icon": "🔗",
+      "short": "Глагол+de",
+      "title": "Глагол + de: terminar de, dejar de, cambiar de",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Некоторые глаголы ходят в паре с **de**. Учи их сразу вместе, как одно слово."
+        },
+        {
+          "type": "rule",
+          "text": "**terminar de** + глагол — закончить что-то делать.",
+          "examples": [
+            {
+              "es": "terminar de estudiar",
+              "ru": "закончить учёбу"
+            },
+            {
+              "es": "Terminé de trabajar a las seis.",
+              "ru": "Я закончил работать в шесть."
+            },
+            {
+              "es": "¿Terminaste de estudiar?",
+              "ru": "Ты закончил заниматься?"
+            },
+            {
+              "es": "Ellos terminaron de cantar.",
+              "ru": "Они закончили петь."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**dejar de** + глагол — бросить, перестать.",
+          "examples": [
+            {
+              "es": "dejar de estudiar",
+              "ru": "бросить учёбу"
+            },
+            {
+              "es": "Pedro dejó de trabajar el año pasado.",
+              "ru": "Педро перестал работать в прошлом году."
+            },
+            {
+              "es": "Dejé de practicar deporte.",
+              "ru": "Я бросил заниматься спортом."
+            },
+            {
+              "es": "¿Por qué dejaste de cantar?",
+              "ru": "Почему ты перестала петь?"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**cambiar de** + слово без артикля — сменить.",
+          "examples": [
+            {
+              "es": "cambiar de trabajo",
+              "ru": "сменить работу"
+            },
+            {
+              "es": "Cambié de trabajo el año pasado.",
+              "ru": "В прошлом году я сменил работу."
+            },
+            {
+              "es": "Ellos cambiaron de coche.",
+              "ru": "Они сменили машину."
+            },
+            {
+              "es": "Cambiamos de hotel.",
+              "ru": "Мы сменили отель."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "После **de** глагол не меняется — он в начальной форме: terminé de **estudiar**, dejó de **trabajar**.",
+            "**cambiar de** — без артикля: cambiar de trabajo, а не «de el trabajo».",
+            "Без de смысл другой: **dejar** — оставить. **Dejé el coche en casa.** — Я оставил машину дома.",
+            "А «начать» — с **a**: **Empecé a estudiar.** — Я начал учиться."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "Terminé",
+              "after": "estudiar a las diez.",
+              "options": [
+                "de",
+                "a",
+                "en"
+              ],
+              "answer": 0,
+              "ru": "Я ==закончил== заниматься в десять.",
+              "say": "Terminé de estudiar a las diez."
+            },
+            {
+              "kind": "gap",
+              "before": "Ella dejó de",
+              "after": "el año pasado.",
+              "options": [
+                "trabajar",
+                "trabajó",
+                "trabaja"
+              ],
+              "answer": 0,
+              "ru": "Она ==перестала работать== в прошлом году.",
+              "explain": "После **de** — начальная форма глагола.",
+              "say": "Ella dejó de trabajar el año pasado."
+            },
+            {
+              "kind": "gap",
+              "before": "Cambiamos de",
+              "after": "el año pasado.",
+              "options": [
+                "coche",
+                "el coche",
+                "un coche"
+              ],
+              "answer": 0,
+              "ru": "Мы сменили ==машину== в прошлом году.",
+              "explain": "После **cambiar de** — без артикля.",
+              "say": "Cambiamos de coche el año pasado."
+            },
+            {
+              "kind": "choice",
+              "q": "Что значит **Dejé de estudiar**?",
+              "options": [
+                "Я оставил учёбу дома.",
+                "Я бросил учёбу.",
+                "Я закончил учёбу."
+              ],
+              "answer": 1,
+              "explain": "**dejar de** — бросить, перестать. «Закончил» — **terminé de estudiar**.",
+              "say": "Dejé de estudiar."
+            },
+            {
+              "kind": "choice",
+              "q": "Как сказать «Я начал работать»?",
+              "options": [
+                "Empecé de trabajar.",
+                "Empecé a trabajar.",
+                "Empecé trabajar."
+              ],
+              "answer": 1,
+              "explain": "«Начать» — **empezar a**, «закончить» — **terminar de**.",
+              "say": "Empecé a trabajar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases",
+      "icon": "💬",
+      "short": "Фразы",
+      "title": "Строим фразы",
+      "blocks": [
+        {
+          "type": "pattern",
+          "mark": "✅",
+          "title": "Утверждение",
+          "text": "**кто** + **глагол в прошедшем** + остальное. Слово времени — в начале или в конце.",
+          "tiles": [
+            {
+              "t": "Ayer",
+              "role": "obj",
+              "cap": "когда"
+            },
+            {
+              "t": "hablé",
+              "role": "verb"
+            },
+            {
+              "t": "con María",
+              "role": "obj",
+              "cap": "с кем"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "Ayer hablé con María.",
+              "ru": "Вчера я говорил с Марией."
+            },
+            {
+              "es": "El año pasado viajamos por Argentina.",
+              "ru": "В прошлом году мы путешествовали по Аргентине."
+            },
+            {
+              "es": "Ella cantó en el concierto.",
+              "ru": "Она пела на концерте."
+            },
+            {
+              "es": "Compré un coche hace dos años.",
+              "ru": "Я купил машину два года назад."
+            },
+            {
+              "es": "Llegaron a casa a las nueve.",
+              "ru": "Они пришли домой в девять."
+            },
+            {
+              "es": "Anteayer bailamos salsa en la fiesta.",
+              "ru": "Позавчера мы танцевали сальсу на вечеринке."
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "❌",
+          "title": "Отрицание",
+          "text": "**no** — прямо перед глаголом. «Ничего» — **nada** после глагола, и **no** всё равно нужно.",
+          "tiles": [
+            {
+              "t": "Ayer",
+              "role": "obj",
+              "cap": "когда"
+            },
+            {
+              "t": "no",
+              "role": "neg"
+            },
+            {
+              "t": "compré",
+              "role": "verb"
+            },
+            {
+              "t": "nada",
+              "role": "obj",
+              "cap": "что"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "Ayer no compré nada.",
+              "ru": "Вчера я ничего не купил."
+            },
+            {
+              "es": "No hablamos con Pedro.",
+              "ru": "Мы не говорили с Педро."
+            },
+            {
+              "es": "Ellos no llegaron a casa.",
+              "ru": "Они не пришли домой."
+            },
+            {
+              "es": "No pagué la cuenta.",
+              "ru": "Я не оплатил счёт."
+            },
+            {
+              "es": "Ella no contestó nada.",
+              "ru": "Она ничего не ответила."
+            },
+            {
+              "es": "El mes pasado no trabajé.",
+              "ru": "В прошлом месяце я не работал."
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "❓",
+          "title": "Вопрос",
+          "text": "Слова те же, что в утверждении. Голос в конце идёт вверх, на письме — **¿…?**",
+          "tiles": [
+            {
+              "t": "¿",
+              "role": "mark"
+            },
+            {
+              "t": "Hablaste",
+              "role": "verb"
+            },
+            {
+              "t": "con María",
+              "role": "obj",
+              "cap": "с кем"
+            },
+            {
+              "t": "?",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¿Hablaste con María?",
+              "ru": "Ты говорил с Марией?"
+            },
+            {
+              "es": "¿Pagaste la cuenta?",
+              "ru": "Ты оплатил счёт?"
+            },
+            {
+              "es": "¿Viajasteis a Inglaterra?",
+              "ru": "Вы ездили в Англию? (друзьям)"
+            },
+            {
+              "es": "¿Usted trabajó en Madrid?",
+              "ru": "Вы работали в Мадриде? (вежливо)"
+            },
+            {
+              "es": "¿Ellos llegaron ayer?",
+              "ru": "Они приехали вчера?"
+            },
+            {
+              "es": "¿Escuchaste las noticias?",
+              "ru": "Ты слушал новости?"
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "🔎",
+          "title": "Вопрос с вопросительным словом",
+          "text": "Вопросительное слово — первым, за ним глагол. Если есть предлог, он идёт ещё раньше: **¿Con quién…?**, **¿A qué hora…?**",
+          "tiles": [
+            {
+              "t": "¿",
+              "role": "mark"
+            },
+            {
+              "t": "Con quién",
+              "role": "q"
+            },
+            {
+              "t": "hablaste",
+              "role": "verb"
+            },
+            {
+              "t": "?",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¿Dónde trabajaste el año pasado?",
+              "ru": "Где ты работал в прошлом году?"
+            },
+            {
+              "es": "¿Qué compraste ayer?",
+              "ru": "Что ты купил вчера?"
+            },
+            {
+              "es": "¿Cuándo llegaron ellos?",
+              "ru": "Когда они приехали?"
+            },
+            {
+              "es": "¿Con quién bailaste en la fiesta?",
+              "ru": "С кем ты танцевала на вечеринке?"
+            },
+            {
+              "es": "¿A qué hora terminaste?",
+              "ru": "Во сколько ты закончил?"
+            },
+            {
+              "es": "¿Por qué no llamaste?",
+              "ru": "Почему ты не позвонил?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Порядок слов",
+          "items": [
+            "Местоимение после вопросительного слова обычно ставят после глагола или опускают: **¿Dónde trabajó (él)?**",
+            "В курсе встречается **¿Dónde tú trabajaste?** — так говорят на Кубе и в Пуэрто-Рико. В Испании скажут **¿Dónde trabajaste?**"
+          ]
+        },
+        {
+          "type": "check",
+          "title": "Собери фразу",
+          "items": [
+            {
+              "kind": "build",
+              "ru": "Вчера я говорил с Марией.",
+              "answer": [
+                "Ayer",
+                "hablé",
+                "con",
+                "María"
+              ],
+              "extra": [
+                "habló",
+                "de"
+              ],
+              "say": "Ayer hablé con María."
+            },
+            {
+              "kind": "build",
+              "ru": "Мы танцевали сальсу на вечеринке.",
+              "answer": [
+                "Bailamos",
+                "salsa",
+                "en",
+                "la",
+                "fiesta"
+              ],
+              "extra": [
+                "bailaron",
+                "a"
+              ],
+              "say": "Bailamos salsa en la fiesta."
+            },
+            {
+              "kind": "build",
+              "ru": "Они не пришли домой.",
+              "answer": [
+                "Ellos",
+                "no",
+                "llegaron",
+                "a",
+                "casa"
+              ],
+              "extra": [
+                "llegamos",
+                "en"
+              ],
+              "say": "Ellos no llegaron a casa."
+            },
+            {
+              "kind": "build",
+              "ru": "Ты оплатил счёт?",
+              "answer": [
+                "Pagaste",
+                "la",
+                "cuenta"
+              ],
+              "extra": [
+                "Pagué",
+                "de"
+              ],
+              "question": true,
+              "say": "¿Pagaste la cuenta?"
+            },
+            {
+              "kind": "build",
+              "ru": "Я ничего не купил.",
+              "answer": [
+                "No",
+                "compré",
+                "nada"
+              ],
+              "extra": [
+                "compró",
+                "compro"
+              ],
+              "say": "No compré nada."
+            },
+            {
+              "kind": "build",
+              "ru": "Где ты работал в прошлом году?",
+              "answer": [
+                "Dónde",
+                "trabajaste",
+                "el",
+                "año",
+                "pasado"
+              ],
+              "extra": [
+                "pasada",
+                "trabajó"
+              ],
+              "question": true,
+              "say": "¿Dónde trabajaste el año pasado?"
+            },
+            {
+              "kind": "build",
+              "ru": "Она пела на концерте.",
+              "answer": [
+                "Ella",
+                "cantó",
+                "en",
+                "el",
+                "concierto"
+              ],
+              "extra": [
+                "canto",
+                "por"
+              ],
+              "say": "Ella cantó en el concierto."
+            },
+            {
+              "kind": "build",
+              "ru": "Я приехал в Аргентину два года назад.",
+              "answer": [
+                "Llegué",
+                "a",
+                "Argentina",
+                "hace",
+                "dos",
+                "años"
+              ],
+              "extra": [
+                "Llegé",
+                "en"
+              ],
+              "say": "Llegué a Argentina hace dos años."
+            },
+            {
+              "kind": "build",
+              "ru": "Во сколько вы пришли? (друзьям)",
+              "answer": [
+                "A",
+                "qué",
+                "hora",
+                "llegasteis"
+              ],
+              "extra": [
+                "llegaron",
+                "En"
+              ],
+              "question": true,
+              "say": "¿A qué hora llegasteis?"
+            },
+            {
+              "kind": "build",
+              "ru": "Позавчера мы гуляли по парку.",
+              "answer": [
+                "Anteayer",
+                "paseamos",
+                "por",
+                "el",
+                "parque"
+              ],
+              "extra": [
+                "Ayer",
+                "de"
+              ],
+              "say": "Anteayer paseamos por el parque."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "icon": "📋",
+      "short": "Итог",
+      "title": "Шпаргалка",
+      "blocks": [
+        {
+          "type": "sheet",
+          "cards": [
+            {
+              "kind": "table",
+              "icon": "⏪",
+              "title": "Прошедшее время: -ar",
+              "cols": [
+                "один",
+                "несколько"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "habl==é=="
+                  },
+                  {
+                    "who": "nosotros, nosotras",
+                    "ru": "мы",
+                    "form": "habl==amos=="
+                  }
+                ],
+                [
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "habl==aste=="
+                  },
+                  {
+                    "who": "vosotros, vosotras",
+                    "ru": "вы",
+                    "form": "habl==asteis=="
+                  }
+                ],
+                [
+                  {
+                    "who": "él, ella, usted",
+                    "ru": "он, она, Вы",
+                    "form": "habl==ó=="
+                  },
+                  {
+                    "who": "ellos, ellas, ustedes",
+                    "ru": "они, Вы",
+                    "form": "habl==aron=="
+                  }
+                ]
+              ],
+              "note": "**habló** — он говорил, **hablo** — я говорю. **hablamos** — и «говорим», и «говорили»."
+            },
+            {
+              "kind": "pairs",
+              "icon": "✍️",
+              "title": "Особое yo",
+              "rows": [
+                {
+                  "es": "bus==qu==é",
+                  "ru": "я искал — buscar"
+                },
+                {
+                  "es": "practi==qu==é",
+                  "ru": "я практиковал — practicar"
+                },
+                {
+                  "es": "pa==gu==é",
+                  "ru": "я заплатил — pagar"
+                },
+                {
+                  "es": "lle==gu==é",
+                  "ru": "я пришёл — llegar"
+                },
+                {
+                  "es": "ju==gu==é",
+                  "ru": "я играл — jugar"
+                },
+                {
+                  "es": "empe==c==é",
+                  "ru": "я начал — empezar"
+                }
+              ],
+              "note": "Только в форме yo: buscó, pagó, empezó — как обычно."
+            },
+            {
+              "kind": "pairs",
+              "icon": "🕰️",
+              "title": "Когда",
+              "rows": [
+                {
+                  "es": "ayer · anteayer",
+                  "ru": "вчера · позавчера"
+                },
+                {
+                  "es": "la semana pasad==a==",
+                  "ru": "на прошлой неделе"
+                },
+                {
+                  "es": "el mes · el año pasad==o==",
+                  "ru": "в прошлом месяце · году"
+                },
+                {
+                  "es": "el verano · el invierno pasad==o==",
+                  "ru": "прошлым летом · зимой"
+                },
+                {
+                  "es": "la primavera pasad==a==",
+                  "ru": "прошлой весной"
+                },
+                {
+                  "es": "hace dos años",
+                  "ru": "два года назад"
+                },
+                {
+                  "es": "en 1995",
+                  "ru": "в 1995 году"
+                },
+                {
+                  "es": "a las nueve · a la una",
+                  "ru": "в девять · в час"
+                }
+              ]
+            },
+            {
+              "kind": "pairs",
+              "icon": "🧭",
+              "title": "Предлоги",
+              "rows": [
+                {
+                  "es": "de",
+                  "ru": "откуда, чей, чего, какой: del cine, el libro de María, la taza de café, el concierto de ayer"
+                },
+                {
+                  "es": "a",
+                  "ru": "куда, во сколько: a casa, a las nueve"
+                },
+                {
+                  "es": "con",
+                  "ru": "с: con María"
+                },
+                {
+                  "es": "en",
+                  "ru": "где — в, на: en el hotel, en el concierto"
+                },
+                {
+                  "es": "por",
+                  "ru": "по: por el parque"
+                },
+                {
+                  "es": "terminar de · dejar de · cambiar de",
+                  "ru": "закончить · бросить · сменить"
+                }
+              ]
+            },
+            {
+              "kind": "formulas",
+              "icon": "💬",
+              "title": "Фразы",
+              "rows": [
+                {
+                  "mark": "✅",
+                  "tiles": [
+                    {
+                      "t": "Ayer",
+                      "role": "obj"
+                    },
+                    {
+                      "t": "hablé",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "con María",
+                      "role": "obj"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Вчера я говорил с Марией."
+                },
+                {
+                  "mark": "❌",
+                  "tiles": [
+                    {
+                      "t": "No",
+                      "role": "neg"
+                    },
+                    {
+                      "t": "compré",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "nada",
+                      "role": "obj"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Я ничего не купил."
+                },
+                {
+                  "mark": "❓",
+                  "tiles": [
+                    {
+                      "t": "¿",
+                      "role": "mark"
+                    },
+                    {
+                      "t": "Con quién",
+                      "role": "q"
+                    },
+                    {
+                      "t": "hablaste",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "?",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "С кем ты говорил?"
+                }
+              ],
+              "note": "Местоимение можно пропустить: **Hablé con María.** — Я говорил с Марией."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

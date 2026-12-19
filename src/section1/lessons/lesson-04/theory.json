@@ -1,0 +1,2783 @@
+{
+  "lessonNumber": 4,
+  "title": "Настоящее время. Отклоняющиеся глаголы",
+  "intro": "Глаголы, которые меняются не совсем по правилам: у одних в корне меняется гласная (**vuelvo, quiero, pido**), у других особая форма «я» (**conozco, hago, sé**). И короткие слова «меня, тебя, его» — **me, te, lo**. Нажимай на испанские слова со значком 🔊 — они озвучены.",
+  "sections": [
+    {
+      "id": "ue",
+      "icon": "👢",
+      "short": "o → ue",
+      "title": "Гласная в корне: o → ue",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Есть глаголы, которые спрягаются не совсем по правилу. Окончания у них обычные — как в уроках 1–3, а меняется **гласная в корне**: v==o==lver → v==ue==lvo. Таких глаголов три группы: **o → ue**, **e → ie** и **e → i**."
+        },
+        {
+          "type": "rule",
+          "text": "Гласная меняется только **под ударением**. В формах **yo, tú, él, ellos** ударение падает на корень — и **o** превращается в **ue**. В формах **nosotros** и **vosotros** ударение уходит на окончание — корень остаётся как в инфинитиве.",
+          "examples": [
+            {
+              "es": "p__ue__do",
+              "ru": "я могу — ударение на корне",
+              "say": "Puedo."
+            },
+            {
+              "es": "pod__e__mos",
+              "ru": "мы можем — ударение на окончании",
+              "say": "Podemos."
+            },
+            {
+              "es": "v__ue__lves",
+              "ru": "ты возвращаешься",
+              "say": "Vuelves."
+            },
+            {
+              "es": "volv__é__is",
+              "ru": "вы возвращаетесь",
+              "say": "Volvéis."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "volver",
+          "ru": "возвращаться",
+          "sub": "o → **ue** под ударением; nosotros, vosotros — без изменений",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "v==ue==lvo",
+              "ru": "я возвращаюсь",
+              "say": "Yo vuelvo."
+            },
+            {
+              "who": "tú",
+              "form": "v==ue==lves",
+              "ru": "ты возвращаешься",
+              "say": "Tú vuelves."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "v==ue==lve",
+              "ru": "он, она возвращается; Вы возвращаетесь",
+              "say": "Él vuelve."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "volvemos",
+              "ru": "мы возвращаемся",
+              "say": "Nosotros volvemos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "volvéis",
+              "ru": "вы возвращаетесь",
+              "say": "Vosotros volvéis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "v==ue==lven",
+              "ru": "они возвращаются; Вы возвращаетесь",
+              "say": "Ellos vuelven."
+            }
+          ]
+        },
+        {
+          "type": "sheet",
+          "cards": [
+            {
+              "kind": "table",
+              "icon": "👢",
+              "title": "Правило ботинка",
+              "cols": [
+                "один",
+                "несколько"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "v==ue==lvo"
+                  },
+                  {
+                    "who": "nosotros",
+                    "ru": "мы",
+                    "form": "volvemos"
+                  }
+                ],
+                [
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "v==ue==lves"
+                  },
+                  {
+                    "who": "vosotros",
+                    "ru": "вы",
+                    "form": "volvéis"
+                  }
+                ],
+                [
+                  {
+                    "who": "él, ella, usted",
+                    "ru": "он, она, Вы",
+                    "form": "v==ue==lve"
+                  },
+                  {
+                    "who": "ellos, ellas, ustedes",
+                    "ru": "они, Вы",
+                    "form": "v==ue==lven"
+                  }
+                ]
+              ],
+              "note": "Обведи формы с **ue** — получится ботинок 👢: весь левый столбец и нижняя клетка справа (они, Вы — нескольким). **nosotros** и **vosotros** остаются снаружи — у них гласная как в инфинитиве. Так устроены все три группы."
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Глаголы этой группы. Учи их сразу с формой «я»:"
+        },
+        {
+          "type": "pairs",
+          "rows": [
+            {
+              "es": "volver",
+              "ru": "возвращаться → **v==ue==lvo**"
+            },
+            {
+              "es": "contar",
+              "ru": "рассказывать, считать → **c==ue==nto**"
+            },
+            {
+              "es": "poder",
+              "ru": "мочь → **p==ue==do**"
+            },
+            {
+              "es": "recordar",
+              "ru": "помнить → **rec==ue==rdo**"
+            },
+            {
+              "es": "costar",
+              "ru": "стоить → **c==ue==sta** (стоит)"
+            },
+            {
+              "es": "volar",
+              "ru": "летать → **v==ue==lo**"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "Vuelvo a casa.",
+              "ru": "Я возвращаюсь домой."
+            },
+            {
+              "es": "¿Cuánto cuesta?",
+              "ru": "Сколько стоит?"
+            },
+            {
+              "es": "Volamos a Madrid.",
+              "ru": "Мы летим в Мадрид."
+            },
+            {
+              "es": "¿Qué cuentas?",
+              "ru": "Что расскажешь? — так спрашивают «как дела?»"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "По инфинитиву не видно, меняется ли гласная: **comprar** → compro, а **contar** → c==ue==nto. Поэтому такие глаголы учат сразу с формой «я»: **poder — puedo**.",
+            "**costar** говорят о ценах, поэтому чаще всего нужны две формы: **cuesta** — стоит, **cuestan** — стоят."
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**u → ue** — так меняется только один глагол: **jugar** (играть). Во что играют — через **a**: jugar **al** fútbol (a + el = al).",
+          "examples": [
+            {
+              "es": "Los niños juegan.",
+              "ru": "Дети играют."
+            },
+            {
+              "es": "¿Jugamos?",
+              "ru": "Сыграем?"
+            },
+            {
+              "es": "Juego al fútbol.",
+              "ru": "Я играю в футбол."
+            },
+            {
+              "es": "Vosotros jugáis bien.",
+              "ru": "Вы хорошо играете. (друзьям)"
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "jugar",
+          "ru": "играть",
+          "sub": "u → **ue** под ударением; nosotros, vosotros — без изменений",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "j==ue==go",
+              "ru": "я играю",
+              "say": "Yo juego."
+            },
+            {
+              "who": "tú",
+              "form": "j==ue==gas",
+              "ru": "ты играешь",
+              "say": "Tú juegas."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "j==ue==ga",
+              "ru": "он, она играет; Вы играете",
+              "say": "Él juega."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "jugamos",
+              "ru": "мы играем",
+              "say": "Nosotros jugamos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "jugáis",
+              "ru": "вы играете",
+              "say": "Vosotros jugáis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "j==ue==gan",
+              "ru": "они играют; Вы играете",
+              "say": "Ellos juegan."
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "stress",
+              "word": "pue·do",
+              "answer": 0,
+              "ru": "я могу",
+              "explain": "Ударение на корне — поэтому **o → ue**.",
+              "say": "Puedo."
+            },
+            {
+              "kind": "stress",
+              "word": "po·de·mos",
+              "answer": 1,
+              "ru": "мы можем",
+              "explain": "Ударение ушло на окончание — корень не меняется.",
+              "say": "Podemos."
+            },
+            {
+              "kind": "gap",
+              "before": "Yo no",
+              "after": "hablar.",
+              "options": [
+                "puedo",
+                "podo",
+                "puede"
+              ],
+              "answer": 0,
+              "ru": "Я не ==могу== говорить.",
+              "say": "Yo no puedo hablar."
+            },
+            {
+              "kind": "gap",
+              "before": "Nosotros",
+              "after": "a casa.",
+              "options": [
+                "vuelvemos",
+                "volvemos",
+                "vuelven"
+              ],
+              "answer": 1,
+              "ru": "Мы ==возвращаемся== домой.",
+              "explain": "У nosotros ударение на окончании: volv__e__mos — корень без изменений.",
+              "say": "Nosotros volvemos a casa."
+            },
+            {
+              "kind": "gap",
+              "before": "¿Cuánto",
+              "after": "el libro?",
+              "options": [
+                "costa",
+                "cuestan",
+                "cuesta"
+              ],
+              "answer": 2,
+              "ru": "Сколько ==стоит== книга?",
+              "say": "¿Cuánto cuesta el libro?"
+            },
+            {
+              "kind": "choice",
+              "q": "В какой форме гласная **не** меняется?",
+              "options": [
+                "vuelvo",
+                "vuelves",
+                "volvéis",
+                "vuelven"
+              ],
+              "answer": 2,
+              "explain": "**volvéis** — ударение на окончании (volv__é__is), поэтому корень как в инфинитиве.",
+              "say": "Volvéis."
+            },
+            {
+              "kind": "gap",
+              "before": "¿Tú",
+              "after": "al fútbol?",
+              "options": [
+                "jugas",
+                "juega",
+                "juegas"
+              ],
+              "answer": 2,
+              "ru": "Ты ==играешь== в футбол?",
+              "explain": "jugar: **u → ue** под ударением — j==ue==gas.",
+              "say": "¿Tú juegas al fútbol?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ie",
+      "icon": "💭",
+      "short": "e → ie",
+      "title": "Гласная в корне: e → ie",
+      "blocks": [
+        {
+          "type": "rule",
+          "text": "Во второй группе под ударением **e** превращается в **ie**. Правило ботинка то же: у nosotros и vosotros — без изменений.",
+          "examples": [
+            {
+              "es": "qu__ie__ro",
+              "ru": "я хочу",
+              "say": "Quiero."
+            },
+            {
+              "es": "quer__e__mos",
+              "ru": "мы хотим",
+              "say": "Queremos."
+            },
+            {
+              "es": "p__ie__nsas",
+              "ru": "ты думаешь",
+              "say": "Piensas."
+            },
+            {
+              "es": "pens__á__is",
+              "ru": "вы думаете",
+              "say": "Pensáis."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "querer",
+          "ru": "хотеть, любить",
+          "sub": "e → **ie** под ударением; nosotros, vosotros — без изменений",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "qu==ie==ro",
+              "ru": "я хочу",
+              "say": "Yo quiero."
+            },
+            {
+              "who": "tú",
+              "form": "qu==ie==res",
+              "ru": "ты хочешь",
+              "say": "Tú quieres."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "qu==ie==re",
+              "ru": "он, она хочет; Вы хотите",
+              "say": "Él quiere."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "queremos",
+              "ru": "мы хотим",
+              "say": "Nosotros queremos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "queréis",
+              "ru": "вы хотите",
+              "say": "Vosotros queréis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "qu==ie==ren",
+              "ru": "они хотят; Вы хотите",
+              "say": "Ellos quieren."
+            }
+          ]
+        },
+        {
+          "type": "pairs",
+          "rows": [
+            {
+              "es": "querer",
+              "ru": "хотеть, любить → **qu==ie==ro**"
+            },
+            {
+              "es": "pensar",
+              "ru": "думать → **p==ie==nso**"
+            },
+            {
+              "es": "perder",
+              "ru": "терять → **p==ie==rdo**"
+            },
+            {
+              "es": "empezar",
+              "ru": "начинать → **emp==ie==zo**"
+            },
+            {
+              "es": "entender",
+              "ru": "понимать → **ent==ie==ndo**"
+            },
+            {
+              "es": "cerrar",
+              "ru": "закрывать → **c==ie==rro**"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Меняется та **e**, на которую падает ударение, — последняя в корне: ent==e==nder → ent==ie==ndo, emp==e==zar → emp==ie==zo.",
+            "**querer** — и «хотеть», и «любить» (человека): **Quiero café.** — Я хочу кофе. **Te quiero.** — Я тебя люблю.",
+            "После **querer** и **poder** второй глагол стоит в инфинитиве, как в русском: **Quiero comer.** — Я хочу есть."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "No entiendo.",
+              "ru": "Я не понимаю."
+            },
+            {
+              "es": "¿Qué piensas?",
+              "ru": "Что ты думаешь?"
+            },
+            {
+              "es": "¿Cuándo empieza?",
+              "ru": "Когда начинается?"
+            },
+            {
+              "es": "Cierro la puerta.",
+              "ru": "Я закрываю дверь."
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "Yo",
+              "after": "café.",
+              "options": [
+                "quero",
+                "quiero",
+                "quiere"
+              ],
+              "answer": 1,
+              "ru": "Я ==хочу== кофе.",
+              "say": "Yo quiero café."
+            },
+            {
+              "kind": "gap",
+              "before": "¿Vosotros",
+              "after": "español?",
+              "options": [
+                "entendéis",
+                "entiendéis",
+                "entienden"
+              ],
+              "answer": 0,
+              "ru": "Вы ==понимаете== по-испански? (друзьям)",
+              "explain": "У vosotros ударение на окончании — корень не меняется.",
+              "say": "¿Vosotros entendéis español?"
+            },
+            {
+              "kind": "gap",
+              "before": "Ella",
+              "after": "la puerta.",
+              "options": [
+                "cerra",
+                "cierra",
+                "cierran"
+              ],
+              "answer": 1,
+              "ru": "Она ==закрывает== дверь.",
+              "say": "Ella cierra la puerta."
+            },
+            {
+              "kind": "choice",
+              "q": "Как сказать «я начинаю»?",
+              "options": [
+                "iempezo",
+                "empiezo",
+                "empezo"
+              ],
+              "answer": 1,
+              "explain": "Меняется ударная **e** — последняя в корне: emp==e==zar → emp==ie==zo.",
+              "say": "Empiezo."
+            },
+            {
+              "kind": "gap",
+              "before": "Nosotros",
+              "after": "mucho.",
+              "options": [
+                "piensamos",
+                "pensamos",
+                "piensan"
+              ],
+              "answer": 1,
+              "ru": "Мы много ==думаем==.",
+              "say": "Nosotros pensamos mucho."
+            },
+            {
+              "kind": "gap",
+              "before": "Ellos",
+              "after": "el dinero.",
+              "options": [
+                "perden",
+                "pierden",
+                "pierdemos"
+              ],
+              "answer": 1,
+              "ru": "Они ==теряют== деньги.",
+              "say": "Ellos pierden el dinero."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i",
+      "icon": "🙏",
+      "short": "e → i",
+      "title": "Гласная в корне: e → i",
+      "blocks": [
+        {
+          "type": "rule",
+          "text": "Третья группа — **e → i**. Так меняются только глаголы на **-ir**. Правило ботинка то же: у nosotros и vosotros — без изменений.",
+          "examples": [
+            {
+              "es": "p__i__do",
+              "ru": "я прошу",
+              "say": "Pido."
+            },
+            {
+              "es": "ped__i__mos",
+              "ru": "мы просим",
+              "say": "Pedimos."
+            },
+            {
+              "es": "s__i__gues",
+              "ru": "ты продолжаешь",
+              "say": "Sigues."
+            },
+            {
+              "es": "repet__í__s",
+              "ru": "вы повторяете",
+              "say": "Repetís."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "pedir",
+          "ru": "просить",
+          "sub": "e → **i** под ударением; nosotros, vosotros — без изменений",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "p==i==do",
+              "ru": "я прошу",
+              "say": "Yo pido."
+            },
+            {
+              "who": "tú",
+              "form": "p==i==des",
+              "ru": "ты просишь",
+              "say": "Tú pides."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "p==i==de",
+              "ru": "он, она просит; Вы просите",
+              "say": "Él pide."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "pedimos",
+              "ru": "мы просим",
+              "say": "Nosotros pedimos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "pedís",
+              "ru": "вы просите",
+              "say": "Vosotros pedís."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "p==i==den",
+              "ru": "они просят; Вы просите",
+              "say": "Ellos piden."
+            }
+          ]
+        },
+        {
+          "type": "pairs",
+          "rows": [
+            {
+              "es": "pedir",
+              "ru": "просить, заказывать → **p==i==do**"
+            },
+            {
+              "es": "elegir",
+              "ru": "выбирать → **el==i==jo**"
+            },
+            {
+              "es": "seguir",
+              "ru": "продолжать, следовать → **s==i==go**"
+            },
+            {
+              "es": "repetir",
+              "ru": "повторять → **rep==i==to**"
+            },
+            {
+              "es": "reír",
+              "ru": "смеяться → **r==í==o**"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Следи за буквами в форме «я»: **elegir → eli==j==o** (с g читалось бы «элиго»), **seguir → si==g==o** (перед o хватает одной g, а **gu** пишут только перед e, i). Дальше всё как обычно: eliges, sigues.",
+            "**pedir** в кафе — «заказывать»: **Pido un café.** — Я заказываю кофе. А **seguir** — ещё и «всё ещё»: **Sigo aquí.** — Я всё ещё здесь."
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "reír",
+          "ru": "смеяться",
+          "sub": "e → **í** под ударением, над i — знак",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "r==í==o",
+              "ru": "я смеюсь",
+              "say": "Yo río."
+            },
+            {
+              "who": "tú",
+              "form": "r==í==es",
+              "ru": "ты смеёшься",
+              "say": "Tú ríes."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "r==í==e",
+              "ru": "он, она смеётся; Вы смеётесь",
+              "say": "Él ríe."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "reímos",
+              "ru": "мы смеёмся",
+              "say": "Nosotros reímos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "reís",
+              "ru": "вы смеётесь",
+              "say": "Vosotros reís."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "r==í==en",
+              "ru": "они смеются; Вы смеётесь",
+              "say": "Ellos ríen."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Ударение",
+          "items": [
+            "У **reír** знак стоит над каждой ударной i: **río, ríes, ríe, ríen**, и у «мы», «вы» тоже: **reímos, reís**. В курсе написано reir и reimos — правильно **reír** и **reímos**."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "¿Qué pides?",
+              "ru": "Что ты заказываешь?"
+            },
+            {
+              "es": "¿Qué eliges?",
+              "ru": "Что ты выбираешь?"
+            },
+            {
+              "es": "Ella sigue en casa.",
+              "ru": "Она всё ещё дома."
+            },
+            {
+              "es": "Los niños ríen.",
+              "ru": "Дети смеются."
+            }
+          ]
+        },
+        {
+          "type": "drill",
+          "title": "Попробуй сам: все три группы",
+          "sub": "Гласная меняется у **yo, tú, él, ellos**. У **nosotros** и **vosotros** — как в инфинитиве.",
+          "persons": [
+            "yo",
+            "tú",
+            "él|ella",
+            "usted",
+            "nosotros",
+            "vosotros",
+            "ellos|ellas",
+            "ustedes"
+          ],
+          "verbs": [
+            {
+              "es": "volver",
+              "ru": "возвращаться",
+              "forms": [
+                "vuelvo",
+                "vuelves",
+                "vuelve",
+                "volvemos",
+                "volvéis",
+                "vuelven"
+              ],
+              "ruForms": [
+                "возвращаюсь",
+                "возвращаешься",
+                "возвращается",
+                "возвращаемся",
+                "возвращаетесь",
+                "возвращаются"
+              ]
+            },
+            {
+              "es": "poder",
+              "ru": "мочь",
+              "forms": [
+                "puedo",
+                "puedes",
+                "puede",
+                "podemos",
+                "podéis",
+                "pueden"
+              ],
+              "ruForms": [
+                "могу",
+                "можешь",
+                "может",
+                "можем",
+                "можете",
+                "могут"
+              ]
+            },
+            {
+              "es": "recordar",
+              "ru": "помнить",
+              "forms": [
+                "recuerdo",
+                "recuerdas",
+                "recuerda",
+                "recordamos",
+                "recordáis",
+                "recuerdan"
+              ],
+              "ruForms": [
+                "помню",
+                "помнишь",
+                "помнит",
+                "помним",
+                "помните",
+                "помнят"
+              ]
+            },
+            {
+              "es": "jugar",
+              "ru": "играть",
+              "forms": [
+                "juego",
+                "juegas",
+                "juega",
+                "jugamos",
+                "jugáis",
+                "juegan"
+              ],
+              "ruForms": [
+                "играю",
+                "играешь",
+                "играет",
+                "играем",
+                "играете",
+                "играют"
+              ]
+            },
+            {
+              "es": "querer",
+              "ru": "хотеть",
+              "forms": [
+                "quiero",
+                "quieres",
+                "quiere",
+                "queremos",
+                "queréis",
+                "quieren"
+              ],
+              "ruForms": [
+                "хочу",
+                "хочешь",
+                "хочет",
+                "хотим",
+                "хотите",
+                "хотят"
+              ]
+            },
+            {
+              "es": "pensar",
+              "ru": "думать",
+              "forms": [
+                "pienso",
+                "piensas",
+                "piensa",
+                "pensamos",
+                "pensáis",
+                "piensan"
+              ],
+              "ruForms": [
+                "думаю",
+                "думаешь",
+                "думает",
+                "думаем",
+                "думаете",
+                "думают"
+              ]
+            },
+            {
+              "es": "entender",
+              "ru": "понимать",
+              "forms": [
+                "entiendo",
+                "entiendes",
+                "entiende",
+                "entendemos",
+                "entendéis",
+                "entienden"
+              ],
+              "ruForms": [
+                "понимаю",
+                "понимаешь",
+                "понимает",
+                "понимаем",
+                "понимаете",
+                "понимают"
+              ]
+            },
+            {
+              "es": "cerrar",
+              "ru": "закрывать",
+              "forms": [
+                "cierro",
+                "cierras",
+                "cierra",
+                "cerramos",
+                "cerráis",
+                "cierran"
+              ],
+              "ruForms": [
+                "закрываю",
+                "закрываешь",
+                "закрывает",
+                "закрываем",
+                "закрываете",
+                "закрывают"
+              ]
+            },
+            {
+              "es": "pedir",
+              "ru": "просить",
+              "forms": [
+                "pido",
+                "pides",
+                "pide",
+                "pedimos",
+                "pedís",
+                "piden"
+              ],
+              "ruForms": [
+                "прошу",
+                "просишь",
+                "просит",
+                "просим",
+                "просите",
+                "просят"
+              ]
+            },
+            {
+              "es": "seguir",
+              "ru": "продолжать",
+              "forms": [
+                "sigo",
+                "sigues",
+                "sigue",
+                "seguimos",
+                "seguís",
+                "siguen"
+              ],
+              "ruForms": [
+                "продолжаю",
+                "продолжаешь",
+                "продолжает",
+                "продолжаем",
+                "продолжаете",
+                "продолжают"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "Nosotros",
+              "after": "agua.",
+              "options": [
+                "pidimos",
+                "pedimos",
+                "piden"
+              ],
+              "answer": 1,
+              "ru": "Мы ==просим== воды.",
+              "explain": "У nosotros ударение на окончании: ped__i__mos — корень без изменений.",
+              "say": "Nosotros pedimos agua."
+            },
+            {
+              "kind": "gap",
+              "before": "¿Qué",
+              "after": "tú?",
+              "options": [
+                "eleges",
+                "eliges",
+                "elige"
+              ],
+              "answer": 1,
+              "ru": "Что ты ==выбираешь==?",
+              "say": "¿Qué eliges tú?"
+            },
+            {
+              "kind": "choice",
+              "q": "Как сказать «я продолжаю»?",
+              "options": [
+                "siguo",
+                "sego",
+                "sigo"
+              ],
+              "answer": 2,
+              "explain": "seguir → si==g==o: перед **o** буква u не нужна. Дальше — sigues, sigue…",
+              "say": "Sigo."
+            },
+            {
+              "kind": "choice",
+              "q": "Как сказать «я выбираю»?",
+              "options": [
+                "eligo",
+                "elijo",
+                "elego"
+              ],
+              "answer": 1,
+              "explain": "elegir → eli==j==o: с **g** читалось бы «элиго».",
+              "say": "Elijo."
+            },
+            {
+              "kind": "gap",
+              "before": "Los niños",
+              "after": "mucho.",
+              "options": [
+                "rien",
+                "ríen",
+                "reímos"
+              ],
+              "answer": 1,
+              "ru": "Дети много ==смеются==.",
+              "explain": "Над ударной **i** — знак: r==í==en.",
+              "say": "Los niños ríen mucho."
+            },
+            {
+              "kind": "choice",
+              "q": "У каких глаголов бывает **e → i**?",
+              "options": [
+                "у глаголов на -ar",
+                "у глаголов на -ir",
+                "у любых"
+              ],
+              "answer": 1,
+              "explain": "**e → i** — только у глаголов на **-ir**: pedir, repetir, seguir, elegir, reír."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yo",
+      "icon": "🙋",
+      "short": "Форма yo",
+      "title": "Особая форма «я»",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "У этих глаголов особая только одна форма — **yo**. Все остальные лица спрягаются по обычным правилам уроков 1–3."
+        },
+        {
+          "type": "rule",
+          "text": "Глаголы на **-cer** и **-ducir**: в форме yo вместо **c** пишут **zc**.",
+          "examples": [
+            {
+              "es": "conocer → cono==zc==o",
+              "ru": "быть знакомым → я знаю",
+              "say": "Conozco."
+            },
+            {
+              "es": "traducir → tradu==zc==o",
+              "ru": "переводить → я перевожу",
+              "say": "Traduzco."
+            },
+            {
+              "es": "producir → produ==zc==o",
+              "ru": "производить → я произвожу",
+              "say": "Produzco."
+            },
+            {
+              "es": "ofrecer → ofre==zc==o",
+              "ru": "предлагать → я предлагаю",
+              "say": "Ofrezco."
+            },
+            {
+              "es": "agradecer → agrade==zc==o",
+              "ru": "благодарить → я благодарю",
+              "say": "Agradezco."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "conocer",
+          "ru": "знать, быть знакомым",
+          "sub": "c → **zc** только у yo",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "cono==zc==o",
+              "ru": "я знаю",
+              "say": "Yo conozco."
+            },
+            {
+              "who": "tú",
+              "form": "conoces",
+              "ru": "ты знаешь",
+              "say": "Tú conoces."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "conoce",
+              "ru": "он, она знает; Вы знаете",
+              "say": "Él conoce."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "conocemos",
+              "ru": "мы знаем",
+              "say": "Nosotros conocemos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "conocéis",
+              "ru": "вы знаете",
+              "say": "Vosotros conocéis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "conocen",
+              "ru": "они знают; Вы знаете",
+              "say": "Ellos conocen."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "**hacer** — исключение: не «hazco», а **hago** (ниже). Так же, как conocer, меняется **conducir** (водить машину) → condu==zc==o.",
+            "Человека знают с **a**: **Conozco a María.** — Я знаю Марию. Место — без a: **Conozco Madrid.**"
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "У этих глаголов неправильная только форма **yo** — все остальные лица по правилу.",
+          "examples": [
+            {
+              "es": "hacer → ==hago==",
+              "ru": "делать → я делаю",
+              "say": "Hago."
+            },
+            {
+              "es": "saber → ==sé==",
+              "ru": "знать → я знаю",
+              "say": "Sé."
+            },
+            {
+              "es": "traer → ==traigo==",
+              "ru": "приносить → я приношу",
+              "say": "Traigo."
+            },
+            {
+              "es": "dar → ==doy==",
+              "ru": "давать → я даю",
+              "say": "Doy."
+            },
+            {
+              "es": "salir → ==salgo==",
+              "ru": "выходить → я выхожу",
+              "say": "Salgo."
+            },
+            {
+              "es": "ver → ==veo==",
+              "ru": "видеть → я вижу",
+              "say": "Veo."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "hacer",
+          "ru": "делать",
+          "sub": "особая только форма yo",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "==hago==",
+              "ru": "я делаю",
+              "say": "Yo hago."
+            },
+            {
+              "who": "tú",
+              "form": "haces",
+              "ru": "ты делаешь",
+              "say": "Tú haces."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "hace",
+              "ru": "он, она делает; Вы делаете",
+              "say": "Él hace."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "hacemos",
+              "ru": "мы делаем",
+              "say": "Nosotros hacemos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "hacéis",
+              "ru": "вы делаете",
+              "say": "Vosotros hacéis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "hacen",
+              "ru": "они делают; Вы делаете",
+              "say": "Ellos hacen."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "**sé** (я знаю) пишется со знаком — так его отличают от короткого слова **se**.",
+            "У **dar** и **ver** форма vosotros без знака: **dais, veis** — в этих словах один слог.",
+            "Ещё один частый глагол этого типа — **poner** (класть, ставить): **pongo**."
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**saber** или **conocer**? Оба — «знать». **saber** — знать факт или уметь. **conocer** — знать человека или место, быть знакомым.",
+          "examples": [
+            {
+              "es": "No sé.",
+              "ru": "Я не знаю."
+            },
+            {
+              "es": "¿Sabes dónde vive?",
+              "ru": "Ты знаешь, где он живёт?"
+            },
+            {
+              "es": "Sé cantar.",
+              "ru": "Я умею петь."
+            },
+            {
+              "es": "Conozco a Juan.",
+              "ru": "Я знаю Хуана (знаком с ним)."
+            },
+            {
+              "es": "¿Conoces Madrid?",
+              "ru": "Ты знаешь Мадрид? (бывал там?)"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "¿Qué haces?",
+              "ru": "Что ты делаешь?"
+            },
+            {
+              "es": "Traigo pan.",
+              "ru": "Я приношу хлеб."
+            },
+            {
+              "es": "Salgo de casa.",
+              "ru": "Я выхожу из дома."
+            },
+            {
+              "es": "Doy clases de español.",
+              "ru": "Я даю уроки испанского."
+            }
+          ]
+        },
+        {
+          "type": "drill",
+          "title": "Попробуй сам: особая форма yo",
+          "sub": "Особая только форма **yo** — остальные по правилу.",
+          "persons": [
+            "yo",
+            "tú",
+            "él|ella",
+            "usted",
+            "nosotros",
+            "vosotros",
+            "ellos|ellas",
+            "ustedes"
+          ],
+          "verbs": [
+            {
+              "es": "conocer",
+              "ru": "знать (кого-то), быть знакомым",
+              "forms": [
+                "conozco",
+                "conoces",
+                "conoce",
+                "conocemos",
+                "conocéis",
+                "conocen"
+              ],
+              "ruForms": [
+                "знаю",
+                "знаешь",
+                "знает",
+                "знаем",
+                "знаете",
+                "знают"
+              ]
+            },
+            {
+              "es": "traducir",
+              "ru": "переводить",
+              "forms": [
+                "traduzco",
+                "traduces",
+                "traduce",
+                "traducimos",
+                "traducís",
+                "traducen"
+              ],
+              "ruForms": [
+                "перевожу",
+                "переводишь",
+                "переводит",
+                "переводим",
+                "переводите",
+                "переводят"
+              ]
+            },
+            {
+              "es": "ofrecer",
+              "ru": "предлагать",
+              "forms": [
+                "ofrezco",
+                "ofreces",
+                "ofrece",
+                "ofrecemos",
+                "ofrecéis",
+                "ofrecen"
+              ],
+              "ruForms": [
+                "предлагаю",
+                "предлагаешь",
+                "предлагает",
+                "предлагаем",
+                "предлагаете",
+                "предлагают"
+              ]
+            },
+            {
+              "es": "agradecer",
+              "ru": "благодарить",
+              "forms": [
+                "agradezco",
+                "agradeces",
+                "agradece",
+                "agradecemos",
+                "agradecéis",
+                "agradecen"
+              ],
+              "ruForms": [
+                "благодарю",
+                "благодаришь",
+                "благодарит",
+                "благодарим",
+                "благодарите",
+                "благодарят"
+              ]
+            },
+            {
+              "es": "hacer",
+              "ru": "делать",
+              "forms": [
+                "hago",
+                "haces",
+                "hace",
+                "hacemos",
+                "hacéis",
+                "hacen"
+              ],
+              "ruForms": [
+                "делаю",
+                "делаешь",
+                "делает",
+                "делаем",
+                "делаете",
+                "делают"
+              ]
+            },
+            {
+              "es": "saber",
+              "ru": "знать",
+              "forms": [
+                "sé",
+                "sabes",
+                "sabe",
+                "sabemos",
+                "sabéis",
+                "saben"
+              ],
+              "ruForms": [
+                "знаю",
+                "знаешь",
+                "знает",
+                "знаем",
+                "знаете",
+                "знают"
+              ]
+            },
+            {
+              "es": "traer",
+              "ru": "приносить",
+              "forms": [
+                "traigo",
+                "traes",
+                "trae",
+                "traemos",
+                "traéis",
+                "traen"
+              ],
+              "ruForms": [
+                "приношу",
+                "приносишь",
+                "приносит",
+                "приносим",
+                "приносите",
+                "приносят"
+              ]
+            },
+            {
+              "es": "dar",
+              "ru": "давать",
+              "forms": [
+                "doy",
+                "das",
+                "da",
+                "damos",
+                "dais",
+                "dan"
+              ],
+              "ruForms": [
+                "даю",
+                "даёшь",
+                "даёт",
+                "даём",
+                "даёте",
+                "дают"
+              ]
+            },
+            {
+              "es": "salir",
+              "ru": "выходить",
+              "forms": [
+                "salgo",
+                "sales",
+                "sale",
+                "salimos",
+                "salís",
+                "salen"
+              ],
+              "ruForms": [
+                "выхожу",
+                "выходишь",
+                "выходит",
+                "выходим",
+                "выходите",
+                "выходят"
+              ]
+            },
+            {
+              "es": "ver",
+              "ru": "видеть",
+              "forms": [
+                "veo",
+                "ves",
+                "ve",
+                "vemos",
+                "veis",
+                "ven"
+              ],
+              "ruForms": [
+                "вижу",
+                "видишь",
+                "видит",
+                "видим",
+                "видите",
+                "видят"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "Yo",
+              "after": "a Pedro.",
+              "options": [
+                "conozco",
+                "conoco",
+                "conoce"
+              ],
+              "answer": 0,
+              "ru": "Я ==знаю== Педро.",
+              "say": "Yo conozco a Pedro."
+            },
+            {
+              "kind": "gap",
+              "before": "¿Tú",
+              "after": "a Pedro?",
+              "options": [
+                "conozces",
+                "conoces",
+                "conozco"
+              ],
+              "answer": 1,
+              "ru": "Ты ==знаешь== Педро?",
+              "explain": "**zc** — только у yo. Дальше по правилу: conoces, conoce…",
+              "say": "¿Tú conoces a Pedro?"
+            },
+            {
+              "kind": "gap",
+              "before": "Yo",
+              "after": "el libro.",
+              "options": [
+                "traduzco",
+                "traduco",
+                "traduce"
+              ],
+              "answer": 0,
+              "ru": "Я ==перевожу== книгу.",
+              "say": "Yo traduzco el libro."
+            },
+            {
+              "kind": "gap",
+              "before": "Yo no",
+              "after": "dónde vive.",
+              "options": [
+                "sé",
+                "sabo",
+                "sabe"
+              ],
+              "answer": 0,
+              "ru": "Я не ==знаю==, где он живёт.",
+              "say": "Yo no sé dónde vive."
+            },
+            {
+              "kind": "gap",
+              "before": "Yo",
+              "after": "de casa.",
+              "options": [
+                "salo",
+                "salgo",
+                "sale"
+              ],
+              "answer": 1,
+              "ru": "Я ==выхожу== из дома.",
+              "say": "Yo salgo de casa."
+            },
+            {
+              "kind": "gap",
+              "before": "Yo",
+              "after": "pan.",
+              "options": [
+                "traigo",
+                "trao",
+                "trae"
+              ],
+              "answer": 0,
+              "ru": "Я ==приношу== хлеб.",
+              "say": "Yo traigo pan."
+            },
+            {
+              "kind": "choice",
+              "q": "«Я знаю Мадрид» (бывал там). Как сказать?",
+              "options": [
+                "Sé Madrid.",
+                "Conozco Madrid."
+              ],
+              "answer": 1,
+              "explain": "Знать место или человека — **conocer**. Знать факт, уметь — **saber**.",
+              "say": "Conozco Madrid."
+            },
+            {
+              "kind": "choice",
+              "q": "«Я умею петь». Как сказать?",
+              "options": [
+                "Sé cantar.",
+                "Conozco cantar."
+              ],
+              "answer": 0,
+              "explain": "Уметь — **saber** + инфинитив.",
+              "say": "Sé cantar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pron",
+      "icon": "👉",
+      "short": "Кого?",
+      "title": "Кого? Что? — me, te, lo, la",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Эти короткие слова отвечают на вопрос **кого? что?**: я вижу — **тебя**, ты знаешь — **его**. В курсе они названы косвенными, но точнее — **прямые**: «кому?» — это другие местоимения, они будут позже."
+        },
+        {
+          "type": "sheet",
+          "cards": [
+            {
+              "kind": "table",
+              "icon": "👉",
+              "title": "Кто → кого",
+              "cols": [
+                "один",
+                "несколько"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "yo",
+                    "ru": "меня",
+                    "form": "==me=="
+                  },
+                  {
+                    "who": "nosotros, nosotras",
+                    "ru": "нас",
+                    "form": "==nos=="
+                  }
+                ],
+                [
+                  {
+                    "who": "tú",
+                    "ru": "тебя",
+                    "form": "==te=="
+                  },
+                  {
+                    "who": "vosotros, vosotras",
+                    "ru": "вас",
+                    "form": "==os=="
+                  }
+                ],
+                [
+                  {
+                    "who": "él",
+                    "ru": "его; это",
+                    "form": "==lo== (le)"
+                  },
+                  {
+                    "who": "ellos",
+                    "ru": "их",
+                    "form": "==los== (les)"
+                  }
+                ],
+                [
+                  {
+                    "who": "ella",
+                    "ru": "её",
+                    "form": "==la=="
+                  },
+                  {
+                    "who": "ellas",
+                    "ru": "их (женщин)",
+                    "form": "==las=="
+                  }
+                ],
+                [
+                  {
+                    "who": "usted",
+                    "ru": "Вас",
+                    "form": "==lo==, ==la== (le)"
+                  },
+                  {
+                    "who": "ustedes",
+                    "ru": "Вас",
+                    "form": "==los==, ==las== (les)"
+                  }
+                ]
+              ],
+              "note": "**le, les** в скобках — так часто говорят в Испании, когда речь о людях. О вещах — только **lo, la, los, las**."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Местоимение ставят **прямо перед глаголом**: Yo **te** quiero. Сказать «Yo quiero te» нельзя.",
+          "examples": [
+            {
+              "es": "Yo te quiero.",
+              "ru": "Я тебя люблю."
+            },
+            {
+              "es": "Nosotros te vemos.",
+              "ru": "Мы тебя видим."
+            },
+            {
+              "es": "¿Me entiendes?",
+              "ru": "Ты меня понимаешь?"
+            },
+            {
+              "es": "Os veo.",
+              "ru": "Я вас вижу. (друзьям)"
+            },
+            {
+              "es": "¿Nos recuerdas?",
+              "ru": "Ты нас помнишь?"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "В отрицании **no** стоит перед местоимением: **no + te + глагол**.",
+          "examples": [
+            {
+              "es": "Yo no te quiero.",
+              "ru": "Я тебя не люблю."
+            },
+            {
+              "es": "Nosotros no te vemos.",
+              "ru": "Мы тебя не видим."
+            },
+            {
+              "es": "No la entiendo.",
+              "ru": "Я её не понимаю."
+            },
+            {
+              "es": "¿No me recuerdas?",
+              "ru": "Ты меня не помнишь?"
+            },
+            {
+              "es": "Ellos no nos conocen.",
+              "ru": "Они нас не знают."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Вещь — тоже **lo, la, los, las**. Род берут по испанскому слову: книга — **el libro** → **lo**, дверь — **la puerta** → **la**.",
+          "examples": [
+            {
+              "es": "¿Lees el libro? — Sí, lo leo.",
+              "ru": "Ты читаешь книгу? — Да, читаю."
+            },
+            {
+              "es": "¿Cierras la puerta? — Sí, la cierro.",
+              "ru": "Ты закрываешь дверь? — Да, закрываю."
+            },
+            {
+              "es": "¿Traes los libros? — Sí, los traigo.",
+              "ru": "Ты приносишь книги? — Да, приношу."
+            },
+            {
+              "es": "¿Cierras las puertas? — Sí, las cierro.",
+              "ru": "Ты закрываешь двери? — Да, закрываю."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "**lo** — ещё и «это»: **No lo sé.** — Я этого не знаю. **Lo entiendo.** — Я это понимаю.",
+            "По-русски можно сказать «Да, закрываю» — без «её». По-испански местоимение не пропускают: **Sí, la cierro.**",
+            "Иногда по-русски «кому», а по-испански всё равно me, te, nos, os: **Te llamo.** — Я тебе звоню. **¿Me ayudas?** — Ты мне поможешь?"
+          ]
+        },
+        {
+          "type": "note",
+          "title": "le или lo",
+          "items": [
+            "О мужчине в Испании часто говорят **le**: **Yo no le conozco.** — Я его не знаю (не знаком с ним). Так тоже правильно, но **lo** понимают везде — в практике будет lo.",
+            "О вещах и фактах — только **lo**: **Yo no lo sé.** — Я этого не знаю (нет такой информации)."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "Yo",
+              "after": "quiero.",
+              "options": [
+                "tú",
+                "te",
+                "me"
+              ],
+              "answer": 1,
+              "ru": "Я ==тебя== люблю.",
+              "say": "Yo te quiero."
+            },
+            {
+              "kind": "gap",
+              "before": "Nosotros no",
+              "after": "vemos.",
+              "options": [
+                "él",
+                "lo",
+                "los"
+              ],
+              "answer": 1,
+              "ru": "Мы ==его== не видим.",
+              "say": "Nosotros no lo vemos."
+            },
+            {
+              "kind": "gap",
+              "before": "¿Tú",
+              "after": "entiendes?",
+              "options": [
+                "yo",
+                "me",
+                "te"
+              ],
+              "answer": 1,
+              "ru": "Ты ==меня== понимаешь?",
+              "say": "¿Tú me entiendes?"
+            },
+            {
+              "kind": "choice",
+              "q": "«Я тебя не вижу». Где **no**?",
+              "options": [
+                "Yo te no veo.",
+                "Yo no te veo.",
+                "Yo te veo no."
+              ],
+              "answer": 1,
+              "explain": "**no** — перед местоимением: no te veo.",
+              "say": "Yo no te veo."
+            },
+            {
+              "kind": "gap",
+              "before": "¿La puerta? Sí,",
+              "after": "cierro.",
+              "options": [
+                "la",
+                "lo",
+                "el"
+              ],
+              "answer": 0,
+              "ru": "Дверь? Да, я ==её== закрываю.",
+              "explain": "**la puerta** — женский род, поэтому **la**.",
+              "say": "¿La puerta? Sí, la cierro."
+            },
+            {
+              "kind": "gap",
+              "before": "¿El libro? Sí,",
+              "after": "leo.",
+              "options": [
+                "la",
+                "lo",
+                "le"
+              ],
+              "answer": 1,
+              "ru": "Книгу? Да, я ==её== читаю.",
+              "explain": "Род — по испанскому слову: **el libro** мужского рода, поэтому **lo**.",
+              "say": "¿El libro? Sí, lo leo."
+            },
+            {
+              "kind": "gap",
+              "before": "No",
+              "after": "sé.",
+              "options": [
+                "lo",
+                "la",
+                "le"
+              ],
+              "answer": 0,
+              "ru": "Я ==этого== не знаю.",
+              "explain": "«Это» — всегда **lo**.",
+              "say": "No lo sé."
+            },
+            {
+              "kind": "choice",
+              "q": "«Я их знаю» — о двух подругах:",
+              "options": [
+                "Los conozco.",
+                "Las conozco.",
+                "Ellas conozco."
+              ],
+              "answer": 1,
+              "explain": "Только женщины — **las**.",
+              "say": "Las conozco."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases",
+      "icon": "💬",
+      "short": "Фразы",
+      "title": "Строим фразы",
+      "blocks": [
+        {
+          "type": "pattern",
+          "mark": "✅",
+          "title": "Утверждение",
+          "text": "**Кто** + **глагол** + **что**. «Я, ты…» часто пропускают — окончание и так показывает, кто.",
+          "tiles": [
+            {
+              "t": "Yo",
+              "role": "who"
+            },
+            {
+              "t": "quiero",
+              "role": "verb"
+            },
+            {
+              "t": "café",
+              "role": "obj"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "Yo quiero café.",
+              "ru": "Я хочу кофе."
+            },
+            {
+              "es": "Ella vuelve hoy.",
+              "ru": "Она возвращается сегодня."
+            },
+            {
+              "es": "Nosotros pedimos agua.",
+              "ru": "Мы просим воды."
+            },
+            {
+              "es": "Conozco a María.",
+              "ru": "Я знаю Марию."
+            },
+            {
+              "es": "Los niños juegan aquí.",
+              "ru": "Дети играют здесь."
+            },
+            {
+              "es": "Hago café.",
+              "ru": "Я делаю кофе."
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "❌",
+          "title": "Отрицание",
+          "text": "**no** — прямо перед глаголом.",
+          "tiles": [
+            {
+              "t": "Yo",
+              "role": "who"
+            },
+            {
+              "t": "no",
+              "role": "neg"
+            },
+            {
+              "t": "entiendo",
+              "role": "verb"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "Yo no entiendo.",
+              "ru": "Я не понимаю."
+            },
+            {
+              "es": "No sé.",
+              "ru": "Я не знаю."
+            },
+            {
+              "es": "Ella no recuerda.",
+              "ru": "Она не помнит."
+            },
+            {
+              "es": "No queremos pan.",
+              "ru": "Мы не хотим хлеба."
+            },
+            {
+              "es": "Ellos no salen hoy.",
+              "ru": "Они сегодня не выходят."
+            },
+            {
+              "es": "Tú no juegas.",
+              "ru": "Ты не играешь."
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "➕",
+          "title": "Хочу, могу + что делать",
+          "text": "После **querer** и **poder** второй глагол — в инфинитиве, как в русском.",
+          "tiles": [
+            {
+              "t": "Yo",
+              "role": "who"
+            },
+            {
+              "t": "puedo",
+              "role": "verb"
+            },
+            {
+              "t": "ayudar",
+              "role": "obj",
+              "cap": "что делать"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "Puedo ayudar.",
+              "ru": "Я могу помочь."
+            },
+            {
+              "es": "Quiero comer.",
+              "ru": "Я хочу есть."
+            },
+            {
+              "es": "No puedo hablar.",
+              "ru": "Я не могу говорить."
+            },
+            {
+              "es": "¿Puedes repetir?",
+              "ru": "Можешь повторить?"
+            },
+            {
+              "es": "Ella no quiere volver.",
+              "ru": "Она не хочет возвращаться."
+            },
+            {
+              "es": "¿Queréis jugar?",
+              "ru": "Хотите поиграть? (друзьям)"
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "👉",
+          "title": "Кого? — перед глаголом",
+          "text": "**me, te, lo, la…** — прямо перед глаголом.",
+          "tiles": [
+            {
+              "t": "Yo",
+              "role": "who"
+            },
+            {
+              "t": "te",
+              "role": "obj",
+              "cap": "кого"
+            },
+            {
+              "t": "veo",
+              "role": "verb"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "Yo te veo.",
+              "ru": "Я тебя вижу."
+            },
+            {
+              "es": "Ella me quiere.",
+              "ru": "Она меня любит."
+            },
+            {
+              "es": "Lo sabemos.",
+              "ru": "Мы это знаем."
+            },
+            {
+              "es": "Él nos recuerda.",
+              "ru": "Он нас помнит."
+            },
+            {
+              "es": "Las conozco.",
+              "ru": "Я их знаю (подруг)."
+            },
+            {
+              "es": "Ellos os entienden.",
+              "ru": "Они вас понимают."
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "🚫",
+          "title": "Отрицание с местоимением",
+          "text": "**no** — перед местоимением: no + кого + глагол.",
+          "tiles": [
+            {
+              "t": "Yo",
+              "role": "who"
+            },
+            {
+              "t": "no",
+              "role": "neg"
+            },
+            {
+              "t": "te",
+              "role": "obj",
+              "cap": "кого"
+            },
+            {
+              "t": "veo",
+              "role": "verb"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "Yo no te veo.",
+              "ru": "Я тебя не вижу."
+            },
+            {
+              "es": "No lo sé.",
+              "ru": "Я этого не знаю."
+            },
+            {
+              "es": "Ella no me entiende.",
+              "ru": "Она меня не понимает."
+            },
+            {
+              "es": "No la conozco.",
+              "ru": "Я её не знаю."
+            },
+            {
+              "es": "Nosotros no os recordamos.",
+              "ru": "Мы вас не помним."
+            },
+            {
+              "es": "Él no lo hace.",
+              "ru": "Он этого не делает."
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "❓",
+          "title": "Вопрос",
+          "text": "Знаки **¿…?**. Если есть вопросительное слово (qué, dónde, cuándo…) — оно первое, сразу за ним глагол.",
+          "tiles": [
+            {
+              "t": "¿",
+              "role": "mark"
+            },
+            {
+              "t": "Qué",
+              "role": "q"
+            },
+            {
+              "t": "quieres",
+              "role": "verb"
+            },
+            {
+              "t": "?",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¿Qué quieres?",
+              "ru": "Что ты хочешь?"
+            },
+            {
+              "es": "¿Cuándo vuelves?",
+              "ru": "Когда ты возвращаешься?"
+            },
+            {
+              "es": "¿Dónde juegan los niños?",
+              "ru": "Где играют дети?"
+            },
+            {
+              "es": "¿Me entiendes?",
+              "ru": "Ты меня понимаешь?"
+            },
+            {
+              "es": "¿Cuánto cuesta?",
+              "ru": "Сколько стоит?"
+            },
+            {
+              "es": "¿Por qué no lo haces?",
+              "ru": "Почему ты этого не делаешь?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Совет",
+          "items": [
+            "**yo, tú, él…** часто пропускают: **Quiero café.** А **me, te, lo…** — нет: без них пропадёт смысл.",
+            "С вопросительным словом «ты, он…» ставят после глагола или пропускают: **¿Qué quieres (tú)?** В курсе бывает «¿Qué tú quieres?» — так говорят на Карибах (Куба, Пуэрто-Рико)."
+          ]
+        },
+        {
+          "type": "check",
+          "title": "Собери фразу",
+          "items": [
+            {
+              "kind": "build",
+              "ru": "Я тебя люблю.",
+              "answer": [
+                "Yo",
+                "te",
+                "quiero"
+              ],
+              "extra": [
+                "tú",
+                "quiere"
+              ],
+              "say": "Yo te quiero."
+            },
+            {
+              "kind": "build",
+              "ru": "Мы не можем.",
+              "answer": [
+                "Nosotros",
+                "no",
+                "podemos"
+              ],
+              "extra": [
+                "puedemos",
+                "pueden"
+              ],
+              "say": "Nosotros no podemos."
+            },
+            {
+              "kind": "build",
+              "ru": "Ты меня понимаешь?",
+              "answer": [
+                "Me",
+                "entiendes"
+              ],
+              "extra": [
+                "yo",
+                "entiende"
+              ],
+              "question": true,
+              "say": "¿Me entiendes?"
+            },
+            {
+              "kind": "build",
+              "ru": "Я этого не знаю.",
+              "answer": [
+                "No",
+                "lo",
+                "sé"
+              ],
+              "extra": [
+                "la",
+                "sabe"
+              ],
+              "say": "No lo sé."
+            },
+            {
+              "kind": "build",
+              "ru": "Она возвращается сегодня.",
+              "answer": [
+                "Ella",
+                "vuelve",
+                "hoy"
+              ],
+              "extra": [
+                "volve",
+                "vuelves"
+              ],
+              "say": "Ella vuelve hoy."
+            },
+            {
+              "kind": "build",
+              "ru": "Что ты хочешь?",
+              "answer": [
+                "Qué",
+                "quieres"
+              ],
+              "extra": [
+                "quiere",
+                "dónde"
+              ],
+              "question": true,
+              "say": "¿Qué quieres?"
+            },
+            {
+              "kind": "build",
+              "ru": "Я знаю Марию.",
+              "answer": [
+                "Conozco",
+                "a",
+                "María"
+              ],
+              "extra": [
+                "sé",
+                "conoco"
+              ],
+              "say": "Conozco a María."
+            },
+            {
+              "kind": "build",
+              "ru": "Я выхожу из дома.",
+              "answer": [
+                "Salgo",
+                "de",
+                "casa"
+              ],
+              "extra": [
+                "salo",
+                "a"
+              ],
+              "say": "Salgo de casa."
+            },
+            {
+              "kind": "build",
+              "ru": "Мы просим воды.",
+              "answer": [
+                "Pedimos",
+                "agua"
+              ],
+              "extra": [
+                "pidimos",
+                "piden"
+              ],
+              "say": "Pedimos agua."
+            },
+            {
+              "kind": "build",
+              "ru": "Я её не вижу.",
+              "answer": [
+                "No",
+                "la",
+                "veo"
+              ],
+              "extra": [
+                "lo",
+                "ve"
+              ],
+              "say": "No la veo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "icon": "📋",
+      "short": "Итог",
+      "title": "Шпаргалка",
+      "blocks": [
+        {
+          "type": "sheet",
+          "cards": [
+            {
+              "kind": "table",
+              "icon": "👢",
+              "title": "Гласная под ударением",
+              "cols": [
+                "o → ue",
+                "e → ie",
+                "e → i"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "v==ue==lvo"
+                  },
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "qu==ie==ro"
+                  },
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "p==i==do"
+                  }
+                ],
+                [
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "v==ue==lves"
+                  },
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "qu==ie==res"
+                  },
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "p==i==des"
+                  }
+                ],
+                [
+                  {
+                    "who": "él",
+                    "ru": "он",
+                    "form": "v==ue==lve"
+                  },
+                  {
+                    "who": "él",
+                    "ru": "он",
+                    "form": "qu==ie==re"
+                  },
+                  {
+                    "who": "él",
+                    "ru": "он",
+                    "form": "p==i==de"
+                  }
+                ],
+                [
+                  {
+                    "who": "nosotros",
+                    "ru": "мы",
+                    "form": "volvemos"
+                  },
+                  {
+                    "who": "nosotros",
+                    "ru": "мы",
+                    "form": "queremos"
+                  },
+                  {
+                    "who": "nosotros",
+                    "ru": "мы",
+                    "form": "pedimos"
+                  }
+                ],
+                [
+                  {
+                    "who": "vosotros",
+                    "ru": "вы",
+                    "form": "volvéis"
+                  },
+                  {
+                    "who": "vosotros",
+                    "ru": "вы",
+                    "form": "queréis"
+                  },
+                  {
+                    "who": "vosotros",
+                    "ru": "вы",
+                    "form": "pedís"
+                  }
+                ],
+                [
+                  {
+                    "who": "ellos",
+                    "ru": "они",
+                    "form": "v==ue==lven"
+                  },
+                  {
+                    "who": "ellos",
+                    "ru": "они",
+                    "form": "qu==ie==ren"
+                  },
+                  {
+                    "who": "ellos",
+                    "ru": "они",
+                    "form": "p==i==den"
+                  }
+                ]
+              ],
+              "note": "**o → ue**: volver, contar, poder, recordar, costar, volar; и **u → ue**: jugar — j==ue==go. **e → ie**: querer, pensar, perder, empezar, entender, cerrar. **e → i**: pedir, elegir (eli==j==o), seguir (si==g==o), repetir, reír (r==í==o)."
+            },
+            {
+              "kind": "table",
+              "icon": "🙋",
+              "title": "Особая форма yo",
+              "cols": [
+                "-cer, -ducir",
+                "другие"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "conocer",
+                    "ru": "знать",
+                    "form": "cono==zc==o"
+                  },
+                  {
+                    "who": "hacer",
+                    "ru": "делать",
+                    "form": "==hago=="
+                  }
+                ],
+                [
+                  {
+                    "who": "traducir",
+                    "ru": "переводить",
+                    "form": "tradu==zc==o"
+                  },
+                  {
+                    "who": "saber",
+                    "ru": "знать",
+                    "form": "==sé=="
+                  }
+                ],
+                [
+                  {
+                    "who": "producir",
+                    "ru": "производить",
+                    "form": "produ==zc==o"
+                  },
+                  {
+                    "who": "traer",
+                    "ru": "приносить",
+                    "form": "==traigo=="
+                  }
+                ],
+                [
+                  {
+                    "who": "ofrecer",
+                    "ru": "предлагать",
+                    "form": "ofre==zc==o"
+                  },
+                  {
+                    "who": "dar",
+                    "ru": "давать",
+                    "form": "==doy=="
+                  }
+                ],
+                [
+                  {
+                    "who": "agradecer",
+                    "ru": "благодарить",
+                    "form": "agrade==zc==o"
+                  },
+                  {
+                    "who": "salir",
+                    "ru": "выходить",
+                    "form": "==salgo=="
+                  }
+                ],
+                [
+                  {
+                    "who": "conducir",
+                    "ru": "водить",
+                    "form": "condu==zc==o"
+                  },
+                  {
+                    "who": "ver",
+                    "ru": "видеть",
+                    "form": "==veo=="
+                  }
+                ]
+              ],
+              "note": "Остальные лица — по правилу: conoces, haces, sabes, das, ves… **saber** — знать факт, уметь; **conocer** — знать человека, место."
+            },
+            {
+              "kind": "table",
+              "icon": "👉",
+              "title": "Кого? Что?",
+              "cols": [
+                "один",
+                "несколько"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "yo",
+                    "ru": "меня",
+                    "form": "==me=="
+                  },
+                  {
+                    "who": "nosotros",
+                    "ru": "нас",
+                    "form": "==nos=="
+                  }
+                ],
+                [
+                  {
+                    "who": "tú",
+                    "ru": "тебя",
+                    "form": "==te=="
+                  },
+                  {
+                    "who": "vosotros",
+                    "ru": "вас",
+                    "form": "==os=="
+                  }
+                ],
+                [
+                  {
+                    "who": "él",
+                    "ru": "его; это",
+                    "form": "==lo=="
+                  },
+                  {
+                    "who": "ellos",
+                    "ru": "их",
+                    "form": "==los=="
+                  }
+                ],
+                [
+                  {
+                    "who": "ella",
+                    "ru": "её",
+                    "form": "==la=="
+                  },
+                  {
+                    "who": "ellas",
+                    "ru": "их (женщин)",
+                    "form": "==las=="
+                  }
+                ]
+              ],
+              "note": "Прямо перед глаголом, а **no** — ещё раньше: **No lo sé.** — Я этого не знаю."
+            },
+            {
+              "kind": "formulas",
+              "icon": "💬",
+              "title": "Фразы",
+              "rows": [
+                {
+                  "mark": "✅",
+                  "tiles": [
+                    {
+                      "t": "Yo",
+                      "role": "who"
+                    },
+                    {
+                      "t": "quiero",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "café",
+                      "role": "obj"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Я хочу кофе."
+                },
+                {
+                  "mark": "❌",
+                  "tiles": [
+                    {
+                      "t": "Yo",
+                      "role": "who"
+                    },
+                    {
+                      "t": "no",
+                      "role": "neg"
+                    },
+                    {
+                      "t": "entiendo",
+                      "role": "verb"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Я не понимаю."
+                },
+                {
+                  "mark": "➕",
+                  "tiles": [
+                    {
+                      "t": "Puedo",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "ayudar",
+                      "role": "obj"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Я могу помочь."
+                },
+                {
+                  "mark": "👉",
+                  "tiles": [
+                    {
+                      "t": "Yo",
+                      "role": "who"
+                    },
+                    {
+                      "t": "te",
+                      "role": "obj"
+                    },
+                    {
+                      "t": "veo",
+                      "role": "verb"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Я тебя вижу."
+                },
+                {
+                  "mark": "🚫",
+                  "tiles": [
+                    {
+                      "t": "Yo",
+                      "role": "who"
+                    },
+                    {
+                      "t": "no",
+                      "role": "neg"
+                    },
+                    {
+                      "t": "te",
+                      "role": "obj"
+                    },
+                    {
+                      "t": "veo",
+                      "role": "verb"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Я тебя не вижу."
+                },
+                {
+                  "mark": "❓",
+                  "tiles": [
+                    {
+                      "t": "¿",
+                      "role": "mark"
+                    },
+                    {
+                      "t": "Qué",
+                      "role": "q"
+                    },
+                    {
+                      "t": "quieres",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "?",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Что ты хочешь?"
+                }
+              ],
+              "note": "«Я, ты…» можно пропустить: **Quiero café.** А **me, te, lo** — нельзя."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

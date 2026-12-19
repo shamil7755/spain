@@ -1,0 +1,1974 @@
+{
+  "lessonNumber": 14,
+  "title": "Будущее время. Неправильные глаголы",
+  "intro": "Десяток глаголов с особой основой в будущем (tendré, haré, diré…), «собираюсь сделать» — ir a + глагол, местоимение в конце глагола (decirle, decírtelo) и как сказать «наверное», «думаю, что…», «я уверен, что…». Проверяй себя в каждом разделе.",
+  "sections": [
+    {
+      "id": "verb",
+      "icon": "🔑",
+      "short": "Глагол",
+      "title": "Особая основа",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Окончания будущего — те же, что в уроке 13. Но у девяти частых глаголов их добавляют не ко всему глаголу, а к **особой основе**. Основы легко запомнить тремя группами."
+        },
+        {
+          "type": "endings",
+          "items": [
+            "-é",
+            "-ás",
+            "-á",
+            "-emos",
+            "-éis",
+            "-án"
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**1. Выпадает e:** querer → **querr**-, saber → **sabr**-, poder → **podr**-",
+          "examples": [
+            {
+              "es": "Ella no ==querr==á venir.",
+              "ru": "Она не захочет прийти."
+            },
+            {
+              "es": "Pronto ==sabr==ás la verdad.",
+              "ru": "Скоро ты узнаешь правду."
+            },
+            {
+              "es": "No ==podr==é ir.",
+              "ru": "Я не смогу пойти."
+            },
+            {
+              "es": "==Podr==emos nadar en el mar.",
+              "ru": "Мы сможем плавать в море."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**2. Вместо гласной — d:** poner → **pondr**-, salir → **saldr**-, tener → **tendr**-, venir → **vendr**-",
+          "examples": [
+            {
+              "es": "¿Quién ==pondr==á la mesa?",
+              "ru": "Кто накроет на стол?"
+            },
+            {
+              "es": "==Saldr==emos temprano.",
+              "ru": "Мы выйдем рано."
+            },
+            {
+              "es": "Mañana ==tendr==é mucho trabajo.",
+              "ru": "Завтра у меня будет много работы."
+            },
+            {
+              "es": "¿==Vendr==ás a la fiesta?",
+              "ru": "Ты придёшь на вечеринку?"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**3. Основа короче:** hacer → **har**-, decir → **dir**-",
+          "examples": [
+            {
+              "es": "¿Qué ==har==ás mañana?",
+              "ru": "Что ты будешь делать завтра?"
+            },
+            {
+              "es": "Te ==dir==é la verdad.",
+              "ru": "Я скажу тебе правду."
+            },
+            {
+              "es": "No te ==har==é daño.",
+              "ru": "Я не причиню тебе боль."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "tener",
+          "ru": "иметь",
+          "sub": "основа **tendr**- + окончания урока 13",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "==tendr==é",
+              "ru": "я буду иметь",
+              "say": "Yo tendré."
+            },
+            {
+              "who": "tú",
+              "form": "==tendr==ás",
+              "ru": "ты будешь иметь",
+              "say": "Tú tendrás."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "==tendr==á",
+              "ru": "он, она будет иметь; Вы будете иметь",
+              "say": "Él tendrá."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "==tendr==emos",
+              "ru": "мы будем иметь",
+              "say": "Nosotros tendremos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "==tendr==éis",
+              "ru": "вы будете иметь",
+              "say": "Vosotros tendréis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "==tendr==án",
+              "ru": "они будут иметь; Вы будете иметь",
+              "say": "Ellos tendrán."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "hacer",
+          "ru": "делать",
+          "sub": "основа **har**- + те же окончания",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "==har==é",
+              "ru": "я сделаю",
+              "say": "Yo haré."
+            },
+            {
+              "who": "tú",
+              "form": "==har==ás",
+              "ru": "ты сделаешь",
+              "say": "Tú harás."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "==har==á",
+              "ru": "он, она сделает; Вы сделаете",
+              "say": "Él hará."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "==har==emos",
+              "ru": "мы сделаем",
+              "say": "Nosotros haremos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "==har==éis",
+              "ru": "вы сделаете",
+              "say": "Vosotros haréis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "==har==án",
+              "ru": "они сделают; Вы сделаете",
+              "say": "Ellos harán."
+            }
+          ]
+        },
+        {
+          "type": "sheet",
+          "cards": [
+            {
+              "kind": "pairs",
+              "icon": "🔑",
+              "title": "Все девять — в форме «я»",
+              "rows": [
+                {
+                  "es": "querer → ==querr==é",
+                  "ru": "захочу"
+                },
+                {
+                  "es": "saber → ==sabr==é",
+                  "ru": "буду знать, узнаю"
+                },
+                {
+                  "es": "poder → ==podr==é",
+                  "ru": "смогу"
+                },
+                {
+                  "es": "poner → ==pondr==é",
+                  "ru": "положу, поставлю"
+                },
+                {
+                  "es": "salir → ==saldr==é",
+                  "ru": "выйду"
+                },
+                {
+                  "es": "tener → ==tendr==é",
+                  "ru": "буду иметь"
+                },
+                {
+                  "es": "venir → ==vendr==é",
+                  "ru": "приду"
+                },
+                {
+                  "es": "hacer → ==har==é",
+                  "ru": "сделаю"
+                },
+                {
+                  "es": "decir → ==dir==é",
+                  "ru": "скажу"
+                }
+              ],
+              "note": "И ещё: hay → **habrá** (будет, будут). Mañana habrá una fiesta. — Завтра будет вечеринка."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "В **querré** — два **r**: querr + é.",
+            "Глаголы и обороты с этими глаголами меняются так же: suponer → **supondr**é (как poner), tener hambre → **tendr**é hambre, poner la mesa → **pondr**é la mesa, hacer daño → **har**é daño.",
+            "**tener que** + глагол — «придётся»: **Tendré que** trabajar. — Мне придётся работать.",
+            "Остальные глаголы урока — по правилу урока 13: acompañar__é__, ahorrar__é__, aprobar__é__, tocar__é__, nadar__é__."
+          ]
+        },
+        {
+          "type": "pairs",
+          "rows": [
+            {
+              "es": "hacer daño",
+              "ru": "причинять боль"
+            },
+            {
+              "es": "poner la mesa",
+              "ru": "накрывать на стол"
+            },
+            {
+              "es": "tener hambre",
+              "ru": "быть голодным (дословно «иметь голод»)"
+            },
+            {
+              "es": "tocar la guitarra",
+              "ru": "играть на гитаре"
+            },
+            {
+              "es": "aprobar el examen",
+              "ru": "сдать экзамен"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "Más tarde tendré hambre.",
+              "ru": "Позже я проголодаюсь."
+            },
+            {
+              "es": "Mañana tú pondrás la mesa.",
+              "ru": "Завтра ты накроешь на стол."
+            },
+            {
+              "es": "Tocaré la guitarra en la fiesta.",
+              "ru": "Я сыграю на гитаре на вечеринке."
+            },
+            {
+              "es": "Aprobarás el examen.",
+              "ru": "Ты сдашь экзамен."
+            },
+            {
+              "es": "Ahorraremos dinero.",
+              "ru": "Мы будем копить деньги."
+            },
+            {
+              "es": "¿Me acompañarás?",
+              "ru": "Ты проводишь меня?"
+            }
+          ]
+        },
+        {
+          "type": "drill",
+          "title": "Попробуй сам",
+          "endings": [
+            "é",
+            "ás",
+            "á",
+            "emos",
+            "éis",
+            "án"
+          ],
+          "persons": [
+            "yo",
+            "tú",
+            "él|ella",
+            "usted",
+            "nosotros",
+            "vosotros",
+            "ellos|ellas",
+            "ustedes"
+          ],
+          "verbs": [
+            {
+              "es": "tener",
+              "ru": "иметь",
+              "forms": [
+                "tendré",
+                "tendrás",
+                "tendrá",
+                "tendremos",
+                "tendréis",
+                "tendrán"
+              ],
+              "ruForms": [
+                "буду иметь",
+                "будешь иметь",
+                "будет иметь",
+                "будем иметь",
+                "будете иметь",
+                "будут иметь"
+              ]
+            },
+            {
+              "es": "hacer",
+              "ru": "делать",
+              "forms": [
+                "haré",
+                "harás",
+                "hará",
+                "haremos",
+                "haréis",
+                "harán"
+              ],
+              "ruForms": [
+                "сделаю",
+                "сделаешь",
+                "сделает",
+                "сделаем",
+                "сделаете",
+                "сделают"
+              ]
+            },
+            {
+              "es": "decir",
+              "ru": "сказать",
+              "forms": [
+                "diré",
+                "dirás",
+                "dirá",
+                "diremos",
+                "diréis",
+                "dirán"
+              ],
+              "ruForms": [
+                "скажу",
+                "скажешь",
+                "скажет",
+                "скажем",
+                "скажете",
+                "скажут"
+              ]
+            },
+            {
+              "es": "querer",
+              "ru": "хотеть",
+              "forms": [
+                "querré",
+                "querrás",
+                "querrá",
+                "querremos",
+                "querréis",
+                "querrán"
+              ],
+              "ruForms": [
+                "захочу",
+                "захочешь",
+                "захочет",
+                "захотим",
+                "захотите",
+                "захотят"
+              ]
+            },
+            {
+              "es": "saber",
+              "ru": "знать",
+              "forms": [
+                "sabré",
+                "sabrás",
+                "sabrá",
+                "sabremos",
+                "sabréis",
+                "sabrán"
+              ],
+              "ruForms": [
+                "буду знать",
+                "будешь знать",
+                "будет знать",
+                "будем знать",
+                "будете знать",
+                "будут знать"
+              ]
+            },
+            {
+              "es": "poder",
+              "ru": "мочь",
+              "forms": [
+                "podré",
+                "podrás",
+                "podrá",
+                "podremos",
+                "podréis",
+                "podrán"
+              ],
+              "ruForms": [
+                "смогу",
+                "сможешь",
+                "сможет",
+                "сможем",
+                "сможете",
+                "смогут"
+              ]
+            },
+            {
+              "es": "poner",
+              "ru": "класть, ставить",
+              "forms": [
+                "pondré",
+                "pondrás",
+                "pondrá",
+                "pondremos",
+                "pondréis",
+                "pondrán"
+              ],
+              "ruForms": [
+                "положу",
+                "положишь",
+                "положит",
+                "положим",
+                "положите",
+                "положат"
+              ]
+            },
+            {
+              "es": "salir",
+              "ru": "выходить",
+              "forms": [
+                "saldré",
+                "saldrás",
+                "saldrá",
+                "saldremos",
+                "saldréis",
+                "saldrán"
+              ],
+              "ruForms": [
+                "выйду",
+                "выйдешь",
+                "выйдет",
+                "выйдем",
+                "выйдете",
+                "выйдут"
+              ]
+            },
+            {
+              "es": "venir",
+              "ru": "приходить",
+              "forms": [
+                "vendré",
+                "vendrás",
+                "vendrá",
+                "vendremos",
+                "vendréis",
+                "vendrán"
+              ],
+              "ruForms": [
+                "приду",
+                "придёшь",
+                "придёт",
+                "придём",
+                "придёте",
+                "придут"
+              ]
+            },
+            {
+              "es": "suponer",
+              "ru": "предполагать",
+              "forms": [
+                "supondré",
+                "supondrás",
+                "supondrá",
+                "supondremos",
+                "supondréis",
+                "supondrán"
+              ],
+              "ruForms": [
+                "буду предполагать",
+                "будешь предполагать",
+                "будет предполагать",
+                "будем предполагать",
+                "будете предполагать",
+                "будут предполагать"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "title": "Проверь себя: выбери основу",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "Mañana",
+              "after": "mucho trabajo.",
+              "options": [
+                "teneré",
+                "tendré",
+                "tenré"
+              ],
+              "answer": 1,
+              "ru": "Завтра у меня ==будет== много работы.",
+              "explain": "tener → **tendr**-: вместо гласной — d.",
+              "say": "Mañana tendré mucho trabajo."
+            },
+            {
+              "kind": "gap",
+              "before": "¿Qué",
+              "after": "el sábado?",
+              "options": [
+                "harás",
+                "hacerás",
+                "hacrás"
+              ],
+              "answer": 0,
+              "ru": "Что ты ==будешь делать== в субботу?",
+              "explain": "hacer → **har**-.",
+              "say": "¿Qué harás el sábado?"
+            },
+            {
+              "kind": "gap",
+              "before": "Te",
+              "after": "la verdad.",
+              "options": [
+                "deciré",
+                "diré",
+                "dicré"
+              ],
+              "answer": 1,
+              "ru": "Я ==скажу== тебе правду.",
+              "explain": "decir → **dir**-.",
+              "say": "Te diré la verdad."
+            },
+            {
+              "kind": "gap",
+              "before": "No",
+              "after": "ir.",
+              "options": [
+                "poderé",
+                "podré",
+                "pondré"
+              ],
+              "answer": 1,
+              "ru": "Я не ==смогу== пойти.",
+              "explain": "poder → **podr**-. А **pondré** — от poner: положу.",
+              "say": "No podré ir."
+            },
+            {
+              "kind": "gap",
+              "before": "¿",
+              "after": "a la fiesta?",
+              "options": [
+                "Vendrás",
+                "Venirás",
+                "Venrás"
+              ],
+              "answer": 0,
+              "ru": "Ты ==придёшь== на вечеринку?",
+              "explain": "venir → **vendr**-.",
+              "say": "¿Vendrás a la fiesta?"
+            },
+            {
+              "kind": "gap",
+              "before": "Ellos",
+              "after": "temprano.",
+              "options": [
+                "salirán",
+                "saldrán",
+                "salrán"
+              ],
+              "answer": 1,
+              "ru": "Они ==выйдут== рано.",
+              "explain": "salir → **saldr**-.",
+              "say": "Ellos saldrán temprano."
+            },
+            {
+              "kind": "gap",
+              "before": "¿Quién",
+              "after": "la mesa?",
+              "options": [
+                "ponerá",
+                "pondrá",
+                "podrá"
+              ],
+              "answer": 1,
+              "ru": "Кто ==накроет== на стол?",
+              "explain": "poner → **pondr**-. А **podrá** — сможет.",
+              "say": "¿Quién pondrá la mesa?"
+            },
+            {
+              "kind": "gap",
+              "before": "Ella no",
+              "after": "venir.",
+              "options": [
+                "querrá",
+                "quererá",
+                "querá"
+              ],
+              "answer": 0,
+              "ru": "Она не ==захочет== прийти.",
+              "explain": "querer → **querr**- — с двумя r.",
+              "say": "Ella no querrá venir."
+            },
+            {
+              "kind": "gap",
+              "before": "Pronto",
+              "after": "la verdad.",
+              "options": [
+                "saberás",
+                "sabrás",
+                "sabrá"
+              ],
+              "answer": 1,
+              "ru": "Скоро ты ==узнаешь== правду.",
+              "explain": "saber → **sabr**-; у **tú** окончание **-ás**.",
+              "say": "Pronto sabrás la verdad."
+            },
+            {
+              "kind": "choice",
+              "q": "Как сказать «Завтра будет вечеринка»?",
+              "options": [
+                "Mañana habrá una fiesta.",
+                "Mañana haberá una fiesta.",
+                "Mañana habré una fiesta."
+              ],
+              "answer": 0,
+              "explain": "hay → **habrá**: одна форма для всех, как и hay.",
+              "say": "Mañana habrá una fiesta."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ira",
+      "icon": "🗓️",
+      "short": "Ir a",
+      "title": "Собираюсь: ir a + глагол",
+      "blocks": [
+        {
+          "type": "rule",
+          "text": "**ir a** + глагол — «собираюсь что-то сделать»: план, намерение. **ir** меняется по лицам (настоящее время, урок 5), а второй глагол — всегда в начальной форме: comer, hacer, ir."
+        },
+        {
+          "type": "conj",
+          "verb": "ir a comer",
+          "ru": "собираться поесть",
+          "sub": "**ir** в настоящем + **a** + глагол целиком",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "==voy a== comer",
+              "ru": "я собираюсь поесть",
+              "say": "Yo voy a comer."
+            },
+            {
+              "who": "tú",
+              "form": "==vas a== comer",
+              "ru": "ты собираешься поесть",
+              "say": "Tú vas a comer."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "==va a== comer",
+              "ru": "он, она собирается; Вы собираетесь",
+              "say": "Él va a comer."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "==vamos a== comer",
+              "ru": "мы собираемся поесть",
+              "say": "Nosotros vamos a comer."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "==vais a== comer",
+              "ru": "вы собираетесь поесть",
+              "say": "Vosotros vais a comer."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "==van a== comer",
+              "ru": "они собираются; Вы собираетесь",
+              "say": "Ellos van a comer."
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "Yo ==voy a ir== al cine.",
+              "ru": "Я собираюсь пойти в кино."
+            },
+            {
+              "es": "¿Qué ==vais a hacer== esta tarde?",
+              "ru": "Что вы собираетесь делать сегодня вечером?"
+            },
+            {
+              "es": "Ella ==va a tocar== la guitarra.",
+              "ru": "Она собирается играть на гитаре."
+            },
+            {
+              "es": "No ==voy a ahorrar== dinero.",
+              "ru": "Я не собираюсь копить деньги."
+            },
+            {
+              "es": "¿==Vas a nadar==?",
+              "ru": "Ты собираешься плавать?"
+            },
+            {
+              "es": "Ellos ==van a vender== el coche.",
+              "ru": "Они собираются продать машину."
+            },
+            {
+              "es": "¿Cuándo ==vamos a comer==?",
+              "ru": "Когда мы будем есть?"
+            },
+            {
+              "es": "Usted ==va a aprobar== el examen.",
+              "ru": "Вы сдадите экзамен."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Не теряй **a**: voy **a** comer. «Voy comer» — ошибка.",
+            "**no** — перед формой ir: **No voy a** ir.",
+            "Если идёшь куда-то, **a** будет дважды: Voy **a** ir **al** cine (a + el = al)."
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Совет",
+          "items": [
+            "**ir a** + глагол — про планы, которые уже есть. Будущее время (comeré, haré) — про то, что будет, обещания и догадки. В разговоре испанцы очень часто говорят **ir a**.",
+            "**Vamos a** + глагол — ещё и «давай(те)…»: ¡Vamos a bailar! — Давай танцевать!"
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "Yo",
+              "after": "a estudiar.",
+              "options": [
+                "voy",
+                "va",
+                "vas"
+              ],
+              "answer": 0,
+              "ru": "Я ==собираюсь== учиться.",
+              "say": "Yo voy a estudiar."
+            },
+            {
+              "kind": "gap",
+              "before": "¿Qué",
+              "after": "a hacer vosotros?",
+              "options": [
+                "vais",
+                "van",
+                "vamos"
+              ],
+              "answer": 0,
+              "ru": "Что вы ==собираетесь== делать?",
+              "say": "¿Qué vais a hacer vosotros?"
+            },
+            {
+              "kind": "gap",
+              "before": "Ellos van",
+              "after": "comprar un coche.",
+              "options": [
+                "a",
+                "de",
+                "en"
+              ],
+              "answer": 0,
+              "ru": "Они ==собираются== купить машину.",
+              "explain": "Всегда **ir a** + глагол.",
+              "say": "Ellos van a comprar un coche."
+            },
+            {
+              "kind": "gap",
+              "before": "Vamos a",
+              "after": "al tenis.",
+              "options": [
+                "jugar",
+                "jugamos",
+                "jugaremos"
+              ],
+              "answer": 0,
+              "ru": "Мы собираемся ==играть== в теннис.",
+              "explain": "После **ir a** — глагол в начальной форме.",
+              "say": "Vamos a jugar al tenis."
+            },
+            {
+              "kind": "gap",
+              "before": "Ella no",
+              "after": "a venir.",
+              "options": [
+                "va",
+                "vas",
+                "ir"
+              ],
+              "answer": 0,
+              "ru": "Она не ==собирается== приходить.",
+              "say": "Ella no va a venir."
+            },
+            {
+              "kind": "choice",
+              "q": "Что значит **Voy a comer**?",
+              "options": [
+                "я ем",
+                "я собираюсь поесть",
+                "я ходил есть"
+              ],
+              "answer": 1,
+              "say": "Voy a comer."
+            },
+            {
+              "kind": "choice",
+              "q": "Как сказать «Мы собираемся пойти в кино»?",
+              "options": [
+                "Vamos a ir al cine.",
+                "Vamos ir al cine.",
+                "Vamos a iremos al cine."
+              ],
+              "answer": 0,
+              "explain": "**ir a** + глагол в начальной форме: vamos a **ir**.",
+              "say": "Vamos a ir al cine."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pron",
+      "icon": "📎",
+      "short": "Местоим.",
+      "title": "Местоимение в конце глагола",
+      "blocks": [
+        {
+          "type": "rule",
+          "text": "С глаголом в начальной форме (decir, ayudar, llamar…) местоимения **me, te, le, lo, la, nos, os, les** ставят **в конце** и пишут **слитно** — одним словом.",
+          "examples": [
+            {
+              "es": "Yo no podré acompaña==ros== al viaje.",
+              "ru": "Я не смогу поехать с вами в путешествие."
+            },
+            {
+              "es": "¿Qué vas a decir==le==?",
+              "ru": "Что ты собираешься ему сказать?"
+            },
+            {
+              "es": "No voy a decír==telo==.",
+              "ru": "Я не собираюсь тебе это говорить."
+            },
+            {
+              "es": "Voy a llamar==te== mañana.",
+              "ru": "Я позвоню тебе завтра."
+            },
+            {
+              "es": "No podré ayudar==os==.",
+              "ru": "Я не смогу вам помочь. (друзьям)"
+            },
+            {
+              "es": "¿Podrás acompañar==me==?",
+              "ru": "Ты сможешь меня проводить?"
+            },
+            {
+              "es": "Vamos a escribir==le== una carta.",
+              "ru": "Мы напишем ему письмо."
+            },
+            {
+              "es": "Quiero ver==te==.",
+              "ru": "Я хочу тебя увидеть."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно: знак ударения",
+          "items": [
+            "Одно местоимение — знак не нужен: decir**le**, llamar**te**, ayudar**os**.",
+            "Два местоимения (кому + что) — ударение оказывается на третьем слоге с конца, и нужен знак: dec__í__rtelo, cont__á__rtelo.",
+            "В курсе написано «decirtelo» — правильно **decírtelo**, со знаком."
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Совет",
+          "items": [
+            "Можно и по-другому: местоимение перед **voy, puedo…** — тоже правильно. **Le voy a decir** = **Voy a decirle**. **Te voy a llamar** = **Voy a llamarte**.",
+            "С глаголом в будущем — только перед ним, отдельно: **Te llamaré.** — Я тебе позвоню.",
+            "В курсе вопрос записан «¿Qué tú vas a decirle?» — так говорят на Кубе и в Пуэрто-Рико. Обычно: **¿Qué vas a decirle?** или **¿Qué vas a decirle tú?**"
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "Voy a",
+              "after": "la verdad.",
+              "options": [
+                "decirte",
+                "te decir",
+                "decir te"
+              ],
+              "answer": 0,
+              "ru": "Я собираюсь ==сказать тебе== правду.",
+              "explain": "С начальной формой — в конце и слитно: decir**te**.",
+              "say": "Voy a decirte la verdad."
+            },
+            {
+              "kind": "gap",
+              "before": "No podré",
+              "after": "",
+              "options": [
+                "os ayudar",
+                "ayudaros",
+                "ayudar os"
+              ],
+              "answer": 1,
+              "ru": "Я не смогу ==вам помочь==. (друзьям)",
+              "say": "No podré ayudaros."
+            },
+            {
+              "kind": "gap",
+              "before": "No voy a",
+              "after": "",
+              "options": [
+                "decirtelo",
+                "decírtelo",
+                "decirtélo"
+              ],
+              "answer": 1,
+              "ru": "Я не собираюсь ==говорить тебе это==.",
+              "explain": "Два местоимения → знак: dec__í__rtelo.",
+              "say": "No voy a decírtelo."
+            },
+            {
+              "kind": "gap",
+              "before": "¿Qué vas a",
+              "after": "",
+              "options": [
+                "decirle",
+                "decírle",
+                "le decir"
+              ],
+              "answer": 0,
+              "ru": "Что ты собираешься ==ему сказать==?",
+              "explain": "Одно местоимение — без знака.",
+              "say": "¿Qué vas a decirle?"
+            },
+            {
+              "kind": "choice",
+              "q": "Как сказать «Я позвоню тебе завтра»?",
+              "options": [
+                "Te llamaré mañana.",
+                "Llamaréte mañana.",
+                "Llamarte mañana."
+              ],
+              "answer": 0,
+              "explain": "С будущим временем местоимение — перед глаголом. Слитно — только с начальной формой: voy a llamar**te**.",
+              "say": "Te llamaré mañana."
+            },
+            {
+              "kind": "choice",
+              "q": "Где нет ошибки?",
+              "options": [
+                "Voy a acompañarte.",
+                "Voy a acompañar te.",
+                "Voy a te acompañar."
+              ],
+              "answer": 0,
+              "explain": "Слитно и в конце: acompañar**te**.",
+              "say": "Voy a acompañarte."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prob",
+      "icon": "🤔",
+      "short": "Вероятно",
+      "title": "Наверное, думаю, уверен",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Когда ты предполагаешь или уверен, что что-то будет, после этих слов ставь **будущее время**:"
+        },
+        {
+          "type": "pairs",
+          "rows": [
+            {
+              "es": "probablemente",
+              "ru": "вероятно"
+            },
+            {
+              "es": "seguramente",
+              "ru": "наверняка, скорее всего"
+            },
+            {
+              "es": "creer que…",
+              "ru": "думать, что…"
+            },
+            {
+              "es": "suponer que…",
+              "ru": "предполагать, что…"
+            },
+            {
+              "es": "estar seguro de que…",
+              "ru": "быть уверенным, что…"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**probablemente** и **seguramente** обычно ставят в начало фразы.",
+          "examples": [
+            {
+              "es": "Seguramente él vendrá tarde.",
+              "ru": "Он наверняка придёт поздно."
+            },
+            {
+              "es": "Probablemente ellos vendrán a la fiesta.",
+              "ru": "Вероятно, они придут на вечеринку."
+            },
+            {
+              "es": "Seguramente tendrás hambre.",
+              "ru": "Ты наверняка проголодаешься."
+            },
+            {
+              "es": "Probablemente saldremos temprano.",
+              "ru": "Вероятно, мы выйдем рано."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**creer**, **suponer**, **estar** — в настоящем времени, а после **que** — будущее.",
+          "examples": [
+            {
+              "es": "Creo que tú tendrás que estudiar más.",
+              "ru": "Думаю, тебе придётся больше заниматься."
+            },
+            {
+              "es": "Supongo que él tendrá hambre.",
+              "ru": "Полагаю, он голоден."
+            },
+            {
+              "es": "Estoy segura de que aprobarás el examen.",
+              "ru": "Я уверена, что ты сдашь экзамен."
+            },
+            {
+              "es": "Creo que él sabrá nadar.",
+              "ru": "Думаю, он умеет плавать."
+            },
+            {
+              "es": "Estamos seguros de que vendrán.",
+              "ru": "Мы уверены, что они придут."
+            },
+            {
+              "es": "Supongo que no podrás venir.",
+              "ru": "Полагаю, ты не сможешь прийти."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "suponer",
+          "ru": "предполагать",
+          "sub": "как **poner**: особая только форма **yo**. В будущем — **supondr**é",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "supon==go==",
+              "ru": "я предполагаю",
+              "say": "Yo supongo."
+            },
+            {
+              "who": "tú",
+              "form": "supones",
+              "ru": "ты предполагаешь",
+              "say": "Tú supones."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "supone",
+              "ru": "он, она предполагает; Вы предполагаете",
+              "say": "Él supone."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "suponemos",
+              "ru": "мы предполагаем",
+              "say": "Nosotros suponemos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "suponéis",
+              "ru": "вы предполагаете",
+              "say": "Vosotros suponéis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "suponen",
+              "ru": "они предполагают; Вы предполагаете",
+              "say": "Ellos suponen."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "estar seguro",
+          "ru": "быть уверенным",
+          "sub": "**seguro** меняется: он — segur**o**, она — segur**a**, они — segur**os**, segur**as**",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "estoy segur==o== / segur==a==",
+              "ru": "я уверен / уверена",
+              "say": "Estoy seguro."
+            },
+            {
+              "who": "tú",
+              "form": "estás segur==o== / segur==a==",
+              "ru": "ты уверен / уверена",
+              "say": "Estás seguro."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "está segur==o== / segur==a==",
+              "ru": "он уверен, она уверена; Вы уверены",
+              "say": "Está seguro."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "estamos segur==os== / segur==as==",
+              "ru": "мы уверены",
+              "say": "Estamos seguros."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "estáis segur==os== / segur==as==",
+              "ru": "вы уверены",
+              "say": "Estáis seguros."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "están segur==os== / segur==as==",
+              "ru": "они уверены; Вы уверены",
+              "say": "Están seguros."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Будущее здесь часто — догадка о том, что **сейчас**: **Tendrá hambre.** — Он, наверное, голоден. **Sabrá nadar.** — Наверное, он умеет плавать.",
+            "Не забудь **de** в обороте: estoy seguro **de** que…",
+            "В курсе **seguramente** переведено «непременно». По смыслу это «наверняка, скорее всего»: говорящий почти уверен, но не на сто процентов.",
+            "В курсе написано «exámen» — правильно **examen**, без знака (exámenes — со знаком)."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "Creo que él",
+              "after": "tarde.",
+              "options": [
+                "vendrá",
+                "venirá",
+                "vendré"
+              ],
+              "answer": 0,
+              "ru": "Думаю, он ==придёт== поздно.",
+              "say": "Creo que él vendrá tarde."
+            },
+            {
+              "kind": "gap",
+              "before": "Estoy",
+              "after": "de que aprobarás.",
+              "options": [
+                "segura",
+                "seguras",
+                "seguramente"
+              ],
+              "answer": 0,
+              "ru": "Я ==уверена==, что ты сдашь.",
+              "explain": "Одна женщина — segur**a**.",
+              "say": "Estoy segura de que aprobarás."
+            },
+            {
+              "kind": "gap",
+              "before": "",
+              "after": "que tendrás hambre.",
+              "options": [
+                "Supongo",
+                "Supono",
+                "Supondo"
+              ],
+              "answer": 0,
+              "ru": "==Полагаю==, ты проголодаешься.",
+              "explain": "suponer — как poner: yo supon**go**.",
+              "say": "Supongo que tendrás hambre."
+            },
+            {
+              "kind": "gap",
+              "before": "Ellos están",
+              "after": "de que vendréis.",
+              "options": [
+                "seguro",
+                "seguros",
+                "segura"
+              ],
+              "answer": 1,
+              "ru": "Они ==уверены==, что вы придёте.",
+              "explain": "Несколько человек — segur**os**.",
+              "say": "Ellos están seguros de que vendréis."
+            },
+            {
+              "kind": "choice",
+              "q": "**Supongo que tendrá hambre.** Что это значит?",
+              "options": [
+                "Полагаю, он голоден.",
+                "Полагаю, он был голоден.",
+                "Я знаю, что он не голоден."
+              ],
+              "answer": 0,
+              "explain": "Будущее после **supongo que** — догадка: сейчас или скоро.",
+              "say": "Supongo que tendrá hambre."
+            },
+            {
+              "kind": "choice",
+              "q": "Куда обычно ставят **probablemente**?",
+              "options": [
+                "в начало фразы",
+                "в самый конец",
+                "после que"
+              ],
+              "answer": 0,
+              "say": "probablemente"
+            },
+            {
+              "kind": "choice",
+              "q": "Как сказать «Он наверняка придёт поздно»?",
+              "options": [
+                "Seguramente él vendrá tarde.",
+                "Seguramente él venirá tarde.",
+                "Seguramente él vendré tarde."
+              ],
+              "answer": 0,
+              "explain": "venir → **vendr**-, у él окончание **-á**.",
+              "say": "Seguramente él vendrá tarde."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases",
+      "icon": "💬",
+      "short": "Фразы",
+      "title": "Строим фразы",
+      "blocks": [
+        {
+          "type": "pattern",
+          "mark": "✅",
+          "title": "Утверждение",
+          "text": "Схема как в уроке 13 — меняется только основа глагола.",
+          "tiles": [
+            {
+              "t": "Él",
+              "role": "who"
+            },
+            {
+              "t": "vendrá",
+              "role": "verb"
+            },
+            {
+              "t": "mañana",
+              "role": "obj",
+              "cap": "когда"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "Él vendrá mañana.",
+              "ru": "Он придёт завтра."
+            },
+            {
+              "es": "Tendremos mucho dinero.",
+              "ru": "У нас будет много денег."
+            },
+            {
+              "es": "Yo pondré la mesa.",
+              "ru": "Я накрою на стол."
+            },
+            {
+              "es": "Ellos saldrán temprano.",
+              "ru": "Они выйдут рано."
+            },
+            {
+              "es": "Te diré la verdad.",
+              "ru": "Я скажу тебе правду."
+            },
+            {
+              "es": "Pronto sabréis el resultado.",
+              "ru": "Скоро вы узнаете результат. (друзьям)"
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "❌",
+          "title": "Отрицание",
+          "text": "**no** — перед глаголом, а если есть **te, le…** — перед ними.",
+          "tiles": [
+            {
+              "t": "Yo",
+              "role": "who"
+            },
+            {
+              "t": "no",
+              "role": "neg"
+            },
+            {
+              "t": "podré",
+              "role": "verb"
+            },
+            {
+              "t": "ir",
+              "role": "obj",
+              "cap": "что сделать"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "Yo no podré ir.",
+              "ru": "Я не смогу пойти."
+            },
+            {
+              "es": "Ella no querrá venir.",
+              "ru": "Она не захочет прийти."
+            },
+            {
+              "es": "No te haré daño.",
+              "ru": "Я не причиню тебе боль."
+            },
+            {
+              "es": "No saldremos de casa.",
+              "ru": "Мы не выйдем из дома."
+            },
+            {
+              "es": "Ellos no dirán nada.",
+              "ru": "Они ничего не скажут."
+            },
+            {
+              "es": "Usted no tendrá problemas.",
+              "ru": "У Вас не будет проблем."
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "❓",
+          "title": "Вопрос",
+          "text": "Те же слова в знаках **¿…?**",
+          "tiles": [
+            {
+              "t": "¿",
+              "role": "mark"
+            },
+            {
+              "t": "Vendrás",
+              "role": "verb"
+            },
+            {
+              "t": "a la fiesta",
+              "role": "obj",
+              "cap": "куда"
+            },
+            {
+              "t": "?",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¿Vendrás a la fiesta?",
+              "ru": "Ты придёшь на вечеринку?"
+            },
+            {
+              "es": "¿Podrás ayudarme?",
+              "ru": "Ты сможешь мне помочь?"
+            },
+            {
+              "es": "¿Saldréis temprano?",
+              "ru": "Вы выйдете рано? (друзьям)"
+            },
+            {
+              "es": "¿Ellos querrán venir?",
+              "ru": "Они захотят прийти?"
+            },
+            {
+              "es": "¿Me dirás la verdad?",
+              "ru": "Ты скажешь мне правду?"
+            },
+            {
+              "es": "¿Pondrás la mesa?",
+              "ru": "Ты накроешь на стол?"
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "🔎",
+          "title": "Вопрос со словом",
+          "text": "Вопросительное слово — первым, сразу за ним глагол. Местоимение — после глагола.",
+          "tiles": [
+            {
+              "t": "¿",
+              "role": "mark"
+            },
+            {
+              "t": "Qué",
+              "role": "q"
+            },
+            {
+              "t": "harás",
+              "role": "verb"
+            },
+            {
+              "t": "mañana",
+              "role": "obj",
+              "cap": "когда"
+            },
+            {
+              "t": "?",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¿Qué harás mañana?",
+              "ru": "Что ты будешь делать завтра?"
+            },
+            {
+              "es": "¿Cuándo vendrá él?",
+              "ru": "Когда он придёт?"
+            },
+            {
+              "es": "¿Qué dirán tus padres?",
+              "ru": "Что скажут твои родители?"
+            },
+            {
+              "es": "¿Dónde pondremos la mesa?",
+              "ru": "Куда мы поставим стол?"
+            },
+            {
+              "es": "¿A qué hora saldréis?",
+              "ru": "Во сколько вы выйдете? (друзьям)"
+            },
+            {
+              "es": "¿Quién podrá ayudarnos?",
+              "ru": "Кто сможет нам помочь?"
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "🗓️",
+          "title": "План: ir a + глагол",
+          "text": "Форма **ir** + **a** + глагол в начальной форме. Отрицание — **no** перед формой ir.",
+          "tiles": [
+            {
+              "t": "Yo",
+              "role": "who"
+            },
+            {
+              "t": "voy a",
+              "role": "verb",
+              "cap": "собираюсь"
+            },
+            {
+              "t": "comer",
+              "role": "obj",
+              "cap": "что сделать"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "Yo voy a comer.",
+              "ru": "Я собираюсь поесть."
+            },
+            {
+              "es": "Vamos a ir al cine.",
+              "ru": "Мы собираемся пойти в кино."
+            },
+            {
+              "es": "Ella no va a venir.",
+              "ru": "Она не собирается приходить."
+            },
+            {
+              "es": "¿Vas a tocar la guitarra?",
+              "ru": "Ты будешь играть на гитаре?"
+            },
+            {
+              "es": "Ellos van a ahorrar dinero.",
+              "ru": "Они собираются копить деньги."
+            },
+            {
+              "es": "¿Qué vais a hacer mañana?",
+              "ru": "Что вы собираетесь делать завтра? (друзьям)"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "title": "Собери фразу",
+          "items": [
+            {
+              "kind": "build",
+              "ru": "Я скажу тебе правду.",
+              "answer": [
+                "Te",
+                "diré",
+                "la",
+                "verdad"
+              ],
+              "extra": [
+                "deciré",
+                "dirá"
+              ],
+              "say": "Te diré la verdad."
+            },
+            {
+              "kind": "build",
+              "ru": "Он не сможет прийти.",
+              "answer": [
+                "Él",
+                "no",
+                "podrá",
+                "venir"
+              ],
+              "extra": [
+                "poderá",
+                "vendrá"
+              ],
+              "say": "Él no podrá venir."
+            },
+            {
+              "kind": "build",
+              "ru": "Что ты будешь делать завтра?",
+              "answer": [
+                "Qué",
+                "harás",
+                "mañana"
+              ],
+              "extra": [
+                "hacerás",
+                "haré"
+              ],
+              "question": true,
+              "say": "¿Qué harás mañana?"
+            },
+            {
+              "kind": "build",
+              "ru": "Мы собираемся пойти в кино.",
+              "answer": [
+                "Vamos",
+                "a",
+                "ir",
+                "al",
+                "cine"
+              ],
+              "extra": [
+                "iremos",
+                "el"
+              ],
+              "say": "Vamos a ir al cine."
+            },
+            {
+              "kind": "build",
+              "ru": "Кто накроет на стол?",
+              "answer": [
+                "Quién",
+                "pondrá",
+                "la",
+                "mesa"
+              ],
+              "extra": [
+                "ponerá",
+                "podrá"
+              ],
+              "question": true,
+              "say": "¿Quién pondrá la mesa?"
+            },
+            {
+              "kind": "build",
+              "ru": "Я собираюсь позвонить тебе.",
+              "answer": [
+                "Voy",
+                "a",
+                "llamarte"
+              ],
+              "extra": [
+                "llamaré",
+                "vas"
+              ],
+              "say": "Voy a llamarte."
+            },
+            {
+              "kind": "build",
+              "ru": "Они выйдут рано.",
+              "answer": [
+                "Ellos",
+                "saldrán",
+                "temprano"
+              ],
+              "extra": [
+                "salirán",
+                "pronto"
+              ],
+              "say": "Ellos saldrán temprano."
+            },
+            {
+              "kind": "build",
+              "ru": "Думаю, он придёт.",
+              "answer": [
+                "Creo",
+                "que",
+                "vendrá"
+              ],
+              "extra": [
+                "venirá",
+                "creer"
+              ],
+              "say": "Creo que vendrá."
+            },
+            {
+              "kind": "build",
+              "ru": "Я уверена, что ты сдашь экзамен.",
+              "answer": [
+                "Estoy",
+                "segura",
+                "de",
+                "que",
+                "aprobarás",
+                "el",
+                "examen"
+              ],
+              "extra": [
+                "seguro"
+              ],
+              "say": "Estoy segura de que aprobarás el examen."
+            },
+            {
+              "kind": "build",
+              "ru": "Ты сможешь мне помочь?",
+              "answer": [
+                "Podrás",
+                "ayudarme"
+              ],
+              "extra": [
+                "poderás",
+                "me"
+              ],
+              "question": true,
+              "say": "¿Podrás ayudarme?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "icon": "📋",
+      "short": "Итог",
+      "title": "Шпаргалка",
+      "blocks": [
+        {
+          "type": "sheet",
+          "cards": [
+            {
+              "kind": "pairs",
+              "icon": "🔑",
+              "title": "Особая основа",
+              "rows": [
+                {
+                  "es": "querer → ==querr==é",
+                  "ru": "без e"
+                },
+                {
+                  "es": "saber → ==sabr==é",
+                  "ru": "без e"
+                },
+                {
+                  "es": "poder → ==podr==é",
+                  "ru": "без e"
+                },
+                {
+                  "es": "poner → ==pondr==é",
+                  "ru": "d вместо гласной"
+                },
+                {
+                  "es": "salir → ==saldr==é",
+                  "ru": "d вместо гласной"
+                },
+                {
+                  "es": "tener → ==tendr==é",
+                  "ru": "d вместо гласной"
+                },
+                {
+                  "es": "venir → ==vendr==é",
+                  "ru": "d вместо гласной"
+                },
+                {
+                  "es": "hacer → ==har==é",
+                  "ru": "короче"
+                },
+                {
+                  "es": "decir → ==dir==é",
+                  "ru": "короче"
+                },
+                {
+                  "es": "hay → ==habr==á",
+                  "ru": "будет, будут"
+                }
+              ],
+              "note": "Окончания — как в уроке 13: -é, -ás, -á, -emos, -éis, -án."
+            },
+            {
+              "kind": "table",
+              "icon": "🔁",
+              "title": "tener в будущем",
+              "cols": [
+                "один",
+                "несколько"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "==tendr==é"
+                  },
+                  {
+                    "who": "nosotros, nosotras",
+                    "ru": "мы",
+                    "form": "==tendr==emos"
+                  }
+                ],
+                [
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "==tendr==ás"
+                  },
+                  {
+                    "who": "vosotros, vosotras",
+                    "ru": "вы",
+                    "form": "==tendr==éis"
+                  }
+                ],
+                [
+                  {
+                    "who": "él, ella, usted",
+                    "ru": "он, она, Вы",
+                    "form": "==tendr==á"
+                  },
+                  {
+                    "who": "ellos, ellas, ustedes",
+                    "ru": "они, Вы",
+                    "form": "==tendr==án"
+                  }
+                ]
+              ]
+            },
+            {
+              "kind": "formulas",
+              "icon": "💬",
+              "title": "Схемы урока",
+              "rows": [
+                {
+                  "mark": "🗓️",
+                  "tiles": [
+                    {
+                      "t": "Voy a",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "comer",
+                      "role": "obj"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Я собираюсь поесть."
+                },
+                {
+                  "mark": "❌",
+                  "tiles": [
+                    {
+                      "t": "No",
+                      "role": "neg"
+                    },
+                    {
+                      "t": "voy a",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "ir",
+                      "role": "obj"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Я не собираюсь идти."
+                },
+                {
+                  "mark": "📎",
+                  "tiles": [
+                    {
+                      "t": "Voy a",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "decirte",
+                      "role": "obj"
+                    },
+                    {
+                      "t": "la verdad",
+                      "role": "obj"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Я собираюсь сказать тебе правду."
+                },
+                {
+                  "mark": "🤔",
+                  "tiles": [
+                    {
+                      "t": "Creo que",
+                      "role": "who"
+                    },
+                    {
+                      "t": "vendrá",
+                      "role": "verb"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Думаю, он придёт."
+                }
+              ],
+              "note": "Местоимение с начальной формой — в конце и слитно: decir**le**; два — со знаком: dec__í__rtelo."
+            },
+            {
+              "kind": "pairs",
+              "icon": "🤔",
+              "title": "Вероятность + будущее",
+              "rows": [
+                {
+                  "es": "probablemente…",
+                  "ru": "вероятно…"
+                },
+                {
+                  "es": "seguramente…",
+                  "ru": "наверняка…"
+                },
+                {
+                  "es": "creo que…",
+                  "ru": "думаю, что…"
+                },
+                {
+                  "es": "supongo que…",
+                  "ru": "полагаю, что…"
+                },
+                {
+                  "es": "estoy seguro / segura de que…",
+                  "ru": "я уверен / уверена, что…"
+                }
+              ]
+            },
+            {
+              "kind": "pairs",
+              "icon": "🧩",
+              "title": "Обороты",
+              "rows": [
+                {
+                  "es": "hacer daño",
+                  "ru": "причинять боль"
+                },
+                {
+                  "es": "poner la mesa",
+                  "ru": "накрывать на стол"
+                },
+                {
+                  "es": "tener hambre",
+                  "ru": "быть голодным"
+                },
+                {
+                  "es": "tocar la guitarra",
+                  "ru": "играть на гитаре"
+                },
+                {
+                  "es": "aprobar el examen",
+                  "ru": "сдать экзамен"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

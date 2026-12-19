@@ -1,4 +1,4 @@
-import { createTheoryView } from './theory/theoryView'
+import { THEORY_GOTO_EVENT, createTheoryView } from './theory/theoryView'
 import { stopTheoryAudio } from './theory/theoryAudio'
 import type { LessonTheory } from './theory/types'
 import { createPracticeView } from './practice/practiceView'
@@ -95,10 +95,19 @@ export function createLessonShell(options: LessonShellOptions): HTMLElement {
 
   function create(tab: Tab): HTMLElement {
     if (tab === 'words') return createWords()
-    if (tab === 'practice' && practice) return createPracticeView({ lessonNumber, practice })
+    if (tab === 'practice' && practice) {
+      return createPracticeView({
+        lessonNumber,
+        practice,
+        onTheory: (sectionId) => {
+          show('theory', true)
+          const theoryView = views.get('theory')
+          requestAnimationFrame(() => theoryView?.dispatchEvent(new CustomEvent(THEORY_GOTO_EVENT, { detail: sectionId })))
+        },
+      })
+    }
     return createTheoryView({
       theory,
-      practice,
       onWords: () => show('words', true),
       onPractice: practice ? () => show('practice', true) : undefined,
     })

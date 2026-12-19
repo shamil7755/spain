@@ -1,0 +1,1673 @@
+{
+  "lessonNumber": 3,
+  "title": "Настоящее время. Глаголы на -ir",
+  "intro": "В третьем уроке — глаголы на **-ir**. Они почти как глаголы на -er: разница только у «мы» и «вы». Здесь же — все три группы рядом и значения слов урока. Нажимай на испанские слова со значком 🔊 — они озвучены.",
+  "sections": [
+    {
+      "id": "verb",
+      "icon": "🔁",
+      "short": "Глагол",
+      "title": "Глаголы на -ir",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Глаголы этого урока кончаются на **-ir**: viv==ir==, escrib==ir==, abr==ir==. Схема та же, что в уроках 1 и 2: отбрось **-ir** — останется основа, добавь к ней окончание."
+        },
+        {
+          "type": "conj",
+          "verb": "vivir",
+          "ru": "жить",
+          "stem": "viv",
+          "rows": [
+            {
+              "who": "yo",
+              "end": "o",
+              "ru": "я живу",
+              "say": "Yo vivo."
+            },
+            {
+              "who": "tú",
+              "end": "es",
+              "ru": "ты живёшь",
+              "say": "Tú vives."
+            },
+            {
+              "who": "él, ella, usted",
+              "end": "e",
+              "ru": "он, она живёт; Вы живёте",
+              "say": "Él vive."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "end": "imos",
+              "ru": "мы живём",
+              "say": "Nosotros vivimos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "end": "ís",
+              "ru": "вы живёте",
+              "say": "Vosotros vivís."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "end": "en",
+              "ru": "они живут; Вы живёте",
+              "say": "Ellos viven."
+            }
+          ]
+        },
+        {
+          "type": "endings",
+          "items": [
+            "-o",
+            "-es",
+            "-e",
+            "-imos",
+            "-ís",
+            "-en"
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Ударение",
+          "items": [
+            "viv__i__mos — по правилу: слово кончается на **s**, ударение на предпоследний слог.",
+            "viv__í__s — правило нарушено, поэтому знак. Так у всех: escrib==ís==, abr==ís==, un==ís==."
+          ]
+        },
+        {
+          "type": "check",
+          "title": "Проверь себя: нажми на ударный слог",
+          "items": [
+            {
+              "kind": "stress",
+              "word": "vi·vís",
+              "answer": 1,
+              "ru": "вы живёте",
+              "explain": "Знак над **í** — ударение там.",
+              "say": "vivís"
+            },
+            {
+              "kind": "stress",
+              "word": "es·cri·bi·mos",
+              "answer": 2,
+              "ru": "мы пишем",
+              "explain": "Кончается на **s** → предпоследний слог.",
+              "say": "escribimos"
+            },
+            {
+              "kind": "stress",
+              "word": "re·ci·ben",
+              "answer": 1,
+              "ru": "они получают",
+              "explain": "Кончается на **n** → предпоследний слог.",
+              "say": "reciben"
+            },
+            {
+              "kind": "stress",
+              "word": "a·bro",
+              "answer": 0,
+              "ru": "я открываю",
+              "say": "abro"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Все двенадцать глаголов урока меняются одинаково — по образцу **vivir**:",
+          "examples": [
+            {
+              "es": "Yo escrib==o== cartas.",
+              "ru": "Я пишу письма."
+            },
+            {
+              "es": "¿Tú recib==es== cartas?",
+              "ru": "Ты получаешь письма?"
+            },
+            {
+              "es": "Ella abr==e== la puerta.",
+              "ru": "Она открывает дверь."
+            },
+            {
+              "es": "Nosotros decid==imos==.",
+              "ru": "Мы решаем."
+            },
+            {
+              "es": "Vosotros viv==ís== aquí.",
+              "ru": "Вы живёте здесь (друзьям)."
+            },
+            {
+              "es": "Ellos admit==en== el error.",
+              "ru": "Они признают ошибку."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Окончания **-ir** почти как у **-er** из урока 2. Разница только у «мы» и «вы» — о ней следующий раздел.",
+            "Местоимение можно пропустить: **Vivimos aquí.** — окончание **-imos** и так говорит «мы»."
+          ]
+        },
+        {
+          "type": "drill",
+          "title": "Попробуй сам",
+          "endings": [
+            "o",
+            "es",
+            "e",
+            "imos",
+            "ís",
+            "en"
+          ],
+          "persons": [
+            "yo",
+            "tú",
+            "él|ella",
+            "usted",
+            "nosotros",
+            "vosotros",
+            "ellos|ellas",
+            "ustedes"
+          ],
+          "verbs": [
+            {
+              "es": "vivir",
+              "ru": "жить",
+              "forms": [
+                "vivo",
+                "vives",
+                "vive",
+                "vivimos",
+                "vivís",
+                "viven"
+              ],
+              "ruForms": [
+                "живу",
+                "живёшь",
+                "живёт",
+                "живём",
+                "живёте",
+                "живут"
+              ]
+            },
+            {
+              "es": "escribir",
+              "ru": "писать",
+              "forms": [
+                "escribo",
+                "escribes",
+                "escribe",
+                "escribimos",
+                "escribís",
+                "escriben"
+              ],
+              "ruForms": [
+                "пишу",
+                "пишешь",
+                "пишет",
+                "пишем",
+                "пишете",
+                "пишут"
+              ]
+            },
+            {
+              "es": "recibir",
+              "ru": "получать",
+              "forms": [
+                "recibo",
+                "recibes",
+                "recibe",
+                "recibimos",
+                "recibís",
+                "reciben"
+              ],
+              "ruForms": [
+                "получаю",
+                "получаешь",
+                "получает",
+                "получаем",
+                "получаете",
+                "получают"
+              ]
+            },
+            {
+              "es": "abrir",
+              "ru": "открывать",
+              "forms": [
+                "abro",
+                "abres",
+                "abre",
+                "abrimos",
+                "abrís",
+                "abren"
+              ],
+              "ruForms": [
+                "открываю",
+                "открываешь",
+                "открывает",
+                "открываем",
+                "открываете",
+                "открывают"
+              ]
+            },
+            {
+              "es": "decidir",
+              "ru": "решать",
+              "forms": [
+                "decido",
+                "decides",
+                "decide",
+                "decidimos",
+                "decidís",
+                "deciden"
+              ],
+              "ruForms": [
+                "решаю",
+                "решаешь",
+                "решает",
+                "решаем",
+                "решаете",
+                "решают"
+              ]
+            },
+            {
+              "es": "permitir",
+              "ru": "разрешать",
+              "forms": [
+                "permito",
+                "permites",
+                "permite",
+                "permitimos",
+                "permitís",
+                "permiten"
+              ],
+              "ruForms": [
+                "разрешаю",
+                "разрешаешь",
+                "разрешает",
+                "разрешаем",
+                "разрешаете",
+                "разрешают"
+              ]
+            },
+            {
+              "es": "describir",
+              "ru": "описывать",
+              "forms": [
+                "describo",
+                "describes",
+                "describe",
+                "describimos",
+                "describís",
+                "describen"
+              ],
+              "ruForms": [
+                "описываю",
+                "описываешь",
+                "описывает",
+                "описываем",
+                "описываете",
+                "описывают"
+              ]
+            },
+            {
+              "es": "asistir",
+              "ru": "присутствовать",
+              "forms": [
+                "asisto",
+                "asistes",
+                "asiste",
+                "asistimos",
+                "asistís",
+                "asisten"
+              ],
+              "ruForms": [
+                "присутствую",
+                "присутствуешь",
+                "присутствует",
+                "присутствуем",
+                "присутствуете",
+                "присутствуют"
+              ]
+            },
+            {
+              "es": "admitir",
+              "ru": "признавать",
+              "forms": [
+                "admito",
+                "admites",
+                "admite",
+                "admitimos",
+                "admitís",
+                "admiten"
+              ],
+              "ruForms": [
+                "признаю",
+                "признаёшь",
+                "признаёт",
+                "признаём",
+                "признаёте",
+                "признают"
+              ]
+            },
+            {
+              "es": "cumplir",
+              "ru": "выполнять",
+              "forms": [
+                "cumplo",
+                "cumples",
+                "cumple",
+                "cumplimos",
+                "cumplís",
+                "cumplen"
+              ],
+              "ruForms": [
+                "выполняю",
+                "выполняешь",
+                "выполняет",
+                "выполняем",
+                "выполняете",
+                "выполняют"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "ending",
+              "who": "yo",
+              "stem": "escrib",
+              "options": [
+                "o",
+                "e",
+                "es"
+              ],
+              "answer": 0,
+              "ru": "я пишу",
+              "say": "Yo escribo."
+            },
+            {
+              "kind": "ending",
+              "who": "tú",
+              "stem": "recib",
+              "options": [
+                "is",
+                "es",
+                "as"
+              ],
+              "answer": 1,
+              "ru": "ты получаешь",
+              "explain": "У «ты» -ir как -er: **-es**.",
+              "say": "Tú recibes."
+            },
+            {
+              "kind": "ending",
+              "who": "ella",
+              "stem": "abr",
+              "options": [
+                "i",
+                "e",
+                "a"
+              ],
+              "answer": 1,
+              "ru": "она открывает",
+              "say": "Ella abre."
+            },
+            {
+              "kind": "ending",
+              "who": "nosotros",
+              "stem": "decid",
+              "options": [
+                "emos",
+                "imos",
+                "en"
+              ],
+              "answer": 1,
+              "ru": "мы решаем",
+              "explain": "У глаголов на -ir — **-imos**: decid==imos==.",
+              "say": "Nosotros decidimos."
+            },
+            {
+              "kind": "ending",
+              "who": "vosotros",
+              "stem": "viv",
+              "options": [
+                "éis",
+                "ís",
+                "en"
+              ],
+              "answer": 1,
+              "ru": "вы живёте",
+              "explain": "У глаголов на -ir — **-ís**: viv==ís==.",
+              "say": "Vosotros vivís."
+            },
+            {
+              "kind": "ending",
+              "who": "ustedes",
+              "stem": "permit",
+              "options": [
+                "en",
+                "ís",
+                "e"
+              ],
+              "answer": 0,
+              "ru": "Вы разрешаете (нескольким)",
+              "explain": "С **ustedes** — как с **ellos**: -en.",
+              "say": "Ustedes permiten."
+            },
+            {
+              "kind": "gap",
+              "before": "¿Dónde",
+              "after": "tú?",
+              "options": [
+                "vive",
+                "vives",
+                "vivís"
+              ],
+              "answer": 1,
+              "ru": "Где ты ==живёшь==?",
+              "say": "¿Dónde vives tú?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "icon": "⚖️",
+      "short": "Сравни",
+      "title": "-ar, -er, -ir: три группы рядом",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Теперь ты знаешь все три группы глаголов. Положи их рядом — окончания очень похожи:"
+        },
+        {
+          "type": "sheet",
+          "cards": [
+            {
+              "kind": "table",
+              "icon": "⚖️",
+              "title": "tomar · comer · vivir",
+              "cols": [
+                "-ar",
+                "-er",
+                "-ir"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "tom==o=="
+                  },
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "com==o=="
+                  },
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "viv==o=="
+                  }
+                ],
+                [
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "tom==as=="
+                  },
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "com==es=="
+                  },
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "viv==es=="
+                  }
+                ],
+                [
+                  {
+                    "who": "él",
+                    "ru": "он, она, Вы",
+                    "form": "tom==a=="
+                  },
+                  {
+                    "who": "él",
+                    "ru": "он, она, Вы",
+                    "form": "com==e=="
+                  },
+                  {
+                    "who": "él",
+                    "ru": "он, она, Вы",
+                    "form": "viv==e=="
+                  }
+                ],
+                [
+                  {
+                    "who": "nosotros",
+                    "ru": "мы",
+                    "form": "tom==amos=="
+                  },
+                  {
+                    "who": "nosotros",
+                    "ru": "мы",
+                    "form": "com==emos=="
+                  },
+                  {
+                    "who": "nosotros",
+                    "ru": "мы",
+                    "form": "viv==imos=="
+                  }
+                ],
+                [
+                  {
+                    "who": "vosotros",
+                    "ru": "вы",
+                    "form": "tom==áis=="
+                  },
+                  {
+                    "who": "vosotros",
+                    "ru": "вы",
+                    "form": "com==éis=="
+                  },
+                  {
+                    "who": "vosotros",
+                    "ru": "вы",
+                    "form": "viv==ís=="
+                  }
+                ],
+                [
+                  {
+                    "who": "ellos",
+                    "ru": "они, Вы",
+                    "form": "tom==an=="
+                  },
+                  {
+                    "who": "ellos",
+                    "ru": "они, Вы",
+                    "form": "com==en=="
+                  },
+                  {
+                    "who": "ellos",
+                    "ru": "они, Вы",
+                    "form": "viv==en=="
+                  }
+                ]
+              ],
+              "note": "**-er** и **-ir** отличаются только у «мы» и «вы». Всё остальное у них одинаковое."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Главное отличие: у **-ir** «мы» кончается на **-imos**, «вы» — на **-ís**. У **-er** — **-emos** и **-éis**. Сравни пары:",
+          "examples": [
+            {
+              "es": "com==emos== — viv==imos==",
+              "ru": "мы едим — мы живём"
+            },
+            {
+              "es": "beb==emos== — escrib==imos==",
+              "ru": "мы пьём — мы пишем"
+            },
+            {
+              "es": "le==emos== — abr==imos==",
+              "ru": "мы читаем — мы открываем"
+            },
+            {
+              "es": "com==éis== — viv==ís==",
+              "ru": "вы едите — вы живёте"
+            },
+            {
+              "es": "beb==éis== — escrib==ís==",
+              "ru": "вы пьёте — вы пишете"
+            },
+            {
+              "es": "vend==éis== — recib==ís==",
+              "ru": "вы продаёте — вы получаете"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "У остальных лиц **-er** и **-ir** совпадают:",
+          "examples": [
+            {
+              "es": "Yo com==o==. Yo viv==o==.",
+              "ru": "Я ем. Я живу."
+            },
+            {
+              "es": "Tú beb==es==. Tú escrib==es==.",
+              "ru": "Ты пьёшь. Ты пишешь."
+            },
+            {
+              "es": "Ella le==e==. Ella abr==e==.",
+              "ru": "Она читает. Она открывает."
+            },
+            {
+              "es": "Ellos vend==en==. Ellos recib==en==.",
+              "ru": "Они продают. Они получают."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Подсказка",
+          "items": [
+            "У «мы» и «вы» — та же гласная, что в инфинитиве: habl**a**r → habl**a**mos, habl**á**is; com**e**r → com**e**mos, com**é**is; viv**i**r → viv**i**mos, viv**í**s.",
+            "Похожая форма **comimos** тоже есть, но это прошедшее время — «мы поели». «Мы едим» — только **comemos**."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "ending",
+              "who": "nosotros",
+              "stem": "escrib",
+              "options": [
+                "emos",
+                "imos",
+                "amos"
+              ],
+              "answer": 1,
+              "ru": "мы пишем",
+              "explain": "escrib**i**r → escrib**i**mos.",
+              "say": "Nosotros escribimos."
+            },
+            {
+              "kind": "ending",
+              "who": "nosotros",
+              "stem": "beb",
+              "options": [
+                "imos",
+                "emos",
+                "en"
+              ],
+              "answer": 1,
+              "ru": "мы пьём",
+              "explain": "beb**e**r → beb**e**mos.",
+              "say": "Nosotros bebemos."
+            },
+            {
+              "kind": "ending",
+              "who": "vosotros",
+              "stem": "abr",
+              "options": [
+                "éis",
+                "áis",
+                "ís"
+              ],
+              "answer": 2,
+              "ru": "вы открываете",
+              "explain": "abr**i**r → abr**í**s.",
+              "say": "Vosotros abrís."
+            },
+            {
+              "kind": "ending",
+              "who": "vosotros",
+              "stem": "le",
+              "options": [
+                "ís",
+                "éis",
+                "en"
+              ],
+              "answer": 1,
+              "ru": "вы читаете",
+              "explain": "le**e**r → le**é**is.",
+              "say": "Vosotros leéis."
+            },
+            {
+              "kind": "ending",
+              "who": "nosotros",
+              "stem": "trabaj",
+              "options": [
+                "imos",
+                "emos",
+                "amos"
+              ],
+              "answer": 2,
+              "ru": "мы работаем",
+              "explain": "trabaj**a**r → trabaj**a**mos.",
+              "say": "Nosotros trabajamos."
+            },
+            {
+              "kind": "gap",
+              "before": "Vosotros",
+              "after": "aquí.",
+              "options": [
+                "vivéis",
+                "vivís",
+                "viven"
+              ],
+              "answer": 1,
+              "ru": "Вы ==живёте== здесь (друзьям).",
+              "say": "Vosotros vivís aquí."
+            },
+            {
+              "kind": "gap",
+              "before": "Nosotros",
+              "after": "pan.",
+              "options": [
+                "comimos",
+                "comemos",
+                "comen"
+              ],
+              "answer": 1,
+              "ru": "Мы ==едим== хлеб.",
+              "explain": "comer — на -er: com==emos==. **comimos** — это «мы поели».",
+              "say": "Nosotros comemos pan."
+            },
+            {
+              "kind": "choice",
+              "q": "В каких лицах **-er** и **-ir** отличаются?",
+              "options": [
+                "yo и tú",
+                "nosotros и vosotros",
+                "él и ellos"
+              ],
+              "answer": 1,
+              "explain": "comemos — vivimos, coméis — vivís. Остальное одинаково."
+            },
+            {
+              "kind": "choice",
+              "q": "Что значит **recibís**?",
+              "options": [
+                "вы получаете",
+                "мы получаем",
+                "они получают"
+              ],
+              "answer": 0,
+              "explain": "**-ís** — окончание «вы» (vosotros) у глаголов на -ir.",
+              "say": "Vosotros recibís."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "words",
+      "icon": "📚",
+      "short": "Слова",
+      "title": "Что значат глаголы урока",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Двенадцать глаголов урока. У некоторых в курсе дано неточное или устаревшее значение — здесь оно поправлено."
+        },
+        {
+          "type": "pairs",
+          "rows": [
+            {
+              "es": "vivir",
+              "ru": "жить"
+            },
+            {
+              "es": "escribir",
+              "ru": "писать"
+            },
+            {
+              "es": "recibir",
+              "ru": "получать"
+            },
+            {
+              "es": "cumplir",
+              "ru": "выполнять, исполнять"
+            },
+            {
+              "es": "abrir",
+              "ru": "открывать"
+            },
+            {
+              "es": "permitir",
+              "ru": "разрешать, позволять"
+            },
+            {
+              "es": "asistir a",
+              "ru": "посещать, присутствовать",
+              "say": "asistir"
+            },
+            {
+              "es": "admitir",
+              "ru": "признавать; принимать"
+            },
+            {
+              "es": "decidir",
+              "ru": "решать, принимать решение"
+            },
+            {
+              "es": "describir",
+              "ru": "описывать"
+            },
+            {
+              "es": "omitir",
+              "ru": "пропускать, опускать"
+            },
+            {
+              "es": "unir",
+              "ru": "объединять, соединять"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "Vivo en Madrid.",
+              "ru": "Я живу в Мадриде."
+            },
+            {
+              "es": "Escribes una carta.",
+              "ru": "Ты пишешь письмо."
+            },
+            {
+              "es": "Ella recibe cartas.",
+              "ru": "Она получает письма."
+            },
+            {
+              "es": "Cumplo la promesa.",
+              "ru": "Я выполняю обещание."
+            },
+            {
+              "es": "Abrimos la puerta.",
+              "ru": "Мы открываем дверь."
+            },
+            {
+              "es": "El médico no permite el café.",
+              "ru": "Врач не разрешает кофе."
+            },
+            {
+              "es": "Él asiste a clase.",
+              "ru": "Он ходит на занятия."
+            },
+            {
+              "es": "Admito el error.",
+              "ru": "Я признаю ошибку."
+            },
+            {
+              "es": "Decidís vosotros.",
+              "ru": "Решаете вы."
+            },
+            {
+              "es": "Ella describe la casa.",
+              "ru": "Она описывает дом."
+            },
+            {
+              "es": "Omites una palabra.",
+              "ru": "Ты пропускаешь слово."
+            },
+            {
+              "es": "La música une.",
+              "ru": "Музыка объединяет."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "**asistir a** — «посещать, присутствовать»: asistir a clase — ходить на занятия. В курсе дано «помогать, сопровождать» — в таком значении слово книжное (asistir a un enfermo — ухаживать за больным). Просто «помогать» — **ayudar** из урока 1.",
+            "Пример курса «Él asiste. — Он помогает» сегодня поймут иначе. Лучше так: **Él asiste a clase.** — Он ходит на занятия.",
+            "**cumplir** — «выполнять»: cumplir la promesa — сдержать обещание. А **cumplir años** — про день рождения: Hoy cumplo años. — Сегодня у меня день рождения.",
+            "**decidir** — решать, то есть делать выбор. «Решать задачу» — другой глагол, resolver."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "choice",
+              "q": "Что значит **Asisto a clase**?",
+              "options": [
+                "Я помогаю в классе.",
+                "Я хожу на занятия.",
+                "Я жду в классе."
+              ],
+              "answer": 1,
+              "explain": "**asistir a** — присутствовать, посещать.",
+              "say": "Asisto a clase."
+            },
+            {
+              "kind": "choice",
+              "q": "Как сказать «Я помогаю»?",
+              "options": [
+                "Asisto.",
+                "Ayudo."
+              ],
+              "answer": 1,
+              "explain": "«Помогать» — **ayudar** (урок 1).",
+              "say": "Ayudo."
+            },
+            {
+              "kind": "choice",
+              "q": "**Hoy cumplo años.** — это…",
+              "options": [
+                "Сегодня у меня день рождения.",
+                "Сегодня я выполняю план.",
+                "Сегодня я считаю годы."
+              ],
+              "answer": 0,
+              "say": "Hoy cumplo años."
+            },
+            {
+              "kind": "gap",
+              "before": "Yo",
+              "after": "la puerta.",
+              "options": [
+                "abro",
+                "escribo",
+                "vivo"
+              ],
+              "answer": 0,
+              "ru": "Я ==открываю== дверь.",
+              "say": "Yo abro la puerta."
+            },
+            {
+              "kind": "gap",
+              "before": "Ella",
+              "after": "cartas.",
+              "options": [
+                "recibe",
+                "decide",
+                "une"
+              ],
+              "answer": 0,
+              "ru": "Она ==получает== письма.",
+              "say": "Ella recibe cartas."
+            },
+            {
+              "kind": "choice",
+              "q": "**escribir** — это…",
+              "options": [
+                "писать",
+                "описывать",
+                "получать"
+              ],
+              "answer": 0,
+              "explain": "«Описывать» — **describir**: в нём спрятано escribir.",
+              "say": "escribir"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases",
+      "icon": "💬",
+      "short": "Фразы",
+      "title": "Строим фразы",
+      "blocks": [
+        {
+          "type": "pattern",
+          "mark": "✅",
+          "title": "Утверждение",
+          "text": "Порядок слов как в русском: **кто** + **что делает** + остальное.",
+          "tiles": [
+            {
+              "t": "Tú",
+              "role": "who"
+            },
+            {
+              "t": "escribes",
+              "role": "verb"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "Tú escribes.",
+              "ru": "Ты пишешь."
+            },
+            {
+              "es": "Él asiste a clase.",
+              "ru": "Он ходит на занятия."
+            },
+            {
+              "es": "Yo vivo en Madrid.",
+              "ru": "Я живу в Мадриде."
+            },
+            {
+              "es": "Nosotros abrimos la puerta.",
+              "ru": "Мы открываем дверь."
+            },
+            {
+              "es": "Vosotros recibís cartas.",
+              "ru": "Вы получаете письма. (друзьям)"
+            },
+            {
+              "es": "Ellos deciden.",
+              "ru": "Они решают."
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "❌",
+          "title": "Отрицание",
+          "text": "Поставь **no** прямо перед глаголом.",
+          "tiles": [
+            {
+              "t": "Tú",
+              "role": "who"
+            },
+            {
+              "t": "no",
+              "role": "neg"
+            },
+            {
+              "t": "escribes",
+              "role": "verb"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "Tú no escribes.",
+              "ru": "Ты не пишешь."
+            },
+            {
+              "es": "Él no asiste a clase.",
+              "ru": "Он не ходит на занятия."
+            },
+            {
+              "es": "Yo no vivo aquí.",
+              "ru": "Я не живу здесь."
+            },
+            {
+              "es": "Nosotros no decidimos.",
+              "ru": "Мы не решаем."
+            },
+            {
+              "es": "Ella no admite el error.",
+              "ru": "Она не признаёт ошибку."
+            },
+            {
+              "es": "Vosotros no abrís la ventana.",
+              "ru": "Вы не открываете окно. (друзьям)"
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "❓",
+          "title": "Вопрос «да или нет»",
+          "text": "Слова те же — голос в конце идёт вверх. На письме — знаки **¿…?**",
+          "tiles": [
+            {
+              "t": "¿",
+              "role": "mark"
+            },
+            {
+              "t": "Tú",
+              "role": "who"
+            },
+            {
+              "t": "escribes",
+              "role": "verb"
+            },
+            {
+              "t": "?",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¿Tú escribes?",
+              "ru": "Ты пишешь?"
+            },
+            {
+              "es": "¿Él asiste a clase?",
+              "ru": "Он ходит на занятия?"
+            },
+            {
+              "es": "¿Usted vive aquí?",
+              "ru": "Вы живёте здесь? (вежливо)"
+            },
+            {
+              "es": "¿Vosotros recibís cartas?",
+              "ru": "Вы получаете письма? (друзьям)"
+            },
+            {
+              "es": "¿Ella abre la ventana?",
+              "ru": "Она открывает окно?"
+            },
+            {
+              "es": "¿Ellos admiten el error?",
+              "ru": "Они признают ошибку?"
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "🔎",
+          "title": "Вопрос со словом",
+          "text": "Вопросительные слова из урока 2 работают и здесь: **вопрос** → **глагол** → остальное.",
+          "tiles": [
+            {
+              "t": "¿",
+              "role": "mark"
+            },
+            {
+              "t": "Dónde",
+              "role": "q"
+            },
+            {
+              "t": "vives",
+              "role": "verb"
+            },
+            {
+              "t": "?",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¿Dónde vives?",
+              "ru": "Где ты живёшь?"
+            },
+            {
+              "es": "¿Qué escribe él?",
+              "ru": "Что он пишет?"
+            },
+            {
+              "es": "¿Cuándo recibís cartas?",
+              "ru": "Когда вы получаете письма? (друзьям)"
+            },
+            {
+              "es": "¿Quién decide?",
+              "ru": "Кто решает?"
+            },
+            {
+              "es": "¿Cómo describe usted la casa?",
+              "ru": "Как Вы описываете дом?"
+            },
+            {
+              "es": "¿Cuándo cumples años?",
+              "ru": "Когда у тебя день рождения?"
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "🤔",
+          "title": "Вопрос со словом и «не»",
+          "text": "**no** — как всегда, прямо перед глаголом.",
+          "tiles": [
+            {
+              "t": "¿",
+              "role": "mark"
+            },
+            {
+              "t": "Por qué",
+              "role": "q"
+            },
+            {
+              "t": "no",
+              "role": "neg"
+            },
+            {
+              "t": "escribes",
+              "role": "verb"
+            },
+            {
+              "t": "?",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¿Por qué no escribes?",
+              "ru": "Почему ты не пишешь?"
+            },
+            {
+              "es": "¿Por qué no asistes a clase?",
+              "ru": "Почему ты не ходишь на занятия?"
+            },
+            {
+              "es": "¿Quién no admite el error?",
+              "ru": "Кто не признаёт ошибку?"
+            },
+            {
+              "es": "¿Por qué no abrís la ventana?",
+              "ru": "Почему вы не открываете окно? (друзьям)"
+            },
+            {
+              "es": "¿Qué no permite el médico?",
+              "ru": "Что не разрешает врач?"
+            },
+            {
+              "es": "¿Por qué no vive él aquí?",
+              "ru": "Почему он не живёт здесь?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Совет",
+          "items": [
+            "Местоимение можно пропустить — окончание и так говорит, кто: **Vivimos aquí.**",
+            "В вопросе со словом местоимение — после глагола: **¿Dónde vive él?** «¿Dónde él vive?», как в курсе, тоже поймут: так говорят на Кубе и в Пуэрто-Рико."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "Vivimos aquí.",
+              "ru": "Мы живём здесь."
+            },
+            {
+              "es": "Escribís bien.",
+              "ru": "Вы хорошо пишете. (друзьям)"
+            },
+            {
+              "es": "¿Recibes cartas?",
+              "ru": "Ты получаешь письма?"
+            },
+            {
+              "es": "¿Dónde vivís?",
+              "ru": "Где вы живёте? (друзьям)"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "title": "Собери фразу",
+          "items": [
+            {
+              "kind": "build",
+              "ru": "Мы живём здесь.",
+              "answer": [
+                "Nosotros",
+                "vivimos",
+                "aquí"
+              ],
+              "extra": [
+                "viven",
+                "vivís"
+              ],
+              "say": "Nosotros vivimos aquí."
+            },
+            {
+              "kind": "build",
+              "ru": "Ты пишешь письмо.",
+              "answer": [
+                "Tú",
+                "escribes",
+                "una",
+                "carta"
+              ],
+              "extra": [
+                "escribe"
+              ],
+              "say": "Tú escribes una carta."
+            },
+            {
+              "kind": "build",
+              "ru": "Где вы живёте? (друзьям)",
+              "answer": [
+                "Dónde",
+                "vivís"
+              ],
+              "extra": [
+                "viven",
+                "Cuándo"
+              ],
+              "question": true,
+              "say": "¿Dónde vivís?"
+            },
+            {
+              "kind": "build",
+              "ru": "Он не ходит на занятия.",
+              "answer": [
+                "Él",
+                "no",
+                "asiste",
+                "a",
+                "clase"
+              ],
+              "extra": [
+                "asistes"
+              ],
+              "say": "Él no asiste a clase."
+            },
+            {
+              "kind": "build",
+              "ru": "Вы получаете письма? (вежливо, одному)",
+              "answer": [
+                "Usted",
+                "recibe",
+                "cartas"
+              ],
+              "extra": [
+                "recibís",
+                "Tú"
+              ],
+              "question": true,
+              "say": "¿Usted recibe cartas?"
+            },
+            {
+              "kind": "build",
+              "ru": "Мы открываем окно.",
+              "answer": [
+                "Nosotros",
+                "abrimos",
+                "la",
+                "ventana"
+              ],
+              "extra": [
+                "abren"
+              ],
+              "say": "Nosotros abrimos la ventana."
+            },
+            {
+              "kind": "build",
+              "ru": "Кто решает?",
+              "answer": [
+                "Quién",
+                "decide"
+              ],
+              "extra": [
+                "deciden",
+                "Qué"
+              ],
+              "question": true,
+              "say": "¿Quién decide?"
+            },
+            {
+              "kind": "build",
+              "ru": "Они не признают ошибку.",
+              "answer": [
+                "Ellos",
+                "no",
+                "admiten",
+                "el",
+                "error"
+              ],
+              "extra": [
+                "admite"
+              ],
+              "say": "Ellos no admiten el error."
+            },
+            {
+              "kind": "build",
+              "ru": "Вы пишете? (друзьям)",
+              "answer": [
+                "Vosotros",
+                "escribís"
+              ],
+              "extra": [
+                "escriben",
+                "escribimos"
+              ],
+              "question": true,
+              "say": "¿Vosotros escribís?"
+            },
+            {
+              "kind": "build",
+              "ru": "Почему ты не пишешь?",
+              "answer": [
+                "Por",
+                "qué",
+                "no",
+                "escribes"
+              ],
+              "extra": [
+                "Porque",
+                "escribe"
+              ],
+              "question": true,
+              "say": "¿Por qué no escribes?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "icon": "📋",
+      "short": "Итог",
+      "title": "Шпаргалка",
+      "blocks": [
+        {
+          "type": "sheet",
+          "cards": [
+            {
+              "kind": "table",
+              "icon": "🔁",
+              "title": "Кто + окончание: vivir",
+              "cols": [
+                "один",
+                "несколько"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "viv==o=="
+                  },
+                  {
+                    "who": "nosotros, nosotras",
+                    "ru": "мы",
+                    "form": "viv==imos=="
+                  }
+                ],
+                [
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "viv==es=="
+                  },
+                  {
+                    "who": "vosotros, vosotras",
+                    "ru": "вы",
+                    "form": "viv==ís=="
+                  }
+                ],
+                [
+                  {
+                    "who": "él, ella, usted",
+                    "ru": "он, она, Вы",
+                    "form": "viv==e=="
+                  },
+                  {
+                    "who": "ellos, ellas, ustedes",
+                    "ru": "они, Вы",
+                    "form": "viv==en=="
+                  }
+                ]
+              ],
+              "note": "Как у -er, кроме «мы» и «вы»: com==emos== — viv==imos==, com==éis== — viv==ís==."
+            },
+            {
+              "kind": "table",
+              "icon": "⚖️",
+              "title": "«Мы» и «вы» в трёх группах",
+              "cols": [
+                "-ar",
+                "-er",
+                "-ir"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "nosotros",
+                    "ru": "мы",
+                    "form": "tom==amos=="
+                  },
+                  {
+                    "who": "nosotros",
+                    "ru": "мы",
+                    "form": "com==emos=="
+                  },
+                  {
+                    "who": "nosotros",
+                    "ru": "мы",
+                    "form": "viv==imos=="
+                  }
+                ],
+                [
+                  {
+                    "who": "vosotros",
+                    "ru": "вы",
+                    "form": "tom==áis=="
+                  },
+                  {
+                    "who": "vosotros",
+                    "ru": "вы",
+                    "form": "com==éis=="
+                  },
+                  {
+                    "who": "vosotros",
+                    "ru": "вы",
+                    "form": "viv==ís=="
+                  }
+                ]
+              ],
+              "note": "Гласная — как в инфинитиве: -**a**r → -**a**mos, -**e**r → -**e**mos, -**i**r → -**i**mos."
+            },
+            {
+              "kind": "formulas",
+              "icon": "💬",
+              "title": "Фразы",
+              "rows": [
+                {
+                  "mark": "✅",
+                  "tiles": [
+                    {
+                      "t": "Tú",
+                      "role": "who"
+                    },
+                    {
+                      "t": "escribes",
+                      "role": "verb"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Ты пишешь."
+                },
+                {
+                  "mark": "❌",
+                  "tiles": [
+                    {
+                      "t": "Tú",
+                      "role": "who"
+                    },
+                    {
+                      "t": "no",
+                      "role": "neg"
+                    },
+                    {
+                      "t": "escribes",
+                      "role": "verb"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Ты не пишешь."
+                },
+                {
+                  "mark": "❓",
+                  "tiles": [
+                    {
+                      "t": "¿",
+                      "role": "mark"
+                    },
+                    {
+                      "t": "Tú",
+                      "role": "who"
+                    },
+                    {
+                      "t": "escribes",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "?",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Ты пишешь?"
+                },
+                {
+                  "mark": "🔎",
+                  "tiles": [
+                    {
+                      "t": "¿",
+                      "role": "mark"
+                    },
+                    {
+                      "t": "Dónde",
+                      "role": "q"
+                    },
+                    {
+                      "t": "vives",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "?",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Где ты живёшь?"
+                }
+              ],
+              "note": "Местоимение можно пропустить: **Vivimos aquí.** — Мы живём здесь."
+            },
+            {
+              "kind": "pairs",
+              "icon": "⚠️",
+              "title": "Слова с подвохом",
+              "rows": [
+                {
+                  "es": "asistir a clase",
+                  "ru": "ходить на занятия (не «помогать»)"
+                },
+                {
+                  "es": "ayudar",
+                  "ru": "помогать"
+                },
+                {
+                  "es": "cumplir la promesa",
+                  "ru": "сдержать обещание"
+                },
+                {
+                  "es": "Hoy cumplo años.",
+                  "ru": "Сегодня у меня день рождения."
+                },
+                {
+                  "es": "decidir",
+                  "ru": "решать, делать выбор"
+                },
+                {
+                  "es": "d==escribir==",
+                  "ru": "описывать: внутри — escribir"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

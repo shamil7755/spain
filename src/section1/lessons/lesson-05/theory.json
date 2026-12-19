@@ -1,0 +1,2513 @@
+{
+  "lessonNumber": 5,
+  "title": "Настоящее время. Неправильные глаголы",
+  "intro": "В этом уроке: семь неправильных глаголов на каждый день (ser, estar, ir, tener, venir, decir, oír), разница между ser и estar, слова aquí, ahí, allí и профессии. Нажимай на испанские слова со значком 🔊 — они озвучены.",
+  "sections": [
+    {
+      "id": "be",
+      "icon": "🧍",
+      "short": "Быть",
+      "title": "Два глагола «быть»: ser и estar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "В испанском есть глаголы, которые не слушаются правил: их формы просто запоминают. Самые нужные из них — два глагола «быть»: **ser** и **estar**."
+        },
+        {
+          "type": "p",
+          "text": "По-русски «быть» в настоящем времени пропускают: «Я врач», «Я дома». По-испански глагол нужен всегда: **Soy** doctor. **Estoy** en casa."
+        },
+        {
+          "type": "conj",
+          "verb": "ser",
+          "ru": "быть, являться",
+          "sub": "все формы особые — запомни их целиком",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "==soy==",
+              "ru": "я являюсь",
+              "say": "Yo soy."
+            },
+            {
+              "who": "tú",
+              "form": "==eres==",
+              "ru": "ты являешься",
+              "say": "Tú eres."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "==es==",
+              "ru": "он, она является; Вы являетесь",
+              "say": "Él es."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "==somos==",
+              "ru": "мы являемся",
+              "say": "Nosotros somos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "==sois==",
+              "ru": "вы являетесь",
+              "say": "Vosotros sois."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "==son==",
+              "ru": "они являются; Вы являетесь",
+              "say": "Ellos son."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**ser** — быть кем-то: кто ты, кем работаешь, откуда родом.",
+          "examples": [
+            {
+              "es": "Yo soy Ana.",
+              "ru": "Я Ана."
+            },
+            {
+              "es": "Tú eres estudiante.",
+              "ru": "Ты студент."
+            },
+            {
+              "es": "Él es abogado.",
+              "ru": "Он адвокат."
+            },
+            {
+              "es": "Nosotros somos de Moscú.",
+              "ru": "Мы из Москвы."
+            },
+            {
+              "es": "Vosotros sois de aquí.",
+              "ru": "Вы местные. (друзьям)"
+            },
+            {
+              "es": "Ellos son profesores.",
+              "ru": "Они преподаватели."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "estar",
+          "ru": "быть, находиться",
+          "sub": "как глагол на -ar, но «я» — ==estoy==, а ударение — на **á**",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "est==oy==",
+              "ru": "я нахожусь",
+              "say": "Yo estoy."
+            },
+            {
+              "who": "tú",
+              "form": "est==á==s",
+              "ru": "ты находишься",
+              "say": "Tú estás."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "est==á==",
+              "ru": "он, она находится; Вы находитесь",
+              "say": "Él está."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "estamos",
+              "ru": "мы находимся",
+              "say": "Nosotros estamos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "estáis",
+              "ru": "вы находитесь",
+              "say": "Vosotros estáis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "est==á==n",
+              "ru": "они находятся; Вы находитесь",
+              "say": "Ellos están."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**estar** — быть где-то или как-то: где ты сейчас и как себя чувствуешь.",
+          "examples": [
+            {
+              "es": "Yo estoy aquí.",
+              "ru": "Я здесь."
+            },
+            {
+              "es": "Tú estás en casa.",
+              "ru": "Ты дома."
+            },
+            {
+              "es": "Ella está bien.",
+              "ru": "У неё всё хорошо."
+            },
+            {
+              "es": "Nosotros estamos allí.",
+              "ru": "Мы там."
+            },
+            {
+              "es": "Vosotras estáis aquí.",
+              "ru": "Вы здесь. (подругам)"
+            },
+            {
+              "es": "Ustedes están bien.",
+              "ru": "У Вас всё хорошо."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "С **usted** глагол — как с **él**, с **ustedes** — как с **ellos**: usted **es**, ustedes **están**.",
+            "Местоимение часто пропускают — форма и так показывает, кто: **Soy** profesor. **Estoy** en casa — я дома.",
+            "В est__á__s, est__á__, est__á__n ударение на окончании — поэтому там знак."
+          ]
+        },
+        {
+          "type": "drill",
+          "title": "Попробуй сам",
+          "persons": [
+            "yo",
+            "tú",
+            "él|ella",
+            "usted",
+            "nosotros",
+            "vosotros",
+            "ellos|ellas",
+            "ustedes"
+          ],
+          "verbs": [
+            {
+              "es": "ser",
+              "ru": "быть, являться",
+              "forms": [
+                "soy",
+                "eres",
+                "es",
+                "somos",
+                "sois",
+                "son"
+              ],
+              "ruForms": [
+                "являюсь",
+                "являешься",
+                "является",
+                "являемся",
+                "являетесь",
+                "являются"
+              ]
+            },
+            {
+              "es": "estar",
+              "ru": "быть, находиться",
+              "forms": [
+                "estoy",
+                "estás",
+                "está",
+                "estamos",
+                "estáis",
+                "están"
+              ],
+              "ruForms": [
+                "нахожусь",
+                "находишься",
+                "находится",
+                "находимся",
+                "находитесь",
+                "находятся"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "choose",
+      "icon": "⚖️",
+      "short": "Ser/estar",
+      "title": "Ser или estar?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Оба глагола значат «быть», но отвечают на разные вопросы. Спроси себя, о чём речь, — и выбор готов."
+        },
+        {
+          "type": "rule",
+          "text": "**ser** — **кто** это, **какой** по характеру, **кем** работает, **откуда** родом. Это рассказ о самом человеке.",
+          "examples": [
+            {
+              "es": "Soy Pedro.",
+              "ru": "Я Педро."
+            },
+            {
+              "es": "¿Quién es ella?",
+              "ru": "Кто она?"
+            },
+            {
+              "es": "Ella es periodista.",
+              "ru": "Она журналистка."
+            },
+            {
+              "es": "¿Qué eres?",
+              "ru": "Кто ты по профессии?"
+            },
+            {
+              "es": "Somos de Rusia.",
+              "ru": "Мы из России."
+            },
+            {
+              "es": "¿De dónde eres?",
+              "ru": "Откуда ты?"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**estar** — **где** находится и **как** себя чувствует сейчас.",
+          "examples": [
+            {
+              "es": "Pedro está aquí.",
+              "ru": "Педро здесь."
+            },
+            {
+              "es": "¿Dónde está ella?",
+              "ru": "Где она?"
+            },
+            {
+              "es": "Estamos en casa.",
+              "ru": "Мы дома."
+            },
+            {
+              "es": "Madrid está en España.",
+              "ru": "Мадрид находится в Испании."
+            },
+            {
+              "es": "¿Cómo estás?",
+              "ru": "Как ты? Как дела?"
+            },
+            {
+              "es": "Estoy bien.",
+              "ru": "У меня всё хорошо."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Подсказка",
+          "items": [
+            "**Где** и **как** — **estar**. **Кто**, **какой**, **кем** и **откуда** — **ser**."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Сравни: слова почти те же, а смысл другой."
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "Soy de aquí.",
+              "ru": "Я местный — родом отсюда."
+            },
+            {
+              "es": "Estoy aquí.",
+              "ru": "Я здесь — сейчас."
+            },
+            {
+              "es": "Ella es de Madrid.",
+              "ru": "Она из Мадрида — родом."
+            },
+            {
+              "es": "Ella está en Madrid.",
+              "ru": "Она в Мадриде — сейчас."
+            },
+            {
+              "es": "Él es camarero.",
+              "ru": "Он официант — профессия."
+            },
+            {
+              "es": "Él está en casa.",
+              "ru": "Он дома — место."
+            },
+            {
+              "es": "¿Cómo eres?",
+              "ru": "Какой ты? — характер."
+            },
+            {
+              "es": "¿Cómo estás?",
+              "ru": "Как ты? — самочувствие."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Правило «постоянное — ser, временное — estar» часто подводит. Место — всегда **estar**, даже если оно не меняется: **Madrid está en España.**",
+            "Профессия — **ser**: **Soy camarero.** Самочувствие — **estar**: **Estoy bien.**"
+          ]
+        },
+        {
+          "type": "check",
+          "title": "Проверь себя: ser или estar?",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "Yo",
+              "after": "profesor.",
+              "options": [
+                "soy",
+                "estoy"
+              ],
+              "answer": 0,
+              "ru": "Я преподаватель.",
+              "explain": "Кем работает — **ser**.",
+              "say": "Yo soy profesor."
+            },
+            {
+              "kind": "gap",
+              "before": "Yo",
+              "after": "aquí.",
+              "options": [
+                "soy",
+                "estoy"
+              ],
+              "answer": 1,
+              "ru": "Я здесь.",
+              "explain": "Где — **estar**.",
+              "say": "Yo estoy aquí."
+            },
+            {
+              "kind": "gap",
+              "before": "¿Dónde",
+              "after": "tú?",
+              "options": [
+                "estás",
+                "eres"
+              ],
+              "answer": 0,
+              "ru": "Где ты?",
+              "explain": "Где — **estar**.",
+              "say": "¿Dónde estás tú?"
+            },
+            {
+              "kind": "gap",
+              "before": "¿De dónde",
+              "after": "tú?",
+              "options": [
+                "estás",
+                "eres"
+              ],
+              "answer": 1,
+              "ru": "Откуда ты?",
+              "explain": "Откуда родом — **ser**.",
+              "say": "¿De dónde eres tú?"
+            },
+            {
+              "kind": "gap",
+              "before": "Ella",
+              "after": "abogada.",
+              "options": [
+                "está",
+                "es"
+              ],
+              "answer": 1,
+              "ru": "Она адвокат.",
+              "explain": "Профессия — **ser**.",
+              "say": "Ella es abogada."
+            },
+            {
+              "kind": "gap",
+              "before": "¿Cómo",
+              "after": "usted?",
+              "options": [
+                "está",
+                "es"
+              ],
+              "answer": 0,
+              "ru": "Как у Вас дела?",
+              "explain": "Самочувствие — **estar**. А **¿Cómo es usted?** — «Какой Вы человек?»",
+              "say": "¿Cómo está usted?"
+            },
+            {
+              "kind": "gap",
+              "before": "Ellos",
+              "after": "de Madrid.",
+              "options": [
+                "son",
+                "están"
+              ],
+              "answer": 0,
+              "ru": "Они из Мадрида.",
+              "explain": "Откуда родом — **ser**.",
+              "say": "Ellos son de Madrid."
+            },
+            {
+              "kind": "gap",
+              "before": "Madrid",
+              "after": "en España.",
+              "options": [
+                "es",
+                "está"
+              ],
+              "answer": 1,
+              "ru": "Мадрид ==находится== в Испании.",
+              "explain": "Место — **estar**, даже если оно не меняется.",
+              "say": "Madrid está en España."
+            },
+            {
+              "kind": "gap",
+              "before": "¿Quién",
+              "after": "él?",
+              "options": [
+                "es",
+                "está"
+              ],
+              "answer": 0,
+              "ru": "Кто он?",
+              "explain": "Кто это — **ser**.",
+              "say": "¿Quién es él?"
+            },
+            {
+              "kind": "gap",
+              "before": "Hoy",
+              "after": "bien.",
+              "options": [
+                "estoy",
+                "soy"
+              ],
+              "answer": 0,
+              "ru": "Сегодня у меня всё хорошо.",
+              "explain": "Как себя чувствуешь — **estar**.",
+              "say": "Hoy estoy bien."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verbs",
+      "icon": "🔁",
+      "short": "Глаголы",
+      "title": "Ещё пять: ir, venir, tener, decir, oír",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Эти глаголы тоже неправильные, но у каждого есть своя подсказка. Формы **мы** и **вы** у них почти обычные: tenemos, venís, decimos."
+        },
+        {
+          "type": "conj",
+          "verb": "ir",
+          "ru": "идти, ехать",
+          "sub": "основа **v-**, окончания почти как у -ar; «я» — ==voy==",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "v==oy==",
+              "ru": "я иду",
+              "say": "Yo voy."
+            },
+            {
+              "who": "tú",
+              "form": "v==as==",
+              "ru": "ты идёшь",
+              "say": "Tú vas."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "v==a==",
+              "ru": "он, она идёт; Вы идёте",
+              "say": "Él va."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "v==amos==",
+              "ru": "мы идём",
+              "say": "Nosotros vamos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "v==ais==",
+              "ru": "вы идёте",
+              "say": "Vosotros vais."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "v==an==",
+              "ru": "они идут; Вы идёте",
+              "say": "Ellos van."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "venir",
+          "ru": "приходить",
+          "sub": "e → ie, как у querer из урока 4; «я» — ==vengo==",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "==vengo==",
+              "ru": "я прихожу",
+              "say": "Yo vengo."
+            },
+            {
+              "who": "tú",
+              "form": "v==ie==nes",
+              "ru": "ты приходишь",
+              "say": "Tú vienes."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "v==ie==ne",
+              "ru": "он, она приходит; Вы прих__о__дите",
+              "say": "Él viene."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "venimos",
+              "ru": "мы приходим",
+              "say": "Nosotros venimos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "venís",
+              "ru": "вы прих__о__дите",
+              "say": "Vosotros venís."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "v==ie==nen",
+              "ru": "они приходят; Вы прих__о__дите",
+              "say": "Ellos vienen."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**ir** — идти или ехать **туда**, от себя. **venir** — приходить **сюда**, к тому, кто говорит.",
+          "examples": [
+            {
+              "es": "Voy allí.",
+              "ru": "Я иду туда."
+            },
+            {
+              "es": "Ellos van allí.",
+              "ru": "Они едут туда."
+            },
+            {
+              "es": "¿Vas allí hoy?",
+              "ru": "Ты едешь туда сегодня?"
+            },
+            {
+              "es": "Él viene aquí.",
+              "ru": "Он идёт сюда."
+            },
+            {
+              "es": "¿Vienes hoy?",
+              "ru": "Ты придёшь сегодня?"
+            },
+            {
+              "es": "¿Quién viene?",
+              "ru": "Кто придёт?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Тебя зовут, ты отвечаешь «Иду!» — по-испански **¡Voy!** Ты идёшь от себя, туда, где тот, кто зовёт.",
+            "**ir** — и «идти», и «ехать»: пешком или на машине — неважно.",
+            "Куда и откуда — со словами **a** и **de**: **Voy a casa.** — Я иду домой. **¿De dónde vienes?** — Откуда ты идёшь? Подробно — в уроке 6."
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "tener",
+          "ru": "иметь",
+          "sub": "e → ie, как у venir; «я» — ==tengo==",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "==tengo==",
+              "ru": "я имею",
+              "say": "Yo tengo."
+            },
+            {
+              "who": "tú",
+              "form": "t==ie==nes",
+              "ru": "ты имеешь",
+              "say": "Tú tienes."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "t==ie==ne",
+              "ru": "он, она имеет; Вы имеете",
+              "say": "Él tiene."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "tenemos",
+              "ru": "мы имеем",
+              "say": "Nosotros tenemos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "tenéis",
+              "ru": "вы имеете",
+              "say": "Vosotros tenéis."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "t==ie==nen",
+              "ru": "они имеют; Вы имеете",
+              "say": "Ellos tienen."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**tener** — иметь. По-русски чаще говорим «у меня есть» и «у меня нет».",
+          "examples": [
+            {
+              "es": "Tengo agua.",
+              "ru": "У меня есть вода."
+            },
+            {
+              "es": "¿Tienes pan?",
+              "ru": "У тебя есть хлеб?"
+            },
+            {
+              "es": "Ella tiene amigos aquí.",
+              "ru": "У неё здесь есть друзья."
+            },
+            {
+              "es": "No tenemos café.",
+              "ru": "У нас нет кофе."
+            },
+            {
+              "es": "Ellos no tienen casa.",
+              "ru": "У них нет дома."
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "decir",
+          "ru": "говорить, сказать",
+          "sub": "e → i, как у pedir из урока 4; «я» — ==digo==",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "==digo==",
+              "ru": "я говорю",
+              "say": "Yo digo."
+            },
+            {
+              "who": "tú",
+              "form": "d==i==ces",
+              "ru": "ты говоришь",
+              "say": "Tú dices."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "d==i==ce",
+              "ru": "он, она говорит; Вы говорите",
+              "say": "Él dice."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "decimos",
+              "ru": "мы говорим",
+              "say": "Nosotros decimos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "decís",
+              "ru": "вы говорите",
+              "say": "Vosotros decís."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "d==i==cen",
+              "ru": "они говорят; Вы говорите",
+              "say": "Ellos dicen."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**decir** — говорить, сказать что-то.",
+          "examples": [
+            {
+              "es": "¿Qué dices?",
+              "ru": "Что ты говоришь?"
+            },
+            {
+              "es": "Ella dice que sí.",
+              "ru": "Она говорит, что да."
+            },
+            {
+              "es": "Ellos dicen hola.",
+              "ru": "Они говорят «привет»."
+            },
+            {
+              "es": "Decimos gracias.",
+              "ru": "Мы говорим «спасибо»."
+            },
+            {
+              "es": "¿Qué dice usted?",
+              "ru": "Что Вы говорите?"
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "oír",
+          "ru": "слышать",
+          "sub": "«я» — ==oigo==; между гласными **i** превращается в **y**",
+          "rows": [
+            {
+              "who": "yo",
+              "form": "==oigo==",
+              "ru": "я слышу",
+              "say": "Yo oigo."
+            },
+            {
+              "who": "tú",
+              "form": "o==y==es",
+              "ru": "ты слышишь",
+              "say": "Tú oyes."
+            },
+            {
+              "who": "él, ella, usted",
+              "form": "o==y==e",
+              "ru": "он, она слышит; Вы слышите",
+              "say": "Él oye."
+            },
+            {
+              "who": "nosotros, nosotras",
+              "form": "o==í==mos",
+              "ru": "мы слышим",
+              "say": "Nosotros oímos."
+            },
+            {
+              "who": "vosotros, vosotras",
+              "form": "o==í==s",
+              "ru": "вы слышите",
+              "say": "Vosotros oís."
+            },
+            {
+              "who": "ellos, ellas, ustedes",
+              "form": "o==y==en",
+              "ru": "они слышат; Вы слышите",
+              "say": "Ellos oyen."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**oír** — слышать.",
+          "examples": [
+            {
+              "es": "No oigo.",
+              "ru": "Я не слышу."
+            },
+            {
+              "es": "¿Oyes bien?",
+              "ru": "Тебе хорошо слышно?"
+            },
+            {
+              "es": "Él no oye bien.",
+              "ru": "Он плохо слышит."
+            },
+            {
+              "es": "Oímos bien.",
+              "ru": "Мы хорошо слышим."
+            },
+            {
+              "es": "¿Qué oyes?",
+              "ru": "Что ты слышишь?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "**decir** — сказать что-то: ¿Qué dices? А **hablar** из урока 1 — говорить, разговаривать: Hablamos mucho.",
+            "**oír** — слышать, **escuchar** из урока 1 — слушать. В курсе oír переведено «слушать», но точнее — «слышать».",
+            "В курсе написано oir и oimos. Правильно — **oír** и **oímos**: знак показывает, что **í** — отдельный слог: o·__í__r, o·__í__·mos."
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Подсказка",
+          "items": [
+            "У четырёх глаголов «я» кончается на **-go**: ten==go==, ven==go==, di==go==, oi==go==. Как hago, salgo, traigo из урока 4."
+          ]
+        },
+        {
+          "type": "drill",
+          "title": "Попробуй сам",
+          "persons": [
+            "yo",
+            "tú",
+            "él|ella",
+            "usted",
+            "nosotros",
+            "vosotros",
+            "ellos|ellas",
+            "ustedes"
+          ],
+          "verbs": [
+            {
+              "es": "ir",
+              "ru": "идти, ехать",
+              "forms": [
+                "voy",
+                "vas",
+                "va",
+                "vamos",
+                "vais",
+                "van"
+              ],
+              "ruForms": [
+                "иду",
+                "идёшь",
+                "идёт",
+                "идём",
+                "идёте",
+                "идут"
+              ]
+            },
+            {
+              "es": "venir",
+              "ru": "приходить",
+              "forms": [
+                "vengo",
+                "vienes",
+                "viene",
+                "venimos",
+                "venís",
+                "vienen"
+              ],
+              "ruForms": [
+                "прихожу",
+                "приходишь",
+                "приходит",
+                "приходим",
+                "приходите",
+                "приходят"
+              ]
+            },
+            {
+              "es": "tener",
+              "ru": "иметь",
+              "forms": [
+                "tengo",
+                "tienes",
+                "tiene",
+                "tenemos",
+                "tenéis",
+                "tienen"
+              ],
+              "ruForms": [
+                "имею",
+                "имеешь",
+                "имеет",
+                "имеем",
+                "имеете",
+                "имеют"
+              ]
+            },
+            {
+              "es": "decir",
+              "ru": "говорить, сказать",
+              "forms": [
+                "digo",
+                "dices",
+                "dice",
+                "decimos",
+                "decís",
+                "dicen"
+              ],
+              "ruForms": [
+                "говорю",
+                "говоришь",
+                "говорит",
+                "говорим",
+                "говорите",
+                "говорят"
+              ]
+            },
+            {
+              "es": "oír",
+              "ru": "слышать",
+              "forms": [
+                "oigo",
+                "oyes",
+                "oye",
+                "oímos",
+                "oís",
+                "oyen"
+              ],
+              "ruForms": [
+                "слышу",
+                "слышишь",
+                "слышит",
+                "слышим",
+                "слышите",
+                "слышат"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "choice",
+              "q": "Тебя зовут из другой комнаты. Как ответить «Иду!»?",
+              "options": [
+                "¡Vengo!",
+                "¡Voy!"
+              ],
+              "answer": 1,
+              "explain": "Ты идёшь от себя — туда, где тот, кто зовёт. Это **ir**.",
+              "say": "¡Voy!"
+            },
+            {
+              "kind": "gap",
+              "before": "Ellos",
+              "after": "aquí.",
+              "options": [
+                "van",
+                "vienen"
+              ],
+              "answer": 1,
+              "ru": "Они ==приходят== сюда.",
+              "explain": "Сюда, к тому, кто говорит, — **venir**.",
+              "say": "Ellos vienen aquí."
+            },
+            {
+              "kind": "gap",
+              "before": "Nosotros",
+              "after": "allí.",
+              "options": [
+                "vamos",
+                "venimos"
+              ],
+              "answer": 0,
+              "ru": "Мы ==едем== туда.",
+              "explain": "Туда, от себя, — **ir**.",
+              "say": "Nosotros vamos allí."
+            },
+            {
+              "kind": "gap",
+              "before": "Yo no",
+              "after": "pan.",
+              "options": [
+                "tiene",
+                "tengo",
+                "tienes"
+              ],
+              "answer": 1,
+              "ru": "==У меня нет== хлеба.",
+              "explain": "«У меня есть», «у меня нет» — **tener**.",
+              "say": "Yo no tengo pan."
+            },
+            {
+              "kind": "gap",
+              "before": "Vosotros",
+              "after": "agua.",
+              "options": [
+                "tienen",
+                "tenemos",
+                "tenéis"
+              ],
+              "answer": 2,
+              "ru": "==У вас есть== вода.",
+              "say": "Vosotros tenéis agua."
+            },
+            {
+              "kind": "gap",
+              "before": "¿Qué",
+              "after": "tú?",
+              "options": [
+                "dices",
+                "dice",
+                "decís"
+              ],
+              "answer": 0,
+              "ru": "Что ты ==говоришь==?",
+              "say": "¿Qué dices tú?"
+            },
+            {
+              "kind": "gap",
+              "before": "Ella",
+              "after": "que sí.",
+              "options": [
+                "digo",
+                "dice",
+                "dicen"
+              ],
+              "answer": 1,
+              "ru": "Она ==говорит==, что да.",
+              "say": "Ella dice que sí."
+            },
+            {
+              "kind": "choice",
+              "q": "Какой глагол значит «слышать»?",
+              "options": [
+                "escuchar",
+                "oír"
+              ],
+              "answer": 1,
+              "explain": "**oír** — слышать, **escuchar** — слушать.",
+              "say": "oír"
+            },
+            {
+              "kind": "gap",
+              "before": "Nosotros no",
+              "after": "bien.",
+              "options": [
+                "oyen",
+                "oímos",
+                "oís"
+              ],
+              "answer": 1,
+              "ru": "Мы плохо ==слышим==.",
+              "say": "Nosotros no oímos bien."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "place",
+      "icon": "📍",
+      "short": "Здесь/там",
+      "title": "Здесь и там: aquí, ahí, allí",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "По-русски — «здесь» и «там». По-испански «там» бывает близко и далеко, поэтому слов три."
+        },
+        {
+          "type": "pairs",
+          "rows": [
+            {
+              "es": "aquí",
+              "ru": "здесь, сюда — рядом со мной"
+            },
+            {
+              "es": "ahí",
+              "ru": "там, туда — рядом с тобой, недалеко"
+            },
+            {
+              "es": "allí",
+              "ru": "там, туда — далеко от нас обоих"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**aquí** — рядом с тем, кто говорит.",
+          "examples": [
+            {
+              "es": "Estoy aquí.",
+              "ru": "Я здесь."
+            },
+            {
+              "es": "Ana está aquí.",
+              "ru": "Ана здесь."
+            },
+            {
+              "es": "Ellos vienen aquí.",
+              "ru": "Они приходят сюда."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**ahí** — рядом с собеседником. Это недалеко: место видно.",
+          "examples": [
+            {
+              "es": "¿Estás ahí?",
+              "ru": "Ты там? — по телефону"
+            },
+            {
+              "es": "¿Qué tienes ahí?",
+              "ru": "Что у тебя там?"
+            },
+            {
+              "es": "Pedro está ahí.",
+              "ru": "Педро там, рядом с тобой."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**allí** — далеко от обоих: на другой улице, в другом городе, в другой стране.",
+          "examples": [
+            {
+              "es": "María vive allí.",
+              "ru": "Мария живёт там."
+            },
+            {
+              "es": "Vamos allí.",
+              "ru": "Мы едем туда."
+            },
+            {
+              "es": "Ellos están allí.",
+              "ru": "Они там, далеко."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Каждое слово отвечает и на «где?», и на «куда?»: **Estoy aquí** — я здесь, **Vengo aquí** — я прихожу сюда.",
+            "Со словом **de** — «откуда»: **Soy de aquí** — я отсюда, местный. **Él es de allí** — он оттуда.",
+            "Ударение — на последний слог, там знак: aqu__í__, ah__í__, all__í__. В **ahí** буква h не читается: «аи»."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "choice",
+              "q": "Ключи у тебя в руке. Где они?",
+              "options": [
+                "aquí",
+                "ahí",
+                "allí"
+              ],
+              "answer": 0,
+              "explain": "Рядом с тобой — с тем, кто говорит, — **aquí**.",
+              "say": "aquí"
+            },
+            {
+              "kind": "choice",
+              "q": "Сумка стоит рядом с твоим собеседником. Где она?",
+              "options": [
+                "aquí",
+                "ahí",
+                "allí"
+              ],
+              "answer": 1,
+              "explain": "Рядом с собеседником — **ahí**.",
+              "say": "ahí"
+            },
+            {
+              "kind": "choice",
+              "q": "Твой брат живёт в другом городе. Где он?",
+              "options": [
+                "aquí",
+                "ahí",
+                "allí"
+              ],
+              "answer": 2,
+              "explain": "Далеко от вас обоих — **allí**.",
+              "say": "allí"
+            },
+            {
+              "kind": "gap",
+              "before": "Ellos vienen",
+              "after": "hoy.",
+              "options": [
+                "allí",
+                "aquí"
+              ],
+              "answer": 1,
+              "ru": "Сегодня они придут ==сюда==.",
+              "explain": "**aquí** — и «здесь», и «сюда».",
+              "say": "Ellos vienen aquí hoy."
+            },
+            {
+              "kind": "gap",
+              "before": "Vamos",
+              "after": "hoy.",
+              "options": [
+                "allí",
+                "aquí"
+              ],
+              "answer": 0,
+              "ru": "Сегодня мы едем ==туда==, далеко.",
+              "explain": "Туда, далеко, — **allí**.",
+              "say": "Vamos allí hoy."
+            },
+            {
+              "kind": "choice",
+              "q": "Ты звонишь другу и спрашиваешь: «Ты там?» Как сказать?",
+              "options": [
+                "¿Estás aquí?",
+                "¿Estás ahí?",
+                "¿Estás allí?"
+              ],
+              "answer": 1,
+              "explain": "Ты спрашиваешь о месте, где собеседник, — **ahí**.",
+              "say": "¿Estás ahí?"
+            },
+            {
+              "kind": "choice",
+              "q": "Как читается **ahí**?",
+              "options": [
+                "ахи",
+                "аи",
+                "аджи"
+              ],
+              "answer": 1,
+              "explain": "**h** не читается, ударение на **í**.",
+              "say": "ahí"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jobs",
+      "icon": "💼",
+      "short": "Профессии",
+      "title": "Профессии: он и она, один и много",
+      "blocks": [
+        {
+          "type": "pairs",
+          "rows": [
+            {
+              "es": "abogado",
+              "ru": "адвокат"
+            },
+            {
+              "es": "profesor",
+              "ru": "преподаватель"
+            },
+            {
+              "es": "traductor",
+              "ru": "переводчик"
+            },
+            {
+              "es": "programador",
+              "ru": "программист"
+            },
+            {
+              "es": "doctor",
+              "ru": "врач"
+            },
+            {
+              "es": "peluquero",
+              "ru": "парикмахер"
+            },
+            {
+              "es": "estudiante",
+              "ru": "студент"
+            },
+            {
+              "es": "economista",
+              "ru": "экономист"
+            },
+            {
+              "es": "cocinero",
+              "ru": "повар"
+            },
+            {
+              "es": "camarero",
+              "ru": "официант"
+            },
+            {
+              "es": "dependiente",
+              "ru": "продавец"
+            },
+            {
+              "es": "periodista",
+              "ru": "журналист"
+            },
+            {
+              "es": "maestro",
+              "ru": "учитель"
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Как и в русском, профессия бывает мужского и женского рода: учитель — учительница. Женский род получается по двум правилам."
+        },
+        {
+          "type": "rule",
+          "text": "Кончается на **-o** → меняем **o** на **a**.",
+          "examples": [
+            {
+              "es": "abogad==o== — abogad==a==",
+              "ru": "адвокат",
+              "say": "abogado, abogada"
+            },
+            {
+              "es": "maestr==o== — maestr==a==",
+              "ru": "учитель — учительница",
+              "say": "maestro, maestra"
+            },
+            {
+              "es": "camarer==o== — camarer==a==",
+              "ru": "официант — официантка",
+              "say": "camarero, camarera"
+            },
+            {
+              "es": "cociner==o== — cociner==a==",
+              "ru": "повар",
+              "say": "cocinero, cocinera"
+            },
+            {
+              "es": "peluquer==o== — peluquer==a==",
+              "ru": "парикмахер",
+              "say": "peluquero, peluquera"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Кончается на **согласную** → добавляем **a**.",
+          "examples": [
+            {
+              "es": "profesor — profesor==a==",
+              "ru": "преподаватель — преподавательница",
+              "say": "profesor, profesora"
+            },
+            {
+              "es": "doctor — doctor==a==",
+              "ru": "врач",
+              "say": "doctor, doctora"
+            },
+            {
+              "es": "traductor — traductor==a==",
+              "ru": "переводчик — переводчица",
+              "say": "traductor, traductora"
+            },
+            {
+              "es": "programador — programador==a==",
+              "ru": "программист",
+              "say": "programador, programadora"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Кончается на **-e** или **-ista** → слово не меняется. Кто это, видно по **él** и **ella**.",
+          "examples": [
+            {
+              "es": "Él es estudiante.",
+              "ru": "Он студент."
+            },
+            {
+              "es": "Ella es estudiante.",
+              "ru": "Она студентка."
+            },
+            {
+              "es": "Él es periodista.",
+              "ru": "Он журналист."
+            },
+            {
+              "es": "Ella es periodista.",
+              "ru": "Она журналистка."
+            },
+            {
+              "es": "Ella es economista.",
+              "ru": "Она экономист."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Исключение",
+          "items": [
+            "**dependiente** — продавец, а продавщица — **dependienta**."
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Много людей: на гласную → **+s**, на согласную → **+es**.",
+          "examples": [
+            {
+              "es": "Somos estudiante==s==.",
+              "ru": "Мы студенты."
+            },
+            {
+              "es": "Ellos son camarero==s==.",
+              "ru": "Они официанты."
+            },
+            {
+              "es": "Ellas son periodista==s==.",
+              "ru": "Они журналистки."
+            },
+            {
+              "es": "Vosotros sois profesor==es==.",
+              "ru": "Вы преподаватели. (друзьям)"
+            },
+            {
+              "es": "Ellos son doctor==es==.",
+              "ru": "Они врачи."
+            },
+            {
+              "es": "Ellas son traductora==s==.",
+              "ru": "Они переводчицы."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Женщины и хотя бы один мужчина — мужской род, как с **nosotros**: **Ana y Pedro son abogados.**",
+            "Профессию называют просто, как в русском: **Soy profesor.** — Я преподаватель. Не нужно лишних слов, как «a» в английском «I am a teacher»."
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Спросить о профессии — **qué** + **ser**. Дословно: «Что ты есть?»",
+          "examples": [
+            {
+              "es": "¿Qué eres?",
+              "ru": "Кто ты по профессии?"
+            },
+            {
+              "es": "¿Qué es él?",
+              "ru": "Кем он работает?"
+            },
+            {
+              "es": "¿Qué es usted?",
+              "ru": "Кто Вы по профессии?"
+            },
+            {
+              "es": "¿Qué son ellos?",
+              "ru": "Кто они по профессии?"
+            },
+            {
+              "es": "Soy programador.",
+              "ru": "Я программист."
+            },
+            {
+              "es": "Somos cocineros.",
+              "ru": "Мы повара."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Порядок слов",
+          "items": [
+            "Сначала вопросительное слово, сразу за ним глагол, местоимение — в конце: **¿Qué eres tú?**, **¿Qué son ellos?**",
+            "В курсе — **¿Qué tú eres?** и **¿Qué ellos son?** Так говорят на Кубе и в Пуэрто-Рико. Тебя поймут, но обычно глагол стоит сразу после qué.",
+            "В разговоре ещё спрашивают **¿En qué trabajas?** — Кем ты работаешь? (trabajar — из урока 1)"
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "choice",
+              "q": "Она — преподаватель. Как сказать?",
+              "options": [
+                "Ella es profesor.",
+                "Ella es profesora.",
+                "Ella es profesoras."
+              ],
+              "answer": 1,
+              "explain": "**profesor** кончается на согласную → **+a**.",
+              "say": "Ella es profesora."
+            },
+            {
+              "kind": "choice",
+              "q": "Он журналист. Как сказать?",
+              "options": [
+                "Él es periodisto.",
+                "Él es periodista."
+              ],
+              "answer": 1,
+              "explain": "**-ista** не меняется: и он, и она — **periodista**.",
+              "say": "Él es periodista."
+            },
+            {
+              "kind": "choice",
+              "q": "**Ellos son …** — «Они преподаватели». Какое слово?",
+              "options": [
+                "profesors",
+                "profesores"
+              ],
+              "answer": 1,
+              "explain": "На согласную → **+es**.",
+              "say": "Ellos son profesores."
+            },
+            {
+              "kind": "choice",
+              "q": "Мы официантки. Как сказать?",
+              "options": [
+                "Nosotras somos camareros.",
+                "Nosotras somos camareras.",
+                "Nosotras somos camarera."
+              ],
+              "answer": 1,
+              "explain": "Женщины, и их много: camarer**a** + **s**.",
+              "say": "Nosotras somos camareras."
+            },
+            {
+              "kind": "choice",
+              "q": "Ана и Педро — адвокаты. Как сказать?",
+              "options": [
+                "Ana y Pedro son abogados.",
+                "Ana y Pedro son abogadas."
+              ],
+              "answer": 0,
+              "explain": "Есть хотя бы один мужчина — мужской род.",
+              "say": "Ana y Pedro son abogados."
+            },
+            {
+              "kind": "choice",
+              "q": "Как спросить «Кто ты по профессии?»",
+              "options": [
+                "¿Quién eres?",
+                "¿Qué eres?",
+                "¿Dónde estás?"
+              ],
+              "answer": 1,
+              "explain": "**¿Quién eres?** — «Кто ты?»: имя, что за человек. О профессии спрашивают с **qué**.",
+              "say": "¿Qué eres?"
+            },
+            {
+              "kind": "gap",
+              "before": "¿Qué",
+              "after": "ellos?",
+              "options": [
+                "están",
+                "son",
+                "sois"
+              ],
+              "answer": 1,
+              "ru": "Кто они по профессии?",
+              "explain": "О профессии — **ser**: ¿Qué son ellos?",
+              "say": "¿Qué son ellos?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases",
+      "icon": "💬",
+      "short": "Фразы",
+      "title": "Строим фразы",
+      "blocks": [
+        {
+          "type": "pattern",
+          "mark": "✅",
+          "title": "Утверждение",
+          "text": "Как в уроке 1: **кто** + **глагол**, а дальше — кем, где, что.",
+          "tiles": [
+            {
+              "t": "Yo",
+              "role": "who"
+            },
+            {
+              "t": "soy",
+              "role": "verb"
+            },
+            {
+              "t": "profesor",
+              "role": "obj",
+              "cap": "кем"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "Yo soy profesor.",
+              "ru": "Я преподаватель."
+            },
+            {
+              "es": "Él está aquí.",
+              "ru": "Он здесь."
+            },
+            {
+              "es": "Nosotros somos de Moscú.",
+              "ru": "Мы из Москвы."
+            },
+            {
+              "es": "Ellas están en casa.",
+              "ru": "Они дома."
+            },
+            {
+              "es": "Tú tienes agua.",
+              "ru": "У тебя есть вода."
+            },
+            {
+              "es": "Ellos van allí.",
+              "ru": "Они едут туда."
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "❌",
+          "title": "Отрицание",
+          "text": "**no** — прямо перед глаголом.",
+          "tiles": [
+            {
+              "t": "Yo",
+              "role": "who"
+            },
+            {
+              "t": "no",
+              "role": "neg"
+            },
+            {
+              "t": "soy",
+              "role": "verb"
+            },
+            {
+              "t": "camarero",
+              "role": "obj",
+              "cap": "кем"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "Yo no soy camarero.",
+              "ru": "Я не официант."
+            },
+            {
+              "es": "Ella no está aquí.",
+              "ru": "Её здесь нет."
+            },
+            {
+              "es": "No tengo pan.",
+              "ru": "У меня нет хлеба."
+            },
+            {
+              "es": "Él no viene hoy.",
+              "ru": "Он сегодня не придёт."
+            },
+            {
+              "es": "No oigo bien.",
+              "ru": "Я плохо слышу."
+            },
+            {
+              "es": "Nosotros no vamos allí.",
+              "ru": "Мы туда не едем."
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "❓",
+          "title": "Вопрос",
+          "text": "Слова те же, что в утверждении, а вокруг — знаки **¿…?**",
+          "tiles": [
+            {
+              "t": "¿",
+              "role": "mark"
+            },
+            {
+              "t": "Tú",
+              "role": "who"
+            },
+            {
+              "t": "eres",
+              "role": "verb"
+            },
+            {
+              "t": "estudiante",
+              "role": "obj",
+              "cap": "кем"
+            },
+            {
+              "t": "?",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¿Tú eres estudiante?",
+              "ru": "Ты студент?"
+            },
+            {
+              "es": "¿Estás en casa?",
+              "ru": "Ты дома?"
+            },
+            {
+              "es": "¿Tienes pan?",
+              "ru": "У тебя есть хлеб?"
+            },
+            {
+              "es": "¿Usted es doctor?",
+              "ru": "Вы врач?"
+            },
+            {
+              "es": "¿Vienes hoy?",
+              "ru": "Ты придёшь сегодня?"
+            },
+            {
+              "es": "¿Vosotros vais allí?",
+              "ru": "Вы едете туда? (друзьям)"
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "🔍",
+          "title": "Вопрос со словом",
+          "text": "Вопросительное слово — первое, сразу за ним глагол. Кто — в конце, а можно и совсем без него.",
+          "tiles": [
+            {
+              "t": "¿",
+              "role": "mark"
+            },
+            {
+              "t": "Dónde",
+              "role": "q"
+            },
+            {
+              "t": "está",
+              "role": "verb"
+            },
+            {
+              "t": "él",
+              "role": "who"
+            },
+            {
+              "t": "?",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¿Dónde está él?",
+              "ru": "Где он?"
+            },
+            {
+              "es": "¿Qué eres tú?",
+              "ru": "Кто ты по профессии?"
+            },
+            {
+              "es": "¿Cómo está usted?",
+              "ru": "Как у Вас дела?"
+            },
+            {
+              "es": "¿De dónde son ellos?",
+              "ru": "Откуда они?"
+            },
+            {
+              "es": "¿Qué dices?",
+              "ru": "Что ты говоришь?"
+            },
+            {
+              "es": "¿Quién viene?",
+              "ru": "Кто придёт?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Совет",
+          "items": [
+            "В курсе местоимение ставят перед глаголом: **¿Dónde tú estás?** Так говорят на Кубе и в Пуэрто-Рико. Обычный порядок — **¿Dónde estás tú?**",
+            "Ответ «нет» — с двумя **no**: первое — «нет», второе — «не»."
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "Soy profesor.",
+              "ru": "Я преподаватель."
+            },
+            {
+              "es": "Estoy aquí.",
+              "ru": "Я здесь."
+            },
+            {
+              "es": "¿Vienes?",
+              "ru": "Ты придёшь?"
+            },
+            {
+              "es": "Sí, soy de aquí.",
+              "ru": "Да, я местный."
+            },
+            {
+              "es": "No, no estoy en casa.",
+              "ru": "Нет, я не дома."
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "title": "Собери фразу",
+          "items": [
+            {
+              "kind": "build",
+              "ru": "Я преподаватель.",
+              "answer": [
+                "Yo",
+                "soy",
+                "profesor"
+              ],
+              "extra": [
+                "estoy",
+                "es"
+              ],
+              "say": "Yo soy profesor."
+            },
+            {
+              "kind": "build",
+              "ru": "Где ты?",
+              "answer": [
+                "Dónde",
+                "estás"
+              ],
+              "extra": [
+                "eres",
+                "está"
+              ],
+              "question": true,
+              "say": "¿Dónde estás?"
+            },
+            {
+              "kind": "build",
+              "ru": "Её нет дома.",
+              "answer": [
+                "Ella",
+                "no",
+                "está",
+                "en",
+                "casa"
+              ],
+              "extra": [
+                "es"
+              ],
+              "say": "Ella no está en casa."
+            },
+            {
+              "kind": "build",
+              "ru": "Мы из Москвы.",
+              "answer": [
+                "Nosotros",
+                "somos",
+                "de",
+                "Moscú"
+              ],
+              "extra": [
+                "estamos",
+                "son"
+              ],
+              "say": "Nosotros somos de Moscú."
+            },
+            {
+              "kind": "build",
+              "ru": "У тебя есть вода?",
+              "answer": [
+                "Tienes",
+                "agua"
+              ],
+              "extra": [
+                "tiene",
+                "tengo"
+              ],
+              "question": true,
+              "say": "¿Tienes agua?"
+            },
+            {
+              "kind": "build",
+              "ru": "Они едут туда.",
+              "answer": [
+                "Ellos",
+                "van",
+                "allí"
+              ],
+              "extra": [
+                "vienen",
+                "aquí"
+              ],
+              "say": "Ellos van allí."
+            },
+            {
+              "kind": "build",
+              "ru": "Кто ты по профессии?",
+              "answer": [
+                "Qué",
+                "eres",
+                "tú"
+              ],
+              "extra": [
+                "quién",
+                "estás"
+              ],
+              "question": true,
+              "say": "¿Qué eres tú?"
+            },
+            {
+              "kind": "build",
+              "ru": "Я плохо слышу.",
+              "answer": [
+                "No",
+                "oigo",
+                "bien"
+              ],
+              "extra": [
+                "oye",
+                "oyes"
+              ],
+              "say": "No oigo bien."
+            },
+            {
+              "kind": "build",
+              "ru": "Что он говорит?",
+              "answer": [
+                "Qué",
+                "dice",
+                "él"
+              ],
+              "extra": [
+                "dices",
+                "digo"
+              ],
+              "question": true,
+              "say": "¿Qué dice él?"
+            },
+            {
+              "kind": "build",
+              "ru": "Она врач.",
+              "answer": [
+                "Ella",
+                "es",
+                "doctora"
+              ],
+              "extra": [
+                "doctor",
+                "está"
+              ],
+              "say": "Ella es doctora."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "icon": "📋",
+      "short": "Итог",
+      "title": "Шпаргалка",
+      "blocks": [
+        {
+          "type": "sheet",
+          "cards": [
+            {
+              "kind": "table",
+              "icon": "🧍",
+              "title": "Ser и estar",
+              "cols": [
+                "ser",
+                "estar"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "==soy=="
+                  },
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "est==oy=="
+                  }
+                ],
+                [
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "==eres=="
+                  },
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "est==á==s"
+                  }
+                ],
+                [
+                  {
+                    "who": "él, ella, usted",
+                    "ru": "он, она, Вы",
+                    "form": "==es=="
+                  },
+                  {
+                    "who": "él, ella, usted",
+                    "ru": "он, она, Вы",
+                    "form": "est==á=="
+                  }
+                ],
+                [
+                  {
+                    "who": "nosotros, nosotras",
+                    "ru": "мы",
+                    "form": "==somos=="
+                  },
+                  {
+                    "who": "nosotros, nosotras",
+                    "ru": "мы",
+                    "form": "estamos"
+                  }
+                ],
+                [
+                  {
+                    "who": "vosotros, vosotras",
+                    "ru": "вы",
+                    "form": "==sois=="
+                  },
+                  {
+                    "who": "vosotros, vosotras",
+                    "ru": "вы",
+                    "form": "estáis"
+                  }
+                ],
+                [
+                  {
+                    "who": "ellos, ellas, ustedes",
+                    "ru": "они, Вы",
+                    "form": "==son=="
+                  },
+                  {
+                    "who": "ellos, ellas, ustedes",
+                    "ru": "они, Вы",
+                    "form": "est==á==n"
+                  }
+                ]
+              ],
+              "note": "**usted** — как **él**, **ustedes** — как **ellos**."
+            },
+            {
+              "kind": "formulas",
+              "icon": "⚖️",
+              "title": "Ser или estar",
+              "rows": [
+                {
+                  "mark": "✅",
+                  "tiles": [
+                    {
+                      "t": "Soy",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "profesor",
+                      "role": "obj"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Я преподаватель — кто"
+                },
+                {
+                  "mark": "✅",
+                  "tiles": [
+                    {
+                      "t": "Soy",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "de Moscú",
+                      "role": "obj"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Я из Москвы — откуда"
+                },
+                {
+                  "mark": "✅",
+                  "tiles": [
+                    {
+                      "t": "Estoy",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "aquí",
+                      "role": "obj"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Я здесь — где"
+                },
+                {
+                  "mark": "✅",
+                  "tiles": [
+                    {
+                      "t": "Estoy",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "bien",
+                      "role": "obj"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "У меня всё хорошо — как"
+                },
+                {
+                  "mark": "❓",
+                  "tiles": [
+                    {
+                      "t": "¿",
+                      "role": "mark"
+                    },
+                    {
+                      "t": "Qué",
+                      "role": "q"
+                    },
+                    {
+                      "t": "eres",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "?",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Кто ты по профессии?"
+                },
+                {
+                  "mark": "❓",
+                  "tiles": [
+                    {
+                      "t": "¿",
+                      "role": "mark"
+                    },
+                    {
+                      "t": "De dónde",
+                      "role": "q"
+                    },
+                    {
+                      "t": "eres",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "?",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Откуда ты?"
+                },
+                {
+                  "mark": "❓",
+                  "tiles": [
+                    {
+                      "t": "¿",
+                      "role": "mark"
+                    },
+                    {
+                      "t": "Dónde",
+                      "role": "q"
+                    },
+                    {
+                      "t": "estás",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "?",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Где ты?"
+                },
+                {
+                  "mark": "❓",
+                  "tiles": [
+                    {
+                      "t": "¿",
+                      "role": "mark"
+                    },
+                    {
+                      "t": "Cómo",
+                      "role": "q"
+                    },
+                    {
+                      "t": "estás",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "?",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Как дела?"
+                }
+              ],
+              "note": "**Где** и **как** — estar. **Кто**, **кем**, **откуда** — ser."
+            },
+            {
+              "kind": "table",
+              "icon": "🚶",
+              "title": "Ir, venir, tener",
+              "cols": [
+                "ir",
+                "venir",
+                "tener"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "v==oy=="
+                  },
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "==vengo=="
+                  },
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "==tengo=="
+                  }
+                ],
+                [
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "v==as=="
+                  },
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "v==ie==nes"
+                  },
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "t==ie==nes"
+                  }
+                ],
+                [
+                  {
+                    "who": "él, usted",
+                    "ru": "он, Вы",
+                    "form": "v==a=="
+                  },
+                  {
+                    "who": "él, usted",
+                    "ru": "он, Вы",
+                    "form": "v==ie==ne"
+                  },
+                  {
+                    "who": "él, usted",
+                    "ru": "он, Вы",
+                    "form": "t==ie==ne"
+                  }
+                ],
+                [
+                  {
+                    "who": "nosotros",
+                    "ru": "мы",
+                    "form": "v==amos=="
+                  },
+                  {
+                    "who": "nosotros",
+                    "ru": "мы",
+                    "form": "venimos"
+                  },
+                  {
+                    "who": "nosotros",
+                    "ru": "мы",
+                    "form": "tenemos"
+                  }
+                ],
+                [
+                  {
+                    "who": "vosotros",
+                    "ru": "вы",
+                    "form": "v==ais=="
+                  },
+                  {
+                    "who": "vosotros",
+                    "ru": "вы",
+                    "form": "venís"
+                  },
+                  {
+                    "who": "vosotros",
+                    "ru": "вы",
+                    "form": "tenéis"
+                  }
+                ],
+                [
+                  {
+                    "who": "ellos, ustedes",
+                    "ru": "они, Вы",
+                    "form": "v==an=="
+                  },
+                  {
+                    "who": "ellos, ustedes",
+                    "ru": "они, Вы",
+                    "form": "v==ie==nen"
+                  },
+                  {
+                    "who": "ellos, ustedes",
+                    "ru": "они, Вы",
+                    "form": "t==ie==nen"
+                  }
+                ]
+              ],
+              "note": "**ir** — туда, **venir** — сюда. **Tengo agua** — у меня есть вода."
+            },
+            {
+              "kind": "table",
+              "icon": "💬",
+              "title": "Decir, oír",
+              "cols": [
+                "decir",
+                "oír"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "==digo=="
+                  },
+                  {
+                    "who": "yo",
+                    "ru": "я",
+                    "form": "==oigo=="
+                  }
+                ],
+                [
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "d==i==ces"
+                  },
+                  {
+                    "who": "tú",
+                    "ru": "ты",
+                    "form": "o==y==es"
+                  }
+                ],
+                [
+                  {
+                    "who": "él, ella, usted",
+                    "ru": "он, она, Вы",
+                    "form": "d==i==ce"
+                  },
+                  {
+                    "who": "él, ella, usted",
+                    "ru": "он, она, Вы",
+                    "form": "o==y==e"
+                  }
+                ],
+                [
+                  {
+                    "who": "nosotros, nosotras",
+                    "ru": "мы",
+                    "form": "decimos"
+                  },
+                  {
+                    "who": "nosotros, nosotras",
+                    "ru": "мы",
+                    "form": "o==í==mos"
+                  }
+                ],
+                [
+                  {
+                    "who": "vosotros, vosotras",
+                    "ru": "вы",
+                    "form": "decís"
+                  },
+                  {
+                    "who": "vosotros, vosotras",
+                    "ru": "вы",
+                    "form": "o==í==s"
+                  }
+                ],
+                [
+                  {
+                    "who": "ellos, ellas, ustedes",
+                    "ru": "они, Вы",
+                    "form": "d==i==cen"
+                  },
+                  {
+                    "who": "ellos, ellas, ustedes",
+                    "ru": "они, Вы",
+                    "form": "o==y==en"
+                  }
+                ]
+              ],
+              "note": "«Я» на **-go**: tengo, vengo, digo, oigo."
+            },
+            {
+              "kind": "pairs",
+              "icon": "📍",
+              "title": "Слова урока",
+              "rows": [
+                {
+                  "es": "aquí",
+                  "ru": "здесь, сюда — у меня"
+                },
+                {
+                  "es": "ahí",
+                  "ru": "там, туда — у тебя, недалеко"
+                },
+                {
+                  "es": "allí",
+                  "ru": "там, туда — далеко"
+                },
+                {
+                  "es": "maestr==o== → maestr==a==",
+                  "ru": "на -o: o → a"
+                },
+                {
+                  "es": "profesor → profesor==a==",
+                  "ru": "на согласную: +a"
+                },
+                {
+                  "es": "estudiante, periodista",
+                  "ru": "он и она — одинаково"
+                },
+                {
+                  "es": "maestro==s==, profesor==es==",
+                  "ru": "много: +s, после согласной +es"
+                }
+              ],
+              "note": "О профессии: **¿Qué eres?** — **Soy profesor.**"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

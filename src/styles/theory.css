@@ -462,15 +462,16 @@
 /* Пары «испанский — русский» (местоимения) */
 .th-pairs {
   display: grid;
-  gap: 0.2rem;
+  grid-template-columns: fit-content(58%) minmax(0, 1fr);
+  gap: 0.2rem 0.6rem;
   margin: 0 0 0.9rem;
 }
 
 .th-pair {
   display: grid;
-  grid-template-columns: 8.4rem minmax(0, 1fr);
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
   align-items: center;
-  gap: 0.6rem;
   padding: 0.3rem 0.45rem;
   border-radius: 10px;
 }
@@ -634,6 +635,17 @@
   color: var(--p-word);
   background: rgba(var(--p-word-rgb), 0.1);
   border: 1px solid rgba(var(--p-word-rgb), 0.32);
+}
+
+.th-ftile--q {
+  color: var(--p-know);
+  background: rgba(var(--p-know-rgb), 0.12);
+  border: 1px solid rgba(var(--p-know-rgb), 0.38);
+}
+.th-ftile--obj {
+  color: var(--p-soft);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.16);
 }
 
 .th-fcap {
@@ -1153,7 +1165,7 @@
 /* Таблица «кто + окончание»: один | несколько */
 .th-tbl {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(var(--cols, 2), minmax(0, 1fr));
   gap: 0.35rem;
 }
 
@@ -1313,5 +1325,78 @@
   .is-shake,
   .th-say.is-playing .th-say-icon {
     animation: none;
+  }
+}
+
+/* Пропуск во фразе: «Yo [___] en casa.» */
+.th-gap-line {
+  margin: 0 0 0.25rem;
+  font-size: 1.12rem;
+  font-weight: 800;
+  line-height: 1.45;
+  color: var(--p-word);
+}
+
+.th-gap-slot {
+  display: inline-block;
+  min-width: 3.2rem;
+  border-bottom: 2px dashed rgba(var(--p-learn-rgb), 0.65);
+  color: var(--p-muted);
+  text-align: center;
+}
+.th-gap-slot.is-filled {
+  min-width: 0;
+  border-bottom-color: transparent;
+  color: var(--p-learn);
+}
+
+.th-gap-ru {
+  margin: 0 0 0.6rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--p-muted);
+}
+
+/* Шпаргалка: список «испанское — русское» */
+.th-cpairs {
+  display: grid;
+  grid-template-columns: fit-content(60%) minmax(0, 1fr);
+  gap: 0.25rem 0.7rem;
+}
+
+.th-cpair {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
+  align-items: baseline;
+  padding: 0.32rem 0.5rem;
+  border-radius: 10px;
+  background: rgba(var(--p-word-rgb), 0.05);
+}
+
+.th-cpair-es {
+  font-weight: 800;
+  color: var(--p-word);
+}
+
+.th-cpair-ru {
+  font-size: 0.86rem;
+  color: var(--p-soft);
+}
+
+/* Переход к разделу из «Разбора ошибок» */
+.th-section.is-flash {
+  animation: th-flash 1.6s ease;
+}
+
+@keyframes th-flash {
+  0%,
+  35% {
+    border-color: rgba(var(--p-learn-rgb), 0.85);
+    box-shadow: 0 0 0 3px rgba(var(--p-learn-rgb), 0.25);
+  }
+  100% {
+    border-color: rgba(var(--p-accent-rgb), 0.16);
+    box-shadow: none;
   }
 }

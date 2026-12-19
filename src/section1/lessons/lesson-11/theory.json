@@ -1,0 +1,1765 @@
+{
+  "lessonNumber": 11,
+  "title": "Me gusta — мне нравится",
+  "intro": "Как сказать «мне нравится», «я обожаю», «мне хочется», «у меня болит». В испанском это устроено как в русском: «**мне** нравится **музыка**». Разберём местоимения «кому» (me, te, le…), gusta и gustan, родственные глаголы и уточнение «a mí, a José». Испанские примеры со значком 🔊 можно послушать.",
+  "sections": [
+    {
+      "id": "pron",
+      "icon": "👉",
+      "short": "Кому",
+      "title": "Кому нравится: me, te, le…",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "По-русски мы говорим «**мне** нравится», а не «я нравлюсь». В испанском так же: тот, кому нравится, стоит в форме «кому?». Для этого есть короткие местоимения:"
+        },
+        {
+          "type": "pairs",
+          "rows": [
+            {
+              "es": "me",
+              "ru": "мне"
+            },
+            {
+              "es": "te",
+              "ru": "тебе"
+            },
+            {
+              "es": "le",
+              "ru": "ему, ей; Вам — вежливо, одному"
+            },
+            {
+              "es": "nos",
+              "ru": "нам"
+            },
+            {
+              "es": "os",
+              "ru": "вам — друзьям"
+            },
+            {
+              "es": "les",
+              "ru": "им; Вам — вежливо, нескольким"
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "gustar",
+          "ru": "нравиться",
+          "sub": "**кому** + gusta + **что**",
+          "rows": [
+            {
+              "who": "me",
+              "form": "gusta el café",
+              "ru": "мне нравится кофе",
+              "say": "Me gusta el café."
+            },
+            {
+              "who": "te",
+              "form": "gusta bailar",
+              "ru": "тебе нравится танцевать",
+              "say": "Te gusta bailar."
+            },
+            {
+              "who": "le",
+              "form": "gusta leer",
+              "ru": "ему (ей, Вам) нравится читать",
+              "say": "Le gusta leer."
+            },
+            {
+              "who": "nos",
+              "form": "gusta el deporte",
+              "ru": "нам нравится спорт",
+              "say": "Nos gusta el deporte."
+            },
+            {
+              "who": "os",
+              "form": "gusta viajar",
+              "ru": "вам нравится путешествовать",
+              "say": "Os gusta viajar."
+            },
+            {
+              "who": "les",
+              "form": "gusta cantar",
+              "ru": "им (Вам) нравится петь",
+              "say": "Les gusta cantar."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "**Me gusta** — это «мне нравится». Слова **yo** тут нет: «yo me gusta» — частая ошибка.",
+            "**le** — и «ему», и «ей», и вежливое «Вам». **les** — «им» и «Вам» нескольким. Обычно из разговора понятно, о ком речь, а если нет — уточняют: a él, a ella, a usted (раздел «A mí»).",
+            "Местоимение стоит **перед** глаголом: **Me** gusta. А **no** — ещё раньше: **No me** gusta."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "choice",
+              "q": "Как сказать «мне нравится»?",
+              "options": [
+                "me gusta",
+                "yo gusta",
+                "yo me gusta"
+              ],
+              "answer": 0,
+              "explain": "«Мне» — **me**. Слово yo тут не нужно.",
+              "say": "Me gusta."
+            },
+            {
+              "kind": "choice",
+              "q": "«Тебе нравится» — это…",
+              "options": [
+                "tú gusta",
+                "le gusta",
+                "te gusta"
+              ],
+              "answer": 2,
+              "say": "Te gusta."
+            },
+            {
+              "kind": "choice",
+              "q": "Какое местоимение значит «им»?",
+              "options": [
+                "le",
+                "les",
+                "nos"
+              ],
+              "answer": 1,
+              "explain": "**les** — им (и вежливое «Вам» нескольким).",
+              "say": "Les gusta."
+            },
+            {
+              "kind": "choice",
+              "q": "Ты спрашиваешь друзей: «Вам нравится?» Какое местоимение?",
+              "options": [
+                "os",
+                "les",
+                "nos"
+              ],
+              "answer": 0,
+              "explain": "Друзьям — **os**, как vosotros. **les** — вежливо, нескольким.",
+              "say": "¿Os gusta?"
+            },
+            {
+              "kind": "choice",
+              "q": "Вежливо, одному человеку: «Вам нравится?»",
+              "options": [
+                "¿Os gusta?",
+                "¿Le gusta?",
+                "¿Te gusta?"
+              ],
+              "answer": 1,
+              "explain": "С usted — **le**, как с él.",
+              "say": "¿Le gusta?"
+            },
+            {
+              "kind": "choice",
+              "q": "Как сказать «нам нравится»?",
+              "options": [
+                "nosotros gusta",
+                "os gusta",
+                "nos gusta"
+              ],
+              "answer": 2,
+              "say": "Nos gusta."
+            },
+            {
+              "kind": "choice",
+              "q": "**Le gusta** может значить…",
+              "options": [
+                "только «ему нравится»",
+                "«ему», «ей» или «Вам нравится»",
+                "«им нравится»"
+              ],
+              "answer": 1,
+              "explain": "**le** — и ему, и ей, и вежливое «Вам». Кто именно — понятно из разговора.",
+              "say": "Le gusta."
+            },
+            {
+              "kind": "choice",
+              "q": "Какая фраза **неверная**?",
+              "options": [
+                "Me gusta bailar.",
+                "Yo me gusta bailar.",
+                "Te gusta bailar."
+              ],
+              "answer": 1,
+              "explain": "Нужно просто **Me gusta bailar.** — «мне нравится танцевать». yo тут лишнее.",
+              "say": "Me gusta bailar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gusta",
+      "icon": "❤️",
+      "short": "Gusta",
+      "title": "Gusta или gustan",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Главная идея урока: глагол смотрит не на того, **кому** нравится, а на то, **что** нравится. В русском так же: «мне нрав==ится== фильм» — «мне нрав==ятся== фильмы»."
+        },
+        {
+          "type": "rule",
+          "text": "Нравится **одна** вещь — **gusta**.",
+          "examples": [
+            {
+              "es": "Me gust==a== el café.",
+              "ru": "Мне нравится кофе."
+            },
+            {
+              "es": "¿Te gust==a== la música?",
+              "ru": "Тебе нравится музыка?"
+            },
+            {
+              "es": "Nos gust==a== el deporte.",
+              "ru": "Нам нравится спорт."
+            },
+            {
+              "es": "Le gust==a== la película.",
+              "ru": "Ему нравится фильм."
+            },
+            {
+              "es": "Les gust==a== la carne.",
+              "ru": "Им нравится мясо."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Нравится **много** — слово во множественном числе — **gustan**.",
+          "examples": [
+            {
+              "es": "Me gust==an== las verduras.",
+              "ru": "Мне нравятся овощи."
+            },
+            {
+              "es": "¿Te gust==an== las películas?",
+              "ru": "Тебе нравятся фильмы?"
+            },
+            {
+              "es": "Nos gust==an== los pasteles.",
+              "ru": "Нам нравятся пирожные."
+            },
+            {
+              "es": "Les gust==an== los coches.",
+              "ru": "Им нравятся машины."
+            },
+            {
+              "es": "Le gust==an== las matemáticas.",
+              "ru": "Ему нравится математика."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Нравится **делать** что-то (после gusta — глагол) — всегда **gusta**, даже если глаголов несколько.",
+          "examples": [
+            {
+              "es": "Me gust==a== bailar.",
+              "ru": "Мне нравится танцевать."
+            },
+            {
+              "es": "Les gust==a== leer.",
+              "ru": "Им нравится читать."
+            },
+            {
+              "es": "Nos gust==a== viajar.",
+              "ru": "Нам нравится путешествовать."
+            },
+            {
+              "es": "¿Te gust==a== cantar?",
+              "ru": "Тебе нравится петь?"
+            },
+            {
+              "es": "Le gust==a== bailar y cantar.",
+              "ru": "Ей нравится танцевать и петь."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "Глагол не смотрит на «кому»: **Nos gusta** el café — нас много, а кофе один. **Me gustan** las verduras — я один, а овощей много.",
+            "Перед вещью нужен артикль: **Me gusta el café.** Просто «me gusta café» не говорят.",
+            "Смотри на испанское слово, а не на русское: **las matemáticas** — множественное число, поэтому Le gust**an** las matemáticas — «ему нравится математика»."
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "В прошедшем — так же: одно — **gustó**, много — **gustaron**. Это обычное прошедшее на -ar из урока 8: habló — hablaron.",
+          "examples": [
+            {
+              "es": "Me gust==ó== la excursión.",
+              "ru": "Мне понравилась экскурсия."
+            },
+            {
+              "es": "No les gust==aron== las verduras.",
+              "ru": "Им не понравились овощи."
+            },
+            {
+              "es": "¿Te gust==ó== la película?",
+              "ru": "Тебе понравился фильм?"
+            },
+            {
+              "es": "Nos gust==aron== los pasteles.",
+              "ru": "Нам понравились пирожные."
+            },
+            {
+              "es": "¿Os gust==ó== bailar?",
+              "ru": "Вам понравилось танцевать? (друзьям)"
+            },
+            {
+              "es": "Me encant==ó== el concierto.",
+              "ru": "Мне очень понравился концерт."
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "title": "Попробуй сам: gusta или gustan",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "Me",
+              "after": "el café.",
+              "options": [
+                "gusta",
+                "gustan"
+              ],
+              "answer": 0,
+              "ru": "Мне ==нравится== кофе.",
+              "say": "Me gusta el café."
+            },
+            {
+              "kind": "gap",
+              "before": "Nos",
+              "after": "las verduras.",
+              "options": [
+                "gusta",
+                "gustan"
+              ],
+              "answer": 1,
+              "ru": "Нам ==нравятся== овощи.",
+              "explain": "Овощей много — **gustan**. Сколько нас — неважно: глагол смотрит на овощи.",
+              "say": "Nos gustan las verduras."
+            },
+            {
+              "kind": "gap",
+              "before": "¿Te",
+              "after": "bailar?",
+              "options": [
+                "gustan",
+                "gusta"
+              ],
+              "answer": 1,
+              "ru": "Тебе ==нравится== танцевать?",
+              "explain": "После gusta — глагол: всегда **gusta**.",
+              "say": "¿Te gusta bailar?"
+            },
+            {
+              "kind": "gap",
+              "before": "Le",
+              "after": "las matemáticas.",
+              "options": [
+                "gusta",
+                "gustan"
+              ],
+              "answer": 1,
+              "ru": "Ему ==нравится== математика.",
+              "explain": "**las matemáticas** — множественное число, поэтому gust**an**.",
+              "say": "Le gustan las matemáticas."
+            },
+            {
+              "kind": "gap",
+              "before": "Les",
+              "after": "leer y escribir.",
+              "options": [
+                "gustan",
+                "gusta"
+              ],
+              "answer": 1,
+              "ru": "Им ==нравится== читать и писать.",
+              "explain": "Даже два глагола — всё равно **gusta**.",
+              "say": "Les gusta leer y escribir."
+            },
+            {
+              "kind": "gap",
+              "before": "Os",
+              "after": "los pasteles.",
+              "options": [
+                "gusta",
+                "gustan"
+              ],
+              "answer": 1,
+              "ru": "Вам ==нравятся== пирожные. (друзьям)",
+              "say": "Os gustan los pasteles."
+            },
+            {
+              "kind": "gap",
+              "before": "Me",
+              "after": "la excursión.",
+              "options": [
+                "gustó",
+                "gustaron"
+              ],
+              "answer": 0,
+              "ru": "Мне ==понравилась== экскурсия.",
+              "say": "Me gustó la excursión."
+            },
+            {
+              "kind": "gap",
+              "before": "No les",
+              "after": "las películas.",
+              "options": [
+                "gustó",
+                "gustaron"
+              ],
+              "answer": 1,
+              "ru": "Им не ==понравились== фильмы.",
+              "say": "No les gustaron las películas."
+            },
+            {
+              "kind": "gap",
+              "before": "¿Os",
+              "after": "el concierto?",
+              "options": [
+                "gustaron",
+                "gustó"
+              ],
+              "answer": 1,
+              "ru": "Вам ==понравился== концерт? (друзьям)",
+              "say": "¿Os gustó el concierto?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verbs",
+      "icon": "🤕",
+      "short": "Глаголы",
+      "title": "Encantar, doler и другие",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Так же — «кому» + глагол + «что» — работают ещё несколько глаголов. Всё, что ты знаешь про gusta и gustan, подходит и к ним."
+        },
+        {
+          "type": "pairs",
+          "rows": [
+            {
+              "es": "gustar",
+              "ru": "нравиться"
+            },
+            {
+              "es": "encantar",
+              "ru": "очень нравиться: me encanta — обожаю"
+            },
+            {
+              "es": "interesar",
+              "ru": "интересовать"
+            },
+            {
+              "es": "apetecer",
+              "ru": "хотеться: me apetece — мне хочется"
+            },
+            {
+              "es": "molestar",
+              "ru": "мешать, раздражать"
+            },
+            {
+              "es": "doler",
+              "ru": "болеть (о боли): me duele — у меня болит"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**encantar** — «очень нравится», «обожаю». По-русски «**я** обожаю», а по-испански всё равно «**мне**».",
+          "examples": [
+            {
+              "es": "==Me== encanta bailar.",
+              "ru": "Я обожаю танцевать."
+            },
+            {
+              "es": "==Nos== encanta el pescado.",
+              "ru": "Мы обожаем рыбу."
+            },
+            {
+              "es": "==Les== encantan las películas.",
+              "ru": "Они обожают фильмы."
+            },
+            {
+              "es": "¿==Te== encantan los pasteles?",
+              "ru": "Ты обожаешь пирожные?"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**interesar** — интересовать: «меня интересует», «мне интересно».",
+          "examples": [
+            {
+              "es": "Me interesa el deporte.",
+              "ru": "Меня интересует спорт."
+            },
+            {
+              "es": "¿Te interes==an== las noticias?",
+              "ru": "Тебя интересуют новости?"
+            },
+            {
+              "es": "No le interes==an== las matemáticas.",
+              "ru": "Его не интересует математика."
+            },
+            {
+              "es": "Nos interesa el cine.",
+              "ru": "Нам интересно кино."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**apetecer** — «хочется». Так часто говорят в Испании, особенно когда что-то предлагают.",
+          "examples": [
+            {
+              "es": "¿Te apetece un café?",
+              "ru": "Хочешь кофе?"
+            },
+            {
+              "es": "Me apetece pasear.",
+              "ru": "Мне хочется погулять."
+            },
+            {
+              "es": "No me apetece trabajar.",
+              "ru": "Мне не хочется работать."
+            },
+            {
+              "es": "¿Os apetece una cerveza?",
+              "ru": "Хотите пива? (друзьям)"
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "**molestar** — мешать, раздражать.",
+          "examples": [
+            {
+              "es": "Me molesta el ruido.",
+              "ru": "Мне мешает шум."
+            },
+            {
+              "es": "¿Te molesta la música?",
+              "ru": "Тебе мешает музыка?"
+            },
+            {
+              "es": "Nos molest==an== los vecinos.",
+              "ru": "Нам мешают соседи."
+            },
+            {
+              "es": "¿Le molesta el ruido?",
+              "ru": "Вам мешает шум? (вежливо)"
+            }
+          ]
+        },
+        {
+          "type": "conj",
+          "verb": "doler",
+          "ru": "болеть (о боли)",
+          "sub": "o → **ue**, как в volver (v==ue==lve): **d==ue==le** — одно, **d==ue==len** — много",
+          "rows": [
+            {
+              "who": "me",
+              "form": "d==ue==le la cabeza",
+              "ru": "у меня болит голова",
+              "say": "Me duele la cabeza."
+            },
+            {
+              "who": "te",
+              "form": "d==ue==le la espalda",
+              "ru": "у тебя болит спина",
+              "say": "Te duele la espalda."
+            },
+            {
+              "who": "le",
+              "form": "d==ue==le la garganta",
+              "ru": "у него (у неё) болит горло",
+              "say": "Le duele la garganta."
+            },
+            {
+              "who": "nos",
+              "form": "d==ue==len las piernas",
+              "ru": "у нас болят ноги",
+              "say": "Nos duelen las piernas."
+            },
+            {
+              "who": "os",
+              "form": "d==ue==le el estómago",
+              "ru": "у вас болит живот",
+              "say": "Os duele el estómago."
+            },
+            {
+              "who": "les",
+              "form": "d==ue==len las muelas",
+              "ru": "у них болят зубы",
+              "say": "Les duelen las muelas."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "С частями тела — артикль, а не «мой»: **Me duele la cabeza**, а не «mi cabeza»: me и так говорит, чья голова.",
+            "**encantar** уже значит «очень». А «очень нравится» с gustar — **Me gusta mucho.**",
+            "В прошедшем у doler нет ue: **dolió**, **dolieron**. Ayer me dolió la cabeza. — Вчера у меня болела голова."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "Me",
+              "after": "la cabeza.",
+              "options": [
+                "dole",
+                "duele",
+                "duelen"
+              ],
+              "answer": 1,
+              "ru": "У меня ==болит== голова.",
+              "explain": "doler: o → **ue** — d**ue**le.",
+              "say": "Me duele la cabeza."
+            },
+            {
+              "kind": "gap",
+              "before": "¿Te",
+              "after": "las piernas?",
+              "options": [
+                "duele",
+                "duelen",
+                "dolen"
+              ],
+              "answer": 1,
+              "ru": "У тебя ==болят== ноги?",
+              "explain": "Ноги — их две: d**ue**len.",
+              "say": "¿Te duelen las piernas?"
+            },
+            {
+              "kind": "gap",
+              "before": "Nos",
+              "after": "bailar.",
+              "options": [
+                "encantamos",
+                "encanta",
+                "encantan"
+              ],
+              "answer": 1,
+              "ru": "Мы ==обожаем== танцевать.",
+              "explain": "По-русски «мы обожаем», а по-испански «нам»: nos encant**a** + глагол.",
+              "say": "Nos encanta bailar."
+            },
+            {
+              "kind": "gap",
+              "before": "Me",
+              "after": "los vecinos.",
+              "options": [
+                "molesta",
+                "molestan",
+                "molesto"
+              ],
+              "answer": 1,
+              "ru": "Мне ==мешают== соседи.",
+              "say": "Me molestan los vecinos."
+            },
+            {
+              "kind": "gap",
+              "before": "¿Te",
+              "after": "un café?",
+              "options": [
+                "apeteces",
+                "apetece",
+                "apetecen"
+              ],
+              "answer": 1,
+              "ru": "==Хочешь== кофе?",
+              "explain": "Дословно «тебе хочется кофе?»: te apetec**e** — кофе один.",
+              "say": "¿Te apetece un café?"
+            },
+            {
+              "kind": "gap",
+              "before": "Le",
+              "after": "las noticias.",
+              "options": [
+                "interesa",
+                "interesan"
+              ],
+              "answer": 1,
+              "ru": "Его ==интересуют== новости.",
+              "say": "Le interesan las noticias."
+            },
+            {
+              "kind": "choice",
+              "q": "Как сказать «У меня болит живот»?",
+              "options": [
+                "Me duele mi estómago.",
+                "Me duele el estómago.",
+                "Yo duelo el estómago."
+              ],
+              "answer": 1,
+              "explain": "С частями тела — артикль **el**, а не mi.",
+              "say": "Me duele el estómago."
+            },
+            {
+              "kind": "choice",
+              "q": "«Я обожаю пирожные» — как правильно?",
+              "options": [
+                "Yo encanto los pasteles.",
+                "Me encanta los pasteles.",
+                "Me encantan los pasteles."
+              ],
+              "answer": 2,
+              "explain": "«Мне» — **me**, а пирожных много — encant**an**.",
+              "say": "Me encantan los pasteles."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a",
+      "icon": "🙋",
+      "short": "A mí",
+      "title": "A mí, a José: уточняем «кому»",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Иногда «кому» хочется подчеркнуть — «а **мне** нравится» — или уточнить: **le** — это ему, ей или Вам? Тогда в начало ставят **a** + местоимение. Короткое me, te, le… при этом **остаётся**."
+        },
+        {
+          "type": "sheet",
+          "cards": [
+            {
+              "kind": "table",
+              "icon": "🙋",
+              "title": "a + кто — и снова me, te, le…",
+              "cols": [
+                "один",
+                "несколько"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "yo",
+                    "ru": "мне",
+                    "form": "==a mí== me gusta"
+                  },
+                  {
+                    "who": "nosotros",
+                    "ru": "нам",
+                    "form": "==a nosotros== nos gusta"
+                  }
+                ],
+                [
+                  {
+                    "who": "tú",
+                    "ru": "тебе",
+                    "form": "==a ti== te gusta"
+                  },
+                  {
+                    "who": "vosotros",
+                    "ru": "вам",
+                    "form": "==a vosotros== os gusta"
+                  }
+                ],
+                [
+                  {
+                    "who": "él, ella",
+                    "ru": "ему, ей",
+                    "form": "==a él== le gusta"
+                  },
+                  {
+                    "who": "ellos, ellas",
+                    "ru": "им",
+                    "form": "==a ellos== les gusta"
+                  }
+                ],
+                [
+                  {
+                    "who": "usted",
+                    "ru": "Вам",
+                    "form": "==a usted== le gusta"
+                  },
+                  {
+                    "who": "ustedes",
+                    "ru": "Вам",
+                    "form": "==a ustedes== les gusta"
+                  }
+                ]
+              ],
+              "note": "Особые только **mí** и **ti**, дальше — обычные a él, a ella, a nosotros…"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "**mí** — со знаком: «мне». **mi** без знака — «мой»: A mí me gusta mi casa. **ti** — всегда без знака."
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Чтобы подчеркнуть или сравнить: «а мне», «а тебе?».",
+          "examples": [
+            {
+              "es": "==A mí== me gusta el café.",
+              "ru": "А мне нравится кофе."
+            },
+            {
+              "es": "¿Y ==a ti==?",
+              "ru": "А тебе?"
+            },
+            {
+              "es": "==A mí== no me gusta.",
+              "ru": "А мне не нравится."
+            },
+            {
+              "es": "==A mí== también.",
+              "ru": "Мне тоже."
+            },
+            {
+              "es": "==A nosotros== nos encanta bailar.",
+              "ru": "А мы обожаем танцевать."
+            }
+          ]
+        },
+        {
+          "type": "rule",
+          "text": "Называешь человека по имени или словом (José, mi madre, los niños) — перед ним **a**, а перед глаголом всё равно **le** или **les**.",
+          "examples": [
+            {
+              "es": "A José ==le== gusta tocar la guitarra.",
+              "ru": "Хосе нравится играть на гитаре."
+            },
+            {
+              "es": "A los niños ==les== gustan los pasteles.",
+              "ru": "Детям нравятся пирожные."
+            },
+            {
+              "es": "A María ==le== duele la garganta.",
+              "ru": "У Марии болит горло."
+            },
+            {
+              "es": "A mi padre ==le== interesa el deporte.",
+              "ru": "Моего папу интересует спорт."
+            },
+            {
+              "es": "==Al== vecino le molesta el ruido.",
+              "ru": "Соседу мешает шум."
+            },
+            {
+              "es": "A mis amigos ==les== encanta viajar.",
+              "ru": "Мои друзья обожают путешествовать."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Важно",
+          "items": [
+            "**le** и **les** не выбрасывай: A José **le** gusta. «A José gusta» — ошибка.",
+            "**a + el = al**: **Al** vecino le molesta el ruido.",
+            "«Мне тоже» — **A mí también**, «мне тоже нет» — **A mí tampoco**, «а мне нет» — **A mí no**. Не «yo también»: ведь «мне», а не «я»."
+          ]
+        },
+        {
+          "type": "check",
+          "items": [
+            {
+              "kind": "gap",
+              "before": "A José",
+              "after": "gusta el café.",
+              "options": [
+                "les",
+                "le",
+                "me"
+              ],
+              "answer": 1,
+              "ru": "Хосе нравится кофе.",
+              "explain": "Имя — **a José**, а перед глаголом всё равно **le**.",
+              "say": "A José le gusta el café."
+            },
+            {
+              "kind": "gap",
+              "before": "A los niños",
+              "after": "gustan los pasteles.",
+              "options": [
+                "le",
+                "les",
+                "os"
+              ],
+              "answer": 1,
+              "ru": "==Детям== нравятся пирожные.",
+              "say": "A los niños les gustan los pasteles."
+            },
+            {
+              "kind": "gap",
+              "before": "A",
+              "after": "me gusta bailar.",
+              "options": [
+                "mi",
+                "yo",
+                "mí"
+              ],
+              "answer": 2,
+              "ru": "А ==мне== нравится танцевать.",
+              "explain": "«Мне» — **a mí**, со знаком. mi без знака — «мой».",
+              "say": "A mí me gusta bailar."
+            },
+            {
+              "kind": "gap",
+              "before": "¿A",
+              "after": "te gusta el pescado?",
+              "options": [
+                "tú",
+                "ti",
+                "te"
+              ],
+              "answer": 1,
+              "ru": "А ==тебе== нравится рыба?",
+              "explain": "После a — **ti**, без знака.",
+              "say": "¿A ti te gusta el pescado?"
+            },
+            {
+              "kind": "gap",
+              "after": "vecino le molesta el ruido.",
+              "options": [
+                "A el",
+                "Al",
+                "El"
+              ],
+              "answer": 1,
+              "ru": "==Соседу== мешает шум.",
+              "explain": "a + el = **al**.",
+              "say": "Al vecino le molesta el ruido."
+            },
+            {
+              "kind": "gap",
+              "before": "A María",
+              "after": "duele la garganta.",
+              "options": [
+                "le",
+                "la",
+                "me"
+              ],
+              "answer": 0,
+              "ru": "У Марии болит горло.",
+              "explain": "«Кому» — всегда **le**, и для женщин тоже.",
+              "say": "A María le duele la garganta."
+            },
+            {
+              "kind": "choice",
+              "q": "Друг говорит: «Me gusta el café». Как ответить «Мне тоже»?",
+              "options": [
+                "Yo también.",
+                "A mí también.",
+                "Me también."
+              ],
+              "answer": 1,
+              "explain": "Нравится «мне» — значит, и «мне тоже»: **a mí** también.",
+              "say": "A mí también."
+            },
+            {
+              "kind": "choice",
+              "q": "Какая фраза верная?",
+              "options": [
+                "A José gusta leer.",
+                "José le gusta leer.",
+                "A José le gusta leer."
+              ],
+              "answer": 2,
+              "explain": "Нужно и **a** перед именем, и **le** перед глаголом.",
+              "say": "A José le gusta leer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases",
+      "icon": "💬",
+      "short": "Фразы",
+      "title": "Строим фразы",
+      "blocks": [
+        {
+          "type": "pattern",
+          "mark": "✅",
+          "title": "Нравится",
+          "text": "**Кому** + глагол + **что**. Что — с артиклем: el café, la música.",
+          "tiles": [
+            {
+              "t": "Me",
+              "role": "who",
+              "cap": "кому"
+            },
+            {
+              "t": "gusta",
+              "role": "verb",
+              "cap": "нравится"
+            },
+            {
+              "t": "el café",
+              "role": "obj",
+              "cap": "что"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "Me gusta el café.",
+              "ru": "Мне нравится кофе."
+            },
+            {
+              "es": "Te gustan las películas.",
+              "ru": "Тебе нравятся фильмы."
+            },
+            {
+              "es": "Nos encanta bailar.",
+              "ru": "Мы обожаем танцевать."
+            },
+            {
+              "es": "Le duele la cabeza.",
+              "ru": "У него болит голова."
+            },
+            {
+              "es": "Os interesa el deporte.",
+              "ru": "Вас интересует спорт. (друзьям)"
+            },
+            {
+              "es": "Les molesta el ruido.",
+              "ru": "Им мешает шум."
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "❌",
+          "title": "Не нравится",
+          "text": "**no** — в самом начале, перед me, te, le…",
+          "tiles": [
+            {
+              "t": "No",
+              "role": "neg"
+            },
+            {
+              "t": "me",
+              "role": "who",
+              "cap": "кому"
+            },
+            {
+              "t": "gusta",
+              "role": "verb",
+              "cap": "нравится"
+            },
+            {
+              "t": "el pescado",
+              "role": "obj",
+              "cap": "что"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "No me gusta bailar.",
+              "ru": "Мне не нравится танцевать."
+            },
+            {
+              "es": "No te gustan las verduras.",
+              "ru": "Тебе не нравятся овощи."
+            },
+            {
+              "es": "No le interesa el deporte.",
+              "ru": "Его не интересует спорт."
+            },
+            {
+              "es": "No nos apetece trabajar.",
+              "ru": "Нам не хочется работать."
+            },
+            {
+              "es": "No os molesta el ruido.",
+              "ru": "Вам не мешает шум. (друзьям)"
+            },
+            {
+              "es": "No les gustó la película.",
+              "ru": "Им не понравился фильм."
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "❓",
+          "title": "Вопрос",
+          "text": "Те же слова и знаки **¿…?**",
+          "tiles": [
+            {
+              "t": "¿",
+              "role": "mark"
+            },
+            {
+              "t": "Te",
+              "role": "who",
+              "cap": "кому"
+            },
+            {
+              "t": "gusta",
+              "role": "verb",
+              "cap": "нравится"
+            },
+            {
+              "t": "la música",
+              "role": "obj",
+              "cap": "что"
+            },
+            {
+              "t": "?",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¿Te gusta la música?",
+              "ru": "Тебе нравится музыка?"
+            },
+            {
+              "es": "¿Le duele la rodilla?",
+              "ru": "У Вас болит колено? (вежливо)"
+            },
+            {
+              "es": "¿Os apetece un café?",
+              "ru": "Хотите кофе? (друзьям)"
+            },
+            {
+              "es": "¿Les gustan los pasteles?",
+              "ru": "Им нравятся пирожные?"
+            },
+            {
+              "es": "¿No te gusta bailar?",
+              "ru": "Тебе не нравится танцевать?"
+            },
+            {
+              "es": "¿Te gustó la excursión?",
+              "ru": "Тебе понравилась экскурсия?"
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "🔎",
+          "title": "Вопрос со словом",
+          "text": "Вопросительное слово — в самое начало: **qué**, **dónde**, **por qué**.",
+          "tiles": [
+            {
+              "t": "¿",
+              "role": "mark"
+            },
+            {
+              "t": "Qué",
+              "role": "q"
+            },
+            {
+              "t": "te",
+              "role": "who",
+              "cap": "кому"
+            },
+            {
+              "t": "duele",
+              "role": "verb",
+              "cap": "болит"
+            },
+            {
+              "t": "?",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "¿Qué te gusta?",
+              "ru": "Что тебе нравится?"
+            },
+            {
+              "es": "¿Qué te duele?",
+              "ru": "Что у тебя болит?"
+            },
+            {
+              "es": "¿Qué te gusta hacer?",
+              "ru": "Что ты любишь делать?"
+            },
+            {
+              "es": "¿Dónde te duele?",
+              "ru": "Где у тебя болит?"
+            },
+            {
+              "es": "¿Qué le apetece?",
+              "ru": "Чего Вам хочется? (вежливо)"
+            },
+            {
+              "es": "¿Por qué no te gusta?",
+              "ru": "Почему тебе не нравится?"
+            }
+          ]
+        },
+        {
+          "type": "pattern",
+          "mark": "🙋",
+          "title": "С уточнением",
+          "text": "**a** + кто — в начало, а **le**, **les** всё равно нужны.",
+          "tiles": [
+            {
+              "t": "A José",
+              "role": "who",
+              "cap": "кому"
+            },
+            {
+              "t": "le",
+              "role": "who",
+              "cap": "кому"
+            },
+            {
+              "t": "gusta",
+              "role": "verb",
+              "cap": "нравится"
+            },
+            {
+              "t": "el café",
+              "role": "obj",
+              "cap": "что"
+            },
+            {
+              "t": ".",
+              "role": "mark"
+            }
+          ],
+          "examples": [
+            {
+              "es": "A Pedro le gusta el café.",
+              "ru": "Педро нравится кофе."
+            },
+            {
+              "es": "A Ana le encantan las películas.",
+              "ru": "Анна обожает фильмы."
+            },
+            {
+              "es": "A mis padres les gusta viajar.",
+              "ru": "Моим родителям нравится путешествовать."
+            },
+            {
+              "es": "Al niño le duele el estómago.",
+              "ru": "У ребёнка болит живот."
+            },
+            {
+              "es": "A mi madre no le gusta el ruido.",
+              "ru": "Моей маме не нравится шум."
+            },
+            {
+              "es": "¿A ti te gusta el pescado?",
+              "ru": "А тебе нравится рыба?"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "title": "Совет",
+          "items": [
+            "Отвечай с местоимением: —¿Te gusta? — **Sí, me gusta.** или **No, no me gusta.**",
+            "«Очень нравится» — **Me gusta mucho.** «Совсем не нравится» — **No me gusta nada.**"
+          ]
+        },
+        {
+          "type": "examples",
+          "items": [
+            {
+              "es": "Sí, me gusta.",
+              "ru": "Да, нравится."
+            },
+            {
+              "es": "No, no me gusta.",
+              "ru": "Нет, не нравится."
+            },
+            {
+              "es": "Me gusta mucho.",
+              "ru": "Мне очень нравится."
+            },
+            {
+              "es": "No me gusta nada.",
+              "ru": "Мне совсем не нравится."
+            },
+            {
+              "es": "¡Me encanta!",
+              "ru": "Обожаю!"
+            }
+          ]
+        },
+        {
+          "type": "check",
+          "title": "Собери фразу",
+          "items": [
+            {
+              "kind": "build",
+              "ru": "Мне нравится кофе.",
+              "answer": [
+                "Me",
+                "gusta",
+                "el",
+                "café"
+              ],
+              "extra": [
+                "gustan",
+                "yo"
+              ],
+              "say": "Me gusta el café."
+            },
+            {
+              "kind": "build",
+              "ru": "Тебе нравятся фильмы?",
+              "answer": [
+                "Te",
+                "gustan",
+                "las",
+                "películas"
+              ],
+              "extra": [
+                "gusta",
+                "tú"
+              ],
+              "question": true,
+              "say": "¿Te gustan las películas?"
+            },
+            {
+              "kind": "build",
+              "ru": "Нам не нравится рыба.",
+              "answer": [
+                "No",
+                "nos",
+                "gusta",
+                "el",
+                "pescado"
+              ],
+              "extra": [
+                "nosotros",
+                "gustan"
+              ],
+              "say": "No nos gusta el pescado."
+            },
+            {
+              "kind": "build",
+              "ru": "У меня болит голова.",
+              "answer": [
+                "Me",
+                "duele",
+                "la",
+                "cabeza"
+              ],
+              "extra": [
+                "mi",
+                "duelen"
+              ],
+              "say": "Me duele la cabeza."
+            },
+            {
+              "kind": "build",
+              "ru": "Хосе нравится танцевать.",
+              "answer": [
+                "A",
+                "José",
+                "le",
+                "gusta",
+                "bailar"
+              ],
+              "extra": [
+                "les",
+                "gustan"
+              ],
+              "say": "A José le gusta bailar."
+            },
+            {
+              "kind": "build",
+              "ru": "Что у тебя болит?",
+              "answer": [
+                "Qué",
+                "te",
+                "duele"
+              ],
+              "extra": [
+                "tú",
+                "duelen"
+              ],
+              "question": true,
+              "say": "¿Qué te duele?"
+            },
+            {
+              "kind": "build",
+              "ru": "Им понравилась экскурсия.",
+              "answer": [
+                "Les",
+                "gustó",
+                "la",
+                "excursión"
+              ],
+              "extra": [
+                "gustaron",
+                "le"
+              ],
+              "say": "Les gustó la excursión."
+            },
+            {
+              "kind": "build",
+              "ru": "Мне мешает шум.",
+              "answer": [
+                "Me",
+                "molesta",
+                "el",
+                "ruido"
+              ],
+              "extra": [
+                "molestan",
+                "yo"
+              ],
+              "say": "Me molesta el ruido."
+            },
+            {
+              "kind": "build",
+              "ru": "Хочешь кофе?",
+              "answer": [
+                "Te",
+                "apetece",
+                "un",
+                "café"
+              ],
+              "extra": [
+                "apeteces",
+                "tú"
+              ],
+              "question": true,
+              "say": "¿Te apetece un café?"
+            },
+            {
+              "kind": "build",
+              "ru": "Мне тоже.",
+              "answer": [
+                "A",
+                "mí",
+                "también"
+              ],
+              "extra": [
+                "yo",
+                "mi"
+              ],
+              "say": "A mí también."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "icon": "📋",
+      "short": "Итог",
+      "title": "Шпаргалка",
+      "blocks": [
+        {
+          "type": "sheet",
+          "cards": [
+            {
+              "kind": "table",
+              "icon": "👉",
+              "title": "Кому нравится",
+              "cols": [
+                "один",
+                "несколько"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "yo",
+                    "ru": "мне",
+                    "form": "==me== gusta"
+                  },
+                  {
+                    "who": "nosotros",
+                    "ru": "нам",
+                    "form": "==nos== gusta"
+                  }
+                ],
+                [
+                  {
+                    "who": "tú",
+                    "ru": "тебе",
+                    "form": "==te== gusta"
+                  },
+                  {
+                    "who": "vosotros",
+                    "ru": "вам",
+                    "form": "==os== gusta"
+                  }
+                ],
+                [
+                  {
+                    "who": "él, ella, usted",
+                    "ru": "ему, ей, Вам",
+                    "form": "==le== gusta"
+                  },
+                  {
+                    "who": "ellos, ellas, ustedes",
+                    "ru": "им, Вам",
+                    "form": "==les== gusta"
+                  }
+                ]
+              ],
+              "note": "Уточнить можно: **a mí** me gusta, **a José** le gusta. А me, te, le… нужны всегда."
+            },
+            {
+              "kind": "table",
+              "icon": "❤️",
+              "title": "Одно или много",
+              "cols": [
+                "сейчас",
+                "в прошлом"
+              ],
+              "rows": [
+                [
+                  {
+                    "who": "el café",
+                    "ru": "одно",
+                    "form": "gust==a=="
+                  },
+                  {
+                    "who": "el café",
+                    "ru": "одно",
+                    "form": "gust==ó=="
+                  }
+                ],
+                [
+                  {
+                    "who": "las películas",
+                    "ru": "много",
+                    "form": "gust==an=="
+                  },
+                  {
+                    "who": "las películas",
+                    "ru": "много",
+                    "form": "gust==aron=="
+                  }
+                ],
+                [
+                  {
+                    "who": "bailar",
+                    "ru": "делать",
+                    "form": "gust==a=="
+                  },
+                  {
+                    "who": "bailar",
+                    "ru": "делать",
+                    "form": "gust==ó=="
+                  }
+                ]
+              ],
+              "note": "doler: **d==ue==le**, **d==ue==len**; в прошлом — dolió, dolieron."
+            },
+            {
+              "kind": "formulas",
+              "icon": "💬",
+              "title": "Фразы",
+              "rows": [
+                {
+                  "mark": "✅",
+                  "tiles": [
+                    {
+                      "t": "Me",
+                      "role": "who"
+                    },
+                    {
+                      "t": "gusta",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "el café",
+                      "role": "obj"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Мне нравится кофе."
+                },
+                {
+                  "mark": "❌",
+                  "tiles": [
+                    {
+                      "t": "No",
+                      "role": "neg"
+                    },
+                    {
+                      "t": "me",
+                      "role": "who"
+                    },
+                    {
+                      "t": "gusta",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "el café",
+                      "role": "obj"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Мне не нравится кофе."
+                },
+                {
+                  "mark": "❓",
+                  "tiles": [
+                    {
+                      "t": "¿",
+                      "role": "mark"
+                    },
+                    {
+                      "t": "Te",
+                      "role": "who"
+                    },
+                    {
+                      "t": "gusta",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "el café",
+                      "role": "obj"
+                    },
+                    {
+                      "t": "?",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Тебе нравится кофе?"
+                },
+                {
+                  "mark": "🙋",
+                  "tiles": [
+                    {
+                      "t": "A José",
+                      "role": "who"
+                    },
+                    {
+                      "t": "le",
+                      "role": "who"
+                    },
+                    {
+                      "t": "gusta",
+                      "role": "verb"
+                    },
+                    {
+                      "t": "el café",
+                      "role": "obj"
+                    },
+                    {
+                      "t": ".",
+                      "role": "mark"
+                    }
+                  ],
+                  "ru": "Хосе нравится кофе."
+                }
+              ],
+              "note": "**no** — перед me, te, le: **No me gusta.**"
+            },
+            {
+              "kind": "pairs",
+              "icon": "🔁",
+              "title": "Глаголы как gustar",
+              "rows": [
+                {
+                  "es": "gustar",
+                  "ru": "нравиться"
+                },
+                {
+                  "es": "encantar",
+                  "ru": "обожать, очень нравиться"
+                },
+                {
+                  "es": "interesar",
+                  "ru": "интересовать"
+                },
+                {
+                  "es": "apetecer",
+                  "ru": "хотеться"
+                },
+                {
+                  "es": "molestar",
+                  "ru": "мешать, раздражать"
+                },
+                {
+                  "es": "doler (o → ue)",
+                  "ru": "болеть: me duele — у меня болит"
+                }
+              ],
+              "note": "По-русски «**я** обожаю», «**я** хочу», а по-испански — **me** encanta, **me** apetece."
+            },
+            {
+              "kind": "pairs",
+              "icon": "🤕",
+              "title": "Что болит",
+              "rows": [
+                {
+                  "es": "la cabeza",
+                  "ru": "голова"
+                },
+                {
+                  "es": "la garganta",
+                  "ru": "горло"
+                },
+                {
+                  "es": "la espalda",
+                  "ru": "спина"
+                },
+                {
+                  "es": "el estómago",
+                  "ru": "живот"
+                },
+                {
+                  "es": "la pierna",
+                  "ru": "нога"
+                },
+                {
+                  "es": "la rodilla",
+                  "ru": "колено"
+                },
+                {
+                  "es": "las muelas",
+                  "ru": "зубы (коренные)"
+                }
+              ],
+              "note": "**Me duele la cabeza** — с артиклем, без mi."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
