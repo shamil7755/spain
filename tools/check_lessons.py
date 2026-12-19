@@ -5,7 +5,8 @@
     python -I -X utf8 tools/check_lessons.py 2 --stats  # ещё и сводка по фразам
 
 Ошибки (ERR) нужно исправить, предупреждения (warn) — посмотреть глазами.
-Файлы: src/section1/lessons/lesson-XX/theory.json и practice.json.
+Файлы: src/section1/lessons/lesson-XX/theory.json и practice.json (phrases — 100 основных фраз,
+more — остальные, их строит tools/practice_gen/lesson_XX.py).
 """
 from __future__ import annotations
 
@@ -409,7 +410,65 @@ def is_upper(w: str) -> bool:
     return bool(w) and w[0] != w[0].lower()
 
 
-def check_practice(r: Report, data: dict, sections: set, show_stats: bool) -> None:
+PRON = set(PERSONS)
+PREP = {"de", "a", "con", "para", "por", "sin", "en", "que", "como", "entre", "sobre", "hacia", "desde", "hasta"}
+LINT_FIX = (("dió", "dio"), ("vió", "vio"), ("fué", "fue"), ("ví", "vi"), ("hablásteis", "hablasteis"),
+            ("comísteis", "comisteis"), ("vivísteis", "vivisteis"), ("dísteis", "disteis"))
+
+
+def lint_es(text: str) -> list[str]:
+    """Типичные ошибки в испанском тексте."""
+    t = re.sub(r"\*\*|==|__", "", text)
+    probs = []
+    if re.search(r"¿\s*(Que|Donde|Cuando|Como|Quien|Quienes|Cuanto|Cuanta|Cuantos|Cuantas|Cual|Adonde)\b", t):
+        probs.append("вопросительное слово без знака ударения")
+    if re.search(r"¿[^?]*\bpor que\b", t, re.I):
+        probs.append("«por que» в вопросе — нужно por qué")
+    if re.search(r"(^|\s)(a|A) el\s", t):
+        probs.append("«a el» → al")
+    if re.search(r"(^|\s)(de|De) el\s", t):
+        probs.append("«de el» → del")
+    if re.search(r"\s{2,}", t):
+        probs.append("двойной пробел")
+    if re.search(r"\s[,.?!]", t):
+        probs.append("пробел перед знаком")
+    if re.search(r"(^|[¿¡\s])Tu\s+\w+(as|es|ás|és)\b", t):
+        probs.append("«Tu» перед глаголом — нужно Tú?")
+    for bad, good in LINT_FIX:
+        if re.search(rf"\b{bad}\b", t):
+            probs.append(f"«{bad}» → {good}")
+    return probs
+
+
+def theory_texts(data) -> list[tuple[str, str]]:
+    """Испанские строки теории (без вариантов ответа и ловушек: они бывают с ошибкой нарочно)."""
+    out = []
+
+    def walk(x, path):
+        if isinstance(x, dict):
+            for k, v in x.items():
+                if k in ("es", "say", "before", "after", "form", "t") and isinstance(v, str):
+                    out.append((path + "." + k, v))
+                elif k in ("options", "answer", "extra", "forms"):
+                    continue
+                else:
+                    walk(v, path + "." + k)
+        elif isinstance(x, list):
+            for i, v in enumerate(x):
+                walk(v, f"{path}[{i}]")
+
+    walk(data, "")
+    return out
+
+
+def lint_theory(r: Report, data: dict) -> None:
+    for path, text in theory_texts(data):
+        for prob in lint_es(text):
+            r.err(f"theory{path}", f"{prob}: {text!r}")
+
+
+def check_practice(r: Report, data: dict, sections: set, show_stats: bool) -> int:
+    """Проверяет phrases (ровно 100 основных) и more (остальные фразы урока). Возвращает размер набора."""
     if data.get("lessonNumber") != r.lesson:
         r.err("practice", f"lessonNumber {data.get('lessonNumber')} ≠ {r.lesson}")
     topics = {}
@@ -424,9 +483,14 @@ def check_practice(r: Report, data: dict, sections: set, show_stats: bool) -> No
         r.err("practice", "нет topics")
     phrases = data.get("phrases", [])
     if len(phrases) != 100:
-        r.err("practice", f"фраз {len(phrases)}, нужно ровно 100")
+        r.err("practice", f"основных фраз {len(phrases)}, нужно ровно 100")
+    more = data.get("more", [])
+    if not isinstance(more, list):
+        r.err("practice", "more — список")
+        more = []
+    pool = [(f"phrase[{i}]", p) for i, p in enumerate(phrases)] + [(f"more[{i}]", p) for i, p in enumerate(more)]
     proper = set(KNOWN_PROPER)
-    for p in phrases:
+    for _, p in pool:
         for es in [p.get("es", "")] + p.get("alt", []):
             for w in split_words(es)[1:]:
                 if is_upper(strip_comma(w)):
@@ -438,10 +502,13 @@ def check_practice(r: Report, data: dict, sections: set, show_stats: bool) -> No
     verb_c = Counter()
     topic_c = Counter()
     lengths = []
-    for i, p in enumerate(phrases):
-        w = f"phrase[{i}] {p.get('es', '?')!r}"
+    for where, p in pool:
+        w = f"{where} {p.get('es', '?')!r}"
         if not (need(r, w, p, "ru", str) and need(r, w, p, "es", str)):
             continue
+        unknown = set(p) - {"ru", "hint", "es", "alt", "extra", "who", "verb", "topics"}
+        if unknown:
+            r.err(w, f"лишние поля {sorted(unknown)}")
         es = p["es"].strip()
         open_ = es[0] if es[:1] in "¿¡" else ""
         close = es[-1] if es[-1:] in "?!." else ""
@@ -456,19 +523,20 @@ def check_practice(r: Report, data: dict, sections: set, show_stats: bool) -> No
             r.err(w, "знаки ¿?¡! внутри фразы — разбей на две фразы")
         if re.search(r"\*\*|==|__", es):
             r.err(w, "разметка в es")
+        for text in [es] + p.get("alt", []):
+            for prob in lint_es(text):
+                r.err(w, f"{prob}: {text!r}")
         words = split_words(es)
         keys = [strip_comma(x) for x in words]
-        if keys and not keys[0] in proper:
+        if keys and keys[0] not in proper:
             keys[0] = lower_first(keys[0])
-        elif keys and keys[0] in proper:
-            pass
         lengths.append(len(keys))
         if not 1 <= len(keys) <= 9:
             r.warn(w, f"слов {len(keys)} (лучше 2–8)")
-        if words and is_upper(words[0]) and strip_comma(words[0]) not in proper and words[0][0].lower() + words[0][1:] == words[0].lower() and False:
-            pass
         if words and not is_upper(words[0]):
             r.err(w, "фраза с маленькой буквы")
+        if not is_upper(p["ru"].strip()):
+            r.err(w, f"русская фраза с маленькой буквы: {p['ru']!r}")
         extra = p.get("extra", [])
         if not isinstance(extra, list):
             r.err(w, "extra — список")
@@ -487,13 +555,17 @@ def check_practice(r: Report, data: dict, sections: set, show_stats: bool) -> No
                 r.err(w, f"ловушка {x!r} совпадает со словом ответа")
             if is_upper(x) and x not in proper:
                 r.warn(w, f"ловушка с большой буквы {x!r} (на плитке будет с маленькой)")
+        if len(set(extra)) != len(extra):
+            r.err(w, f"ловушки повторяются: {extra}")
         if len(keys) + len(extra) > 12:
             r.warn(w, f"плиток {len(keys) + len(extra)} — много для экрана")
+        alt_keys = []
         for a in p.get("alt", []):
             aw = split_words(a)
             ak = [strip_comma(x) for x in aw]
             if ak and ak[0] not in proper:
                 ak[0] = lower_first(ak[0])
+            alt_keys.append(ak)
             a_open = a.strip()[:1] if a.strip()[:1] in "¿¡" else ""
             a_close = a.strip()[-1:]
             if a_open != open_ or a_close != close:
@@ -507,6 +579,11 @@ def check_practice(r: Report, data: dict, sections: set, show_stats: bool) -> No
             r.err(w, f"неизвестное лицо who={who!r}")
         if who:
             who_c[who] += 1
+            # Подлежащее-местоимение в фразе должно совпадать с who (в уроке 11 «кому» — не подлежащее).
+            low = [strip_comma(x).lower() for x in words]
+            subj = next((x for k, x in enumerate(low) if x in PRON and (k == 0 or low[k - 1] not in PREP)), None)
+            if subj and subj != who and r.lesson != 11:
+                r.err(w, f"who={who}, а в фразе {subj}")
         if p.get("verb"):
             verb_c[p["verb"]] += 1
         ts = p.get("topics", [])
@@ -518,7 +595,7 @@ def check_practice(r: Report, data: dict, sections: set, show_stats: bool) -> No
             topic_c[t] += 1
         kind = "q" if open_ == "¿" else "cmd" if open_ == "¡" else "no" if "no" in keys else "yes"
         kinds[kind] += 1
-        if kind == "q" and not p["ru"].rstrip().endswith("?"):
+        if kind == "q" and "?" not in p["ru"]:
             r.warn(w, f"вопрос, а ru без «?»: {p['ru']!r}")
         if kind != "q" and p["ru"].rstrip().endswith("?"):
             r.warn(w, f"ru с «?», а es не вопрос: {p['ru']!r}")
@@ -531,13 +608,14 @@ def check_practice(r: Report, data: dict, sections: set, show_stats: bool) -> No
         if n > 1:
             r.err("practice", f"фраза повторяется {n} раз: {es!r}")
     for t in topics:
-        if topic_c[t] < 5:
+        if topic_c[t] < 8:
             r.warn("practice.topics", f"по теме {t!r} всего {topic_c[t]} фраз (для тренировки лучше ≥ 8)")
     if show_stats:
         print(f"  виды: {dict(kinds)}  слов в среднем: {sum(lengths) / max(1, len(lengths)):.1f}")
         print(f"  темы: {dict(topic_c)}")
         print(f"  кто: {dict(who_c)}")
         print(f"  глаголы ({len(verb_c)}): {dict(verb_c.most_common())}")
+    return len(pool)
 
 
 def main() -> int:
@@ -555,6 +633,7 @@ def main() -> int:
             try:
                 theory = json.loads(tpath.read_text(encoding="utf-8"))
                 res = check_theory(r, theory)
+                lint_theory(r, theory)
                 sections = res["sections"]
                 st = res["stats"]
                 print(
@@ -568,14 +647,23 @@ def main() -> int:
         if ppath.exists():
             try:
                 practice = json.loads(ppath.read_text(encoding="utf-8"))
-                check_practice(r, practice, sections, show_stats)
-                print(f"  практика: фраз {len(practice.get('phrases', []))}, тем {len(practice.get('topics', []))}")
+                size = check_practice(r, practice, sections, show_stats)
+                print(
+                    f"  практика: основных {len(practice.get('phrases', []))}, ещё {len(practice.get('more', []))}, "
+                    f"всего {size}, тем {len(practice.get('topics', []))}"
+                )
             except json.JSONDecodeError as e:
                 r.err("practice.json", f"не JSON: {e}")
         else:
             print("  практики нет")
-        for line in r.errors + r.warns:
+        for line in r.errors[:60]:
             print("  " + line)
+        if len(r.errors) > 60:
+            print(f"  … и ещё ошибок: {len(r.errors) - 60}")
+        for line in r.warns[:30]:
+            print("  " + line)
+        if len(r.warns) > 30:
+            print(f"  … и ещё предупреждений: {len(r.warns) - 30}")
         total_err += len(r.errors)
     print(f"ИТОГ: ошибок {total_err}")
     return 1 if total_err else 0

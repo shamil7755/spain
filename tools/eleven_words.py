@@ -402,11 +402,12 @@ def drill_says(lesson: int, block: dict) -> list:
     return out
 
 
-def practice_says(lesson: int) -> list:
-    """Все 100 фраз практики урока (поле es; варианты alt не озвучиваются)."""
+def practice_says(lesson: int, more: bool = False) -> list:
+    """Фразы практики урока (поле es; варианты alt не озвучиваются): 100 основных,
+    с more=True — и все остальные фразы урока (поле more)."""
     data = json.loads((LESSONS / f"lesson-{lesson:02d}" / "practice.json").read_text("utf-8"))
     out = []
-    for p in data["phrases"]:
+    for p in data["phrases"] + (data.get("more", []) if more else []):
         if p["es"] not in out:
             out.append(p["es"])
     return out
@@ -425,7 +426,7 @@ def word_audio() -> dict:
     return out
 
 
-def theory_todo(lesson: int, redo: bool = False, practice: bool = False) -> list:
+def theory_todo(lesson: int, redo: bool = False, practice: bool = False, more: bool = False) -> list:
     """Что озвучить для теории (practice — для практики): нет своей записи (redo — и уже записанное)
     и нет такого же слова среди уроков. Вопрос можно взять у слова, только если и слово — вопрос:
     «¿Hablas?» ≠ «hablas».
@@ -433,7 +434,7 @@ def theory_todo(lesson: int, redo: bool = False, practice: bool = False) -> list
     words = word_audio()
     folder = THEORY_AUDIO / f"lesson-{lesson:02d}"
     todo = []
-    for say in practice_says(lesson) if practice else theory_says(lesson):
+    for say in practice_says(lesson, more) if practice else theory_says(lesson):
         if not redo and (folder / f"{theory_key(say)}.mp3").exists():
             continue
         key = asset_key(say)
@@ -444,8 +445,8 @@ def theory_todo(lesson: int, redo: bool = False, practice: bool = False) -> list
     return todo
 
 
-def cmd_theory_texts(lesson: int, all_texts: bool, practice: bool = False) -> int:
-    texts = theory_todo(lesson, redo=all_texts, practice=practice)
+def cmd_theory_texts(lesson: int, all_texts: bool, practice: bool = False, more: bool = False) -> int:
+    texts = theory_todo(lesson, redo=all_texts, practice=practice, more=more)
     print(json.dumps(texts, ensure_ascii=False))
     print(f"Текстов: {len(texts)}, символов (= кредитов): {sum(len(t) for t in texts)}", file=sys.stderr)
     return 0
@@ -459,7 +460,7 @@ def cmd_theory_install(args, lesson: int, practice: bool = False) -> int:
     for it in items:
         takes.setdefault(theory_take_key(it.get("for") or it["text"]), []).append(it)
 
-    wanted = theory_todo(lesson, redo=args.all, practice=practice)
+    wanted = theory_todo(lesson, redo=args.all, practice=practice, more=args.more)
     folder = THEORY_AUDIO / f"lesson-{lesson:02d}"
     folder.mkdir(parents=True, exist_ok=True)
     rows, doubtful, missing = [], [], []
@@ -524,17 +525,19 @@ def main() -> int:
     t.add_argument("--theory", type=int, help="номер урока: тексты его теории")
     t.add_argument("--practice", type=int, help="номер урока: фразы его практики")
     t.add_argument("--all", action="store_true", help="с --theory/--practice: и уже записанные (для переозвучки)")
+    t.add_argument("--more", action="store_true", help="с --practice: не только 100 основных фраз, но и все остальные")
     i = sub.add_parser("install")
     i.add_argument("json", nargs="+")
     i.add_argument("--lesson", nargs="+", help="2, 2-16 или 3 5 7")
     i.add_argument("--theory", type=int, help="номер урока: записи для его теории")
     i.add_argument("--practice", type=int, help="номер урока: записи для его практики")
     i.add_argument("--all", action="store_true", help="с --theory/--practice: переставить и уже записанные")
+    i.add_argument("--more", action="store_true", help="с --practice: не только 100 основных фраз, но и все остальные")
     args = ap.parse_args()
     if args.theory or args.practice:
         lesson, practice = (args.practice, True) if args.practice else (args.theory, False)
         if args.cmd == "texts":
-            return cmd_theory_texts(lesson, args.all, practice)
+            return cmd_theory_texts(lesson, args.all, practice, args.more)
         return cmd_theory_install(args, lesson, practice)
     if not args.lesson:
         ap.error("нужен --lesson, --theory или --practice")

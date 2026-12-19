@@ -39,14 +39,15 @@ function saveTab(lessonNumber: number, tab: Tab): void {
 export type LessonShellOptions = {
   lessonNumber: number
   theory: LessonTheory
-  practice?: LessonPractice
+  /** Загрузка практики урока (practice.json), если она есть. */
+  loadPractice?: () => Promise<LessonPractice>
   /** Экран карточек слов урока (createLessonStudyView). */
   createWords: () => HTMLElement
   onBack: () => void
 }
 
 export function createLessonShell(options: LessonShellOptions): HTMLElement {
-  const { lessonNumber, theory, practice, createWords, onBack } = options
+  const { lessonNumber, theory, loadPractice, createWords, onBack } = options
 
   const root = document.createElement('div')
   root.className = 'lesson-shell'
@@ -82,7 +83,7 @@ export function createLessonShell(options: LessonShellOptions): HTMLElement {
   }
   tabButton('theory', '📖', 'Теория')
   tabButton('words', '🃏', 'Слова')
-  if (practice) tabButton('practice', '🧩', 'Практика')
+  if (loadPractice) tabButton('practice', '🧩', 'Практика')
   tabs.classList.toggle('lesson-shell-tabs--3', tabButtons.size === 3)
   bar.append(back, tabs)
 
@@ -95,10 +96,10 @@ export function createLessonShell(options: LessonShellOptions): HTMLElement {
 
   function create(tab: Tab): HTMLElement {
     if (tab === 'words') return createWords()
-    if (tab === 'practice' && practice) {
+    if (tab === 'practice' && loadPractice) {
       return createPracticeView({
         lessonNumber,
-        practice,
+        load: loadPractice,
         onTheory: (sectionId) => {
           show('theory', true)
           const theoryView = views.get('theory')
@@ -109,7 +110,7 @@ export function createLessonShell(options: LessonShellOptions): HTMLElement {
     return createTheoryView({
       theory,
       onWords: () => show('words', true),
-      onPractice: practice ? () => show('practice', true) : undefined,
+      onPractice: loadPractice ? () => show('practice', true) : undefined,
     })
   }
 

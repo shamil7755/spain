@@ -76,6 +76,14 @@
   color: var(--p-muted);
 }
 
+.pr-loading {
+  margin: 2.2rem 0 0;
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--p-muted);
+}
+
 .pr-foot {
   margin: 0.9rem 0 0;
   font-size: 0.78rem;

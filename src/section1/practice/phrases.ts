@@ -45,10 +45,15 @@ function isUpper(word: string): boolean {
   return !!word && word[0] !== word[0]!.toLowerCase()
 }
 
+/** Все фразы урока: основные, потом остальные. */
+export function allPhrases(practice: LessonPractice): PracticePhrase[] {
+  return [...practice.phrases, ...(practice.more ?? [])]
+}
+
 /** Имена урока: слова с большой буквы не в начале фразы + известные имена. */
 export function properNouns(practice: LessonPractice): Set<string> {
   const out = new Set(KNOWN_PROPER)
-  for (const p of practice.phrases) {
+  for (const p of allPhrases(practice)) {
     for (const es of [p.es, ...(p.alt ?? [])]) {
       const words = splitWords(es)
       words.slice(1).forEach((w) => {
@@ -92,7 +97,12 @@ export function extraKey(word: string, proper: ReadonlySet<string>): string {
 }
 
 export type ParsedPhrase = {
+  /** Номер в наборе урока (основные — первыми). */
   index: number
+  /** Ключ фразы для прогресса и разбора ошибок — сам испанский ответ. */
+  key: string
+  /** Одна из 100 основных фраз. */
+  core: boolean
   phrase: PracticePhrase
   /** Основной ответ и другие верные варианты. */
   answers: Sentence[]
@@ -100,17 +110,26 @@ export type ParsedPhrase = {
   tiles: string[]
 }
 
+/** Все фразы урока, разобранные на плитки: основные, потом остальные, без повторов. */
 export function parsePractice(practice: LessonPractice): ParsedPhrase[] {
   const proper = properNouns(practice)
-  return practice.phrases.map((phrase, index) => {
+  const out: ParsedPhrase[] = []
+  const seen = new Set<string>()
+  const add = (phrase: PracticePhrase, core: boolean): void => {
+    const key = phrase.es.trim()
+    if (!key || seen.has(key)) return
+    seen.add(key)
     const main = parseSentence(phrase.es, proper)
     const alts = (phrase.alt ?? []).map((a) => parseSentence(a, proper))
     const extra = (phrase.extra ?? []).map((w) => extraKey(w, proper)).filter((w) => w && !main.keys.includes(w))
-    return { index, phrase, answers: [main, ...alts], tiles: [...main.keys, ...new Set(extra)] }
-  })
+    out.push({ index: out.length, key, core, phrase, answers: [main, ...alts], tiles: [...main.keys, ...new Set(extra)] })
+  }
+  for (const p of practice.phrases) add(p, true)
+  for (const p of practice.more ?? []) add(p, false)
+  return out
 }
 
-/** Подпись набора фраз: поменялись фразы — прогресс начинается заново. */
+/** Подпись 100 основных фраз (прогресс прошлой версии хранился по их номерам). */
 export function practiceSignature(practice: LessonPractice): string {
   let h = 0
   for (const p of practice.phrases) {

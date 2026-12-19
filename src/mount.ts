@@ -12,7 +12,7 @@ import { flattenLessonWords } from './section1/flattenLessonWords'
 import { createLessonStudyView, type StudyCard } from './section1/lessonStudyView'
 import { createLessonShell } from './section1/lessonShell'
 import { getLessonTheory } from './section1/theory'
-import { getLessonPractice } from './section1/practice'
+import { lessonPracticeLoader } from './section1/practice'
 import { getLessonPasses, recordLessonPass } from './section1/lessonPasses'
 import {
   getLessonMasteredCount,
@@ -197,9 +197,9 @@ export function mountApp(root: HTMLElement, options: MountOptions = {}): void {
     }
     // У урока есть теория — вкладки «Теория | Слова | Практика» (src/section1/lessonShell.ts).
     const theory = getLessonTheory(lessonNumber)
-    const practice = getLessonPractice(lessonNumber)
+    const loadPractice = lessonPracticeLoader(lessonNumber)
     showStudyOverlay(
-      theory ? createLessonShell({ lessonNumber, theory, practice, createWords, onBack: closeLesson }) : createWords()
+      theory ? createLessonShell({ lessonNumber, theory, loadPractice, createWords, onBack: closeLesson }) : createWords()
     )
   }
 

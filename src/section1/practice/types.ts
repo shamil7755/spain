@@ -1,6 +1,7 @@
 /**
  * Практика урока — как упражнения «Полиглота»: по-русски фраза, по-испански собираешь её из слов.
- * Данные — `lessons/lesson-XX/practice.json`: ровно 100 фраз урока.
+ * Данные — `lessons/lesson-XX/practice.json`: 100 основных фраз (phrases, написаны вручную) и
+ * остальные фразы урока (more, их строит tools/practice_gen/lesson_XX.py). За подход — 100 фраз.
  * Проверка: `python tools/check_lessons.py`.
  */
 
@@ -32,5 +33,8 @@ export type PracticeTopic = { id: string; title: string; section?: string }
 export type LessonPractice = {
   lessonNumber: number
   topics: PracticeTopic[]
+  /** 100 основных фраз: с них начинается первый подход. */
   phrases: PracticePhrase[]
+  /** Остальные фразы урока. */
+  more?: PracticePhrase[]
 }

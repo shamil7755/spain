@@ -6,6 +6,7 @@ import {
   focusPhrases,
   loadStats,
   phraseKind,
+  pickPortion,
   recordAttempt,
   recordConfusion,
   saveStats,
@@ -20,42 +21,64 @@ import { playUiSound } from '../../settings/uiSounds'
 /*
  * Практика урока, как в «Полиглоте»: по-русски фраза — по-испански собираешь её из слов,
  * по одному слову: верное встаёт в строку, неверное трясётся и считается ошибкой.
- * Все 100 фраз урока за один проход, в случайном порядке; фразу с ошибкой спросим ещё раз
- * через несколько фраз. Можно выйти в любой момент — прогресс сохраняется.
+ * В уроке сотни фраз, за подход — 100: сначала основные, потом те, что ещё не попадались.
+ * Фразу с ошибкой спросим ещё раз через несколько фраз. Можно выйти в любой момент —
+ * подход продолжится с того же места.
  * Каждая ошибка идёт в «Разбор ошибок»: где слабые места (темы, лица, глаголы) и
- * тренировка только по ним.
+ * тренировка только по ним — на новых фразах тех же тем.
  */
 
 export type PracticeViewOptions = {
   lessonNumber: number
-  practice: LessonPractice
+  /** Загрузка фраз урока. */
+  load: () => Promise<LessonPractice>
   /** Открыть правило в теории: id раздела. */
   onTheory?: (sectionId: string) => void
 }
 
-const STORAGE_KEY = 'mnemonic-practice-v2'
-const FOCUS_KEY = 'mnemonic-practice-focus-v1'
+const STORAGE_KEY = 'mnemonic-practice-v3'
+/** Прошлая версия: один проход по 100 основным фразам, по их номерам. */
+const OLD_STORAGE_KEY = 'mnemonic-practice-v2'
+const FOCUS_KEY = 'mnemonic-practice-focus-v2'
+/** Сколько фраз в подходе. */
+const PORTION = 100
 /** Через сколько фраз вернуть фразу с ошибкой. */
 const RETRY_GAP = 5
 /** Сколько фраз в тренировке слабых мест. */
 const FOCUS_LIMIT = 40
 
-/** Проход по фразам: порядок, где сейчас, ошибки с первого раза, что уже вернули на повтор. */
+/**
+ * Подход: фразы (их испанские ответы) по порядку, где сейчас, ошибки с первого раза,
+ * что уже вернули на повтор; size — сколько разных фраз.
+ */
 type Run = {
-  queue: number[]
+  queue: string[]
   pos: number
   first: Record<string, number>
-  retried: number[]
+  retried: string[]
+  size: number
 }
 
-type MainSession = Run & {
-  sig: string
-  /** Итог прошлого полного прохода и лучший: сколько без ошибок. */
+type MainSession = {
+  /** Текущий подход или null, если не начат. */
+  run: Run | null
+  /** Итог прошлого подхода: сколько без ошибок и из скольких. */
   last?: number
-  best?: number
+  lastSize?: number
+  /** Сколько подходов пройдено. */
+  rounds?: number
 }
 
-type FocusRun = Run & { sig: string; label: string; size: number }
+type FocusRun = Run & { label: string }
+
+type OldSession = {
+  sig?: string
+  queue?: number[]
+  pos?: number
+  first?: Record<string, number>
+  retried?: number[]
+  last?: number
+}
 
 function loadMap<T>(key: string): Record<string, T> {
   try {
@@ -77,19 +100,23 @@ function saveIn<T>(key: string, lessonNumber: number, value: T | null): void {
   }
 }
 
-function validRun(r: Partial<Run> | undefined, total: number): r is Run {
-  return (
-    !!r &&
-    Array.isArray(r.queue) &&
-    r.queue.every((i) => Number.isInteger(i) && i >= 0 && i < total) &&
-    Number.isInteger(r.pos) &&
-    typeof r.first === 'object' &&
-    r.first !== null
-  )
+/** Подход из хранилища: только фразы, которые ещё есть в уроке. */
+function cleanRun<T extends Run>(r: Partial<T> | null | undefined, known: ReadonlyMap<string, unknown>): T | null {
+  if (!r || !Array.isArray(r.queue) || !Number.isInteger(r.pos) || typeof r.first !== 'object' || r.first === null) {
+    return null
+  }
+  const queue = r.queue.filter((k): k is string => typeof k === 'string' && known.has(k))
+  if (!queue.length) return null
+  const pos = Math.min(queue.length, Math.max(0, r.pos ?? 0))
+  const retried = Array.isArray(r.retried) ? r.retried.filter((k) => typeof k === 'string' && known.has(k)) : []
+  const first: Record<string, number> = {}
+  for (const [k, n] of Object.entries(r.first)) if (known.has(k) && typeof n === 'number') first[k] = n
+  const size = new Set(queue).size
+  return { ...(r as T), queue, pos, first, retried, size }
 }
 
-function newRun(ids: number[]): Run {
-  return { queue: shuffle(ids), pos: 0, first: {}, retried: [] }
+function newRun(keys: string[]): Run {
+  return { queue: [...keys], pos: 0, first: {}, retried: [], size: new Set(keys).size }
 }
 
 function el<K extends keyof HTMLElementTagNameMap>(
@@ -125,6 +152,8 @@ function plural(n: number, one: string, few: string, many: string): string {
 }
 
 const phrasesWord = (n: number): string => plural(n, 'фраза', 'фразы', 'фраз')
+/** 1085 → «1 085». */
+const fmt = (n: number): string => n.toLocaleString('ru-RU')
 
 const KIND_LABEL = { yes: '✅ Утверждение', no: '❌ Отрицание', q: '❓ Вопрос', cmd: '❗ Команда' } as const
 
@@ -132,30 +161,74 @@ function sentenceText(s: Sentence): string {
   return `${s.open}${s.words.join(' ')}${s.close}`
 }
 
-export function createPracticeView({ lessonNumber, practice, onTheory }: PracticeViewOptions): HTMLElement {
+export function createPracticeView({ lessonNumber, load, onTheory }: PracticeViewOptions): HTMLElement {
   const view = el('div', 'pr-view')
   view.setAttribute('role', 'tabpanel')
   view.setAttribute('aria-label', 'Практика урока')
 
+  function start(): void {
+    view.replaceChildren(el('p', 'pr-loading', 'Загружаю фразы урока…'))
+    load()
+      .then((practice) => mountPractice(view, lessonNumber, practice, onTheory))
+      .catch(() => {
+        const again = button('pr-secondary', 'Попробовать ещё раз')
+        again.addEventListener('click', () => start())
+        view.replaceChildren(
+          el('div', 'pr-intro', el('p', 'pr-lead', 'Не удалось загрузить фразы урока. Проверь интернет.'), again)
+        )
+      })
+  }
+  start()
+  return view
+}
+
+function mountPractice(
+  view: HTMLElement,
+  lessonNumber: number,
+  practice: LessonPractice,
+  onTheory?: (sectionId: string) => void
+): void {
   const phrases = parsePractice(practice)
   const total = phrases.length
-  const allIds = phrases.map((p) => p.index)
-  const sig = practiceSignature(practice)
-  const stats = loadStats(lessonNumber, sig)
+  const byKey = new Map(phrases.map((p) => [p.key, p]))
+  const portion = Math.min(PORTION, total)
+  // Прошлая версия хранила прогресс по номерам 100 основных фраз — переносим.
+  const oldSig = practiceSignature(practice)
+  const coreKeys = practice.phrases.map((p) => p.es.trim())
+  const stats = loadStats(lessonNumber, { sig: oldSig, keys: coreKeys })
 
   let session = loadMain()
   let focus = loadFocus()
 
   function loadMain(): MainSession {
     const s = loadMap<MainSession>(STORAGE_KEY)[lessonNumber]
-    if (s && s.sig === sig && validRun(s, total)) return { ...s, retried: s.retried ?? [] }
-    return { sig, ...newRun(allIds), last: s?.sig === sig ? s.last : undefined, best: s?.sig === sig ? s.best : undefined }
+    if (s && typeof s === 'object') return { ...s, run: cleanRun<Run>(s.run, byKey) }
+    const old = loadMap<OldSession>(OLD_STORAGE_KEY)[lessonNumber]
+    if (old && old.sig === oldSig && Array.isArray(old.queue)) {
+      const key = (i: unknown): string | undefined => coreKeys[Number(i)]
+      const first: Record<string, number> = {}
+      for (const [i, n] of Object.entries(old.first ?? {})) {
+        const k = key(i)
+        if (k) first[k] = n
+      }
+      const run = cleanRun<Run>(
+        {
+          queue: old.queue.map(key).filter((k): k is string => !!k),
+          pos: old.pos ?? 0,
+          first,
+          retried: (old.retried ?? []).map(key).filter((k): k is string => !!k),
+        },
+        byKey
+      )
+      if (run && run.pos < run.queue.length) return { run }
+      return { run: null, last: old.last, lastSize: old.last !== undefined ? coreKeys.length : undefined, rounds: 1 }
+    }
+    return { run: null }
   }
 
   function loadFocus(): FocusRun | null {
-    const f = loadMap<FocusRun>(FOCUS_KEY)[lessonNumber]
-    if (f && f.sig === sig && validRun(f, total) && f.pos < f.queue.length) return { ...f, retried: f.retried ?? [] }
-    return null
+    const f = cleanRun<FocusRun>(loadMap<FocusRun>(FOCUS_KEY)[lessonNumber], byKey)
+    return f && f.pos < f.queue.length && typeof f.label === 'string' ? f : null
   }
 
   const saveMain = (): void => saveIn(STORAGE_KEY, lessonNumber, session)
@@ -163,17 +236,18 @@ export function createPracticeView({ lessonNumber, practice, onTheory }: Practic
 
   const doneOf = (run: Run): number => Object.keys(run.first).length
   const cleanOf = (run: Run): number => Object.values(run.first).filter((n) => n === 0).length
-  const mainFinished = (): boolean => doneOf(session) >= total && session.pos >= session.queue.length
+  const seenCount = (): number => phrases.filter((p) => (stats.h[p.key] ?? '').length > 0).length
 
-  function restartMain(): void {
-    session = { sig, ...newRun(allIds), last: session.last, best: session.best }
+  function startMain(): void {
+    session.run = newRun(pickPortion(phrases, stats, portion))
     saveMain()
+    play('main')
   }
 
   /** Тренировка: фразы спрашиваем в том порядке, в каком их дали (сначала — с ошибками). */
-  function startFocus(ids: number[], label: string): void {
-    if (!ids.length) return
-    focus = { sig, label, size: ids.length, queue: [...ids], pos: 0, first: {}, retried: [] }
+  function startFocus(keys: string[], label: string): void {
+    if (!keys.length) return
+    focus = { ...newRun(keys), label }
     saveFocus()
     play('focus')
   }
@@ -182,8 +256,8 @@ export function createPracticeView({ lessonNumber, practice, onTheory }: Practic
 
   function showIntro(): void {
     stopTheoryAudio()
-    const done = doneOf(session)
-    const finished = mainFinished()
+    const run = session.run
+    const seen = seenCount()
     const box = el(
       'div',
       'pr-intro',
@@ -192,45 +266,50 @@ export function createPracticeView({ lessonNumber, practice, onTheory }: Practic
       el(
         'p',
         'pr-lead',
-        `${total} ${phrasesWord(total)} урока. Переводи с русского на испанский: нажимай на слова по порядку. ` +
-          'Среди слов есть лишние. Фразу с ошибкой спросим ещё раз чуть позже.'
+        `В уроке ${fmt(total)} ${phrasesWord(total)}, за подход — ${portion}: сначала те, что ещё не попадались. ` +
+          'Переводи с русского на испанский: нажимай на слова по порядку. Среди слов есть лишние. ' +
+          'Фразу с ошибкой спросим ещё раз чуть позже.'
       )
     )
 
     const fill = el('span', 'pr-progress-fill')
-    fill.style.width = `${finished ? 100 : (done / Math.max(1, total)) * 100}%`
+    fill.style.width = `${(seen / Math.max(1, total)) * 100}%`
     const progress = el(
       'div',
       'pr-progress',
       el(
         'p',
         'pr-progress-text',
-        el('b', '', finished ? 'Пройдено' : `${done} из ${total}`),
-        finished ? ` · без ошибок ${cleanOf(session)} из ${total}` : done ? ` · без ошибок ${cleanOf(session)}` : ' · ещё не начато'
+        el('b', '', `${fmt(seen)} из ${fmt(total)}`),
+        seen ? ` ${plural(total, 'фразы', 'фраз', 'фраз')} урока уже попадались` : ' · ещё не начато'
       ),
       el('span', 'pr-progress-bar', fill)
     )
-    if (session.best !== undefined && !(finished && session.best === cleanOf(session))) {
-      progress.append(el('p', 'pr-progress-best', `Лучший проход: ${session.best} из ${total} без ошибок`))
+    if (run) {
+      const done = doneOf(run)
+      progress.append(
+        el(
+          'p',
+          'pr-progress-best',
+          `Подход ${(session.rounds ?? 0) + 1}: ${done} из ${run.size}` + (done ? ` · без ошибок ${cleanOf(run)}` : '')
+        )
+      )
+    } else if (session.last !== undefined && session.lastSize) {
+      progress.append(el('p', 'pr-progress-best', `Прошлый подход: ${session.last} из ${session.lastSize} без ошибок`))
     }
     box.append(progress)
 
-    if (finished || done === 0) {
-      const start = button('pr-start', finished ? 'Пройти ещё раз' : `Начать: ${total} ${phrasesWord(total)}`)
-      start.addEventListener('click', () => {
-        if (finished) restartMain()
-        play('main')
-      })
-      box.append(start)
-    } else {
-      const resume = button('pr-start', `Продолжить · ${done + 1}-я фраза`)
+    if (run) {
+      const resume = button('pr-start', `Продолжить · ${doneOf(run) + 1}-я фраза из ${run.size}`)
       resume.addEventListener('click', () => play('main'))
-      const restart = button('pr-secondary', 'Начать заново')
-      restart.addEventListener('click', () => {
-        restartMain()
-        play('main')
-      })
-      box.append(resume, restart)
+      const fresh = button('pr-secondary', `Начать новый подход: ${portion} ${phrasesWord(portion)}`)
+      fresh.addEventListener('click', () => startMain())
+      box.append(resume, fresh)
+    } else {
+      const label = session.rounds || seen ? `Следующие ${portion} ${phrasesWord(portion)}` : `Начать: ${portion} ${phrasesWord(portion)}`
+      const go = button('pr-start', label)
+      go.addEventListener('click', () => startMain())
+      box.append(go)
     }
 
     box.append(statsCard())
@@ -244,8 +323,7 @@ export function createPracticeView({ lessonNumber, practice, onTheory }: Practic
     const a = analyze(phrases, practice, stats)
     const card = el('div', 'pr-stats-card', el('p', 'pr-stats-title', '📊 Разбор ошибок'))
     if (focus) {
-      const left = doneOf(focus)
-      const go = button('pr-focus-btn', `🎯 Продолжить: ${focus.label} · ${left} из ${focus.size}`)
+      const go = button('pr-focus-btn', `🎯 Продолжить: ${focus.label} · ${doneOf(focus)} из ${focus.size}`)
       go.addEventListener('click', () => play('focus'))
       card.append(go)
     }
@@ -256,11 +334,19 @@ export function createPracticeView({ lessonNumber, practice, onTheory }: Practic
     if (a.weak.length) {
       card.append(
         el('p', 'pr-stats-sub', 'Слабые места:'),
-        el('div', 'pr-weak-chips', ...a.weak.slice(0, 4).map((it) => el('span', 'pr-weak-chip', it.title, el('b', '', ` ${Math.round(it.rate * 100)}%`))))
+        el(
+          'div',
+          'pr-weak-chips',
+          ...a.weak.slice(0, 4).map((it) => el('span', 'pr-weak-chip', it.title, el('b', '', ` ${Math.round(it.rate * 100)}%`)))
+        )
       )
     } else {
       card.append(
-        el('p', 'pr-stats-sub', a.shaky ? `Ошибки пока редкие: ${a.shaky} ${phrasesWord(a.shaky)} с ошибкой.` : 'Слабых мест нет — так держать!')
+        el(
+          'p',
+          'pr-stats-sub',
+          a.shaky ? `Ошибки пока редкие: ${a.shaky} ${phrasesWord(a.shaky)} с ошибкой.` : 'Слабых мест нет — так держать!'
+        )
       )
     }
     const train = trainButton(a)
@@ -273,12 +359,14 @@ export function createPracticeView({ lessonNumber, practice, onTheory }: Practic
 
   /** «Тренировать слабые места» — или фразы с ошибками, если слабых мест ещё нет. */
   function trainButton(a: Analysis): HTMLButtonElement | null {
-    const ids = a.weak.length ? focusPhrases(a.weak, stats, FOCUS_LIMIT) : shuffle(shakyPhrases(phrases, stats)).slice(0, FOCUS_LIMIT)
-    if (!ids.length) return null
+    const keys = a.weak.length
+      ? focusPhrases(a.weak, phrases, stats, FOCUS_LIMIT)
+      : shuffle(shakyPhrases(phrases, stats)).slice(0, FOCUS_LIMIT)
+    if (!keys.length) return null
     const label = a.weak.length ? 'слабые места' : 'фразы с ошибками'
     const text = a.weak.length ? '🎯 Тренировать' : '🎯 Повторить ошибки'
-    const b = button('pr-start pr-train', `${text} · ${ids.length} ${phrasesWord(ids.length)}`)
-    b.addEventListener('click', () => startFocus(ids, label))
+    const b = button('pr-start pr-train', `${text} · ${keys.length} ${phrasesWord(keys.length)}`)
+    b.addEventListener('click', () => startFocus(keys, label))
     return b
   }
 
@@ -298,12 +386,17 @@ export function createPracticeView({ lessonNumber, practice, onTheory }: Practic
         el('span', 'pr-stat-rate', it.tries ? `${Math.round(it.rate * 100)}%` : '—')
       ),
       el('span', 'pr-stat-bar', fill),
-      el('p', 'pr-stat-meta', `ошибок ${it.errs} из ${it.tries} ${plural(it.tries, 'попытки', 'попыток', 'попыток')} · ${it.phrases.length} ${phrasesWord(it.phrases.length)} в уроке`)
+      el(
+        'p',
+        'pr-stat-meta',
+        `ошибок ${it.errs} из ${it.tries} ${plural(it.tries, 'попытки', 'попыток', 'попыток')} · ` +
+          `${fmt(it.phrases.length)} ${phrasesWord(it.phrases.length)} в уроке`
+      )
     )
     if (!withActions) return row
     const actions = el('div', 'pr-stat-actions')
     const train = button('pr-mini', '🎯 Тренировать')
-    train.addEventListener('click', () => startFocus(focusPhrases([it], stats, FOCUS_LIMIT), it.title))
+    train.addEventListener('click', () => startFocus(focusPhrases([it], phrases, stats, FOCUS_LIMIT), it.title))
     actions.append(train)
     if (it.section && onTheory) {
       const section = it.section
@@ -334,7 +427,10 @@ export function createPracticeView({ lessonNumber, practice, onTheory }: Practic
       el('h2', 'th-title', '📊 Разбор ошибок')
     )
     if (!a.tried) {
-      box.append(el('p', 'pr-lead', 'Пока пусто: реши несколько фраз — и здесь будет видно, какие темы, лица и глаголы даются труднее.'), back)
+      box.append(
+        el('p', 'pr-lead', 'Пока пусто: реши несколько фраз — и здесь будет видно, какие темы, лица и глаголы даются труднее.'),
+        back
+      )
       view.replaceChildren(box)
       view.scrollTop = 0
       return
@@ -343,7 +439,7 @@ export function createPracticeView({ lessonNumber, practice, onTheory }: Practic
       el(
         'p',
         'pr-lead',
-        `Решал ${a.tried} из ${total} ${phrasesWord(total)}. Сейчас с ошибкой: ${a.shaky}. ` +
+        `Решал ${fmt(a.tried)} из ${fmt(total)} ${phrasesWord(total)}. Сейчас с ошибкой: ${a.shaky}. ` +
           'Считаются последние 4 попытки каждой фразы: исправишься — тема уйдёт из слабых.'
       )
     )
@@ -384,13 +480,13 @@ export function createPracticeView({ lessonNumber, practice, onTheory }: Practic
     view.scrollTop = 0
   }
 
-  /* ---------- Проход ---------- */
+  /* ---------- Подход ---------- */
 
   function play(mode: 'main' | 'focus'): void {
-    const run: Run | null = mode === 'main' ? session : focus
+    const run: Run | null = mode === 'main' ? session.run : focus
     if (!run) return
     playUiSound('tap')
-    const size = mode === 'main' ? total : (focus?.size ?? run.queue.length)
+    const size = run.size
     const save = mode === 'main' ? saveMain : saveFocus
 
     const count = el('span', 'pr-count')
@@ -410,7 +506,7 @@ export function createPracticeView({ lessonNumber, practice, onTheory }: Practic
 
     const syncTop = (): void => {
       const done = doneOf(run)
-      const retry = run.first[String(run.queue[run.pos])] !== undefined
+      const retry = run.first[run.queue[run.pos] ?? ''] !== undefined
       count.textContent = `${Math.min(size, retry ? done : done + 1)} / ${size}`
       bar.style.width = `${(done / Math.max(1, size)) * 100}%`
     }
@@ -420,36 +516,39 @@ export function createPracticeView({ lessonNumber, practice, onTheory }: Practic
         finish()
         return
       }
-      const index = run!.queue[run!.pos]!
-      const phrase = phrases[index]
+      const key = run!.queue[run!.pos]!
+      const phrase = byKey.get(key)
       if (!phrase) {
         run!.pos++
         next()
         return
       }
-      const retry = run!.first[String(index)] !== undefined
+      const retry = run!.first[key] !== undefined
       syncTop()
       stage.replaceChildren(
         phraseCard(
           phrase,
           retry,
           (errors) => {
-            const key = String(index)
             if (run!.first[key] === undefined) {
               run!.first[key] = errors
-              if (errors > 0 && !run!.retried.includes(index)) {
-                run!.retried.push(index)
-                run!.queue.splice(Math.min(run!.queue.length, run!.pos + 1 + RETRY_GAP), 0, index)
+              if (errors > 0 && !run!.retried.includes(key)) {
+                run!.retried.push(key)
+                run!.queue.splice(Math.min(run!.queue.length, run!.pos + 1 + RETRY_GAP), 0, key)
               }
             }
             run!.pos++
-            if (mode === 'main' && run!.pos >= run!.queue.length) {
-              const clean = cleanOf(run!)
-              session.last = clean
-              session.best = Math.max(session.best ?? 0, clean)
+            if (run!.pos >= run!.queue.length) {
+              if (mode === 'main') {
+                // Подход пройден: итог запоминаем, следующий подход — новые фразы.
+                session.last = cleanOf(run!)
+                session.lastSize = run!.size
+                session.rounds = (session.rounds ?? 0) + 1
+                session.run = null
+              } else focus = null
             }
             save()
-            recordAttempt(stats, index, errors)
+            recordAttempt(stats, key, errors)
             saveStats(lessonNumber, stats)
             bar.style.width = `${(doneOf(run!) / Math.max(1, size)) * 100}%`
           },
@@ -461,17 +560,10 @@ export function createPracticeView({ lessonNumber, practice, onTheory }: Practic
 
     function finish(): void {
       if (mode === 'main') {
-        showResult(session, `${total}`, () => {
-          restartMain()
-          play('main')
-        })
+        showResult(run!, () => startMain())
         return
       }
-      const done = focus
-      focus = null
-      saveFocus()
-      if (done) showResult(done, `${done.size}`, null, done.label)
-      else showIntro()
+      showResult(run!, null, (run as FocusRun).label)
     }
 
     next()
@@ -619,13 +711,13 @@ export function createPracticeView({ lessonNumber, practice, onTheory }: Practic
 
   /* ---------- Итог ---------- */
 
-  function showResult(run: Run, of: string, again: (() => void) | null, focusLabel?: string): void {
+  function showResult(run: Run, again: (() => void) | null, focusLabel?: string): void {
     playUiSound('complete')
-    const size = Number(of)
+    const size = run.size
     const clean = cleanOf(run)
     const mistakes = Object.entries(run.first)
       .filter(([, n]) => n > 0)
-      .map(([i, n]) => ({ p: phrases[Number(i)], n }))
+      .map(([key, n]) => ({ p: byKey.get(key), n }))
       .filter((m): m is { p: ParsedPhrase; n: number } => !!m.p)
       .sort((a, b) => b.n - a.n)
     const box = el(
@@ -659,7 +751,7 @@ export function createPracticeView({ lessonNumber, practice, onTheory }: Practic
       )
     }
     if (again) {
-      const b = button('pr-start', 'Пройти ещё раз')
+      const b = button('pr-start', `Следующие ${portion} ${phrasesWord(portion)}`)
       b.addEventListener('click', again)
       box.append(b)
     }
@@ -676,5 +768,4 @@ export function createPracticeView({ lessonNumber, practice, onTheory }: Practic
   }
 
   showIntro()
-  return view
 }

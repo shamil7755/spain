@@ -1,52 +1,77 @@
 import type { LessonPractice } from './types'
-import { shuffle, type ParsedPhrase, type Sentence } from './phrases'
+import { shuffle, type ParsedPhrase, type Rand, type Sentence } from './phrases'
 
 /*
  * Разбор ошибок практики: по каждой фразе — последние попытки (с ошибкой или чисто),
  * по словам — с чем путаешь (нужно «hablas», нажал «habla»). Из этого — слабые места урока:
  * темы грамматики, лица (я, ты, Вы…), глаголы и виды фраз, где ошибок больше всего.
  * Старые попытки вытесняются новыми: исправился — тема уходит из слабых.
+ * По этим же попыткам видно, какие фразы ещё не попадались: подход набирается из них.
  */
 
-const STATS_KEY = 'mnemonic-practice-stats-v1'
+/** Попытки урока — в своём ключе: «…-v2:1», «…-v2:2» (их много, записывать всё сразу не нужно). */
+const STATS_KEY = 'mnemonic-practice-stats-v2:'
+/** Прошлая версия: попытки по номерам 100 основных фраз. */
+const OLD_STATS_KEY = 'mnemonic-practice-stats-v1'
 /** Сколько последних попыток помнить по фразе. */
 const HISTORY = 4
 /** Сколько последних путаниц помнить. */
 const CONFUSIONS = 80
 
 export type LessonStats = {
-  sig: string
-  /** Номер фразы → последние попытки: «1» — с ошибкой, «0» — без. */
+  /** Фраза (испанский ответ) → последние попытки: «1» — с ошибкой, «0» — без. */
   h: Record<string, string>
   /** Последние путаницы: [нужно, нажал]. */
   cx: [string, string][]
 }
 
-function loadAll(): Record<string, LessonStats> {
+function loadMap(key: string): Record<string, unknown> {
   try {
-    const raw = JSON.parse(localStorage.getItem(STATS_KEY) ?? '{}') as unknown
-    return raw && typeof raw === 'object' ? (raw as Record<string, LessonStats>) : {}
+    const raw = JSON.parse(localStorage.getItem(key) ?? '{}') as unknown
+    return raw && typeof raw === 'object' ? (raw as Record<string, unknown>) : {}
   } catch {
     return {}
   }
 }
 
-export function loadStats(lessonNumber: number, sig: string): LessonStats {
-  const s = loadAll()[lessonNumber]
-  if (!s || s.sig !== sig || typeof s.h !== 'object' || !Array.isArray(s.cx)) return { sig, h: {}, cx: [] }
-  return s
+function valid(s: unknown): s is LessonStats {
+  const x = s as Partial<LessonStats> | undefined
+  return !!x && typeof x.h === 'object' && x.h !== null && Array.isArray(x.cx)
+}
+
+/**
+ * Попытки урока. old — подпись и ключи 100 основных фраз: если есть только попытки прошлой
+ * версии (по номерам фраз), они переносятся.
+ */
+export function loadStats(lessonNumber: number, old?: { sig: string; keys: string[] }): LessonStats {
+  let s: unknown
+  try {
+    s = JSON.parse(localStorage.getItem(STATS_KEY + lessonNumber) ?? 'null')
+  } catch {
+    s = null
+  }
+  if (valid(s)) return s
+  const prev = loadMap(OLD_STATS_KEY)[lessonNumber] as (LessonStats & { sig?: string }) | undefined
+  if (old && valid(prev) && prev.sig === old.sig) {
+    const h: Record<string, string> = {}
+    for (const [i, v] of Object.entries(prev.h)) {
+      const key = old.keys[Number(i)]
+      if (key && typeof v === 'string') h[key] = v
+    }
+    return { h, cx: prev.cx.slice(-CONFUSIONS) }
+  }
+  return { h: {}, cx: [] }
 }
 
 export function saveStats(lessonNumber: number, stats: LessonStats): void {
   try {
-    localStorage.setItem(STATS_KEY, JSON.stringify({ ...loadAll(), [lessonNumber]: stats }))
+    localStorage.setItem(STATS_KEY + lessonNumber, JSON.stringify(stats))
   } catch {
     /* ignore */
   }
 }
 
-export function recordAttempt(stats: LessonStats, index: number, errors: number): void {
-  const key = String(index)
+export function recordAttempt(stats: LessonStats, key: string, errors: number): void {
   stats.h[key] = ((stats.h[key] ?? '') + (errors > 0 ? '1' : '0')).slice(-HISTORY)
 }
 
@@ -54,6 +79,8 @@ export function recordConfusion(stats: LessonStats, need: string, got: string): 
   stats.cx.push([need, got])
   if (stats.cx.length > CONFUSIONS) stats.cx.splice(0, stats.cx.length - CONFUSIONS)
 }
+
+const triesOf = (stats: LessonStats, p: ParsedPhrase): number => (stats.h[p.key] ?? '').length
 
 export type Group = 'topic' | 'who' | 'kind' | 'verb'
 
@@ -79,6 +106,16 @@ const WHO_TITLE: Record<string, string> = {
   ustedes: 'Вы, нескольким — ustedes',
 }
 
+/** Как часто лицо попадается в подходе: редкие формы — реже (как в живой речи). */
+const WHO_WEIGHT: Record<string, number> = {
+  yo: 1.4,
+  nosotras: 0.5,
+  vosotros: 0.7,
+  vosotras: 0.4,
+  ellas: 0.6,
+  ustedes: 0.8,
+}
+
 export type PhraseKind = 'yes' | 'no' | 'q' | 'cmd'
 
 const KIND_TITLE: Record<PhraseKind, string> = {
@@ -101,7 +138,7 @@ export type StatItem = {
   title: string
   /** Раздел теории с правилом (для тем). */
   section?: string
-  /** Все фразы этой ветки. */
+  /** Все фразы этой ветки (номера в наборе урока). */
   phrases: number[]
   tries: number
   errs: number
@@ -138,7 +175,7 @@ export function analyze(phrases: ParsedPhrase[], practice: LessonPractice, stats
   let tried = 0
   let shaky = 0
   for (const p of phrases) {
-    const h = stats.h[String(p.index)] ?? ''
+    const h = stats.h[p.key] ?? ''
     const tries = h.length
     const errs = [...h].filter((c) => c === '1').length
     if (tries) tried++
@@ -184,20 +221,102 @@ export function analyze(phrases: ParsedPhrase[], practice: LessonPractice, stats
 }
 
 /**
- * Фразы для тренировки, в том порядке, в каком их спросить: сначала те, где ошибался
- * (в случайном порядке), потом остальные из тех же веток (тоже вперемешку).
+ * n фраз, в которых меньше всего попыток (сначала — ни одной), в случайном порядке;
+ * лица — в той же доле, что в уроке, а редкие (vosotras, nosotras…) ещё реже.
  */
-export function focusPhrases(items: StatItem[], stats: LessonStats, limit = 40): number[] {
+function leastTried(list: ParsedPhrase[], n: number, stats: LessonStats, rand: Rand): ParsedPhrase[] {
+  if (n <= 0 || !list.length) return []
+  const whoOf = (p: ParsedPhrase): string => p.phrase.who ?? ''
+  const weight = (p: ParsedPhrase): number => WHO_WEIGHT[whoOf(p)] ?? 1
+  const sorted = list
+    .map((p) => ({ p, t: triesOf(stats, p), k: Math.pow(rand(), 1 / weight(p)) }))
+    .sort((a, b) => a.t - b.t || b.k - a.k)
+    .map((x) => x.p)
+  const share = new Map<string, number>()
+  for (const p of list) share.set(whoOf(p), (share.get(whoOf(p)) ?? 0) + weight(p))
+  const total = [...share.values()].reduce((a, b) => a + b, 0)
+  const cap = (who: string): number => Math.ceil((n * (share.get(who) ?? 0)) / Math.max(1e-9, total))
+  // Глаголы — вперемешку: один глагол не больше чем вдвое чаще своей доли в уроке.
+  const verbOf = (p: ParsedPhrase): string => p.phrase.verb ?? ''
+  const verbCount = new Map<string, number>()
+  for (const p of list) verbCount.set(verbOf(p), (verbCount.get(verbOf(p)) ?? 0) + 1)
+  const verbCap = (verb: string): number =>
+    verb ? Math.ceil((2 * n * (verbCount.get(verb) ?? 0)) / list.length) + 1 : Number.POSITIVE_INFINITY
+  const used = new Map<string, number>()
+  const usedVerb = new Map<string, number>()
+  const out: ParsedPhrase[] = []
+  const skipped: ParsedPhrase[] = []
+  for (const p of sorted) {
+    if (out.length >= n) break
+    const who = whoOf(p)
+    const verb = verbOf(p)
+    const c = used.get(who) ?? 0
+    const v = usedVerb.get(verb) ?? 0
+    if (c < cap(who) && v < verbCap(verb)) {
+      out.push(p)
+      used.set(who, c + 1)
+      usedVerb.set(verb, v + 1)
+    } else skipped.push(p)
+  }
+  for (const p of skipped) {
+    if (out.length >= n) break
+    out.push(p)
+  }
+  return out
+}
+
+/**
+ * Фразы на подход: сначала основные, которых ещё не было (первый подход — это они), потом те,
+ * что ещё не попадались, а когда новых нет — те, что попадались реже всего.
+ */
+export function pickPortion(phrases: ParsedPhrase[], stats: LessonStats, size: number, rand: Rand = Math.random): string[] {
+  const freshCore = shuffle(
+    phrases.filter((p) => p.core && triesOf(stats, p) === 0),
+    rand
+  ).slice(0, size)
+  const taken = new Set(freshCore)
+  const rest = leastTried(
+    phrases.filter((p) => !taken.has(p)),
+    size - freshCore.length,
+    stats,
+    rand
+  )
+  return shuffle([...freshCore, ...rest], rand).map((p) => p.key)
+}
+
+/**
+ * Фразы для тренировки, в том порядке, в каком их спросить: сначала те, где ошибался
+ * (в случайном порядке), потом новые фразы тех же веток — чтобы тренировать правило, а не
+ * заучивать одни и те же фразы.
+ */
+export function focusPhrases(
+  items: StatItem[],
+  phrases: ParsedPhrase[],
+  stats: LessonStats,
+  limit = 40,
+  rand: Rand = Math.random
+): string[] {
   const set = new Set<number>()
   for (const it of items) for (const i of it.phrases) set.add(i)
-  const ids = [...set]
-  const hadErrors = (i: number): boolean => (stats.h[String(i)] ?? '').includes('1')
-  const first = shuffle(ids.filter(hadErrors))
-  const rest = shuffle(ids.filter((i) => !hadErrors(i)))
-  return [...first, ...rest].slice(0, limit)
+  const list = [...set].map((i) => phrases[i]).filter((p): p is ParsedPhrase => !!p)
+  const hadErrors = (p: ParsedPhrase): boolean => (stats.h[p.key] ?? '').includes('1')
+  const errors = shuffle(list.filter(hadErrors), rand)
+  const firstErrors = errors.slice(0, Math.ceil(limit * 0.6))
+  const fresh = leastTried(
+    list.filter((p) => !hadErrors(p)),
+    limit - firstErrors.length,
+    stats,
+    rand
+  )
+  const out = [...firstErrors, ...shuffle(fresh, rand)]
+  for (const p of errors.slice(firstErrors.length)) {
+    if (out.length >= limit) break
+    out.push(p)
+  }
+  return out.slice(0, limit).map((p) => p.key)
 }
 
 /** Фразы, где последняя попытка была с ошибкой. */
-export function shakyPhrases(phrases: ParsedPhrase[], stats: LessonStats): number[] {
-  return phrases.filter((p) => (stats.h[String(p.index)] ?? '').endsWith('1')).map((p) => p.index)
+export function shakyPhrases(phrases: ParsedPhrase[], stats: LessonStats): string[] {
+  return phrases.filter((p) => (stats.h[p.key] ?? '').endsWith('1')).map((p) => p.key)
 }
