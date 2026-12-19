@@ -25,6 +25,11 @@
     python tools/eleven_words.py install файл.json --theory 1
         лучшие варианты ложатся в src/assets/theory-audio/lesson-01/ (имя — theory_key)
 
+Практика урока (lessons/lesson-XX/practice.json: все фразы «кто + (no) + глагол») — так же:
+    python tools/eleven_words.py texts --practice 1
+    python tools/eleven_words.py install файл.json --practice 1
+        записи ложатся туда же, в src/assets/theory-audio/lesson-01/: приложение ищет звук фразы там
+
 Голос, модель и настройки: tools/eleven-voice.md.
 """
 import argparse
@@ -358,7 +363,8 @@ def theory_says(lesson: int) -> list:
                     add(ex_say(ex))
             elif kind == "letters":
                 for row in b["rows"]:
-                    add(ex_say(row["example"]))
+                    for ex in row.get("examples") or [row["example"]]:
+                        add(ex_say(ex))
             elif kind == "pairs":
                 for row in b["rows"]:
                     add(None if row.get("say") is False else (row.get("say") or row["es"]))
@@ -369,6 +375,38 @@ def theory_says(lesson: int) -> list:
             elif kind == "check":
                 for item in b["items"]:
                     add(item.get("say"))
+            elif kind == "drill":
+                for say in drill_says(lesson, b):
+                    add(say)
+    return out
+
+
+def drill_says(lesson: int, block: dict) -> list:
+    """«Попробуй сам» с выбором глагола: «Yo hablo.», «Usted habla.» — каждый глагол с каждым
+    лицом блока («él|ella» — оба). Как в drillBlock (src/section1/theory/theoryView.ts)."""
+    practice = json.loads((LESSONS / f"lesson-{lesson:02d}" / "practice.json").read_text("utf-8"))
+    persons = {p["es"]: p for p in practice["persons"]}
+    out = []
+    for verb in block["verbs"]:
+        for spec in block["persons"]:
+            for es in spec.split("|"):
+                person = persons[es]
+                out.append(f"{es[0].upper()}{es[1:]} {verb[:-2]}{practice['endings'][person['end']]}.")
+    return out
+
+
+def practice_says(lesson: int) -> list:
+    """Все фразы практики урока — как allPhrases в src/section1/practice/generate.ts:
+    каждый глагол × каждое лицо × «Él habla.», «Él no habla.», «¿Él habla?» (у yo без вопроса)."""
+    data = json.loads((LESSONS / f"lesson-{lesson:02d}" / "practice.json").read_text("utf-8"))
+    out = []
+    for verb in data["verbs"]:
+        for p in data["persons"]:
+            who = p["es"][0].upper() + p["es"][1:]
+            form = verb["es"][:-2] + data["endings"][p["end"]]
+            out += [f"{who} {form}.", f"{who} no {form}."]
+            if not p.get("noQuestion"):
+                out.append(f"¿{who} {form}?")
     return out
 
 
@@ -385,14 +423,15 @@ def word_audio() -> dict:
     return out
 
 
-def theory_todo(lesson: int, redo: bool = False) -> list:
-    """Что озвучить для теории: нет своей записи (redo — и уже записанное) и нет такого же
-    слова среди уроков. Вопрос можно взять у слова, только если и слово — вопрос: «¿Hablas?» ≠ «hablas».
+def theory_todo(lesson: int, redo: bool = False, practice: bool = False) -> list:
+    """Что озвучить для теории (practice — для практики): нет своей записи (redo — и уже записанное)
+    и нет такого же слова среди уроков. Вопрос можно взять у слова, только если и слово — вопрос:
+    «¿Hablas?» ≠ «hablas».
     """
     words = word_audio()
     folder = THEORY_AUDIO / f"lesson-{lesson:02d}"
     todo = []
-    for say in theory_says(lesson):
+    for say in practice_says(lesson) if practice else theory_says(lesson):
         if not redo and (folder / f"{theory_key(say)}.mp3").exists():
             continue
         key = asset_key(say)
@@ -403,14 +442,14 @@ def theory_todo(lesson: int, redo: bool = False) -> list:
     return todo
 
 
-def cmd_theory_texts(lesson: int, all_texts: bool) -> int:
-    texts = theory_todo(lesson, redo=all_texts)
+def cmd_theory_texts(lesson: int, all_texts: bool, practice: bool = False) -> int:
+    texts = theory_todo(lesson, redo=all_texts, practice=practice)
     print(json.dumps(texts, ensure_ascii=False))
     print(f"Текстов: {len(texts)}, символов (= кредитов): {sum(len(t) for t in texts)}", file=sys.stderr)
     return 0
 
 
-def cmd_theory_install(args, lesson: int) -> int:
+def cmd_theory_install(args, lesson: int, practice: bool = False) -> int:
     items = []
     for path in args.json:
         items += json.loads(Path(path).read_text("utf-8"))
@@ -418,7 +457,7 @@ def cmd_theory_install(args, lesson: int) -> int:
     for it in items:
         takes.setdefault(theory_take_key(it.get("for") or it["text"]), []).append(it)
 
-    wanted = theory_todo(lesson, redo=args.all)
+    wanted = theory_todo(lesson, redo=args.all, practice=practice)
     folder = THEORY_AUDIO / f"lesson-{lesson:02d}"
     folder.mkdir(parents=True, exist_ok=True)
     rows, doubtful, missing = [], [], []
@@ -458,7 +497,7 @@ def cmd_theory_install(args, lesson: int) -> int:
             print(f"{mark} {it['text']!r} -> {heard!r} (вариант {how}, сходство {sim:.2f}, "
                   f"конец {height:+.1f} пт) -> {target.name}", flush=True)
 
-    lines = [f"# Озвучка теории урока {lesson} (ElevenLabs)", "",
+    lines = [f"# Озвучка {'практики' if practice else 'теории'} урока {lesson} (ElevenLabs)", "",
              f"Записей: **{len(rows)}**, под вопросом: **{len(doubtful)}**.", ""]
     if missing:
         lines += ["## Нет вариантов", "", *[f"- {m}" for m in missing], ""]
@@ -481,19 +520,22 @@ def main() -> int:
     t = sub.add_parser("texts")
     t.add_argument("--lesson", nargs="+", help="2, 2-16 или 3 5 7")
     t.add_argument("--theory", type=int, help="номер урока: тексты его теории")
-    t.add_argument("--all", action="store_true", help="с --theory: и уже записанные (для переозвучки)")
+    t.add_argument("--practice", type=int, help="номер урока: фразы его практики")
+    t.add_argument("--all", action="store_true", help="с --theory/--practice: и уже записанные (для переозвучки)")
     i = sub.add_parser("install")
     i.add_argument("json", nargs="+")
     i.add_argument("--lesson", nargs="+", help="2, 2-16 или 3 5 7")
     i.add_argument("--theory", type=int, help="номер урока: записи для его теории")
-    i.add_argument("--all", action="store_true", help="с --theory: переставить и уже записанные")
+    i.add_argument("--practice", type=int, help="номер урока: записи для его практики")
+    i.add_argument("--all", action="store_true", help="с --theory/--practice: переставить и уже записанные")
     args = ap.parse_args()
-    if args.theory:
+    if args.theory or args.practice:
+        lesson, practice = (args.practice, True) if args.practice else (args.theory, False)
         if args.cmd == "texts":
-            return cmd_theory_texts(args.theory, args.all)
-        return cmd_theory_install(args, args.theory)
+            return cmd_theory_texts(lesson, args.all, practice)
+        return cmd_theory_install(args, lesson, practice)
     if not args.lesson:
-        ap.error("нужен --lesson или --theory")
+        ap.error("нужен --lesson, --theory или --practice")
     return cmd_texts(args) if args.cmd == "texts" else cmd_install(args)
 
 

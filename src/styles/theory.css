@@ -49,6 +49,17 @@
     color 0.15s ease;
 }
 
+/* Три вкладки («Практика») — на узком экране чуть плотнее. */
+.lesson-shell-tabs--3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.lesson-shell-tabs--3 .lesson-shell-tab {
+  gap: 0.28rem;
+  padding: 0 0.2rem;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
 .lesson-shell-tab[aria-selected='true'] {
   color: var(--p-text);
   background: rgba(var(--p-accent-rgb), 0.2);
@@ -304,6 +315,13 @@
   color: var(--p-muted);
 }
 
+/* Пример без записи — такая же плашка, но пунктиром: видно, что звука пока нет. */
+.th-ex > .th-es:not(.th-say) {
+  padding: 0.28rem 0.55rem;
+  border-radius: 10px;
+  border: 1px dashed rgba(var(--p-word-rgb), 0.22);
+}
+
 /* Заметка «Важно» */
 .th-note {
   margin: 0 0 0.9rem;
@@ -364,30 +382,35 @@
   margin: 0 0 0.9rem;
 }
 
+/* Строка: сверху буква и как звучит, ниже 2–3 слова-примера во всю ширину. */
 .th-letter-row {
   display: grid;
-  grid-template-columns: 3.4rem minmax(0, 1fr) auto;
-  align-items: center;
-  gap: 0.55rem;
-  padding: 0.45rem 0.55rem;
+  gap: 0.45rem;
+  padding: 0.5rem 0.6rem 0.6rem;
   border-radius: 12px;
   background: rgba(255, 255, 255, 0.035);
 }
 
 /* Буквы — не крупным шрифтом заголовков: в нём «j» без хвостика и похожа на «i». */
 .th-letter {
-  font-size: 1.12rem;
+  align-self: center;
+  min-width: 1.9rem;
+  padding: 0.05rem 0.45rem;
+  border-radius: 8px;
+  font-size: 1.08rem;
   font-weight: 800;
-  line-height: 1.2;
+  line-height: 1.3;
   text-align: center;
   color: var(--p-learn);
+  background: rgba(var(--p-learn-rgb), 0.12);
 }
 
 .th-sound {
   display: flex;
-  flex-direction: column;
-  gap: 0.1rem;
-  min-width: 0;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2rem 0.5rem;
+  margin: 0;
 }
 
 .th-sound-main {
@@ -395,19 +418,45 @@
   font-weight: 700;
 }
 
-.th-sound small,
-.th-letter-ex small {
+.th-sound small {
   font-size: 0.76rem;
   font-weight: 600;
   color: var(--p-muted);
 }
 
-.th-letter-ex {
+.th-letter-exs {
   display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.35rem;
+}
+
+/* Слово-пример: сверху испанское (с 🔊, если озвучено), под ним перевод. */
+.th-lex {
+  display: inline-flex;
   flex-direction: column;
-  align-items: flex-end;
+  align-items: flex-start;
   gap: 0.15rem;
-  text-align: right;
+  min-width: 0;
+}
+.th-lex > .th-es {
+  font-size: 0.92rem;
+}
+.th-lex > .th-say {
+  gap: 0.3rem;
+  padding: 0.2rem 0.45rem;
+}
+.th-lex > .th-es:not(.th-say) {
+  padding: 0.2rem 0.45rem;
+  border-radius: 10px;
+  border: 1px dashed rgba(var(--p-word-rgb), 0.22);
+}
+
+.th-lex-ru {
+  padding-left: 0.3rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--p-muted);
 }
 
 /* Пары «испанский — русский» (местоимения) */
@@ -863,6 +912,58 @@
   display: none;
 }
 
+/* «Попробуй сам» с выбором глагола */
+.th-drill-label {
+  margin: 0;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--p-muted);
+}
+
+.th-drill-verbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.th-vchip {
+  height: 2.25rem;
+  padding: 0 0.8rem;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--p-word);
+  background: rgba(var(--p-word-rgb), 0.07);
+  border: 1px solid rgba(var(--p-word-rgb), 0.24);
+  transition:
+    background 0.15s ease,
+    color 0.15s ease;
+}
+.th-vchip.is-active {
+  color: var(--p-bg);
+  background: var(--p-word);
+  border-color: var(--p-word);
+}
+.th-vchip.is-done::after {
+  content: ' ✓';
+  color: var(--p-know);
+}
+.th-vchip.is-active.is-done::after {
+  color: inherit;
+}
+
+.th-drill-head {
+  padding: 0.75rem 0.75rem 0.2rem;
+  border-radius: 14px;
+  background: rgba(var(--p-word-rgb), 0.05);
+  border: 1px solid rgba(var(--p-word-rgb), 0.15);
+}
+
+.th-drill-items {
+  display: grid;
+  gap: 0.7rem;
+}
+
 /* Шпаргалка */
 .th-summary {
   display: grid;
@@ -891,6 +992,261 @@
   line-height: 1.6;
 }
 
+/* Шпаргалка карточками: звуки, ударение, таблица окончаний, схемы фраз */
+.th-sheet {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.th-card {
+  padding: 0.8rem 0.75rem 0.85rem;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.th-card-title {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0 0 0.65rem;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--p-accent);
+}
+
+.th-card-icon {
+  font-size: 1rem;
+  letter-spacing: 0;
+}
+
+.th-card-note {
+  margin: 0.65rem 0 0;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--p-soft);
+}
+
+/* Звуки: плитка «звук → какие буквы → примеры» */
+.th-snd-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.45rem;
+}
+
+.th-snd {
+  display: grid;
+  grid-template-columns: 2.1rem minmax(0, 1fr);
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.5rem 0.5rem 0.45rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.th-snd-sound {
+  display: grid;
+  place-items: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 10px;
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--p-accent);
+  background: rgba(var(--p-accent-rgb), 0.13);
+  border: 1px solid rgba(var(--p-accent-rgb), 0.35);
+}
+
+.th-snd-body {
+  display: grid;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.th-snd-letters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem;
+}
+
+.th-snd-letter {
+  padding: 0.05rem 0.4rem;
+  border-radius: 7px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  white-space: nowrap;
+  color: var(--p-learn);
+  background: rgba(var(--p-learn-rgb), 0.12);
+}
+
+.th-snd-ex,
+.th-str-ex {
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--p-word);
+}
+
+.th-snd-sep {
+  color: var(--p-muted);
+  font-weight: 600;
+}
+
+/* Ударение: окончания → схема слогов */
+.th-str {
+  padding: 0.6rem 0.65rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.035);
+}
+.th-str + .th-str {
+  margin-top: 0.4rem;
+}
+
+.th-str-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+
+.th-str-ends {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+.th-str-end {
+  padding: 0.08rem 0.45rem;
+  border-radius: 7px;
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--p-learn);
+  background: rgba(var(--p-learn-rgb), 0.12);
+}
+
+.th-str-dots {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+.th-str-dots i {
+  width: 0.95rem;
+  height: 0.95rem;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+}
+.th-str-dots i.is-on {
+  border-color: var(--p-learn);
+  background: var(--p-learn);
+}
+
+.th-str-text {
+  margin: 0.35rem 0 0.2rem;
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+/* Таблица «кто + окончание»: один | несколько */
+.th-tbl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.35rem;
+}
+
+.th-tbl-col {
+  padding: 0 0.15rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--p-muted);
+}
+
+.th-tbl-cell {
+  display: grid;
+  gap: 0.2rem;
+  padding: 0.5rem 0.55rem;
+  border-radius: 12px;
+  background: rgba(var(--p-word-rgb), 0.05);
+  border: 1px solid rgba(var(--p-word-rgb), 0.12);
+}
+
+.th-tbl-top {
+  display: grid;
+  gap: 0.05rem;
+}
+
+.th-tbl-who {
+  font-size: 0.76rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--p-soft);
+}
+
+.th-tbl-ru {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--p-muted);
+}
+
+.th-tbl-form {
+  font-size: 1.12rem;
+  font-weight: 800;
+  color: var(--p-word);
+}
+
+/* Схемы фраз */
+.th-fml {
+  display: grid;
+  grid-template-columns: 1.6rem minmax(0, 1fr);
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 0.5rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.035);
+}
+.th-fml + .th-fml {
+  margin-top: 0.35rem;
+}
+
+.th-fml-mark {
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+.th-fml-body {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 0.6rem;
+}
+
+.th-formula--mini {
+  margin: 0;
+  align-items: center;
+  gap: 0.25rem;
+}
+.th-formula--mini .th-ftile {
+  padding: 0.18rem 0.5rem;
+  border-radius: 8px;
+  font-size: 0.92rem;
+}
+.th-formula--mini .th-fmark {
+  padding-top: 0;
+  font-size: 1.05rem;
+}
+
+.th-fml-ru {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--p-muted);
+}
+
 /* К словам урока */
 .th-to-words {
   display: flex;
@@ -909,6 +1265,25 @@
 }
 .th-to-words:active {
   filter: brightness(0.95);
+}
+
+.th-to-practice {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  min-height: 3rem;
+  margin: 0.6rem 0 0;
+  border-radius: 16px;
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: var(--p-text);
+  background: rgba(var(--p-accent-rgb), 0.1);
+  border: 1px solid rgba(var(--p-accent-rgb), 0.45);
+}
+.th-to-practice:active {
+  background: rgba(var(--p-accent-rgb), 0.18);
 }
 
 .is-shake {

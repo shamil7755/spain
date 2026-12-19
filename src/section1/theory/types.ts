@@ -13,7 +13,8 @@ export type Rich = string
 /** Испанский пример: es — что видно (с разметкой), say — что звучит (по умолчанию es без разметки). */
 export type Example = { es: Rich; ru?: Rich; say?: string | false }
 
-export type LetterRow = { letter: string; sound: Rich; when?: Rich; example: Example }
+/** Строка таблицы чтения: буква, как звучит, когда, и 2–3 слова-примера. */
+export type LetterRow = { letter: string; sound: Rich; when?: Rich; examples: Example[] }
 
 export type PairRow = { es: string; ru: Rich; say?: string | false }
 
@@ -32,6 +33,43 @@ export type CheckItem =
   /** Собрать фразу из плиток; extra — лишние плитки, question — фраза в ¿…?. */
   | { kind: 'build'; ru: string; answer: string[]; extra?: string[]; question?: boolean; say?: string }
 
+/**
+ * Карточка шпаргалки.
+ * sounds — звук и какие буквы его дают; stress — правило ударения со схемой слогов
+ * (penult — предпоследний, last — последний, mark — где знак); table — таблица
+ * «кто + форма» по столбцам; formulas — схемы фраз из плиток с переводом.
+ */
+export type SheetCard =
+  | {
+      kind: 'sounds'
+      icon: string
+      title: string
+      items: { sound: string; letters: string[]; examples: Rich[] }[]
+      note?: Rich
+    }
+  | {
+      kind: 'stress'
+      icon: string
+      title: string
+      rows: { ends: string[]; at: 'penult' | 'last' | 'mark'; text: Rich; examples: Rich[] }[]
+      note?: Rich
+    }
+  | {
+      kind: 'table'
+      icon: string
+      title: string
+      cols: string[]
+      rows: { who: string; ru: string; form: Rich }[][]
+      note?: Rich
+    }
+  | {
+      kind: 'formulas'
+      icon: string
+      title: string
+      rows: { mark: string; tiles: Tile[]; ru: string }[]
+      note?: Rich
+    }
+
 export type TheoryBlock =
   | { type: 'p'; text: Rich }
   | { type: 'rule'; text: Rich; examples?: Example[] }
@@ -43,7 +81,14 @@ export type TheoryBlock =
   | { type: 'endings'; items: string[] }
   | { type: 'pattern'; mark: string; title: string; text: Rich; tiles: Tile[]; examples: Example[] }
   | { type: 'check'; title?: string; items: CheckItem[] }
+  /**
+   * «Попробуй сам» с выбором глагола: для выбранного глагола — окончание по каждому лицу.
+   * verbs — инфинитивы из practice.json урока (там же русские формы), persons — лица оттуда же;
+   * «él|ella» — одно из двух, наугад.
+   */
+  | { type: 'drill'; title?: string; verbs: string[]; persons: string[] }
   | { type: 'summary'; rows: { label: string; text: Rich }[] }
+  | { type: 'sheet'; cards: SheetCard[] }
 
 export type TheorySection = {
   id: string

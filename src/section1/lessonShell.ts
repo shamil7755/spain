@@ -1,19 +1,22 @@
 import { createTheoryView } from './theory/theoryView'
 import { stopTheoryAudio } from './theory/theoryAudio'
 import type { LessonTheory } from './theory/types'
+import { createPracticeView } from './practice/practiceView'
+import type { LessonPractice } from './practice/types'
 import { playUiSound } from '../settings/uiSounds'
 
 /**
- * Урок с теорией: сверху «← | 📖 Теория | 🃏 Слова», ниже — выбранная вкладка. Как меню урока
- * в «Полиглоте» («Описание урока», «Учить новые слова»). Карточки слов создаются при первом
- * открытии вкладки и живут, пока открыт урок: вернулся из теории — продолжаешь с того же места.
+ * Урок с теорией: сверху «← | 📖 Теория | 🃏 Слова | 🧩 Практика», ниже — выбранная вкладка.
+ * Как меню урока в «Полиглоте» («Описание урока», «Учить новые слова», упражнения).
+ * Вкладки создаются при первом открытии и живут, пока открыт урок: вернулся — продолжаешь
+ * с того же места. «Практика» — только если у урока есть practice.json.
  */
 
-type Tab = 'theory' | 'words'
+type Tab = 'theory' | 'words' | 'practice'
 
 const STORAGE_KEY = 'mnemonic-lesson-tab-v1'
 
-/** Карточкам: их спрятали (ушли в теорию или закрыли урок) — выключить микрофон. */
+/** Карточкам: их спрятали (ушли в другую вкладку или закрыли урок) — выключить микрофон. */
 export const LESSON_HIDE_EVENT = 'lesson-hide'
 
 function loadTabs(): Record<string, Tab> {
@@ -36,13 +39,14 @@ function saveTab(lessonNumber: number, tab: Tab): void {
 export type LessonShellOptions = {
   lessonNumber: number
   theory: LessonTheory
+  practice?: LessonPractice
   /** Экран карточек слов урока (createLessonStudyView). */
   createWords: () => HTMLElement
   onBack: () => void
 }
 
 export function createLessonShell(options: LessonShellOptions): HTMLElement {
-  const { lessonNumber, theory, createWords, onBack } = options
+  const { lessonNumber, theory, practice, createWords, onBack } = options
 
   const root = document.createElement('div')
   root.className = 'lesson-shell'
@@ -61,7 +65,8 @@ export function createLessonShell(options: LessonShellOptions): HTMLElement {
   tabs.setAttribute('role', 'tablist')
   tabs.setAttribute('aria-label', `Урок ${lessonNumber}`)
 
-  function tabButton(tab: Tab, icon: string, label: string): HTMLButtonElement {
+  const tabButtons = new Map<Tab, HTMLButtonElement>()
+  function tabButton(tab: Tab, icon: string, label: string): void {
     const b = document.createElement('button')
     b.type = 'button'
     b.className = 'lesson-shell-tab'
@@ -72,55 +77,61 @@ export function createLessonShell(options: LessonShellOptions): HTMLElement {
     i.textContent = icon
     b.append(i, label)
     b.addEventListener('click', () => show(tab, true))
-    return b
+    tabButtons.set(tab, b)
+    tabs.append(b)
   }
-  const theoryTab = tabButton('theory', '📖', 'Теория')
-  const wordsTab = tabButton('words', '🃏', 'Слова')
-  tabs.append(theoryTab, wordsTab)
+  tabButton('theory', '📖', 'Теория')
+  tabButton('words', '🃏', 'Слова')
+  if (practice) tabButton('practice', '🧩', 'Практика')
+  tabs.classList.toggle('lesson-shell-tabs--3', tabButtons.size === 3)
   bar.append(back, tabs)
 
   const body = document.createElement('div')
   body.className = 'lesson-shell-body'
   root.append(bar, body)
 
-  let theoryEl: HTMLElement | null = null
-  let wordsEl: HTMLElement | null = null
+  const views = new Map<Tab, HTMLElement>()
   let current: Tab | null = null
 
-  function hideWords(): void {
-    if (!wordsEl) return
-    wordsEl.dispatchEvent(new Event(LESSON_HIDE_EVENT))
-    wordsEl.hidden = true
+  function create(tab: Tab): HTMLElement {
+    if (tab === 'words') return createWords()
+    if (tab === 'practice' && practice) return createPracticeView({ lessonNumber, practice })
+    return createTheoryView({
+      theory,
+      practice,
+      onWords: () => show('words', true),
+      onPractice: practice ? () => show('practice', true) : undefined,
+    })
+  }
+
+  function hide(tab: Tab): void {
+    const view = views.get(tab)
+    if (!view) return
+    if (tab === 'words') view.dispatchEvent(new Event(LESSON_HIDE_EVENT))
+    else stopTheoryAudio()
+    view.hidden = true
   }
 
   function show(tab: Tab, byTap = false): void {
+    if (!tabButtons.has(tab)) tab = 'theory'
     if (tab === current) return
+    if (current) hide(current)
     current = tab
     saveTab(lessonNumber, tab)
-    theoryTab.setAttribute('aria-selected', String(tab === 'theory'))
-    wordsTab.setAttribute('aria-selected', String(tab === 'words'))
+    for (const [key, b] of tabButtons) b.setAttribute('aria-selected', String(key === tab))
     if (byTap) playUiSound('tab')
-    if (tab === 'theory') {
-      hideWords()
-      if (!theoryEl) {
-        theoryEl = createTheoryView({ theory, onWords: () => show('words', true) })
-        body.append(theoryEl)
-      }
-      theoryEl.hidden = false
-    } else {
-      stopTheoryAudio()
-      if (theoryEl) theoryEl.hidden = true
-      if (!wordsEl) {
-        wordsEl = createWords()
-        body.append(wordsEl)
-      }
-      wordsEl.hidden = false
+    let view = views.get(tab)
+    if (!view) {
+      view = create(tab)
+      views.set(tab, view)
+      body.append(view)
     }
+    view.hidden = false
   }
 
   back.addEventListener('click', () => {
     stopTheoryAudio()
-    hideWords()
+    if (current) hide(current)
     onBack()
   })
 

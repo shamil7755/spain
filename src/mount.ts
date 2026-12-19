@@ -12,6 +12,7 @@ import { flattenLessonWords } from './section1/flattenLessonWords'
 import { createLessonStudyView, type StudyCard } from './section1/lessonStudyView'
 import { createLessonShell } from './section1/lessonShell'
 import { getLessonTheory } from './section1/theory'
+import { getLessonPractice } from './section1/practice'
 import { getLessonPasses, recordLessonPass } from './section1/lessonPasses'
 import {
   getLessonMasteredCount,
@@ -194,9 +195,12 @@ export function mountApp(root: HTMLElement, options: MountOptions = {}): void {
         onBack: closeLesson,
       })
     }
-    // У урока есть теория — вкладки «Теория | Слова» (src/section1/lessonShell.ts).
+    // У урока есть теория — вкладки «Теория | Слова | Практика» (src/section1/lessonShell.ts).
     const theory = getLessonTheory(lessonNumber)
-    showStudyOverlay(theory ? createLessonShell({ lessonNumber, theory, createWords, onBack: closeLesson }) : createWords())
+    const practice = getLessonPractice(lessonNumber)
+    showStudyOverlay(
+      theory ? createLessonShell({ lessonNumber, theory, practice, createWords, onBack: closeLesson }) : createWords()
+    )
   }
 
   /** Карточка открыта из блока 3 (список слов): линейный проход по переданному списку,

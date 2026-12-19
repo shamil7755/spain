@@ -1,14 +1,21 @@
-import type { CheckItem, Example, LessonTheory, Rich, TheoryBlock, TheorySection, Tile } from './types'
+import type { CheckItem, Example, LessonTheory, Rich, SheetCard, TheoryBlock, TheorySection, Tile } from './types'
+import type { LessonPractice } from '../practice/types'
+import { capitalize, confusedEnds, shuffle, verbForm } from '../practice/generate'
 import { playTheoryAudio, theoryAudioSrc } from './theoryAudio'
 
 export type TheoryViewOptions = {
   theory: LessonTheory
+  /** Глаголы и лица урока — для «Попробуй сам» с выбором глагола. */
+  practice?: LessonPractice
   /** Кнопка в конце: перейти к словам урока. */
   onWords: () => void
+  /** Кнопка в конце: перейти к практике (если она есть). */
+  onPractice?: () => void
 }
 
 type Ctx = {
   lessonNumber: number
+  practice?: LessonPractice
   /** Блок «проверь себя» решён целиком. */
   onCheckDone: (sectionId: string) => void
 }
@@ -51,15 +58,6 @@ function rich(text: Rich): DocumentFragment {
 
 function plain(text: Rich): string {
   return text.replace(/\*\*|==|__/g, '')
-}
-
-function shuffle<T>(items: T[]): T[] {
-  const a = [...items]
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1))
-    ;[a[i], a[j]] = [a[j]!, a[i]!]
-  }
-  return a
 }
 
 function sayIt(ctx: Ctx, say: string | undefined): void {
@@ -106,8 +104,9 @@ const TILE_CAPTION: Record<NonNullable<Tile['role']>, string> = {
   mark: '',
 }
 
-function formula(tiles: Tile[]): HTMLElement {
-  const row = el('div', 'th-formula')
+/** Схема фразы из цветных плиток; captions — подписи «кто / не / делает» под плитками. */
+function formula(tiles: Tile[], captions = true): HTMLElement {
+  const row = el('div', captions ? 'th-formula' : 'th-formula th-formula--mini')
   row.lang = 'es'
   for (const tile of tiles) {
     const role = tile.role ?? 'verb'
@@ -116,9 +115,11 @@ function formula(tiles: Tile[]): HTMLElement {
       continue
     }
     const cell = el('span', 'th-fcell', el('span', `th-ftile th-ftile--${role}`, tile.t))
-    const caption = el('span', 'th-fcap', TILE_CAPTION[role])
-    caption.lang = 'ru'
-    cell.append(caption)
+    if (captions) {
+      const caption = el('span', 'th-fcap', TILE_CAPTION[role])
+      caption.lang = 'ru'
+      cell.append(caption)
+    }
     row.append(cell)
   }
   return row
@@ -345,6 +346,191 @@ function checkBlock(ctx: Ctx, sectionId: string, block: Extract<TheoryBlock, { t
   return wrap
 }
 
+/* ---------- «Попробуй сам» с выбором глагола ---------- */
+
+/** «él|ella» → одно из двух наугад. */
+function pickPerson(spec: string): string {
+  const options = spec.split('|')
+  return options[Math.floor(Math.random() * options.length)] ?? spec
+}
+
+function drillBlock(ctx: Ctx, sectionId: string, block: Extract<TheoryBlock, { type: 'drill' }>): HTMLElement {
+  const count = el('span', 'th-check-count')
+  const wrap = el(
+    'div',
+    'th-check th-drill',
+    el('div', 'th-check-head', el('span', 'th-check-title', block.title ?? 'Попробуй сам'), count)
+  )
+  const practice = ctx.practice
+  if (!practice) return wrap
+  const verbs = block.verbs.flatMap((es) => practice.verbs.filter((v) => v.es === es))
+  if (!verbs.length) return wrap
+
+  const picker = el('div', 'th-drill-verbs')
+  picker.lang = 'es'
+  picker.setAttribute('role', 'group')
+  picker.setAttribute('aria-label', 'Глагол')
+  const head = el('div', 'th-drill-head')
+  const list = el('div', 'th-drill-items')
+  wrap.append(el('p', 'th-drill-label', 'Выбери глагол — ниже всё перестроится:'), picker, head, list)
+
+  const chips = new Map<string, HTMLButtonElement>()
+  let reported = false
+
+  const choose = (verbEs: string): void => {
+    const verb = verbs.find((v) => v.es === verbEs)
+    if (!verb) return
+    for (const [es, chip] of chips) {
+      chip.classList.toggle('is-active', es === verbEs)
+      chip.setAttribute('aria-pressed', String(es === verbEs))
+    }
+    const stem = verb.es.slice(0, -2)
+    const infinitive = el('span', 'th-es th-conj-verb', el('span', '', stem), el('span', 'th-inf', verb.es.slice(-2)))
+    infinitive.lang = 'es'
+    head.replaceChildren(
+      el('p', 'th-conj-head', spoken(ctx, verb.es, infinitive), el('span', 'th-conj-head-ru', `— ${verb.inf}`)),
+      el('p', 'th-conj-sub', 'основа ', el('b', '', `${stem}-`), ' + окончание')
+    )
+
+    const persons = shuffle(block.persons.map(pickPerson))
+      .map((es) => practice.persons.find((p) => p.es === es))
+      .filter((p) => p !== undefined)
+    const total = persons.length
+    let solved = 0
+    const sync = (): void => {
+      count.textContent = solved >= total ? '✓ всё верно' : `${solved} из ${total}`
+      wrap.classList.toggle('is-done', solved >= total)
+    }
+    sync()
+    list.replaceChildren(
+      ...persons.map((person) => {
+        const ends = shuffle([person.end, ...confusedEnds(person).slice(0, 2)])
+        const form = verbForm(practice, verb, person.end)
+        const item: Extract<CheckItem, { kind: 'ending' }> = {
+          kind: 'ending',
+          who: person.es,
+          stem,
+          options: ends.map((e) => practice.endings[e] ?? ''),
+          answer: ends.indexOf(person.end),
+          ru: `${person.ru} ${verb.ru[person.form] ?? ''}`,
+          explain: person.note,
+          say: `${capitalize(person.es)} ${form}.`,
+        }
+        let counted = false
+        return endingItem(ctx, item, () => {
+          if (counted) return
+          counted = true
+          solved++
+          sync()
+          if (solved < total) return
+          chips.get(verb.es)?.classList.add('is-done')
+          if (!reported) {
+            reported = true
+            ctx.onCheckDone(sectionId)
+          }
+        })
+      })
+    )
+  }
+
+  for (const verb of verbs) {
+    const chip = button('th-vchip', verb.es)
+    chip.setAttribute('aria-pressed', 'false')
+    chip.addEventListener('click', () => {
+      if (!chip.classList.contains('is-active')) choose(verb.es)
+    })
+    chips.set(verb.es, chip)
+    picker.append(chip)
+  }
+  choose(verbs[0]!.es)
+  return wrap
+}
+
+/* ---------- Шпаргалка ---------- */
+
+function sheetCard(card: SheetCard): HTMLElement {
+  const box = el(
+    'div',
+    `th-card th-card--${card.kind}`,
+    el('p', 'th-card-title', el('span', 'th-card-icon', card.icon), card.title)
+  )
+  switch (card.kind) {
+    case 'sounds': {
+      const grid = el('div', 'th-snd-grid')
+      for (const item of card.items) {
+        const letters = el('span', 'th-snd-letters', ...item.letters.map((l) => el('span', 'th-snd-letter', l)))
+        letters.lang = 'es'
+        const examples = el('span', 'th-snd-ex')
+        examples.lang = 'es'
+        item.examples.forEach((ex, i) => {
+          if (i > 0) examples.append(el('span', 'th-snd-sep', ' · '))
+          examples.append(rich(ex))
+        })
+        grid.append(
+          el('div', 'th-snd', el('span', 'th-snd-sound', item.sound), el('span', 'th-snd-body', letters, examples))
+        )
+      }
+      box.append(grid)
+      break
+    }
+    case 'stress':
+      for (const row of card.rows) {
+        const ends = el('span', 'th-str-ends', ...row.ends.map((e) => el('span', 'th-str-end', e)))
+        // Схема слогов: ○ ● ○ — предпоследний, ○ ○ ● — последний; у правила про знак схемы нет.
+        const dots = el('span', 'th-str-dots')
+        dots.setAttribute('aria-hidden', 'true')
+        if (row.at !== 'mark') {
+          for (let i = 0; i < 3; i++) dots.append(el('i', (row.at === 'penult' ? i === 1 : i === 2) ? 'is-on' : ''))
+        }
+        const examples = el('span', 'th-str-ex')
+        examples.lang = 'es'
+        row.examples.forEach((ex, i) => {
+          if (i > 0) examples.append(el('span', 'th-snd-sep', ' · '))
+          examples.append(rich(ex))
+        })
+        box.append(
+          el(
+            'div',
+            'th-str',
+            el('div', 'th-str-top', ends, dots),
+            el('p', 'th-str-text', '→ ', rich(row.text)),
+            examples
+          )
+        )
+      }
+      break
+    case 'table': {
+      const grid = el('div', 'th-tbl')
+      for (const col of card.cols) grid.append(el('span', 'th-tbl-col', col))
+      for (const row of card.rows) {
+        for (const cell of row) {
+          const who = el('span', 'th-tbl-who', cell.who)
+          who.lang = 'es'
+          const form = el('span', 'th-tbl-form', rich(cell.form))
+          form.lang = 'es'
+          grid.append(el('div', 'th-tbl-cell', el('span', 'th-tbl-top', who, el('span', 'th-tbl-ru', cell.ru)), form))
+        }
+      }
+      box.append(grid)
+      break
+    }
+    case 'formulas':
+      for (const row of card.rows) {
+        box.append(
+          el(
+            'div',
+            'th-fml',
+            el('span', 'th-fml-mark', row.mark),
+            el('span', 'th-fml-body', formula(row.tiles, false), el('span', 'th-fml-ru', row.ru))
+          )
+        )
+      }
+      break
+  }
+  if (card.note) box.append(el('p', 'th-card-note', rich(card.note)))
+  return box
+}
+
 /* ---------- Блоки теории ---------- */
 
 function renderBlock(ctx: Ctx, section: TheorySection, block: TheoryBlock): HTMLElement {
@@ -373,13 +559,21 @@ function renderBlock(ctx: Ctx, section: TheorySection, block: TheoryBlock): HTML
         'div',
         'th-letters',
         ...block.rows.map((row) => {
-          const sound = el('span', 'th-sound', el('span', 'th-sound-main', rich(row.sound)))
+          const sound = el('p', 'th-sound', el('span', 'th-sound-main', rich(row.sound)))
           if (row.when) sound.append(el('small', '', rich(row.when)))
-          const ex = el('span', 'th-letter-ex', spoken(ctx, exampleSay(row.example), rich(row.example.es)))
-          if (row.example.ru) ex.append(el('small', '', rich(row.example.ru)))
+          const examples = el(
+            'div',
+            'th-letter-exs',
+            ...row.examples.map((ex) => {
+              const item = el('span', 'th-lex', spoken(ctx, exampleSay(ex), rich(ex.es)))
+              if (ex.ru) item.append(el('small', 'th-lex-ru', rich(ex.ru)))
+              return item
+            })
+          )
           const letter = el('span', 'th-letter', row.letter)
           letter.lang = 'es'
-          return el('div', 'th-letter-row', letter, sound, ex)
+          sound.prepend(letter)
+          return el('div', 'th-letter-row', sound, examples)
         })
       )
 
@@ -431,19 +625,25 @@ function renderBlock(ctx: Ctx, section: TheorySection, block: TheoryBlock): HTML
     case 'check':
       return checkBlock(ctx, section.id, block)
 
+    case 'drill':
+      return drillBlock(ctx, section.id, block)
+
     case 'summary':
       return el(
         'dl',
         'th-summary',
         ...block.rows.map((row) => el('div', 'th-sum-row', el('dt', '', row.label), el('dd', '', rich(row.text))))
       )
+
+    case 'sheet':
+      return el('div', 'th-sheet', ...block.cards.map(sheetCard))
   }
 }
 
 /* ---------- Экран ---------- */
 
 /** Экран «Теория» урока: разделы-карточки, строка разделов сверху, проверки после правил. */
-export function createTheoryView({ theory, onWords }: TheoryViewOptions): HTMLElement {
+export function createTheoryView({ theory, practice, onWords, onPractice }: TheoryViewOptions): HTMLElement {
   const view = el('div', 'th-view')
   view.setAttribute('role', 'tabpanel')
   view.setAttribute('aria-label', 'Теория урока')
@@ -456,6 +656,7 @@ export function createTheoryView({ theory, onWords }: TheoryViewOptions): HTMLEl
 
   const ctx: Ctx = {
     lessonNumber: theory.lessonNumber,
+    practice,
     onCheckDone: (sectionId) => {
       const left = (checksLeft.get(sectionId) ?? 1) - 1
       checksLeft.set(sectionId, left)
@@ -473,7 +674,7 @@ export function createTheoryView({ theory, onWords }: TheoryViewOptions): HTMLEl
   view.append(header, nav)
 
   theory.sections.forEach((section, i) => {
-    checksLeft.set(section.id, section.blocks.filter((b) => b.type === 'check').length)
+    checksLeft.set(section.id, section.blocks.filter((b) => b.type === 'check' || b.type === 'drill').length)
 
     const chip = button('th-chip', el('span', 'th-chip-icon', section.icon), section.short)
     chip.addEventListener('click', () => {
@@ -494,6 +695,11 @@ export function createTheoryView({ theory, onWords }: TheoryViewOptions): HTMLEl
   const toWords = button('th-to-words', '🃏 Учить слова урока')
   toWords.addEventListener('click', onWords)
   view.append(toWords)
+  if (onPractice) {
+    const toPractice = button('th-to-practice', '🧩 Практика: собери фразы')
+    toPractice.addEventListener('click', onPractice)
+    view.append(toPractice)
+  }
 
   // Подсветка раздела, который сейчас на экране, и прокрутка строки разделов к нему.
   let active: string | null = null
