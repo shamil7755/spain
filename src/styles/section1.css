@@ -81,3 +81,8 @@
 .section1-card-grade--good { background: #4ade80; }
 .section1-card-grade--mid { background: #facc15; }
 .section1-card-grade--bad { background: #f87171; }
+.section1-card-grade--none {
+  background: rgba(148, 163, 184, 0.2);
+  color: inherit;
+  opacity: 0.75;
+}

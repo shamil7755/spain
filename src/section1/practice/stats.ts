@@ -36,19 +36,20 @@ export function recordGrade(stats: LessonStats, errors: number): void {
 }
 
 /**
- * Оценка урока по 5-балльной шкале с шагом 0,1: доля ответов без ошибок из последних 100 × 5
- * (80% → 4,0). null — пока ответов меньше 100.
+ * Оценка урока по 5-балльной шкале с шагом 0,1: ответы без ошибок из последних 100 × 5 / 100.
+ * Видна сразу: не начат — 0,0; каждый верный ответ — +0,05 (80 верных из 100 → 4,0).
+ * После 100 ответов считаются последние 100. answered — сколько ответов учтено (до 100).
  */
-export function lessonGrade(lessonNumber: number): number | null {
+export function lessonGrade(lessonNumber: number): { grade: number; answered: number } {
+  let g = ''
   try {
     const s = JSON.parse(localStorage.getItem(STATS_KEY + lessonNumber) ?? 'null') as Partial<LessonStats> | null
-    const g = typeof s?.g === 'string' ? s.g : ''
-    if (g.length < GRADE_OF) return null
-    const clean = [...g].filter((c) => c === '0').length
-    return Math.round((clean / g.length) * 50) / 10
+    if (typeof s?.g === 'string') g = s.g.slice(-GRADE_OF)
   } catch {
-    return null
+    /* нет данных — 0,0 */
   }
+  const clean = [...g].filter((c) => c === '0').length
+  return { grade: Math.round((clean / GRADE_OF) * 50) / 10, answered: g.length }
 }
 
 function loadMap(key: string): Record<string, unknown> {

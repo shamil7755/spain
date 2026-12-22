@@ -61,11 +61,13 @@ export function createSection1TopicList(options: Section1ListOptions): HTMLEleme
     bar.append(fill)
     body.append(title, status, bar)
     card.append(num, body)
-    const grade = lessonNum > 0 ? lessonGrade(lessonNum) : null
-    if (grade !== null) {
-      const tone = grade > 4.5 ? 'good' : grade >= 3 ? 'mid' : 'bad'
-      const g = span(`section1-card-grade section1-card-grade--${tone}`, grade.toFixed(1).replace('.', ','))
-      g.title = 'Оценка по последним 100 фразам практики'
+    const mark = lessonNum > 0 ? lessonGrade(lessonNum) : null
+    const grade = mark?.grade ?? null
+    if (mark) {
+      // Пока в практике ни одного ответа — серая 0,0; дальше цвет по оценке.
+      const tone = !mark.answered ? 'none' : mark.grade > 4.5 ? 'good' : mark.grade >= 3 ? 'mid' : 'bad'
+      const g = span(`section1-card-grade section1-card-grade--${tone}`, mark.grade.toFixed(1).replace('.', ','))
+      g.title = mark.answered ? 'Оценка по последним 100 фразам практики' : 'Практика ещё не начата'
       card.append(g)
     }
     card.setAttribute('aria-label', `Урок ${lessonNum}. ${topic.title}: ${status.textContent}` + (grade !== null ? `. Оценка ${grade}` : ''))
