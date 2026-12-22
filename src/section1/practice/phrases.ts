@@ -126,7 +126,69 @@ export function parsePractice(practice: LessonPractice): ParsedPhrase[] {
   }
   for (const p of practice.phrases) add(p, true)
   for (const p of practice.more ?? []) add(p, false)
+  topUpTiles(out)
   return out
+}
+
+/** Меньше плиток не бывает: в короткую фразу добавляются ловушки. */
+export const MIN_TILES = 7
+
+/**
+ * Эти слова сами не добавляем: с ними может выйти второй верный ответ — «Tú hablas» вместо
+ * «Hablas», «No bebo nunca» вместо «Nunca bebo», «la música», «A mí me gusta». Такие ловушки
+ * ставятся только в данных урока, где их проверили.
+ */
+const RISKY = new Set(
+  (
+    'yo tú él ella usted nosotros nosotras vosotros vosotras ellos ellas ustedes no sí ' +
+    'el la los las lo un una unos unas al del me te se nos os le les mí ti conmigo contigo ' +
+    'a de en con por para sin sobre hasta desde entre hacia ' +
+    'qué quién quiénes cuál cuáles cómo dónde adónde cuándo cuánto cuánta cuántos cuántas porque'
+  ).split(' ')
+)
+
+function hash(s: string): number {
+  let h = 2166136261
+  for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619)
+  return h >>> 0
+}
+
+/**
+ * Короткие фразы (меньше MIN_TILES плиток) добиваем словами, которые в этом уроке чаще всего
+ * стоят ловушками во фразах с тем же глаголом, — это его другие формы (hablo → hablamos, hablan).
+ * Выбор зависит только от фразы: у неё всегда одни и те же плитки.
+ */
+function topUpTiles(list: ParsedPhrase[]): void {
+  const byVerb = new Map<string, Map<string, number>>()
+  const all = new Map<string, number>()
+  for (const p of list) {
+    const verb = p.phrase.verb ?? ''
+    let m = byVerb.get(verb)
+    if (!m) byVerb.set(verb, (m = new Map()))
+    for (const t of p.tiles.slice(p.answers[0]!.keys.length)) {
+      if (RISKY.has(t) || isUpper(t)) continue
+      m.set(t, (m.get(t) ?? 0) + 1)
+      all.set(t, (all.get(t) ?? 0) + 1)
+    }
+  }
+  for (const p of list) {
+    let need = MIN_TILES - p.tiles.length
+    if (need <= 0) continue
+    const have = new Set([...p.tiles, ...p.answers.flatMap((a) => a.keys)])
+    for (const counts of [byVerb.get(p.phrase.verb ?? ''), all]) {
+      if (!counts || need <= 0) continue
+      const pick = [...counts.entries()]
+        .filter(([w]) => !have.has(w))
+        .sort((a, b) => b[1] - a[1] || hash(p.key + a[0]) - hash(p.key + b[0]))
+        .slice(0, need + 2)
+        .sort((a, b) => hash(p.key + '|' + a[0]) - hash(p.key + '|' + b[0]))
+        .slice(0, need)
+        .map(([w]) => w)
+      for (const w of pick) have.add(w)
+      p.tiles.push(...pick)
+      need -= pick.length
+    }
+  }
 }
 
 /** Подпись 100 основных фраз (прогресс прошлой версии хранился по их номерам). */
