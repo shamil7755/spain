@@ -63,3 +63,21 @@
   transform: none;
   background: var(--color-surface);
 }
+
+/* Оценка урока по практике (последние 100 ответов) */
+.section1-card-grade {
+  flex: none;
+  align-self: center;
+  margin-left: 0.5rem;
+  min-width: 2.6rem;
+  padding: 0.25rem 0.45rem;
+  border-radius: 0.6rem;
+  font-weight: 800;
+  font-size: 0.95rem;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  color: #0f172a;
+}
+.section1-card-grade--good { background: #4ade80; }
+.section1-card-grade--mid { background: #facc15; }
+.section1-card-grade--bad { background: #f87171; }

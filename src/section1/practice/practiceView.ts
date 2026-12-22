@@ -8,6 +8,7 @@ import {
   phraseKind,
   pickPortion,
   recordAttempt,
+  recordGrade,
   recordConfusion,
   saveStats,
   shakyPhrases,
@@ -21,7 +22,7 @@ import { playUiSound } from '../../settings/uiSounds'
 /*
  * Практика урока, как в «Полиглоте»: по-русски фраза — по-испански собираешь её из слов,
  * по одному слову: верное встаёт в строку, неверное трясётся и считается ошибкой.
- * В уроке сотни фраз, за подход — 100: сначала основные, потом те, что ещё не попадались.
+ * В уроке сотни фраз, за подход — 10: сначала основные, потом те, что ещё не попадались.
  * Фразу с ошибкой спросим ещё раз через несколько фраз. Можно выйти в любой момент —
  * подход продолжится с того же места.
  * Каждая ошибка идёт в «Разбор ошибок»: где слабые места (темы, лица, глаголы) и
@@ -41,7 +42,7 @@ const STORAGE_KEY = 'mnemonic-practice-v3'
 const OLD_STORAGE_KEY = 'mnemonic-practice-v2'
 const FOCUS_KEY = 'mnemonic-practice-focus-v2'
 /** Сколько фраз в подходе. */
-const PORTION = 100
+const PORTION = 10
 /** Через сколько фраз вернуть фразу с ошибкой. */
 const RETRY_GAP = 5
 /** Сколько фраз в тренировке слабых мест. */
@@ -490,6 +491,7 @@ function mountPractice(
     const save = mode === 'main' ? saveMain : saveFocus
 
     const count = el('span', 'pr-count')
+    const score = el('span', 'pr-tally')
     const bar = el('span', 'pr-bar-fill')
     const quit = button('pr-quit', '✕')
     quit.setAttribute('aria-label', 'Выйти: прогресс сохранится')
@@ -497,7 +499,7 @@ function mountPractice(
       playUiSound('tap')
       showIntro()
     })
-    const top = el('div', 'pr-top', count, el('span', 'pr-bar', bar), quit)
+    const top = el('div', 'pr-top', count, el('span', 'pr-bar', bar), score, quit)
     const stage = el('div', 'pr-stage')
     const round = el('div', 'pr-round')
     if (mode === 'focus' && focus) round.append(el('p', 'pr-focus-label', `🎯 Тренировка: ${focus.label}`))
@@ -509,6 +511,13 @@ function mountPractice(
       const retry = run.first[run.queue[run.pos] ?? ''] !== undefined
       count.textContent = `${Math.min(size, retry ? done : done + 1)} / ${size}`
       bar.style.width = `${(done / Math.max(1, size)) * 100}%`
+      syncTally()
+    }
+    const syncTally = (): void => {
+      const firsts = Object.values(run.first)
+      const ok = firsts.filter((e) => e === 0).length
+      score.replaceChildren(el('b', 'pr-tally-ok', `✓ ${ok}`), el('b', 'pr-tally-bad', `✗ ${firsts.length - ok}`))
+      score.setAttribute('aria-label', `без ошибок ${ok}, с ошибками ${firsts.length - ok}`)
     }
 
     function next(): void {
@@ -532,6 +541,7 @@ function mountPractice(
           (errors) => {
             if (run!.first[key] === undefined) {
               run!.first[key] = errors
+              recordGrade(stats, errors)
               if (errors > 0 && !run!.retried.includes(key)) {
                 run!.retried.push(key)
                 run!.queue.splice(Math.min(run!.queue.length, run!.pos + 1 + RETRY_GAP), 0, key)
@@ -551,6 +561,7 @@ function mountPractice(
             recordAttempt(stats, key, errors)
             saveStats(lessonNumber, stats)
             bar.style.width = `${(doneOf(run!) / Math.max(1, size)) * 100}%`
+            syncTally()
           },
           () => next()
         )

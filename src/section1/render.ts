@@ -1,5 +1,6 @@
 import { getSection1Topics } from './index'
 import { lessonNumberFromId } from '../shared/wordKey'
+import { lessonGrade } from './practice/stats'
 
 export type Section1ListOptions = {
   onLessonSelect: (lessonNumber: number) => void
@@ -60,7 +61,14 @@ export function createSection1TopicList(options: Section1ListOptions): HTMLEleme
     bar.append(fill)
     body.append(title, status, bar)
     card.append(num, body)
-    card.setAttribute('aria-label', `Урок ${lessonNum}. ${topic.title}: ${status.textContent}`)
+    const grade = lessonNum > 0 ? lessonGrade(lessonNum) : null
+    if (grade !== null) {
+      const tone = grade > 4.5 ? 'good' : grade >= 3 ? 'mid' : 'bad'
+      const g = span(`section1-card-grade section1-card-grade--${tone}`, grade.toFixed(1).replace('.', ','))
+      g.title = 'Оценка по последним 100 фразам практики'
+      card.append(g)
+    }
+    card.setAttribute('aria-label', `Урок ${lessonNum}. ${topic.title}: ${status.textContent}` + (grade !== null ? `. Оценка ${grade}` : ''))
 
     if (isEmpty) {
       // Урок ещё не наполнен словами — не даём открыть пустой экран изучения.

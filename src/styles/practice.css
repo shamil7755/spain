@@ -678,3 +678,14 @@
     transition: none;
   }
 }
+
+/* Счёт подхода наверху: без ошибок / с ошибками */
+.pr-tally {
+  display: inline-flex;
+  gap: 0.45rem;
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.pr-tally-ok { color: #4ade80; }
+.pr-tally-bad { color: #f87171; }

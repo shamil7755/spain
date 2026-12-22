@@ -23,6 +23,32 @@ export type LessonStats = {
   h: Record<string, string>
   /** Последние путаницы: [нужно, нажал]. */
   cx: [string, string][]
+  /** Последние ответы урока с первой попытки (до GRADE_OF): «1» — с ошибкой, «0» — без. Для оценки. */
+  g?: string
+}
+
+/** Оценка урока — по стольким последним ответам. */
+export const GRADE_OF = 100
+
+/** Запомнить ответ с первой попытки для оценки урока. */
+export function recordGrade(stats: LessonStats, errors: number): void {
+  stats.g = ((stats.g ?? '') + (errors > 0 ? '1' : '0')).slice(-GRADE_OF)
+}
+
+/**
+ * Оценка урока по 5-балльной шкале с шагом 0,1: доля ответов без ошибок из последних 100 × 5
+ * (80% → 4,0). null — пока ответов меньше 100.
+ */
+export function lessonGrade(lessonNumber: number): number | null {
+  try {
+    const s = JSON.parse(localStorage.getItem(STATS_KEY + lessonNumber) ?? 'null') as Partial<LessonStats> | null
+    const g = typeof s?.g === 'string' ? s.g : ''
+    if (g.length < GRADE_OF) return null
+    const clean = [...g].filter((c) => c === '0').length
+    return Math.round((clean / g.length) * 50) / 10
+  } catch {
+    return null
+  }
 }
 
 function loadMap(key: string): Record<string, unknown> {
