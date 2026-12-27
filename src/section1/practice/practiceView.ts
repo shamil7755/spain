@@ -7,6 +7,7 @@ import {
   loadStats,
   phraseKind,
   pickPortion,
+  practiceSaved,
   recordAttempt,
   recordGrade,
   recordConfusion,
@@ -17,6 +18,8 @@ import {
   type StatItem,
 } from './stats'
 import { playTheoryAudio, stopTheoryAudio, theoryAudioSrc } from '../theory/theoryAudio'
+import { icon, type IconName } from '../../shared/icons'
+import { plural } from '../../shared/plural'
 import { playUiSound } from '../../settings/uiSounds'
 
 /*
@@ -37,10 +40,10 @@ export type PracticeViewOptions = {
   onTheory?: (sectionId: string) => void
 }
 
-const STORAGE_KEY = 'mnemonic-practice-v3'
+export const STORAGE_KEY = 'mnemonic-practice-v3'
 /** Прошлая версия: один проход по 100 основным фразам, по их номерам. */
 const OLD_STORAGE_KEY = 'mnemonic-practice-v2'
-const FOCUS_KEY = 'mnemonic-practice-focus-v2'
+export const FOCUS_KEY = 'mnemonic-practice-focus-v2'
 /** Сколько фраз в подходе. */
 const PORTION = 100
 /** Через сколько фраз вернуть фразу с ошибкой. */
@@ -99,6 +102,7 @@ function saveIn<T>(key: string, lessonNumber: number, value: T | null): void {
   } catch {
     /* ignore */
   }
+  practiceSaved(lessonNumber)
 }
 
 /** Подход из хранилища: только фразы, которые ещё есть в уроке. */
@@ -143,20 +147,16 @@ function shake(node: HTMLElement): void {
   node.classList.add('is-shake')
 }
 
-/** «фраза», «фразы», «фраз». */
-function plural(n: number, one: string, few: string, many: string): string {
-  const d = n % 10
-  const dd = n % 100
-  if (d === 1 && dd !== 11) return one
-  if (d >= 2 && d <= 4 && (dd < 12 || dd > 14)) return few
-  return many
-}
-
 const phrasesWord = (n: number): string => plural(n, 'фраза', 'фразы', 'фраз')
 /** 1085 → «1 085». */
 const fmt = (n: number): string => n.toLocaleString('ru-RU')
 
-const KIND_LABEL = { yes: '✅ Утверждение', no: '❌ Отрицание', q: '❓ Вопрос', cmd: '❗ Команда' } as const
+const KIND_LABEL: Record<'yes' | 'no' | 'q' | 'cmd', [IconName, string]> = {
+  yes: ['check', 'Утверждение'],
+  no: ['minus', 'Отрицание'],
+  q: ['question', 'Вопрос'],
+  cmd: ['exclaim', 'Команда'],
+}
 
 function sentenceText(s: Sentence): string {
   return `${s.open}${s.words.join(' ')}${s.close}`
@@ -257,6 +257,7 @@ function mountPractice(
 
   function showIntro(): void {
     stopTheoryAudio()
+    view.classList.remove('is-round')
     const run = session.run
     const seen = seenCount()
     const box = el(
@@ -322,9 +323,9 @@ function mountPractice(
   /** Карточка «Разбор ошибок» на первом экране: слабые места и кнопка тренировки. */
   function statsCard(): HTMLElement {
     const a = analyze(phrases, practice, stats)
-    const card = el('div', 'pr-stats-card', el('p', 'pr-stats-title', '📊 Разбор ошибок'))
+    const card = el('div', 'pr-stats-card', el('p', 'pr-stats-title', icon('chart'), ' Разбор ошибок'))
     if (focus) {
-      const go = button('pr-focus-btn', `🎯 Продолжить: ${focus.label} · ${doneOf(focus)} из ${focus.size}`)
+      const go = button('pr-focus-btn', icon('target'), ` Продолжить: ${focus.label} · ${doneOf(focus)} из ${focus.size}`)
       go.addEventListener('click', () => play('focus'))
       card.append(go)
     }
@@ -365,8 +366,8 @@ function mountPractice(
       : shuffle(shakyPhrases(phrases, stats)).slice(0, FOCUS_LIMIT)
     if (!keys.length) return null
     const label = a.weak.length ? 'слабые места' : 'фразы с ошибками'
-    const text = a.weak.length ? '🎯 Тренировать' : '🎯 Повторить ошибки'
-    const b = button('pr-start pr-train', `${text} · ${keys.length} ${phrasesWord(keys.length)}`)
+    const text = a.weak.length ? 'Тренировать' : 'Повторить ошибки'
+    const b = button('pr-start pr-train', icon('target'), ` ${text} · ${keys.length} ${phrasesWord(keys.length)}`)
     b.addEventListener('click', () => startFocus(keys, label))
     return b
   }
@@ -396,12 +397,12 @@ function mountPractice(
     )
     if (!withActions) return row
     const actions = el('div', 'pr-stat-actions')
-    const train = button('pr-mini', '🎯 Тренировать')
+    const train = button('pr-mini', icon('target'), ' Тренировать')
     train.addEventListener('click', () => startFocus(focusPhrases([it], phrases, stats, FOCUS_LIMIT), it.title))
     actions.append(train)
     if (it.section && onTheory) {
       const section = it.section
-      const rule = button('pr-mini', '📖 Правило')
+      const rule = button('pr-mini', icon('book'), ' Правило')
       rule.addEventListener('click', () => {
         playUiSound('tap')
         onTheory(section)
@@ -415,6 +416,7 @@ function mountPractice(
   function showStats(): void {
     stopTheoryAudio()
     playUiSound('tap')
+    view.classList.remove('is-round')
     const a = analyze(phrases, practice, stats)
     const back = button('pr-secondary', '← К практике')
     back.addEventListener('click', () => {
@@ -425,7 +427,7 @@ function mountPractice(
       'div',
       'pr-statsview',
       el('p', 'th-kicker', `Урок ${lessonNumber} · практика`),
-      el('h2', 'th-title', '📊 Разбор ошибок')
+      el('h2', 'th-title', icon('chart'), ' Разбор ошибок')
     )
     if (!a.tried) {
       box.append(
@@ -445,7 +447,7 @@ function mountPractice(
       )
     )
 
-    box.append(el('h3', 'pr-stats-h', '⚠️ Слабые места'))
+    box.append(el('h3', 'pr-stats-h', icon('warn'), ' Слабые места'))
     if (a.weak.length) box.append(...a.weak.map((it) => statRow(it, true)))
     else box.append(el('p', 'pr-stats-empty', 'Нет: ни в одной теме ошибок не больше, чем в каждой четвёртой попытке.'))
     const train = trainButton(a)
@@ -453,7 +455,7 @@ function mountPractice(
 
     if (a.confusions.length) {
       box.append(
-        el('h3', 'pr-stats-h', '🔀 Частые путаницы'),
+        el('h3', 'pr-stats-h', icon('shuffle'), ' Частые путаницы'),
         el(
           'ul',
           'pr-confusions',
@@ -493,7 +495,7 @@ function mountPractice(
     const count = el('span', 'pr-count')
     const score = el('span', 'pr-tally')
     const bar = el('span', 'pr-bar-fill')
-    const quit = button('pr-quit', '✕')
+    const quit = button('pr-quit', icon('cross'))
     quit.setAttribute('aria-label', 'Выйти: прогресс сохранится')
     quit.addEventListener('click', () => {
       playUiSound('tap')
@@ -502,9 +504,10 @@ function mountPractice(
     const top = el('div', 'pr-top', count, el('span', 'pr-bar', bar), score, quit)
     const stage = el('div', 'pr-stage')
     const round = el('div', 'pr-round')
-    if (mode === 'focus' && focus) round.append(el('p', 'pr-focus-label', `🎯 Тренировка: ${focus.label}`))
+    if (mode === 'focus' && focus) round.append(el('p', 'pr-focus-label', icon('target'), ` Тренировка: ${focus.label}`))
     round.append(top, stage)
     view.replaceChildren(round)
+    view.classList.add('is-round')
 
     const syncTop = (): void => {
       const done = doneOf(run)
@@ -584,8 +587,9 @@ function mountPractice(
   function phraseCard(p: ParsedPhrase, retry: boolean, onSolved: (errors: number) => void, onNext: () => void): HTMLElement {
     const main = p.answers[0]!
     const card = el('div', 'pr-card')
-    const kind = el('p', 'pr-kind', KIND_LABEL[phraseKind(main)])
-    if (retry) kind.append(el('span', 'pr-retry', '🔁 ещё раз'))
+    const [kindIcon, kindLabel] = KIND_LABEL[phraseKind(main)]
+    const kind = el('p', 'pr-kind', icon(kindIcon), ` ${kindLabel}`)
+    if (retry) kind.append(el('span', 'pr-retry', icon('repeat'), ' ещё раз'))
     card.append(kind, el('p', 'pr-ru', p.phrase.ru))
     if (p.phrase.hint) card.append(el('p', 'pr-hint', p.phrase.hint))
 
@@ -599,7 +603,7 @@ function mountPractice(
 
     const pool = el('div', 'pr-pool')
     pool.lang = 'es'
-    const help = button('pr-help', '💡 Подсказать слово')
+    const help = button('pr-help', icon('bulb'), ' Подсказать слово')
     const after = el('div', 'pr-after')
     after.hidden = true
     card.append(line, pool, el('div', 'pr-actions', help))
@@ -654,7 +658,7 @@ function mountPractice(
       sentence.lang = 'es'
       let say: HTMLElement = sentence
       if (src) {
-        const b = button('pr-say', sentence, el('span', 'th-say-icon', '🔊'))
+        const b = button('pr-say', sentence, el('span', 'th-say-icon', icon('sound')))
         b.addEventListener('click', () => playTheoryAudio(src, b))
         say = b
         playTheoryAudio(src, b)
@@ -674,7 +678,8 @@ function mountPractice(
       if (answer !== main) {
         const also = el('span', '', sentenceText(main))
         also.lang = 'es'
-        parts.push(el('p', 'pr-also', 'Чаще говорят: ', also))
+        // Вариант, выведенный по правилам (без «yo», другой порядок слов), ничем не хуже основного.
+        parts.push(el('p', 'pr-also', answer.auto ? 'Ещё можно: ' : 'Чаще говорят: ', also))
       }
       parts.push(nextBtn)
       after.replaceChildren(...parts)
@@ -724,6 +729,7 @@ function mountPractice(
 
   function showResult(run: Run, again: (() => void) | null, focusLabel?: string): void {
     playUiSound('complete')
+    view.classList.remove('is-round')
     const size = run.size
     const clean = cleanOf(run)
     const mistakes = Object.entries(run.first)
@@ -734,7 +740,7 @@ function mountPractice(
     const box = el(
       'div',
       'pr-result',
-      el('p', 'th-kicker', focusLabel ? `🎯 Тренировка: ${focusLabel}` : `Урок ${lessonNumber} · практика`),
+      el('p', 'th-kicker', focusLabel ? `Тренировка: ${focusLabel}` : `Урок ${lessonNumber} · практика`),
       el('p', 'pr-score', el('b', '', `${clean} из ${size}`), ' без ошибок'),
       el(
         'p',
@@ -766,7 +772,7 @@ function mountPractice(
       b.addEventListener('click', again)
       box.append(b)
     }
-    const statsBtn = button('pr-secondary', '📊 Разбор ошибок')
+    const statsBtn = button('pr-secondary', icon('chart'), ' Разбор ошибок')
     statsBtn.addEventListener('click', () => showStats())
     const done = button('pr-secondary', 'Готово')
     done.addEventListener('click', () => {

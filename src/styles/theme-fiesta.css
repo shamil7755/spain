@@ -29,7 +29,7 @@
   --p-know-2: #26a87a;
   --p-learn: #e2708f;
   --p-learn-2: #cc5f7f;
-  --p-on-btn: #ffffff;
+  --p-on-btn: #1a1c2a;
   --p-accent-rgb: 168,156,240;
   --p-word-rgb: 232,214,168;
   --p-know-rgb: 52,192,141;
@@ -51,7 +51,7 @@
   --p-know-2: #2fab77;
   --p-learn: #ec7f66;
   --p-learn-2: #d66d55;
-  --p-on-btn: #ffffff;
+  --p-on-btn: #0f1d24;
   --p-accent-rgb: 99,179,176;
   --p-word-rgb: 215,236,230;
   --p-know-rgb: 60,196,138;
@@ -73,7 +73,7 @@
   --p-know-2: #4aa860;
   --p-learn: #e58365;
   --p-learn-2: #cf7254;
-  --p-on-btn: #ffffff;
+  --p-on-btn: #1b1e1c;
   --p-accent-rgb: 147,181,156;
   --p-word-rgb: 236,227,201;
   --p-know-rgb: 92,191,114;
@@ -95,7 +95,7 @@
   --p-know-2: #2da87b;
   --p-learn: #e0739f;
   --p-learn-2: #c9628c;
-  --p-on-btn: #ffffff;
+  --p-on-btn: #1a1526;
   --p-accent-rgb: 200,134,168;
   --p-word-rgb: 226,200,144;
   --p-know-rgb: 60,192,142;
@@ -117,7 +117,7 @@
   --p-know-2: #30a877;
   --p-learn: #e8737a;
   --p-learn-2: #d16269;
-  --p-on-btn: #ffffff;
+  --p-on-btn: #181c22;
   --p-accent-rgb: 130,168,216;
   --p-word-rgb: 242,244,247;
   --p-know-rgb: 63,191,138;
@@ -234,24 +234,84 @@
   --p-learn-rgb: 251,73,52;
 }
 
+/* Бумага (светлая) */
+:root[data-palette='paper'] {
+  --p-scheme: light;
+  --p-ink-rgb: 60, 50, 90;
+  --p-well-rgb: 120, 110, 140;
+  --p-bg: #f7f4ee;
+  --p-bg-glow: rgba(90,79,207, 0.08);
+  --p-nav-solid: #fffdf8;
+  --p-text: #2b2a33;
+  --p-muted: #65616f;
+  --p-soft: #45424f;
+  --p-accent: #5a4fcf;
+  --p-accent-2: #4a40b5;
+  --p-word: #8a4312;
+  --p-know: #1b7a50;
+  --p-know-2: #166842;
+  --p-learn: #bf3a5e;
+  --p-learn-2: #a82f50;
+  --p-on-btn: #ffffff;
+  --p-accent-rgb: 90,79,207;
+  --p-word-rgb: 138,67,18;
+  --p-know-rgb: 27,122,80;
+  --p-learn-rgb: 191,58,94;
+  --p-shadow: 0 -4px 16px rgba(60, 50, 90, 0.08);
+}
+
+/* Лёд (светлая) */
+:root[data-palette='ice'] {
+  --p-scheme: light;
+  --p-ink-rgb: 25, 55, 95;
+  --p-well-rgb: 90, 120, 155;
+  --p-bg: #f1f5f9;
+  --p-bg-glow: rgba(31,98,176, 0.08);
+  --p-nav-solid: #ffffff;
+  --p-text: #1f2937;
+  --p-muted: #56637a;
+  --p-soft: #38465a;
+  --p-accent: #1f62b0;
+  --p-accent-2: #18528f;
+  --p-word: #17506f;
+  --p-know: #187a4b;
+  --p-know-2: #13663e;
+  --p-learn: #c23b3b;
+  --p-learn-2: #a83030;
+  --p-on-btn: #ffffff;
+  --p-accent-rgb: 31,98,176;
+  --p-word-rgb: 23,80,111;
+  --p-know-rgb: 24,122,75;
+  --p-learn-rgb: 194,59,59;
+  --p-shadow: 0 -4px 16px rgba(25, 55, 95, 0.08);
+}
+
+/* Общее для тёмных палитр; светлые переопределяют. ink — цвет полупрозрачных подложек и рамок. */
+:root {
+  --p-scheme: dark;
+  --p-ink-rgb: 255, 255, 255;
+  --p-well-rgb: 0, 0, 0;
+  --p-shadow: 0 -6px 20px rgba(0, 0, 0, 0.35);
+}
+
 /* ---------- Токены приложения из палитры ---------- */
 :root,
 :root:root {
-  color-scheme: dark;
+  color-scheme: var(--p-scheme);
   --font-sans: 'Manrope', system-ui, 'Segoe UI', Roboto, sans-serif;
   --font-display: 'Unbounded', 'Manrope', system-ui, sans-serif;
 
   --color-bg: var(--p-bg);
-  --color-surface: rgba(255, 255, 255, 0.05);
-  --color-surface-raised: rgba(255, 255, 255, 0.08);
-  --color-border: rgba(255, 255, 255, 0.1);
+  --color-surface: rgba(var(--p-ink-rgb), 0.05);
+  --color-surface-raised: rgba(var(--p-ink-rgb), 0.08);
+  --color-border: rgba(var(--p-ink-rgb), 0.1);
   --color-text: var(--p-text);
   --color-text-muted: var(--p-muted);
   --color-accent: var(--p-accent);
   --color-accent-soft: rgba(var(--p-accent-rgb), 0.15);
   --radius: 18px;
   --nav-height: 64px;
-  --shadow-nav: 0 -6px 20px rgba(0, 0, 0, 0.35);
+  --shadow-nav: var(--p-shadow);
 }
 
 /* Полоса прокрутки страницы то появлялась, то исчезала (длинные и короткие вкладки), и всё
@@ -285,7 +345,7 @@ body {
   justify-content: flex-start;
   gap: 0.9rem;
   padding: 0.85rem 1rem;
-  background: rgba(255, 255, 255, 0.045);
+  background: rgba(var(--p-ink-rgb), 0.045);
   border: 1px solid rgba(var(--p-accent-rgb), 0.22);
   border-radius: var(--radius);
 }
@@ -323,7 +383,7 @@ body {
   height: 5px;
   margin-top: 6px;
   border-radius: 5px;
-  background: rgba(255, 255, 255, 0.08);
+  background: rgba(var(--p-ink-rgb), 0.08);
   overflow: hidden;
 }
 .section1-card-bar i {
@@ -352,7 +412,7 @@ body {
 .app-bottom-nav {
   /* Сплошной фон: сквозь полупрозрачный просвечивал текст и мешал читать. */
   background: var(--p-nav-solid);
-  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  border-top: 1px solid rgba(var(--p-ink-rgb), 0.07);
 }
 .app-bottom-nav [role='tab'] {
   flex-direction: column;
@@ -405,7 +465,7 @@ body {
 }
 .lesson-study-vis-toggle {
   border-radius: 10px;
-  background: rgba(255, 255, 255, 0.04);
+  background: rgba(var(--p-ink-rgb), 0.04);
 }
 .lesson-study-vis-toggle[aria-pressed='true'] {
   color: var(--p-accent);
@@ -422,10 +482,10 @@ body {
   border: 1.5px solid rgba(var(--p-accent-rgb), 0.55);
   border-radius: 22px;
   box-shadow: 0 0 24px rgba(var(--p-accent-rgb), 0.18);
-  background: rgba(255, 255, 255, 0.03);
+  background: rgba(var(--p-ink-rgb), 0.03);
 }
 .lesson-study-img-wrap.is-loading::after {
-  border-color: rgba(255, 255, 255, 0.12);
+  border-color: rgba(var(--p-ink-rgb), 0.12);
   border-top-color: var(--p-accent);
 }
 .lesson-study-heart {
@@ -435,7 +495,7 @@ body {
   color: var(--p-learn);
 }
 .lesson-study-heart.is-off {
-  color: rgba(255, 255, 255, 0.14);
+  color: rgba(var(--p-ink-rgb), 0.14);
 }
 .lesson-study-es {
   font-family: var(--font-display);
@@ -447,8 +507,8 @@ body {
 .lesson-study-es.lesson-study-es--hidden,
 .lesson-study-ru.lesson-study-ru--hidden {
   font-family: var(--font-sans);
-  border-color: rgba(255, 255, 255, 0.18);
-  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(var(--p-ink-rgb), 0.18);
+  background: rgba(var(--p-ink-rgb), 0.04);
   color: var(--color-text-muted);
 }
 .lesson-study-ru {
@@ -484,7 +544,7 @@ body {
   border: 0;
   border-left: 3px solid var(--p-word);
   border-radius: 14px;
-  background: rgba(255, 255, 255, 0.05);
+  background: rgba(var(--p-ink-rgb), 0.05);
   color: var(--p-soft);
 }
 .lesson-study-actions {
@@ -510,23 +570,10 @@ body {
   background: linear-gradient(135deg, var(--p-learn), var(--p-learn-2));
   box-shadow: 0 6px 18px rgba(var(--p-learn-rgb), 0.3);
 }
-.lesson-study-restart {
-  border-radius: 16px;
-  border-color: var(--p-word);
-  background: rgba(var(--p-word-rgb), 0.1);
-  color: var(--p-word);
-}
-.lesson-study-swipe-fill--know {
-  background: radial-gradient(circle, var(--p-know) 0%, var(--p-know) 38%, rgba(var(--p-know-rgb), 0.45) 62%, transparent 82%);
-}
-.lesson-study-swipe-fill--learn {
-  background: radial-gradient(circle, var(--p-learn) 0%, var(--p-learn) 38%, rgba(var(--p-learn-rgb), 0.45) 62%, transparent 82%);
-}
-
 /* ---------- Настройки ---------- */
 .settings-group {
-  background: rgba(255, 255, 255, 0.045);
-  border-color: rgba(255, 255, 255, 0.07);
+  background: rgba(var(--p-ink-rgb), 0.045);
+  border-color: rgba(var(--p-ink-rgb), 0.07);
 }
 .settings-group-title {
   font-family: var(--font-display);
@@ -573,10 +620,68 @@ body {
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(var(--p-ink-rgb), 0.15);
 }
 
 /* ---------- Словарь (раздел 3) ---------- */
 .section3-word-es {
   color: var(--p-word);
+}
+
+/* ---------- Размер под палец: кнопки не ниже 40px, подписи не мельче 12px ---------- */
+.lesson-shell-tab {
+  height: 2.5rem;
+}
+.lesson-shell-back,
+.lesson-study-back--top {
+  width: 2.75rem;
+  height: 2.75rem;
+}
+.lesson-study-vis-toggle {
+  min-width: 2.5rem;
+  height: 2.5rem;
+  font-size: 0.8rem;
+}
+.th-chip {
+  height: 2.5rem;
+}
+.th-kicker {
+  font-size: 0.75rem;
+}
+.pr-help,
+.pr-mini,
+.sets-chip,
+.sets-col-toggle,
+.sets-order-btn {
+  min-height: 2.5rem;
+}
+.app-bottom-nav [role='tab'],
+.settings-palette {
+  font-size: 0.75rem;
+}
+/* Маленький экран: картинка поменьше, чтобы подсказка была видна без прокрутки. */
+@media (max-width: 359px) {
+  .lesson-study-lesson-label {
+    visibility: hidden;
+  }
+}
+@media (max-height: 620px) and (orientation: portrait) {
+  .lesson-study-img-wrap {
+    width: min(100%, 38vh);
+  }
+}
+
+/* ---------- Светлые палитры: карточки белее фона, а не серее ---------- */
+:root[data-palette='paper'],
+:root[data-palette='ice'] {
+  --color-surface: rgba(255, 255, 255, 0.72);
+  --color-surface-raised: #ffffff;
+  --color-border: rgba(var(--p-ink-rgb), 0.16);
+}
+:is(:root[data-palette='paper'], :root[data-palette='ice'])
+  :is(.section1-card, .settings-group, .th-section, .pr-card, .pr-progress, .pr-stat-row, .pr-mist, .lesson-study-hint-text, .lesson-study-end-btn:not(.lesson-study-end-btn--main), .pr-secondary) {
+  background: rgba(255, 255, 255, 0.72);
+}
+:is(:root[data-palette='paper'], :root[data-palette='ice']) .pr-tile {
+  box-shadow: 0 2px 0 rgba(var(--p-ink-rgb), 0.18);
 }

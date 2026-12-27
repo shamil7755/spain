@@ -8,6 +8,9 @@ import { burstConfetti, pulse } from '../settings/motion'
 import { getVisibilityPrefs, toggleGlobalFieldVisible, type VisibleField } from './visibilityPrefs'
 import { createVoiceMode } from '../voice/voiceMode'
 import { LESSON_HIDE_EVENT } from './lessonShell'
+import { getRecallFirst } from '../settings/recall'
+import { icon, iconHtml } from '../shared/icons'
+import { wordsCount } from '../shared/plural'
 
 /** Слово карточки + свой номер урока — нужен на каждом слове, а не один на всю сессию,
  *  чтобы можно было прогонять подборку из нескольких уроков сразу (блок 3). */
@@ -24,11 +27,18 @@ export type LessonStudyOptions = {
   /** С какой позиции в `words` начать (блок 3 открывает конкретную нажатую карточку). */
   startIndex?: number
   completedTitle?: string
+  /** Строка под заголовком итога; без неё — сколько слов прошли. */
   completedSubtitle?: string
-  restartLabel?: string
   emptyTitle?: string
   emptySubtitle?: string
-  onRestart?: () => void
+  /** Кнопка «ещё раз» на экране итога; спрашивается, когда дошли до конца. confirm — переспросить. */
+  getRestart?: () => { label: string; confirm?: string; run: () => void } | null
+  /** Кнопка «К практике» на экране итога. */
+  onPractice?: () => void
+  /** Подпись кнопки «закрыть» на экране итога. */
+  closeLabel?: string
+  /** На слово уже отвечали: перевод и картинку сначала прячем («Сначала вспомнить» в настройках). */
+  isFamiliar?: (lessonNumber: number, es: string) => boolean
   onWordSeen?: (
     lessonNumber: number,
     es: string
@@ -57,12 +67,14 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
     masteredStartCount,
     mode = 'lesson',
     startIndex,
-    completedTitle = '🏁 Урок завершен',
-    completedSubtitle = 'Победа! Вы успешно завершили этот урок.',
-    restartLabel = 'Пройти урок еще раз',
+    completedTitle = 'Урок пройден!',
+    completedSubtitle,
     emptyTitle = 'Нет слов',
-    emptySubtitle = 'Добавьте слова в файл этого урока.',
-    onRestart,
+    emptySubtitle = 'В этом уроке пока нет слов.',
+    getRestart,
+    onPractice,
+    closeLabel = 'К урокам',
+    isFamiliar,
     onWordSeen,
     onWordAction,
     onComplete,
@@ -87,12 +99,8 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
   root.setAttribute('aria-labelledby', 'lesson-study-es')
   root.tabIndex = -1
 
-  const fillKnow = document.createElement('div')
-  fillKnow.className = 'lesson-study-swipe-fill lesson-study-swipe-fill--know'
-  const fillLearn = document.createElement('div')
-  fillLearn.className = 'lesson-study-swipe-fill lesson-study-swipe-fill--learn'
-  const swipeCard = document.createElement('div')
-  swipeCard.className = 'lesson-study-swipe-card'
+  const card = document.createElement('div')
+  card.className = 'lesson-study-card'
 
   const visual = document.createElement('div')
   visual.className = 'lesson-study-visual'
@@ -103,7 +111,7 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
   const backBtn = document.createElement('button')
   backBtn.type = 'button'
   backBtn.className = 'lesson-study-back lesson-study-back--top'
-  backBtn.textContent = '←'
+  backBtn.append(icon('back'))
   backBtn.setAttribute('aria-label', 'Назад')
   backBtn.addEventListener('click', () => {
     voice.stop()
@@ -118,6 +126,8 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
   // Ручной тап по конкретному полю переопределяет глобальный режим только для текущей
   // карточки; на следующей карточке снова действует глобальный режим.
   let cardOverride: Partial<Record<VisibleField, boolean>> = {}
+  /** Знакомое слово: перевод и картинка на этой карточке сначала скрыты. */
+  let recalling = false
 
   function isFieldVisible(field: VisibleField): boolean {
     return cardOverride[field] ?? globalPrefs[field]
@@ -127,7 +137,7 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
   visToggles.className = 'lesson-study-vis-toggles'
 
   const visToggleConfig: { field: VisibleField; label: string; ariaLabel: string }[] = [
-    { field: 'image', label: '🖼', ariaLabel: 'Показывать картинку на всех карточках' },
+    { field: 'image', label: '', ariaLabel: 'Показывать картинку на всех карточках' },
     { field: 'es', label: 'ES', ariaLabel: 'Показывать испанское слово на всех карточках' },
     { field: 'ru', label: 'RU', ariaLabel: 'Показывать перевод на всех карточках' },
   ]
@@ -136,9 +146,15 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
     const btn = document.createElement('button')
     btn.type = 'button'
     btn.className = 'lesson-study-vis-toggle'
-    btn.textContent = cfg.label
+    if (cfg.field === 'image') btn.append(icon('image'))
+    else btn.textContent = cfg.label
     btn.setAttribute('aria-label', cfg.ariaLabel)
     btn.addEventListener('click', () => {
+      // Поле спрятано только на этой карточке («сначала вспомнить») — просто открываем его.
+      if (recalling && globalPrefs[cfg.field] && cardOverride[cfg.field] === false) {
+        toggleCardField(cfg.field)
+        return
+      }
       globalPrefs = toggleGlobalFieldVisible(cfg.field)
       // Глобальный режим должен применяться немедленно и ко всем карточкам —
       // сбрасываем ручные тапы по текущей карточке, чтобы не путать её с новым режимом.
@@ -159,15 +175,15 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
   }
   syncVisToggleButtons()
 
-  // Голосовой режим: кнопка 🎙 сразу после переключателей показа (см. src/voice/voiceMode.ts).
+  // Голосовой режим: кнопка микрофона сразу после переключателей показа (см. src/voice/voiceMode.ts).
   const voice = createVoiceMode(
     {
       root,
       currentCard: () => (hasCurrentWord() && currentEs ? { es: currentEs, ru: currentRu } : null),
       allCards: () => words.map((w) => ({ es: w.es, ru: w.ru })),
-      isBusy: () => swipeAnimating,
+      isBusy: () => busy,
       answer: (action) => {
-        if (!swipeAnimating && hasCurrentWord()) submitCurrentAnswer(action, 'voice')
+        if (!busy && hasCurrentWord()) submitCurrentAnswer(action, 'voice')
       },
     },
     {
@@ -202,13 +218,18 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
 
   const imgPlaceholder = document.createElement('div')
   imgPlaceholder.className = 'lesson-study-hidden-field lesson-study-hidden-field--image'
-  imgPlaceholder.innerHTML = '<span class="lesson-study-hidden-field-icon">👁</span><span>Нажми, чтобы показать</span>'
+  imgPlaceholder.innerHTML = '<span class="lesson-study-hidden-field-icon">' + iconHtml('eye') + '</span><span>Нажми, чтобы показать</span>'
 
   imgWrap.append(img, imgPlaceholder)
   // Сердечки на карточке не висят постоянно: всплывают поверх картинки только после «знаю».
   hearts.setAttribute('aria-live', 'polite')
   topbar.append(backBtn, visToggles, voice.button, lessonLabel, topCounter)
-  visual.append(topbar, imgWrap, hearts)
+  const progressBar = document.createElement('div')
+  progressBar.className = 'lesson-study-progress'
+  progressBar.setAttribute('aria-hidden', 'true')
+  const progressFill = document.createElement('i')
+  progressBar.append(progressFill)
+  visual.append(topbar, progressBar, imgWrap, hearts)
 
   const wordsBlock = document.createElement('div')
   wordsBlock.className = 'lesson-study-words'
@@ -222,42 +243,59 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
   const audioBtn = document.createElement('button')
   audioBtn.type = 'button'
   audioBtn.className = 'lesson-study-audio-toggle'
-  audioBtn.textContent = '🔊'
+  audioBtn.append(icon('sound'))
   audioBtn.setAttribute('aria-label', 'Озвучить слово')
 
-  // Две отметки «переделать» под кнопкой звука: картинка/ассоциация не работает, звук плохой.
-  function makeFlagButton(kind: FeedbackKind, icon: string, label: string): HTMLButtonElement {
+  // Меню «⋯»: пожаловаться, что картинка с подсказкой не помогают или звук плохой.
+  const moreBtn = document.createElement('button')
+  moreBtn.type = 'button'
+  moreBtn.className = 'lesson-study-more'
+  moreBtn.append(icon('more'))
+  moreBtn.setAttribute('aria-label', 'Что не так с карточкой')
+  moreBtn.setAttribute('aria-haspopup', 'true')
+  const moreMenu = document.createElement('div')
+  moreMenu.className = 'lesson-study-menu'
+  moreMenu.hidden = true
+
+  function toggleMenu(open: boolean): void {
+    moreMenu.hidden = !open
+    moreBtn.setAttribute('aria-expanded', String(open))
+  }
+  toggleMenu(false)
+  moreBtn.addEventListener('click', () => toggleMenu(moreMenu.hidden))
+  root.addEventListener('click', (e) => {
+    if (!moreMenu.hidden && !controls.contains(e.target as Node)) toggleMenu(false)
+  })
+
+  const flagButtons = (
+    [
+      { kind: 'image', icon: 'image', label: 'Картинка или подсказка не помогает' },
+      { kind: 'audio', icon: 'sound', label: 'Плохо звучит' },
+    ] as const
+  ).map(({ kind, icon: iconName, label }) => {
     const btn = document.createElement('button')
     btn.type = 'button'
-    btn.className = 'lesson-study-flag'
-    btn.dataset.kind = kind
-    btn.title = label
-    btn.setAttribute('aria-label', label)
-    btn.innerHTML = `<span aria-hidden="true">${icon}</span><span class="lesson-study-flag__x" aria-hidden="true">✕</span>`
-    btn.addEventListener('click', (e) => {
-      e.stopPropagation()
-      if (btn.disabled || !currentEs) return
-      const on = toggleMark(currentLessonNumber, currentEs, kind)
-      setFlagState(btn, on)
+    btn.className = 'lesson-study-menu-item'
+    btn.dataset.kind = kind satisfies FeedbackKind
+    btn.append(icon(iconName), label, icon('check', 'lesson-study-menu-check'))
+    btn.addEventListener('click', () => {
+      if (!currentEs) return
+      toggleMark(currentLessonNumber, currentEs, kind)
       playUiSound('tap')
+      renderFlags()
     })
+    moreMenu.append(btn)
     return btn
-  }
-
-  function setFlagState(btn: HTMLButtonElement, on: boolean): void {
-    btn.classList.toggle('lesson-study-flag--on', on)
-    btn.setAttribute('aria-pressed', String(on))
-  }
-
-  const flagImageBtn = makeFlagButton('image', '🖼', 'Картинку или ассоциацию нужно переделать')
-  const flagAudioBtn = makeFlagButton('audio', '🔊', 'Звук нужно переделать')
+  })
 
   function renderFlags(): void {
-    const enabled = Boolean(currentEs)
-    for (const btn of [flagImageBtn, flagAudioBtn]) {
-      btn.disabled = !enabled
-      setFlagState(btn, enabled && isMarked(currentLessonNumber, currentEs, btn.dataset.kind as FeedbackKind))
+    let any = false
+    for (const btn of flagButtons) {
+      const on = Boolean(currentEs) && isMarked(currentLessonNumber, currentEs, btn.dataset.kind as FeedbackKind)
+      btn.setAttribute('aria-pressed', String(on))
+      any ||= on
     }
+    moreBtn.classList.toggle('is-marked', any)
   }
 
   const ruEl = document.createElement('p')
@@ -288,13 +326,14 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
   }
 
   // Озвучка работает независимо от того, скрыто ли сейчас испанское слово —
-  // аудирование на слух это отдельный навык, кнопка 🔊 не должна зависеть от режима показа.
+  // аудирование на слух это отдельный навык, кнопка звука не должна зависеть от режима показа.
   audioBtn.addEventListener('click', () => {
     if (audioBtn.disabled) return
     playCurrentAudio()
   })
 
   const HIDDEN_FIELD_TEXT = 'Нажми, чтобы показать'
+  const RECALL_TEXT = 'Вспомни перевод и нажми'
 
   function renderEs(): void {
     if (!currentEs) return
@@ -308,7 +347,7 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
     if (!currentEs) return
     const visible = isFieldVisible('ru')
     ruEl.classList.toggle('lesson-study-ru--hidden', !visible)
-    ruEl.textContent = visible ? currentRu : HIDDEN_FIELD_TEXT
+    ruEl.textContent = visible ? currentRu : recalling ? RECALL_TEXT : HIDDEN_FIELD_TEXT
   }
 
   function renderImage(): void {
@@ -395,7 +434,7 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
 
   const controls = document.createElement('div')
   controls.className = 'lesson-study-controls'
-  controls.append(flagImageBtn, flagAudioBtn)
+  controls.append(moreBtn, moreMenu)
 
   // Слово по центру, кнопка звука прижата к правому краю той же строки.
   const headlineSpacer = document.createElement('span')
@@ -455,14 +494,20 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
     }
   }
 
+  function setProgress(done: number, all: number): void {
+    progressFill.style.width = `${all > 0 ? Math.min(100, (done / all) * 100) : 0}%`
+  }
+
   function renderCounter(): void {
     if (isReview) {
       const position = Math.min(cursor + 1, words.length)
+      setProgress(cursor, words.length)
       topCounter.textContent = `${position} из ${words.length}`
       return
     }
     const masteredNow = Math.min(totalInLesson, startMastered + masteredWordKeys.size)
     topCounter.textContent = `${masteredNow} из ${totalInLesson}`
+    setProgress(masteredNow, totalInLesson)
   }
 
   function appendRandomReview(indexToRepeat: number): void {
@@ -511,37 +556,80 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
   ] as const
   const actionButtons: HTMLButtonElement[] = []
 
-  // Создаём один раз, а не заново при каждом showCard() — раньше кнопка пересоздавалась
-  // на каждый рендер финального экрана и тут же отбрасывалась проверкой querySelector.
-  const restartBtn = document.createElement('button')
-  restartBtn.type = 'button'
-  restartBtn.className = 'lesson-study-restart'
-  restartBtn.textContent = restartLabel
-  restartBtn.addEventListener('click', () => {
-    onRestart?.()
-  })
+  /** Сколько раз за эту сессию ответили «знаю» и «учить» — для итога. */
+  const tally = { know: 0, learn: 0 }
+
+  /** Экран итога (или «нет слов») вместо карточки. */
+  function showEnd(iconName: 'trophy' | 'cards', title: string, subtitle: string): void {
+    const box = document.createElement('div')
+    box.className = 'lesson-study-end'
+    const badge = document.createElement('div')
+    badge.className = 'lesson-study-end-badge'
+    badge.append(icon(iconName))
+    const h = document.createElement('h2')
+    h.className = 'lesson-study-end-title'
+    h.textContent = title
+    const p = document.createElement('p')
+    p.className = 'lesson-study-end-text'
+    p.textContent = subtitle
+    const buttons = document.createElement('div')
+    buttons.className = 'lesson-study-end-actions'
+    const add = (label: string, primary: boolean, onClick: (b: HTMLButtonElement) => void): void => {
+      const b = document.createElement('button')
+      b.type = 'button'
+      b.className = primary ? 'lesson-study-end-btn lesson-study-end-btn--main' : 'lesson-study-end-btn'
+      b.textContent = label
+      b.addEventListener('click', () => onClick(b))
+      buttons.append(b)
+    }
+    const restart = words.length > 0 || !isReview ? (getRestart?.() ?? null) : null
+    if (onPractice) add('К практике', true, onPractice)
+    if (restart) {
+      let asked = !restart.confirm
+      add(restart.label, !onPractice && isReview, (b) => {
+        if (!asked) {
+          asked = true
+          b.textContent = restart.confirm!
+          b.classList.add('is-confirm')
+          return
+        }
+        restart.run()
+      })
+    }
+    add(closeLabel, !onPractice && !(restart && isReview), () => onBack())
+    box.append(badge, h, p, buttons)
+    root.classList.add('is-ended')
+    scroll.querySelector('.lesson-study-end')?.remove()
+    scroll.append(box)
+  }
+
+  function endText(): string {
+    if (completedSubtitle) return completedSubtitle
+    if (!answeredThisSession) return `Все ${wordsCount(totalInLesson)} выучены.`
+    const answers = tally.know + tally.learn
+    return (
+      (isReview ? `${wordsCount(words.length)}. ` : `Все ${wordsCount(totalInLesson)} выучены. `) +
+      `Ответов: ${answers}, из них «знаю» — ${tally.know}, «учить» — ${tally.learn}.`
+    )
+  }
 
   function submitCurrentAnswer(action: 'learn' | 'know', via: AnswerVia = 'button'): void {
-    if (!hasCurrentWord()) {
-      resetSwipeVisual(false)
-      return
-    }
+    if (!hasCurrentWord()) return
     // Ответ фиксируется сразу; сама смена карточки может быть отложена (см. revealBeforeAdvancing) —
-    // блокируем повторный ввод на всё время этой паузы, а не только на анимацию свайпа.
-    swipeAnimating = true
+    // блокируем повторный ввод на всё время этой паузы, а не только на сам ответ.
+    busy = true
     voice.onAnswered()
     for (const b of actionButtons) {
       b.disabled = true
     }
     audioBtn.disabled = true
-    flagImageBtn.disabled = true
-    flagAudioBtn.disabled = true
     hintToggle.disabled = true
 
     const idx = timeline[cursor]!
     const current = words[idx]!
     const state = onWordAction?.(current.lessonNumber, current.es, action, via)
     answeredThisSession = true
+    tally[action]++
     if (state?.mastered && action === 'know') {
       playUiSound('mastered')
       showHearts(3)
@@ -555,6 +643,8 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
       const key = normalizeWord(current.es)
       if (state?.mastered) {
         masteredWordKeys.add(key)
+        // Засчитываем сразу: экран могут закрыть раньше, чем появится итог.
+        if (isSessionComplete()) onComplete?.()
       } else {
         appendRandomReview(idx)
       }
@@ -637,6 +727,16 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
     return totalInLesson > 0 && startMastered + masteredWordKeys.size >= totalInLesson
   }
 
+  function clearCard(): void {
+    currentEs = ''
+    currentRu = ''
+    currentAsset = undefined
+    currentImgSrc = undefined
+    audioPlayedThisCard = false
+    hideHearts()
+    toggleMenu(false)
+  }
+
   function showCard(): void {
     ensurePlayableQueue()
 
@@ -646,62 +746,18 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
         completionCelebrated = true
         playUiSound('complete')
         burstConfetti()
-        if (!isReview) onComplete?.()
       }
-      esEl.classList.remove('lesson-study-es--hidden')
-      esEl.lang = 'ru'
-      esEl.textContent = completedTitle
-      ruEl.classList.remove('lesson-study-ru--hidden')
-      ruEl.textContent = completedSubtitle
-      currentEs = ''
-      currentRu = ''
-      currentAsset = undefined
-      currentImgSrc = undefined
-      audioPlayedThisCard = false
-      audioBtn.disabled = true
-      flagImageBtn.disabled = true
-      flagAudioBtn.disabled = true
-      hideHearts()
+      clearCard()
       renderCounter()
-      hintText.textContent = ''
-      hintText.hidden = true
-      hintToggle.hidden = false
-      hintToggle.disabled = true
-      renderImage()
-      for (const b of actionButtons) {
-        b.disabled = true
-      }
-      if (!restartBtn.isConnected) {
-        actions.appendChild(restartBtn)
-      }
+      showEnd('trophy', completedTitle, endText())
       voice.onCardShown()
       return
     }
 
     if (words.length === 0) {
-      esEl.classList.remove('lesson-study-es--hidden')
-      esEl.lang = 'ru'
-      esEl.textContent = emptyTitle
-      ruEl.classList.remove('lesson-study-ru--hidden')
-      ruEl.textContent = emptySubtitle
-      currentEs = ''
-      currentRu = ''
-      currentAsset = undefined
-      currentImgSrc = undefined
-      audioPlayedThisCard = false
-      hideHearts()
+      clearCard()
       renderCounter()
-      hintText.textContent = ''
-      hintText.hidden = true
-      hintToggle.hidden = false
-      hintToggle.disabled = true
-      audioBtn.disabled = true
-      flagImageBtn.disabled = true
-      flagAudioBtn.disabled = true
-      renderImage()
-      for (const b of actionButtons) {
-        b.disabled = true
-      }
+      showEnd('cards', emptyTitle, emptySubtitle)
       voice.onCardShown()
       return
     }
@@ -715,7 +771,10 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
     currentImgSrc = getCardImageSrc(w.lessonNumber, w.es, w.asset)
     lessonLabel.textContent = `Урок ${w.lessonNumber}`
     // Новая карточка — ручные тапы по прошлой карточке не переносятся, действует глобальный режим.
-    cardOverride = {}
+    recalling =
+      getRecallFirst() && globalPrefs.es && globalPrefs.ru && Boolean(isFamiliar?.(w.lessonNumber, w.es))
+    cardOverride = recalling ? { ru: false, image: false } : {}
+    toggleMenu(false)
     audioPlayedThisCard = false
     audioBtn.disabled = false
     renderFlags()
@@ -757,174 +816,27 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
     for (const b of actionButtons) {
       b.disabled = false
     }
-    pulse(swipeCard, 'fx-card-in')
+    pulse(scroll, 'fx-card-in')
     voice.onCardShown()
   }
 
   function nextCard(): void {
+    busy = false
+    // Урок закрыли, пока шла пауза после ответа, — следующее слово показывать некому.
+    if (!root.isConnected) return
     cursor += 1
-    swipeAnimating = false
-    resetSwipeVisual(false)
     showCard()
   }
 
-  /** Есть ли сейчас слово, на которое можно ответить (не «Урок завершен» и не «Нет слов»). */
+  /** Есть ли сейчас слово, на которое можно ответить (не итог и не «Нет слов»). */
   function hasCurrentWord(): boolean {
     if (words.length === 0) return false
     if (isSessionComplete()) return false
     return timeline[cursor] !== undefined
   }
 
-  const SWIPE_ENABLED = false
-  let touchStartX = 0
-  let touchStartY = 0
-  let swipeDx = 0
-  let isSwipeDragging = false
-  let swipeDecisionMade = false
-  let swipeAnimating = false
-  const swipeThreshold = 70
-  const swipeDecisionThreshold = 12
-
-  function applySwipeVisual(dx: number): void {
-    swipeDx = dx
-    const rotateDeg = Math.max(-10, Math.min(10, dx / 18))
-    const opacity = Math.max(0.75, 1 - Math.abs(dx) / 700)
-    const progress = Math.max(0, Math.min(1, Math.abs(dx) / 180))
-    if (dx < 0) {
-      root.style.setProperty('--swipe-know', progress.toFixed(3))
-      root.style.setProperty('--swipe-learn', '0')
-    } else if (dx > 0) {
-      root.style.setProperty('--swipe-learn', progress.toFixed(3))
-      root.style.setProperty('--swipe-know', '0')
-    } else {
-      root.style.setProperty('--swipe-learn', '0')
-      root.style.setProperty('--swipe-know', '0')
-    }
-    swipeCard.style.transform = `translateX(${dx}px) rotate(${rotateDeg}deg)`
-    swipeCard.style.opacity = String(opacity)
-  }
-
-  function resetSwipeVisual(animated: boolean): void {
-    swipeCard.classList.toggle('is-swipe-dragging', !animated && isSwipeDragging)
-    if (animated) {
-      swipeCard.classList.remove('is-swipe-dragging')
-      swipeCard.style.transition = 'transform 180ms ease, opacity 180ms ease'
-    } else {
-      swipeCard.style.transition = 'none'
-    }
-    swipeCard.style.transform = ''
-    swipeCard.style.opacity = ''
-    root.style.setProperty('--swipe-know', '0')
-    root.style.setProperty('--swipe-learn', '0')
-    swipeDx = 0
-  }
-
-  function commitSwipe(action: 'learn' | 'know', direction: -1 | 1): void {
-    // Без текущего слова (экран «Урок завершен» / «Нет слов») отвечать нечем — карточка
-    // раньше всё равно улетала за экран и не возвращалась, вешая приложение.
-    if (swipeAnimating || !hasCurrentWord()) {
-      resetSwipeVisual(true)
-      return
-    }
-    swipeAnimating = true
-    playUiSound('swipe')
-    for (const b of actionButtons) {
-      b.disabled = true
-    }
-    swipeCard.classList.remove('is-swipe-dragging')
-    swipeCard.style.transition = 'transform 160ms ease-out, opacity 160ms ease-out'
-    swipeCard.style.transform = `translateX(${direction * 480}px) rotate(${direction * 14}deg)`
-    swipeCard.style.opacity = '0.15'
-
-    window.setTimeout(() => {
-      // swipeAnimating сбросит nextCard() внутри submitCurrentAnswer → revealBeforeAdvancing —
-      // сбрасывать здесь нельзя, иначе ввод разблокируется ещё до конца паузы раскрытия/звука.
-      submitCurrentAnswer(action)
-    }, 165)
-  }
-
-  // Pointer Events вместо Touch Events: тот же жест работает мышью и стилусом,
-  // а не только пальцем на сенсорном экране.
-  let activePointerId: number | null = null
-
-  root.addEventListener(
-    'pointerdown',
-    (e) => {
-      // Свайп карточкой выключен по просьбе пользователя: отвечать только кнопками.
-      if (!SWIPE_ENABLED) return
-      if (swipeAnimating) return
-      if (e.pointerType === 'mouse' && e.button !== 0) return
-      activePointerId = e.pointerId
-      touchStartX = e.clientX
-      touchStartY = e.clientY
-      swipeDx = 0
-      isSwipeDragging = false
-      swipeDecisionMade = false
-      swipeCard.style.transition = 'none'
-    },
-    { passive: true }
-  )
-  root.addEventListener(
-    'pointermove',
-    (e) => {
-      if (swipeAnimating) return
-      if (activePointerId === null || e.pointerId !== activePointerId) return
-      const dx = e.clientX - touchStartX
-      const dy = e.clientY - touchStartY
-
-      if (!swipeDecisionMade) {
-        if (Math.abs(dx) < swipeDecisionThreshold && Math.abs(dy) < swipeDecisionThreshold) {
-          return
-        }
-        swipeDecisionMade = true
-        isSwipeDragging = Math.abs(dx) > Math.abs(dy)
-        if (isSwipeDragging) {
-          swipeCard.classList.add('is-swipe-dragging')
-          root.setPointerCapture(e.pointerId)
-        }
-      }
-
-      if (!isSwipeDragging) return
-      e.preventDefault()
-      applySwipeVisual(dx)
-    },
-    { passive: false }
-  )
-
-  function endPointerSwipe(e: PointerEvent): void {
-    if (activePointerId === null || e.pointerId !== activePointerId) return
-    activePointerId = null
-    if (swipeAnimating) return
-    if (!isSwipeDragging) {
-      resetSwipeVisual(false)
-      return
-    }
-    const dx = swipeDx
-    if (Math.abs(dx) >= swipeThreshold) {
-      if (dx < 0) {
-        commitSwipe('know', -1)
-      } else {
-        commitSwipe('learn', 1)
-      }
-    } else {
-      resetSwipeVisual(true)
-    }
-    isSwipeDragging = false
-    swipeDecisionMade = false
-  }
-
-  root.addEventListener('pointerup', endPointerSwipe, { passive: true })
-  root.addEventListener(
-    'pointercancel',
-    (e) => {
-      if (activePointerId !== null && e.pointerId !== activePointerId) return
-      activePointerId = null
-      isSwipeDragging = false
-      swipeDecisionMade = false
-      resetSwipeVisual(true)
-    },
-    { passive: true }
-  )
+  /** Ответ принят, идёт пауза перед следующей карточкой. */
+  let busy = false
 
   for (const item of actionsConfig) {
     const b = document.createElement('button')
@@ -932,7 +844,7 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
     b.className = 'lesson-study-action'
     b.textContent = item.label
     b.addEventListener('click', () => {
-      if (swipeAnimating) return
+      if (busy) return
       submitCurrentAnswer(item.action)
     })
     actionButtons.push(b)
@@ -942,8 +854,8 @@ export function createLessonStudyView(options: LessonStudyOptions): HTMLElement 
   renderCounter()
   showCard()
 
-  swipeCard.append(scroll, voice.status, actions)
-  root.append(fillKnow, fillLearn, swipeCard)
+  card.append(scroll, voice.status, actions)
+  root.append(card)
 
   return root
 }

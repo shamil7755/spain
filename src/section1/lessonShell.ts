@@ -3,10 +3,11 @@ import { stopTheoryAudio } from './theory/theoryAudio'
 import type { LessonTheory } from './theory/types'
 import { createPracticeView } from './practice/practiceView'
 import type { LessonPractice } from './practice/types'
+import { icon, type IconName } from '../shared/icons'
 import { playUiSound } from '../settings/uiSounds'
 
 /**
- * Урок с теорией: сверху «← | 📖 Теория | 🃏 Слова | 🧩 Практика», ниже — выбранная вкладка.
+ * Урок с теорией: сверху «← | Теория | Слова | Практика», ниже — выбранная вкладка.
  * Как меню урока в «Полиглоте» («Описание урока», «Учить новые слова», упражнения).
  * Вкладки создаются при первом открытии и живут, пока открыт урок: вернулся — продолжаешь
  * с того же места. «Практика» — только если у урока есть practice.json.
@@ -42,7 +43,7 @@ export type LessonShellOptions = {
   /** Загрузка практики урока (practice.json), если она есть. */
   loadPractice?: () => Promise<LessonPractice>
   /** Экран карточек слов урока (createLessonStudyView). */
-  createWords: () => HTMLElement
+  createWords: (onPractice?: () => void) => HTMLElement
   onBack: () => void
 }
 
@@ -58,7 +59,7 @@ export function createLessonShell(options: LessonShellOptions): HTMLElement {
   const back = document.createElement('button')
   back.type = 'button'
   back.className = 'lesson-study-back lesson-shell-back'
-  back.textContent = '←'
+  back.append(icon('back'))
   back.setAttribute('aria-label', 'Назад')
 
   const tabs = document.createElement('div')
@@ -67,23 +68,20 @@ export function createLessonShell(options: LessonShellOptions): HTMLElement {
   tabs.setAttribute('aria-label', `Урок ${lessonNumber}`)
 
   const tabButtons = new Map<Tab, HTMLButtonElement>()
-  function tabButton(tab: Tab, icon: string, label: string): void {
+  function tabButton(tab: Tab, iconName: IconName, label: string): void {
     const b = document.createElement('button')
     b.type = 'button'
     b.className = 'lesson-shell-tab'
     b.setAttribute('role', 'tab')
     b.dataset.tab = tab
-    const i = document.createElement('span')
-    i.setAttribute('aria-hidden', 'true')
-    i.textContent = icon
-    b.append(i, label)
+    b.append(icon(iconName), label)
     b.addEventListener('click', () => show(tab, true))
     tabButtons.set(tab, b)
     tabs.append(b)
   }
-  tabButton('theory', '📖', 'Теория')
-  tabButton('words', '🃏', 'Слова')
-  if (loadPractice) tabButton('practice', '🧩', 'Практика')
+  tabButton('theory', 'book', 'Теория')
+  tabButton('words', 'cards', 'Слова')
+  if (loadPractice) tabButton('practice', 'puzzle', 'Практика')
   tabs.classList.toggle('lesson-shell-tabs--3', tabButtons.size === 3)
   bar.append(back, tabs)
 
@@ -95,7 +93,7 @@ export function createLessonShell(options: LessonShellOptions): HTMLElement {
   let current: Tab | null = null
 
   function create(tab: Tab): HTMLElement {
-    if (tab === 'words') return createWords()
+    if (tab === 'words') return createWords(loadPractice ? () => show('practice', true) : undefined)
     if (tab === 'practice' && loadPractice) {
       return createPracticeView({
         lessonNumber,

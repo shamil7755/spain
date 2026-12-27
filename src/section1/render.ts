@@ -1,5 +1,6 @@
 import { getSection1Topics } from './index'
 import { lessonNumberFromId } from '../shared/wordKey'
+import { plural, wordsCount } from '../shared/plural'
 import { lessonGrade } from './practice/stats'
 
 export type Section1ListOptions = {
@@ -16,20 +17,13 @@ function span(className: string, text = ''): HTMLSpanElement {
   return s
 }
 
-/** «(пройден 5 раз)», «(пройден 2 раза)»; ни разу — ничего. */
-function passesText(passes: number): string {
-  if (passes < 1) return ''
-  const mod10 = passes % 10
-  const mod100 = passes % 100
-  const word = mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14) ? 'раза' : 'раз'
-  return ` (пройден ${passes} ${word})`
-}
-
-function statusText(mastered: number, total: number): string {
+/** «пройден 1 раз · 57 слов», «12 из 57 освоено · пройден 2 раза», «21 слово · ещё не начат». */
+function statusText(mastered: number, total: number, passes: number): string {
   if (total === 0) return 'скоро'
-  if (mastered >= total) return `пройден · ${total} слов`
-  if (mastered === 0) return `${total} слов · ещё не начат`
-  return `${mastered} из ${total} освоено`
+  const passed = passes > 0 ? `пройден ${passes} ${plural(passes, 'раз', 'раза', 'раз')}` : ''
+  if (mastered >= total) return `${passed || 'пройден'} · ${wordsCount(total)}`
+  if (mastered === 0) return `${wordsCount(total)} · ${passed || 'ещё не начат'}`
+  return `${mastered} из ${total} освоено${passed ? ` · ${passed}` : ''}`
 }
 
 /** Список карточек тем (раздел 1): номер, название, подпись и полоска прогресса. */
@@ -54,7 +48,7 @@ export function createSection1TopicList(options: Section1ListOptions): HTMLEleme
     const body = span('section1-card-body')
     const title = span('section1-card-title', topic.title)
     const passes = lessonNum > 0 && !isEmpty ? (getLessonPasses?.(lessonNum) ?? 0) : 0
-    const status = span('section1-card-status', statusText(progress.mastered, progress.total) + passesText(passes))
+    const status = span('section1-card-status', statusText(progress.mastered, progress.total, passes))
     const bar = span('section1-card-bar')
     const fill = document.createElement('i')
     fill.style.width = isEmpty ? '0' : `${Math.round((progress.mastered / progress.total) * 100)}%`

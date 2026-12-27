@@ -86,3 +86,36 @@
   color: inherit;
   opacity: 0.75;
 }
+
+/* Карточка «Повторить: N слов» над уроками */
+.section1-due {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.9rem 1rem;
+  border-radius: var(--radius);
+  text-align: left;
+  color: var(--p-on-btn);
+  background: linear-gradient(135deg, var(--p-accent), var(--p-accent-2));
+}
+.section1-due > .ic {
+  width: 1.7rem;
+  height: 1.7rem;
+  margin: 0 0.15rem;
+}
+.section1-due-body {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 1px;
+}
+.section1-due-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+.section1-due-text {
+  font-size: 0.82rem;
+  font-weight: 600;
+  opacity: 0.9;
+}

@@ -1,4 +1,6 @@
-import { callTelegram, sendMessage, describeUser } from './lib/telegram.js'
+import { randomInt } from 'node:crypto'
+
+import { callTelegram, sendMessage, describeUser, escapeHtml as esc } from './lib/telegram.js'
 import { createPassword, listAllowedUsers, revokeUser, allowUser, readAllFeedback } from './lib/store.js'
 
 const ADMIN_CHAT_ID = String(process.env.ADMIN_CHAT_ID || '')
@@ -6,10 +8,10 @@ const APP_URL = process.env.APP_URL || 'https://spainlearn123.duckdns.org'
 
 const CODE_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789' // без похожих 0/O, 1/I
 
-function generateCode(length = 6) {
+function generateCode(length = 8) {
   let code = ''
   for (let i = 0; i < length; i++) {
-    code += CODE_ALPHABET[Math.floor(Math.random() * CODE_ALPHABET.length)]
+    code += CODE_ALPHABET[randomInt(CODE_ALPHABET.length)]
   }
   return code
 }
@@ -42,7 +44,7 @@ async function handleStart(msg, payload) {
 
   await sendMessage(
     chatId,
-    `Привет, ${user.first_name || 'друг'}!\n\nЗдесь карточки для изучения испанского.`,
+    `Привет, ${esc(user.first_name || 'друг')}!\n\nЗдесь карточки для изучения испанского.`,
     { reply_markup: openAppKeyboard },
   )
 }
@@ -105,7 +107,7 @@ async function handleUsers(msg) {
   }
 
   const lines = users.map((u) => {
-    const name = u.username ? `${u.name ?? ''} @${u.username}` : (u.name ?? '—')
+    const name = esc(u.username ? `${u.name ?? ''} @${u.username}` : (u.name ?? '—'))
     const seen = u.lastSeenAt ? new Date(u.lastSeenAt).toLocaleString('ru-RU') : 'никогда'
     return `• <code>${u.userId}</code> — ${name}\n  был: ${seen}`
   })
@@ -147,7 +149,6 @@ async function handleFeedback(msg) {
     }
   }
 
-  const esc = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
   const section = (title, map) => {
     if (!map.size) return `<b>${title}:</b> нет`
     const rows = [...map.entries()]

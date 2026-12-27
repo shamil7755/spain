@@ -910,7 +910,7 @@
           "examples": [
             {
               "es": "Viviremos aquí para siempre.",
-              "ru": "Мы будем жить здесь всегда."
+              "ru": "Мы останемся жить здесь навсегда."
             },
             {
               "es": "Recordaré este día para siempre.",
@@ -922,7 +922,7 @@
             },
             {
               "es": "¿Vivirás en España para siempre?",
-              "ru": "Ты будешь жить в Испании всегда?"
+              "ru": "Ты останешься жить в Испании навсегда?"
             }
           ]
         },
@@ -976,7 +976,7 @@
                 "nunca"
               ],
               "answer": 1,
-              "ru": "Мы будем жить в Мадриде ==всегда==.",
+              "ru": "Мы останемся жить в Мадриде ==навсегда==.",
               "say": "Viviremos en Madrid para siempre."
             },
             {

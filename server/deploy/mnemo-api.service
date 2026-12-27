@@ -1,0 +1,36 @@
+[Unit]
+Description=Mnemo Cards API + Telegram bot
+After=network-online.target
+Wants=network-online.target
+# Диск проекта монтируется отдельно — без него запускаться незачем
+RequiresMountsFor=/mnt/different-project
+
+[Service]
+Type=simple
+WorkingDirectory=/mnt/different-project/mnemo-miniapp/server
+# Секреты читает systemd (папка закрыта для самого сервиса)
+EnvironmentFile=/mnt/different-project/mnemo-env/.env
+ExecStart=/usr/bin/node index.js
+Restart=always
+RestartSec=5
+User=mnemo
+Group=mnemo
+UMask=0077
+
+# Процесс пишет только в свою папку с данными
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectHome=true
+ProtectSystem=strict
+ProtectKernelTunables=true
+ProtectControlGroups=true
+CapabilityBoundingSet=
+ReadWritePaths=/mnt/different-project/mnemo-data
+
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=mnemo-api
+
+[Install]
+WantedBy=multi-user.target

@@ -18,6 +18,8 @@ import random
 from collections import Counter
 from pathlib import Path
 
+from fixes import fix
+
 ROOT = Path(__file__).resolve().parents[2]
 LESSONS = ROOT / "src" / "section1" / "lessons"
 
@@ -231,6 +233,8 @@ def save(lesson: int, more: list[dict]) -> dict:
     русским текстом, что у другой фразы (а ответ другой), выбрасывает и считает."""
     path = LESSONS / f"lesson-{lesson:02d}" / "practice.json"
     data = json.loads(path.read_text(encoding="utf-8"))
+    data["phrases"] = [fix(lesson, p, core=True) for p in data["phrases"]]
+    more = [p for p in (fix(lesson, p) for p in more) if p]
     topics = {t["id"] for t in data["topics"]}
     seen_es = {p["es"] for p in data["phrases"]}
     prompts = {(p["ru"].strip(), (p.get("hint") or "").strip()): p["es"] for p in data["phrases"]}

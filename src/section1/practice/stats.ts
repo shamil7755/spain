@@ -10,7 +10,19 @@ import { shuffle, type ParsedPhrase, type Rand, type Sentence } from './phrases'
  */
 
 /** Попытки урока — в своём ключе: «…-v2:1», «…-v2:2» (их много, записывать всё сразу не нужно). */
-const STATS_KEY = 'mnemonic-practice-stats-v2:'
+export const STATS_KEY = 'mnemonic-practice-stats-v2:'
+
+let saveListener: ((lessonNumber: number) => void) | null = null
+
+/** Подписка на изменения практики урока — для синхронизации с сервером. */
+export function onPracticeSaved(listener: ((lessonNumber: number) => void) | null): void {
+  saveListener = listener
+}
+
+export function practiceSaved(lessonNumber: number): void {
+  saveListener?.(lessonNumber)
+}
+
 /** Прошлая версия: попытки по номерам 100 основных фраз. */
 const OLD_STATS_KEY = 'mnemonic-practice-stats-v1'
 /** Сколько последних попыток помнить по фразе. */
@@ -96,6 +108,7 @@ export function saveStats(lessonNumber: number, stats: LessonStats): void {
   } catch {
     /* ignore */
   }
+  practiceSaved(lessonNumber)
 }
 
 export function recordAttempt(stats: LessonStats, key: string, errors: number): void {

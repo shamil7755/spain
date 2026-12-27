@@ -15,7 +15,7 @@
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #ef4444;
+  background: var(--p-learn);
   box-shadow: 0 0 0 2px var(--color-bg);
   animation: voice-dot 1.2s ease-in-out infinite;
 }
@@ -52,27 +52,27 @@
 }
 
 .voice-status[data-tone='listen'] {
-  border-color: #22c55e;
+  border-color: var(--p-know);
   color: var(--color-text);
 }
 
 .voice-status[data-tone='listen'] .voice-status__text::before {
   content: '●';
   margin-right: 0.35rem;
-  color: #ef4444;
+  color: var(--p-learn);
   animation: voice-dot 1.2s ease-in-out infinite;
 }
 
 .voice-status[data-tone='ok'] {
-  border-color: #1e9f57;
-  background: rgba(30, 159, 87, 0.14);
-  color: #1e9f57;
+  border-color: var(--p-know);
+  background: rgba(var(--p-know-rgb), 0.14);
+  color: var(--p-know);
 }
 
 .voice-status[data-tone='bad'] {
-  border-color: #d94a4a;
-  background: rgba(217, 74, 74, 0.12);
-  color: #d94a4a;
+  border-color: var(--p-learn);
+  background: rgba(var(--p-learn-rgb), 0.12);
+  color: var(--p-learn);
 }
 
 .voice-status[data-tone='warn'] {

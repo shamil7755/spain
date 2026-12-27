@@ -80,7 +80,7 @@
           {"es": "el dormitorio", "ru": "спальня"},
           {"es": "el armario", "ru": "шкаф"},
           {"es": "el frigorífico", "ru": "холодильник"},
-          {"es": "el horno", "ru": "плита, духовка"},
+          {"es": "el horno", "ru": "духовка, печь"},
           {"es": "el banco", "ru": "банк"},
           {"es": "el museo", "ru": "музей"},
           {"es": "el teatro", "ru": "театр"},
@@ -112,7 +112,7 @@
           "Женский род, хотя на **-o**: **la mano** — рука, **la foto** — фото, **la radio** — радио.",
           "Вот почему **¡Buenos días!**: día — мужской род. А tarde и noche — женский: **¡Buenas tardes!**, **¡Buenas noches!**"
         ]},
-        {"type": "rule", "text": "Кончается на **-ión** или **-dad** — тоже **женский** род."},
+        {"type": "rule", "text": "Кончается на **-ión** или **-dad** — тоже **женский** род. Исключения: **el avión** — самолёт, **el camión** — грузовик."},
         {"type": "pairs", "rows": [
           {"es": "la habitación", "ru": "комната"},
           {"es": "la televisión", "ru": "телевизор"},

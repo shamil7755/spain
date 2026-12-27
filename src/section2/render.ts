@@ -2,6 +2,8 @@ import { ALL_LESSON_WORDS } from '../section1/lessons'
 import { getLessonTitle } from '../section1'
 import { flattenLessonWords } from '../section1/flattenLessonWords'
 import { getCardImageSrc } from '../section1/cardImages'
+import { icon, setIconText } from '../shared/icons'
+import { wordsCount } from '../shared/plural'
 import { playUiSound } from '../settings/uiSounds'
 import { pulse } from '../settings/motion'
 import { getToLearnWords, isWordToLearn, setWordToLearn } from '../section3/progress'
@@ -100,13 +102,14 @@ export function createSetsPanel(): HTMLElement {
   // ---- Скрытие столбцов ----
   const toggles = make('div', 'sets-col-toggles')
   const colCfg: { field: Field; label: string }[] = [
-    { field: 'image', label: '🖼 Картинка' },
+    { field: 'image', label: 'Картинка' },
     { field: 'es', label: 'ES' },
     { field: 'ru', label: 'RU' },
   ]
   const toggleBtns = new Map<Field, HTMLButtonElement>()
   for (const c of colCfg) {
     const b = make('button', 'sets-col-toggle', c.label)
+    if (c.field === 'image') setIconText(b, 'image', c.label)
     b.type = 'button'
     b.addEventListener('click', () => {
       cols[c.field] = !cols[c.field]
@@ -128,7 +131,8 @@ export function createSetsPanel(): HTMLElement {
   const orderRow = make('div', 'sets-order')
   const shuffleBtn = make('button', 'sets-order-btn sets-order-btn--shuffle')
   shuffleBtn.type = 'button'
-  const inOrderBtn = make('button', 'sets-order-btn', '↩ По порядку')
+  const inOrderBtn = make('button', 'sets-order-btn')
+  setIconText(inOrderBtn, 'list', 'По порядку')
   inOrderBtn.type = 'button'
   orderRow.append(shuffleBtn, inOrderBtn)
 
@@ -170,7 +174,7 @@ export function createSetsPanel(): HTMLElement {
   }
 
   function syncOrderBtns(): void {
-    shuffleBtn.textContent = shuffleOn ? '🔀 Перемешать ещё' : '🔀 Перемешать'
+    setIconText(shuffleBtn, 'shuffle', shuffleOn ? 'Перемешать ещё' : 'Перемешать')
     shuffleBtn.setAttribute('aria-pressed', String(shuffleOn))
     inOrderBtn.hidden = !shuffleOn
   }
@@ -374,7 +378,7 @@ export function createSetsPanel(): HTMLElement {
   }
 
   function syncPicker(): void {
-    learnBtn.textContent = `📌 Учить · ${getToLearnWords().length}`
+    setIconText(learnBtn, 'pin', `Учить · ${getToLearnWords().length}`)
     learnBtn.setAttribute('aria-pressed', String(view === 'learn'))
     for (const [n, b] of lessonBtns) b.setAttribute('aria-pressed', String(view === n))
   }
@@ -413,7 +417,8 @@ export function createSetsPanel(): HTMLElement {
       } else {
         c.append(make('span', 'sets-noimg', '—'))
       }
-      const eye = make('span', 'sets-eye', '👁')
+      const eye = make('span', 'sets-eye')
+      eye.append(icon('eye'))
       c.append(eye)
     } else {
       c.textContent = field === 'es' ? r.es : r.ru
@@ -432,7 +437,7 @@ export function createSetsPanel(): HTMLElement {
         : ''
     } else {
       const marked = list.filter((r) => isWordToLearn(r.lessonNumber, r.es)).length
-      summary.textContent = `${getLessonTitle(view)} · ${list.length} слов${marked ? ` · в «Учить»: ${marked}` : ''}`
+      summary.textContent = `${getLessonTitle(view)} · ${wordsCount(list.length)}${marked ? ` · в «Учить»: ${marked}` : ''}`
     }
     if (list.length === 0) {
       table.append(
@@ -453,10 +458,12 @@ export function createSetsPanel(): HTMLElement {
       if (key === activeKey) row.classList.add('is-active')
       rowEls.set(key, row)
 
-      const know = make('button', 'sets-mark sets-mark--know', '✓')
+      const know = make('button', 'sets-mark sets-mark--know')
+      know.append(icon('check'))
       know.type = 'button'
       know.setAttribute('aria-label', `Знаю: ${r.es}`)
-      const dunno = make('button', 'sets-mark sets-mark--dunno', '✕')
+      const dunno = make('button', 'sets-mark sets-mark--dunno')
+      dunno.append(icon('cross'))
       dunno.type = 'button'
       dunno.setAttribute('aria-label', `Не знаю: ${r.es}`)
 
@@ -496,7 +503,7 @@ export function createSetsPanel(): HTMLElement {
     if (view === 'learn') return
     const list = rows()
     const marked = list.filter((r) => isWordToLearn(r.lessonNumber, r.es)).length
-    summary.textContent = `${getLessonTitle(view)} · ${list.length} слов${marked ? ` · в «Учить»: ${marked}` : ''}`
+    summary.textContent = `${getLessonTitle(view)} · ${wordsCount(list.length)}${marked ? ` · в «Учить»: ${marked}` : ''}`
   }
 
   syncToggles()

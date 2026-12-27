@@ -9,6 +9,7 @@
  *
  * Распознавание — прямо в телефоне (engine.ts); слушает только слова текущего урока или списка.
  */
+import { setIconText } from '../shared/icons'
 import { answerVariants, heardOneOf, normVoice } from './answers'
 import {
   flushVoice,
@@ -136,7 +137,7 @@ export function createVoiceMode(host: VoiceModeHost, options: VoiceModeOptions):
   }
 
   function syncButton(): void {
-    button.textContent = mode === 'off' ? '🎙' : mode === 'es' ? '🎙 ES' : '🎙 RU'
+    setIconText(button, 'mic', mode === 'off' ? '' : mode === 'es' ? 'ES' : 'RU')
     button.setAttribute('aria-pressed', String(mode !== 'off'))
     button.setAttribute(
       'aria-label',

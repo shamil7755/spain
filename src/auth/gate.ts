@@ -3,17 +3,20 @@ import {
   authViaTelegram,
   clearToken,
   fetchMe,
+  getCachedUser,
   getToken,
   isOfflineBuild,
+  isUnavailable,
+  setCachedUser,
   setToken,
   type AuthUser,
 } from './api'
 
+import { telegramInitData } from './telegramUi'
+
 type TelegramWebApp = {
   initData?: string
   initDataUnsafe?: { user?: { id: number; first_name?: string; username?: string } }
-  ready: () => void
-  expand: () => void
   openTelegramLink?: (url: string) => void
 }
 
@@ -73,7 +76,7 @@ function showPasswordScreen(root: HTMLElement, onSuccess: (user: AuthUser) => vo
 
   const hint = document.createElement('p')
   hint.className = 'auth-text'
-  hint.textContent = 'Введите одноразовый пароль или запросите его у администратора.'
+  hint.textContent = 'Введи одноразовый пароль или запроси его у администратора.'
 
   const form = document.createElement('form')
   form.className = 'auth-form'
@@ -130,10 +133,12 @@ function showPasswordScreen(root: HTMLElement, onSuccess: (user: AuthUser) => vo
     error.hidden = false
     error.textContent =
       res.error === 'invalid_or_expired'
-        ? 'Пароль неверный или истёк. Запросите новый.'
-        : res.error === 'network'
-          ? 'Сервер недоступен. Проверьте интернет.'
-          : 'Не удалось войти. Попробуйте ещё раз.'
+        ? 'Пароль неверный или истёк. Запроси новый.'
+        : res.status === 429
+          ? 'Слишком много попыток. Подожди 15 минут и попробуй снова.'
+          : res.error === 'network'
+            ? 'Сервер недоступен. Проверь интернет.'
+            : 'Не удалось войти. Попробуй ещё раз.'
     input.select()
   })
 
@@ -149,33 +154,41 @@ function showPasswordScreen(root: HTMLElement, onSuccess: (user: AuthUser) => vo
 export function ensureAuthorized(root: HTMLElement): Promise<Session> {
   if (isOfflineBuild) return Promise.resolve({ user: null, offline: true })
 
-  const tg = telegram()
-  tg?.ready()
-  tg?.expand()
-
   return new Promise((resolve) => {
-    const done = (user: AuthUser | null) => resolve({ user, offline: false })
+    const done = (user: AuthUser | null) => {
+      if (user) setCachedUser(user)
+      resolve({ user, offline: false })
+    }
 
     async function attempt(): Promise<void> {
       showSplash(root)
 
       // 1. Уже входили с этого устройства.
       if (getToken()) {
-        const me = await fetchMe()
+        // На этом телефоне уже заходили: без интернета (или если сервер молчит) открываемся
+        // сразу, прогресс отправится сам, когда связь появится.
+        const cached = getCachedUser()
+        if (cached && navigator.onLine === false) return resolve({ user: cached, offline: true })
+        const me = await fetchMe(cached ? { timeoutMs: 4000, retry: false } : undefined)
         if (me.ok) return done(me.data.user)
-        if (me.error === 'network') return showError(root, 'Не удалось связаться с сервером.', attempt)
-        clearToken()
+        if (isUnavailable(me)) {
+          if (cached) return resolve({ user: cached, offline: true })
+          return showError(root, 'Не удалось связаться с сервером.', attempt)
+        }
+        // Токен стираем, только когда сервер ответил, что он не годится.
+        if (me.status === 401 || me.status === 403) clearToken()
+        else return showError(root, 'Сервер ответил с ошибкой.', attempt)
       }
 
       // 2. Внутри Telegram — вход по подписанным данным, пароль не нужен.
-      const initData = tg?.initData
+      const initData = telegramInitData()
       if (initData) {
         const res = await authViaTelegram(initData)
         if (res.ok) {
           setToken(res.data.token)
           return done(res.data.user)
         }
-        if (res.error === 'network') return showError(root, 'Не удалось связаться с сервером.', attempt)
+        if (isUnavailable(res)) return showError(root, 'Не удалось связаться с сервером.', attempt)
       }
 
       // 3. Браузер или доступа ещё нет — просим пароль.

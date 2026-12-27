@@ -27,11 +27,12 @@ import './settings/palette'
 import { ALL_LESSON_WORDS } from './section1'
 import { mountApp } from './mount'
 import { displayName, ensureAuthorized } from './auth/gate'
-import { hydrateFromServer, startProgressSync } from './auth/sync'
+import { adoptUser, hydrateFromServer, startProgressSync } from './auth/sync'
 import { seedLessonPasses } from './section1/lessonPasses'
-import { getLessonMasteredCount } from './section3/progress'
+import { getLessonMasteredCount, prepareReviews } from './section3/progress'
 import { hydrateFeedbackFromServer } from './section1/cardFeedback'
 import { setupTelegramUi } from './auth/telegramUi'
+import { registerServiceWorker } from './offline/register'
 
 const root = document.querySelector<HTMLElement>('#app')
 if (!root) {
@@ -56,8 +57,11 @@ async function start(host: HTMLElement): Promise<void> {
 
   // Прогресс и отметки «переделать» подтягиваем до первой отрисовки, чтобы счётчики уроков
   // и кнопки на карточках были сразу верные.
-  await Promise.all([hydrateFromServer(), hydrateFeedbackFromServer()])
+  // Без связи — сразу дальше: синхронизация догонит, когда интернет появится.
+  if (adoptUser(session.user?.userId)) return
+  if (!session.offline) await Promise.all([hydrateFromServer(), hydrateFeedbackFromServer()])
   startProgressSync()
+  prepareReviews()
   // Счётчик прохождений появился в 0.4.24: уже пройденным урокам — по одному прохождению.
   seedLessonPasses(
     ALL_LESSON_WORDS.map((l) => l.lessonNumber),
@@ -73,4 +77,5 @@ async function start(host: HTMLElement): Promise<void> {
   document.documentElement.dataset.lessonWordSets = String(ALL_LESSON_WORDS.length)
 }
 
+registerServiceWorker()
 void start(root)

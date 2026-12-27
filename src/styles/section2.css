@@ -36,12 +36,12 @@
   border-color: var(--color-accent);
 }
 .sets-chip--learn {
-  border-color: rgba(239, 68, 68, 0.55);
+  border-color: rgba(var(--p-learn-rgb), 0.55);
 }
 .sets-chip--learn[aria-pressed='true'] {
-  color: #ef4444;
-  background: rgba(239, 68, 68, 0.14);
-  border-color: #ef4444;
+  color: var(--p-learn);
+  background: rgba(var(--p-learn-rgb), 0.14);
+  border-color: var(--p-learn);
 }
 
 .sets-col-toggles {
@@ -61,7 +61,7 @@
 .sets-col-toggle[aria-pressed='false'] {
   color: var(--color-text-muted);
   text-decoration: line-through;
-  opacity: 0.6;
+  opacity: 0.7;
 }
 
 .sets-summary {
@@ -99,12 +99,12 @@
   transition: opacity 0.2s, transform 0.2s, border-color 0.2s, background 0.2s;
 }
 .sets-row.is-learn {
-  border-color: rgba(239, 68, 68, 0.6);
-  background: rgba(239, 68, 68, 0.07);
+  border-color: rgba(var(--p-learn-rgb), 0.6);
+  background: rgba(var(--p-learn-rgb), 0.07);
 }
 .sets-row.is-known {
-  border-color: rgba(34, 197, 94, 0.6);
-  background: rgba(34, 197, 94, 0.07);
+  border-color: rgba(var(--p-know-rgb), 0.6);
+  background: rgba(var(--p-know-rgb), 0.07);
 }
 .sets-row.is-leaving {
   opacity: 0;
@@ -116,15 +116,15 @@
   width: 2.3rem;
   border-radius: 9px;
   border: none;
-  color: #fff;
+  color: var(--p-on-btn);
   font-size: 1.05rem;
   font-weight: 800;
 }
 .sets-mark--know {
-  background: #22c55e;
+  background: var(--p-know);
 }
 .sets-mark--dunno {
-  background: #ef4444;
+  background: var(--p-learn);
 }
 .sets-mark:active {
   transform: scale(0.92);
@@ -285,13 +285,13 @@
 }
 .sets-voice[data-tone='ok'] {
   background:
-    linear-gradient(rgba(30, 159, 87, 0.16), rgba(30, 159, 87, 0.16)),
+    linear-gradient(rgba(var(--p-know-rgb), 0.16), rgba(var(--p-know-rgb), 0.16)),
     linear-gradient(var(--color-surface), var(--color-surface)),
     var(--color-bg);
 }
 .sets-voice[data-tone='bad'] {
   background:
-    linear-gradient(rgba(217, 74, 74, 0.14), rgba(217, 74, 74, 0.14)),
+    linear-gradient(rgba(var(--p-learn-rgb), 0.14), rgba(var(--p-learn-rgb), 0.14)),
     linear-gradient(var(--color-surface), var(--color-surface)),
     var(--color-bg);
 }
@@ -302,12 +302,12 @@
   box-shadow: 0 0 0 2px var(--color-accent);
 }
 .sets-row.is-active.is-hit {
-  border-color: #22c55e;
-  box-shadow: 0 0 0 2px #22c55e;
+  border-color: var(--p-know);
+  box-shadow: 0 0 0 2px var(--p-know);
 }
 .sets-row.is-active.is-fail {
-  border-color: #ef4444;
-  box-shadow: 0 0 0 2px #ef4444;
+  border-color: var(--p-learn);
+  box-shadow: 0 0 0 2px var(--p-learn);
 }
 /* Первая ошибка — строка вздрагивает. */
 .sets-row.is-miss {

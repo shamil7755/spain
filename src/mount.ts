@@ -13,9 +13,13 @@ import { createLessonStudyView, type StudyCard } from './section1/lessonStudyVie
 import { createLessonShell } from './section1/lessonShell'
 import { getLessonTheory } from './section1/theory'
 import { lessonPracticeLoader } from './section1/practice'
+import { plural, wordsCount } from './shared/plural'
+import { icon } from './shared/icons'
 import { getLessonPasses, recordLessonPass } from './section1/lessonPasses'
 import {
+  getDueWords,
   getLessonMasteredCount,
+  isWordFamiliar,
   isWordMastered,
   markWordSeen,
   recordWordAttempt,
@@ -23,6 +27,9 @@ import {
   setWordToLearn,
   type WordCategoryItem,
 } from './section3/progress'
+
+/** Сколько слов повторяем за один раз: больше — утомительно, остальные подождут. */
+const REVIEW_PORTION = 30
 
 /** Ответ на карточку. «Учить» (кнопкой или голосом) — слово ещё и в список «Учить» в «Наборах». */
 function answerWord(lessonNumber: number, es: string, action: 'learn' | 'know') {
@@ -159,7 +166,10 @@ export function mountApp(root: HTMLElement, options: MountOptions = {}): void {
 
   /** Общий показ полноэкранного оверлея карточки — и для урока (раздел 1), и для ревью (раздел 3). */
   function showStudyOverlay(view: HTMLElement): void {
-    elementToRefocusOnClose = document.activeElement instanceof HTMLElement ? document.activeElement : null
+    // «Ещё раз» открывает экран поверх того же экрана — тогда место возврата уже запомнено.
+    if (!lessonOverlay.classList.contains('is-open')) {
+      elementToRefocusOnClose = document.activeElement instanceof HTMLElement ? document.activeElement : null
+    }
     lessonOverlay.replaceChildren(view)
     lessonOverlay.classList.add('is-open')
     lessonOverlay.setAttribute('aria-hidden', 'false')
@@ -173,7 +183,7 @@ export function mountApp(root: HTMLElement, options: MountOptions = {}): void {
   }
 
   function openLesson(lessonNumber: number): void {
-    const createWords = (): HTMLElement => {
+    const createWords = (onPractice?: () => void): HTMLElement => {
       const file = getLessonWords(lessonNumber)
       const totals = getLessonMasteredCount(lessonNumber)
       const words: StudyCard[] = file
@@ -185,10 +195,16 @@ export function mountApp(root: HTMLElement, options: MountOptions = {}): void {
         words,
         totalWords: totals.total,
         masteredStartCount: totals.mastered,
-        onRestart: () => {
-          resetLessonProgress(lessonNumber)
-          openLesson(lessonNumber)
-        },
+        getRestart: () => ({
+          label: 'Пройти ещё раз',
+          confirm: 'Точно? Слова урока начнутся с нуля',
+          run: () => {
+            resetLessonProgress(lessonNumber)
+            openLesson(lessonNumber)
+          },
+        }),
+        onPractice,
+        isFamiliar: isWordFamiliar,
         onWordSeen: (ln, es) => markWordSeen(ln, es),
         onWordAction: answerWord,
         onComplete: () => recordLessonPass(lessonNumber),
@@ -203,31 +219,55 @@ export function mountApp(root: HTMLElement, options: MountOptions = {}): void {
     )
   }
 
-  /** Карточка открыта из блока 3 (список слов): линейный проход по переданному списку,
-   *  начиная с нажатой карточки — а не по одному уроку. */
-  function openReview(items: WordCategoryItem[], startIndex: number): void {
-    const words: StudyCard[] = items.map((item) => ({
+  function toStudyCards(items: WordCategoryItem[]): StudyCard[] {
+    return items.map((item) => ({
       es: item.es,
       ru: item.ru,
       hint: item.hint,
       asset: item.asset,
       lessonNumber: item.lessonNumber,
     }))
-    const view = createLessonStudyView({
-      words,
-      startIndex,
-      mode: 'review',
-      completedTitle: '✅ Просмотр завершён',
-      completedSubtitle: 'Вы прошли все карточки этого списка.',
-      restartLabel: 'Смотреть заново',
-      emptyTitle: 'Нет карточек',
-      emptySubtitle: 'В этом списке пока нет карточек.',
-      onRestart: () => openReview(items, 0),
-      onWordSeen: (ln, es) => markWordSeen(ln, es),
-      onWordAction: answerWord,
-      onBack: closeLesson,
-    })
-    showStudyOverlay(view)
+  }
+
+  /** Карточка открыта из словаря: линейный проход по переданному списку,
+   *  начиная с нажатой карточки — а не по одному уроку. */
+  function openReview(items: WordCategoryItem[], startIndex: number): void {
+    showStudyOverlay(
+      createLessonStudyView({
+        words: toStudyCards(items),
+        startIndex,
+        mode: 'review',
+        completedTitle: 'Просмотр завершён',
+        emptyTitle: 'Нет карточек',
+        emptySubtitle: 'В этом списке пока нет карточек.',
+        closeLabel: 'К словарю',
+        getRestart: () => ({ label: 'Смотреть заново', run: () => openReview(items, 0) }),
+        onWordSeen: (ln, es) => markWordSeen(ln, es),
+        onWordAction: answerWord,
+        onBack: closeLesson,
+      })
+    )
+  }
+
+  /** Повторение выученных слов, которым подошёл срок (см. prepareReviews в progress.ts). */
+  function openDueReview(): void {
+    showStudyOverlay(
+      createLessonStudyView({
+        words: toStudyCards(getDueWords().slice(0, REVIEW_PORTION)),
+        mode: 'review',
+        completedTitle: 'Повторение готово!',
+        emptyTitle: 'Повторять пока нечего',
+        emptySubtitle: 'Слова сами появятся здесь, когда подойдёт срок.',
+        getRestart: () => {
+          const left = getDueWords().length
+          return left ? { label: `Ещё ${wordsCount(Math.min(left, REVIEW_PORTION))}`, run: openDueReview } : null
+        },
+        isFamiliar: isWordFamiliar,
+        onWordSeen: (ln, es) => markWordSeen(ln, es),
+        onWordAction: answerWord,
+        onBack: closeLesson,
+      })
+    )
   }
 
   function closeLesson(): void {
@@ -248,12 +288,34 @@ export function mountApp(root: HTMLElement, options: MountOptions = {}): void {
     elementToRefocusOnClose = null
   }
 
+  /** Карточка «Повторить: N слов» над уроками; нечего повторять — её нет. */
+  function dueCard(): HTMLElement | null {
+    const due = getDueWords().length
+    if (!due) return null
+    const card = el('button', { type: 'button', className: 'section1-due' }, [
+      icon('repeat'),
+      el('span', { className: 'section1-due-body' }, [
+        el('span', { className: 'section1-due-title' }, [`Повторить: ${wordsCount(due)}`]),
+        el('span', { className: 'section1-due-text' }, [
+          due > REVIEW_PORTION
+            ? `Подошёл срок. За раз — ${REVIEW_PORTION}.`
+            : `Подошёл срок — вспомни, пока не ${plural(due, 'забылось', 'забылись', 'забылись')}.`,
+        ]),
+      ]),
+    ])
+    card.addEventListener('click', openDueReview)
+    return card
+  }
+
   function lessonList(): HTMLElement {
-    return createSection1TopicList({
+    const list = createSection1TopicList({
       onLessonSelect: openLesson,
       getLessonProgress: (lessonNumber) => getLessonMasteredCount(lessonNumber),
       getLessonPasses: (lessonNumber) => getLessonPasses(lessonNumber),
     })
+    const due = dueCard()
+    if (due) list.prepend(due)
+    return list
   }
 
   function syncUi(tab: TabId): void {

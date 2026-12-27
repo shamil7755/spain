@@ -1,3 +1,5 @@
+import { syncTelegramColors } from '../auth/telegramUi'
+
 /** Цветовая палитра приложения: значение атрибута data-palette на <html> (см. theme-fiesta.css). */
 export const PALETTES = [
   { id: 'dusk', label: 'Сумерки', group: 'calm', bg: '#1a1c2a', accent: '#a89cf0', word: '#e8d6a8' },
@@ -10,6 +12,8 @@ export const PALETTES = [
   { id: 'rose', label: 'Роза и сосна', group: 'bright', bg: '#191724', accent: '#c4a7e7', word: '#f6c177' },
   { id: 'dracula', label: 'Вампир', group: 'bright', bg: '#282a36', accent: '#bd93f9', word: '#f1fa8c' },
   { id: 'retro', label: 'Ретро', group: 'bright', bg: '#282828', accent: '#fe8019', word: '#fabd2f' },
+  { id: 'paper', label: 'Бумага', group: 'light', bg: '#f7f4ee', accent: '#5a4fcf', word: '#8a4312' },
+  { id: 'ice', label: 'Лёд', group: 'light', bg: '#f1f5f9', accent: '#1f62b0', word: '#17506f' },
 ] as const
 
 export type PaletteId = (typeof PALETTES)[number]['id']
@@ -51,4 +55,5 @@ export function setPalette(id: PaletteId): void {
     /* ignore */
   }
   apply()
+  syncTelegramColors()
 }

@@ -1,8 +1,9 @@
 import type { LessonPractice, PracticePhrase } from './types'
+import { autoVariants, isCaribbean, verbForms } from './variants.ts'
 
 /*
- * Разбор фраз практики на слова-плитки. Без импортов во время выполнения: файл читают и
- * скрипты проверки в Node.
+ * Разбор фраз практики на слова-плитки. Импортирует только variants.ts (с расширением):
+ * файл читают и скрипты проверки в Node.
  */
 
 export type Rand = () => number
@@ -35,6 +36,8 @@ export type Sentence = {
   words: string[]
   /** Те же слова, как на плитках: без запятой, первое — с маленькой буквы (кроме имён). */
   keys: string[]
+  /** Вариант выведен по правилам (variants.ts), а не записан в данных урока. */
+  auto?: boolean
 }
 
 function lowerFirst(word: string): string {
@@ -113,6 +116,7 @@ export type ParsedPhrase = {
 /** Все фразы урока, разобранные на плитки: основные, потом остальные, без повторов. */
 export function parsePractice(practice: LessonPractice): ParsedPhrase[] {
   const proper = properNouns(practice)
+  const verbs = verbForms(allPhrases(practice).map((p) => parseSentence(p.es, proper)))
   const out: ParsedPhrase[] = []
   const seen = new Set<string>()
   const add = (phrase: PracticePhrase, core: boolean): void => {
@@ -120,9 +124,9 @@ export function parsePractice(practice: LessonPractice): ParsedPhrase[] {
     if (!key || seen.has(key)) return
     seen.add(key)
     const main = parseSentence(phrase.es, proper)
-    const alts = (phrase.alt ?? []).map((a) => parseSentence(a, proper))
+    const alts = (phrase.alt ?? []).map((a) => parseSentence(a, proper)).filter((a) => !isCaribbean(a, verbs))
     const extra = (phrase.extra ?? []).map((w) => extraKey(w, proper)).filter((w) => w && !main.keys.includes(w))
-    out.push({ index: out.length, key, core, phrase, answers: [main, ...alts], tiles: [...main.keys, ...new Set(extra)] })
+    out.push({ index: out.length, key, core, phrase, answers: [main, ...alts, ...autoVariants([main, ...alts], verbs)], tiles: [...main.keys, ...new Set(extra)] })
   }
   for (const p of practice.phrases) add(p, true)
   for (const p of practice.more ?? []) add(p, false)
@@ -143,7 +147,7 @@ const RISKY = new Set(
     'yo tú él ella usted nosotros nosotras vosotros vosotras ellos ellas ustedes no sí ' +
     'el la los las lo un una unos unas al del me te se nos os le les mí ti conmigo contigo ' +
     'a de en con por para sin sobre hasta desde entre hacia ' +
-    'qué quién quiénes cuál cuáles cómo dónde adónde cuándo cuánto cuánta cuántos cuántas porque'
+    'pronto cerca qué quién quiénes cuál cuáles cómo dónde adónde cuándo cuánto cuánta cuántos cuántas porque'
   ).split(' ')
 )
 

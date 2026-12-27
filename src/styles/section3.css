@@ -5,26 +5,71 @@
   gap: 0.7rem;
 }
 
+/* Поиск */
+.section3-search {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-height: 2.8rem;
+  padding: 0 0.85rem;
+  border-radius: 14px;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text-muted);
+}
+.section3-search:focus-within {
+  border-color: var(--color-accent);
+}
+.section3-search input {
+  flex: 1;
+  min-width: 0;
+  height: 2.7rem;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: none;
+  color: var(--color-text);
+  font: inherit;
+  /* Меньше 16px — iPhone приближает страницу при вводе. */
+  font-size: 16px;
+  appearance: none;
+}
+.section3-search input::placeholder {
+  color: var(--color-text-muted);
+  opacity: 1;
+}
+
+.section3-count {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+.section3-count:empty {
+  display: none;
+}
+
+/* Подписи разной длины: кнопки по ширине текста, лишнее прокручивается вбок. */
 .section3-categories {
-  width: 100%;
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 0.45rem;
-  margin-top: 0.35rem;
-  align-items: stretch;
+  display: flex;
+  gap: 0.3rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.section3-categories::-webkit-scrollbar {
+  display: none;
 }
 
 .section3-category-btn {
-  min-height: 2.55rem;
-  padding: 0.45rem 0.35rem;
-  border-radius: 10px;
+  flex: 1 0 auto;
+  min-height: 2.5rem;
+  padding: 0.4rem 0.5rem;
+  border-radius: 999px;
   border: 1px solid var(--color-border);
   background: var(--color-surface);
   color: var(--color-text);
-  font-size: 0.77rem;
-  line-height: 1.15;
+  font-size: 0.8rem;
   font-weight: 600;
-  text-align: center;
+  white-space: nowrap;
 }
 
 .section3-category-btn[aria-pressed='true'] {
@@ -158,7 +203,7 @@
 }
 
 .section3-bulk-btn--primary {
-  color: #fff;
+  color: var(--p-bg);
   background: var(--color-accent);
   border-color: var(--color-accent);
 }
@@ -250,7 +295,7 @@
   border-radius: 6px;
   border: 1.5px solid var(--color-border);
   background: var(--color-surface-raised);
-  color: #fff;
+  color: var(--p-bg);
   font-size: 0.85rem;
   line-height: 1;
 }
@@ -321,7 +366,7 @@
 }
 
 .section3-fav-btn[aria-pressed='true'] {
-  color: #b8860b;
+  color: var(--p-word);
 }
 
 .section3-audio-btn {
@@ -365,4 +410,29 @@
 /* display: flex выше перебивал атрибут hidden — панель была видна без выбора слов. */
 .section3-bulk-bar[hidden] {
   display: none;
+}
+
+/* Избранное: контур, выбранное — залито. */
+.section3-fav-btn {
+  width: 2.5rem;
+  height: 2.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  color: var(--color-text-muted);
+}
+.section3-fav-btn[aria-pressed='true'] .ic {
+  fill: currentColor;
+}
+.section3-audio-btn {
+  width: 2.5rem;
+  height: 2.5rem;
+}
+.section3-select-toggle-btn,
+.section3-lesson-filter > summary {
+  min-height: 2.5rem;
+}
+.section3-bulk-btn {
+  min-height: 2.4rem;
 }

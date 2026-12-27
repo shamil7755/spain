@@ -28,8 +28,6 @@ html.lesson-open {
 }
 
 .lesson-study {
-  --swipe-know: 0;
-  --swipe-learn: 0;
   flex: 1;
   display: flex;
   flex-direction: column;
@@ -40,48 +38,12 @@ html.lesson-open {
   overflow: hidden;
 }
 
-.lesson-study-swipe-card {
+.lesson-study-card {
   position: relative;
-  z-index: 2;
   flex: 1;
   display: flex;
   flex-direction: column;
   min-height: 0;
-  transition:
-    transform 180ms ease,
-    opacity 180ms ease;
-  will-change: transform, opacity;
-}
-
-.lesson-study-swipe-card.is-swipe-dragging {
-  transition: none;
-}
-
-.lesson-study-swipe-fill {
-  position: absolute;
-  width: 456px;
-  height: 456px;
-  border-radius: 50%;
-  pointer-events: none;
-  z-index: 4;
-  transition:
-    transform 60ms linear;
-}
-
-.lesson-study-swipe-fill--know {
-  left: 0;
-  bottom: 0;
-  transform: translate(-50%, 50%) scale(var(--swipe-know));
-  transform-origin: center center;
-  background: radial-gradient(circle, #1e9f57 0%, #1e9f57 38%, rgba(30, 159, 87, 0.45) 62%, rgba(30, 159, 87, 0) 82%);
-}
-
-.lesson-study-swipe-fill--learn {
-  right: 0;
-  bottom: 0;
-  transform: translate(50%, 50%) scale(var(--swipe-learn));
-  transform-origin: center center;
-  background: radial-gradient(circle, #d94a4a 0%, #d94a4a 38%, rgba(217, 74, 74, 0.45) 62%, rgba(217, 74, 74, 0) 82%);
 }
 
 .lesson-study-scroll {
@@ -449,14 +411,12 @@ html.lesson-open {
 
 .lesson-study-action:first-child {
   color: #ffffff;
-  background: #1e9f57;
-  border-color: #1e9f57;
+  background: var(--p-know);
 }
 
 .lesson-study-action:last-child {
   color: #ffffff;
-  background: #d94a4a;
-  border-color: #d94a4a;
+  background: var(--p-learn);
 }
 
 .lesson-study-action:active:not(:disabled) {
@@ -468,74 +428,155 @@ html.lesson-open {
   cursor: not-allowed;
 }
 
-.lesson-study-restart {
-  width: 100%;
-  margin-top: 0.35rem;
-  padding: 0.85rem 0.75rem;
-  border-radius: 12px;
-  font-size: 0.95rem;
-  font-weight: 700;
-  border: 1px solid var(--color-accent);
-  background: var(--color-accent-soft);
-  color: var(--color-accent);
-}
-
-/* Кнопка звука и под ней две отметки «переделать» — столбиком справа. */
+/* Меню «⋯»: что не так с карточкой. */
 .lesson-study-controls {
-  flex-direction: column;
-  gap: 0.4rem;
-}
-
-.lesson-study-flag {
   position: relative;
-  width: 2.2rem;
-  height: 2.2rem;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0;
-  border-radius: 999px;
-  border: 1px dashed var(--color-border);
-  background: transparent;
-  color: var(--color-text);
-  font-size: 0.95rem;
-  line-height: 1;
-  opacity: 0.7;
 }
-
-.lesson-study-flag__x {
-  position: absolute;
-  right: -0.15rem;
-  bottom: -0.15rem;
-  width: 0.95rem;
-  height: 0.95rem;
+.lesson-study-more {
+  position: relative;
+  width: 2.6rem;
+  height: 2.6rem;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   border-radius: 999px;
-  font-size: 0.55rem;
-  font-weight: 700;
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
   color: var(--color-text-muted);
+  font-size: 1.15rem;
+}
+.lesson-study-more.is-marked::after {
+  content: '';
+  position: absolute;
+  top: 0.45rem;
+  right: 0.4rem;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--p-learn);
+}
+.lesson-study-menu {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 0.3rem);
+  z-index: 5;
+  width: max-content;
+  max-width: 17.5rem;
+  padding: 0.35rem;
+  border-radius: 16px;
+  background: linear-gradient(var(--color-surface-raised), var(--color-surface-raised)), var(--color-bg);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+.lesson-study-menu[hidden] {
+  display: none;
+}
+.lesson-study-menu-item {
+  width: 100%;
+  min-height: 2.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.4rem 0.7rem;
+  border-radius: 12px;
+  text-align: left;
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+.lesson-study-menu-item .ic {
+  flex: none;
+}
+.lesson-study-menu-check {
+  margin-left: auto;
+  color: var(--p-learn);
+  visibility: hidden;
+}
+.lesson-study-menu-item[aria-pressed='true'] {
+  background: rgba(var(--p-learn-rgb), 0.12);
+}
+.lesson-study-menu-item[aria-pressed='true'] .lesson-study-menu-check {
+  visibility: visible;
 }
 
-.lesson-study-flag--on {
-  opacity: 1;
-  border-style: solid;
-  border-color: #e5484d;
-  background: rgba(229, 72, 77, 0.14);
+/* Сколько пройдено */
+.lesson-study-progress {
+  height: 4px;
+  margin: 0 0 0.6rem;
+  border-radius: 99px;
+  overflow: hidden;
+  background: rgba(var(--p-ink-rgb), 0.08);
+}
+.lesson-study-progress i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--p-accent), var(--p-word));
+  transition: width 0.3s ease;
 }
 
-.lesson-study-flag--on .lesson-study-flag__x {
-  background: #e5484d;
-  border-color: #e5484d;
-  color: #fff;
+/* Экран итога */
+.lesson-study.is-ended .lesson-study-img-wrap,
+.lesson-study.is-ended .lesson-study-words,
+.lesson-study.is-ended .lesson-study-actions,
+.lesson-study.is-ended .lesson-study-vis-toggles,
+.lesson-study.is-ended .lesson-study-voice-toggle {
+  display: none;
 }
-
-.lesson-study-flag:disabled {
-  opacity: 0.3;
-  cursor: not-allowed;
+.lesson-study-end {
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1rem 0.5rem;
+  text-align: center;
+}
+.lesson-study-end-badge {
+  width: 5.5rem;
+  height: 5.5rem;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 2.6rem;
+  color: var(--p-word);
+  background: rgba(var(--p-word-rgb), 0.12);
+  border: 1.5px solid rgba(var(--p-word-rgb), 0.35);
+}
+.lesson-study-end-title {
+  margin: 0.4rem 0 0;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.lesson-study-end-text {
+  margin: 0;
+  max-width: 30ch;
+  line-height: 1.5;
+  color: var(--p-soft);
+}
+.lesson-study-end-actions {
+  width: min(100%, 22rem);
+  display: grid;
+  gap: 0.55rem;
+  margin-top: 0.9rem;
+}
+.lesson-study-end-btn {
+  min-height: 3.1rem;
+  padding: 0.4rem 1rem;
+  border-radius: 16px;
+  font-weight: 800;
+  background: rgba(var(--p-ink-rgb), 0.05);
+  border: 1px solid rgba(var(--p-ink-rgb), 0.12);
+}
+.lesson-study-end-btn--main {
+  color: var(--p-on-btn);
+  background: linear-gradient(135deg, var(--p-accent), var(--p-accent-2));
+  border-color: transparent;
+}
+.lesson-study-end-btn.is-confirm {
+  color: var(--p-learn);
+  border-color: var(--p-learn);
 }
 
 /* --- Правки карточки 2026-12-07 --- */
@@ -543,7 +584,7 @@ html.lesson-open {
 /* Слово по центру, кнопка звука прижата к правому краю той же строки. */
 .lesson-study-headline {
   display: grid;
-  grid-template-columns: 2.2rem 1fr 2.2rem;
+  grid-template-columns: 2.6rem 1fr 2.6rem;
   align-items: center;
   column-gap: 0.4rem;
 }

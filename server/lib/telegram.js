@@ -121,8 +121,14 @@ export function sendMessage(chatId, text, extra = {}) {
   return callTelegram('sendMessage', { chat_id: chatId, text, parse_mode: 'HTML', ...extra })
 }
 
+/** Имя человек пишет сам: в сообщении с разметкой HTML его нужно экранировать. */
+export function escapeHtml(text) {
+  return String(text ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+}
+
+/** Уже экранировано для HTML. */
 export function describeUser(user) {
   if (!user) return 'неизвестный'
   const name = [user.first_name, user.last_name].filter(Boolean).join(' ') || 'без имени'
-  return user.username ? `${name} @${user.username}` : name
+  return escapeHtml(user.username ? `${name} @${user.username}` : name)
 }

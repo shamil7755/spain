@@ -38,13 +38,20 @@ function save(marks: Marks): void {
 let marks = load()
 let pushTimer: ReturnType<typeof setTimeout> | undefined
 
+/** Плохая связь не должна держать приложение на заставке. */
+function timeoutSignal(): AbortSignal {
+  const c = new AbortController()
+  setTimeout(() => c.abort(), 6000)
+  return c.signal
+}
+
 function authHeaders(): Record<string, string> {
   return { Authorization: `Bearer ${getToken()}` }
 }
 
 /** Отметки с сервера. null — на сервере их ещё нет. Сбой сети или сервера — исключение. */
 async function fetchRemote(): Promise<Marks | null> {
-  const res = await fetch('/api/feedback', { headers: authHeaders() })
+  const res = await fetch('/api/feedback', { headers: authHeaders(), signal: timeoutSignal() })
   if (!res.ok) throw new Error(String(res.status))
   const body = (await res.json()) as { data?: { marks?: unknown } | null }
   const remote = body.data?.marks

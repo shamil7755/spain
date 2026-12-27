@@ -49,9 +49,29 @@ function themeColor(): string {
   return styles.getPropertyValue('--color-bg').trim() || '#0f1115'
 }
 
-export function setupTelegramUi(): void {
+/** Цвет шапки и фона окна Telegram — под выбранную палитру. */
+export function syncTelegramColors(): void {
   const tg = telegram()
   if (!tg) return
+  try {
+    const color = themeColor()
+    tg.setHeaderColor?.(color)
+    tg.setBackgroundColor?.(color)
+  } catch {
+    /* старый клиент */
+  }
+}
+
+/**
+ * Скрипт Telegram грузится в фоне и только внутри Telegram (см. index.html): раньше, если
+ * telegram.org не отвечал, всё приложение стояло белым экраном. Приехал позже — настраиваем тогда.
+ */
+export function setupTelegramUi(): void {
+  if (!telegram()) {
+    document.getElementById('tg-script')?.addEventListener('load', () => setupTelegramUi(), { once: true })
+    return
+  }
+  const tg = telegram()!
 
   // Старые клиенты Telegram и обычный браузер (скрипт Telegram подгрузился, а мы не внутри
   // Telegram) бросают WebAppMethodUnsupported на новых методах — и запуск приложения
@@ -71,14 +91,22 @@ export function setupTelegramUi(): void {
   safely(() => tg.disableVerticalSwipes?.())
   safely(() => tg.requestFullscreen?.())
 
-  const color = themeColor()
-  safely(() => tg.setHeaderColor?.(color))
-  safely(() => tg.setBackgroundColor?.(color))
+  syncTelegramColors()
 
   applyInsets(tg)
   tg.onEvent?.('fullscreenChanged', () => applyInsets(tg))
   tg.onEvent?.('safeAreaChanged', () => applyInsets(tg))
   tg.onEvent?.('contentSafeAreaChanged', () => applyInsets(tg))
+}
+
+/**
+ * Подписанные данные для входа. Telegram кладёт их прямо в адрес страницы, поэтому войти можно,
+ * даже если его скрипт не загрузился.
+ */
+export function telegramInitData(): string {
+  const fromScript = telegram()?.initData
+  if (fromScript) return fromScript
+  return new URLSearchParams(location.hash.slice(1)).get('tgWebAppData') ?? ''
 }
 
 /** Ярлык можно добавить не везде: старые клиенты и обычный браузер этого не умеют. */
@@ -96,7 +124,11 @@ export function addToHomeScreen(): void {
  */
 export function checkHomeScreen(callback: (canAdd: boolean) => void): void {
   const tg = telegram()
-  if (!tg?.checkHomeScreenStatus) {
+  if (!tg) {
+    document.getElementById('tg-script')?.addEventListener('load', () => checkHomeScreen(callback), { once: true })
+    return
+  }
+  if (!tg.checkHomeScreenStatus) {
     callback(false)
     return
   }

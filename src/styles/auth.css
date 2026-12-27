@@ -77,7 +77,7 @@
   padding: 13px 16px;
   font: inherit;
   font-weight: 600;
-  color: #fff;
+  color: var(--p-bg);
   background: var(--color-accent);
   border: none;
   border-radius: var(--radius);
@@ -98,7 +98,7 @@
 .auth-message {
   margin: 0;
   font-size: 0.9rem;
-  color: #ff8080;
+  color: var(--p-learn);
 }
 
 /* Экран «Домой» на iPhone: vh/dvh там бывают больше видимой области — тянемся по #app. */

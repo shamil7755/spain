@@ -8,21 +8,24 @@ import {
 } from './progress'
 import { getCardImageSrc } from '../section1/cardImages'
 import { playCardAudio } from '../section1/cardAudio'
+import { icon, setIconText } from '../shared/icons'
+import { wordsCount } from '../shared/plural'
+import { normalizeWord } from '../shared/wordKey'
 import { ALL_LESSON_WORDS } from '../section1/lessons'
 
 const CATEGORY_LABELS = [
-  { id: 'all', title: 'Все слова' },
+  { id: 'all', title: 'Все' },
   { id: 'easy', title: 'Легко' },
-  { id: 'medium', title: 'Средняя' },
+  { id: 'medium', title: 'Средне' },
   { id: 'hard', title: 'Сложно' },
-  { id: 'favorites', title: '★ Избранное' },
+  { id: 'favorites', title: 'Избранное' },
 ] as const
 
 type CategoryId = (typeof CATEGORY_LABELS)[number]['id']
 
 const MOVE_TARGETS: { id: MasteryCategory; title: string }[] = [
   { id: 'easy', title: 'Легко' },
-  { id: 'medium', title: 'Средняя' },
+  { id: 'medium', title: 'Средне' },
   { id: 'hard', title: 'Сложно' },
 ]
 
@@ -56,15 +59,38 @@ export function createSection3Categories(options: Section3Options): HTMLElement 
   list.className = 'section3-list'
 
   let activeCategory: CategoryId = 'all'
+  let query = ''
+
+  // ---- Поиск по испанскому и по переводу ----
+  const searchBox = document.createElement('label')
+  searchBox.className = 'section3-search'
+  const search = document.createElement('input')
+  search.type = 'search'
+  search.placeholder = 'Найти слово или перевод'
+  search.setAttribute('aria-label', 'Найти слово или перевод')
+  search.autocomplete = 'off'
+  search.spellcheck = false
+  search.enterKeyHint = 'search'
+  search.addEventListener('input', () => {
+    query = normalizeWord(search.value)
+    syncBulkBar()
+    renderList()
+  })
+  search.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') search.blur()
+  })
+  searchBox.append(icon('search'), search)
   const selectedLessons = new Set<number>()
   let isSelectionMode = false
   const selectedKeys = new Set<string>()
 
-  /** Категория × уроки — оба фильтра действуют одновременно. */
+  /** Категория × уроки × поиск — фильтры действуют одновременно. */
   function currentItems(): WordCategoryItem[] {
-    const all = getCategoryWords(activeCategory)
-    if (selectedLessons.size === 0) return all
-    return all.filter((item) => selectedLessons.has(item.lessonNumber))
+    return getCategoryWords(activeCategory).filter(
+      (item) =>
+        (selectedLessons.size === 0 || selectedLessons.has(item.lessonNumber)) &&
+        (!query || normalizeWord(item.es).includes(query) || normalizeWord(item.ru).includes(query))
+    )
   }
 
   // ---- Фильтр по урокам: раскрывающийся список с чекбоксами, можно выбрать несколько ----
@@ -162,7 +188,7 @@ export function createSection3Categories(options: Section3Options): HTMLElement 
   const studyBtn = document.createElement('button')
   studyBtn.type = 'button'
   studyBtn.className = 'section3-bulk-btn section3-bulk-btn--primary'
-  studyBtn.textContent = '▶ Изучить'
+  setIconText(studyBtn, 'play', 'Изучить')
   studyBtn.addEventListener('click', () => {
     const items = currentItems().filter((i) => selectedKeys.has(i.key))
     if (items.length === 0) return
@@ -215,7 +241,7 @@ export function createSection3Categories(options: Section3Options): HTMLElement 
   const favAddBtn = document.createElement('button')
   favAddBtn.type = 'button'
   favAddBtn.className = 'section3-bulk-btn'
-  favAddBtn.textContent = '★ В избранное'
+  setIconText(favAddBtn, 'star', 'В избранное')
   favAddBtn.addEventListener('click', () => {
     if (selectedKeys.size === 0) return
     setFavoriteForKeys([...selectedKeys], true)
@@ -227,7 +253,7 @@ export function createSection3Categories(options: Section3Options): HTMLElement 
   const favRemoveBtn = document.createElement('button')
   favRemoveBtn.type = 'button'
   favRemoveBtn.className = 'section3-bulk-btn'
-  favRemoveBtn.textContent = '☆ Убрать из избранного'
+  favRemoveBtn.textContent = 'Убрать из избранного'
   favRemoveBtn.addEventListener('click', () => {
     if (selectedKeys.size === 0) return
     setFavoriteForKeys([...selectedKeys], false)
@@ -256,14 +282,20 @@ export function createSection3Categories(options: Section3Options): HTMLElement 
     favRemoveBtn.disabled = !hasSelection
   }
 
+  const countEl = document.createElement('p')
+  countEl.className = 'section3-count'
+
   function renderList(): void {
     const items = currentItems()
     list.replaceChildren()
+    countEl.textContent = items.length ? wordsCount(items.length) : ''
 
     if (items.length === 0) {
       const empty = document.createElement('div')
       empty.className = 'section3-empty'
-      empty.textContent = 'Пока нет слов в этой категории.'
+      empty.textContent = query
+        ? 'Ничего не нашлось. Здесь только слова, которые ты уже открывал в уроках.'
+        : 'Пока нет слов в этой категории.'
       list.appendChild(empty)
       return
     }
@@ -322,7 +354,7 @@ export function createSection3Categories(options: Section3Options): HTMLElement 
         const checkbox = document.createElement('span')
         checkbox.className = 'section3-select-checkbox'
         checkbox.setAttribute('aria-hidden', 'true')
-        checkbox.textContent = isSelected ? '✓' : ''
+        if (isSelected) checkbox.append(icon('check'))
         wordRow.appendChild(checkbox)
       }
 
@@ -340,9 +372,9 @@ export function createSection3Categories(options: Section3Options): HTMLElement 
       const favBtn = document.createElement('button')
       favBtn.type = 'button'
       favBtn.className = 'section3-fav-btn'
+      favBtn.append(icon('star'))
 
       function syncFavoriteUi(isFavorite: boolean): void {
-        favBtn.textContent = isFavorite ? '★' : '☆'
         favBtn.setAttribute('aria-pressed', String(isFavorite))
         favBtn.setAttribute(
           'aria-label',
@@ -359,7 +391,7 @@ export function createSection3Categories(options: Section3Options): HTMLElement 
       const audioBtn = document.createElement('button')
       audioBtn.type = 'button'
       audioBtn.className = 'section3-audio-btn'
-      audioBtn.textContent = '🔊'
+      audioBtn.append(icon('sound'))
       audioBtn.setAttribute('aria-label', `Озвучить ${item.es}`)
       audioBtn.addEventListener('click', () => {
         playCardAudio(item.lessonNumber, item.es, item.asset)
@@ -408,6 +440,6 @@ export function createSection3Categories(options: Section3Options): HTMLElement 
   }
 
   renderList()
-  root.append(categoryRow, toolbarRow, bulkBar, list)
+  root.append(searchBox, categoryRow, toolbarRow, bulkBar, countEl, list)
   return root
 }

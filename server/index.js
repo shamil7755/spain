@@ -1,7 +1,7 @@
 import { createServer } from 'node:http'
 import { randomBytes } from 'node:crypto'
 
-import { validateInitData, describeUser } from './lib/telegram.js'
+import { validateInitData, escapeHtml } from './lib/telegram.js'
 import {
   isAllowed,
   allowUser,
@@ -12,7 +12,10 @@ import {
   dropSession,
   getUser,
   readProgress,
-  writeProgress,
+  mergeAndWriteProgress,
+  readNewerPractice,
+  mergeAndWritePractice,
+  migrateSessions,
   getDataDir,
   readFeedback,
   writeFeedback,
@@ -20,13 +23,50 @@ import {
 import { startBot, notifyAdmin } from './bot.js'
 
 const PORT = Number(process.env.PORT || 8790)
-const MAX_BODY = 512 * 1024 // прогресс по всем урокам заведомо меньше
+const MAX_BODY = 1024 * 1024 // прогресс по всем урокам или практика одного урока заведомо меньше
+
+/** Ошибка запроса: её текст можно показать клиенту. Остальные ошибки — только в журнал. */
+class RequestError extends Error {
+  constructor(status, code) {
+    super(code)
+    this.status = status
+  }
+}
+
+/*
+ * Подбор пароля. Код живёт 30 минут, поэтому хватает счётчика в памяти: с одного адреса — 10
+ * неудач за 15 минут. Перебор с многих адресов бесполезен: в коде 8 знаков, вариантов 10¹².
+ */
+const WINDOW_MS = 15 * 60 * 1000
+const MAX_FAILS = 10
+const fails = new Map()
+
+function failsOf(key) {
+  const recent = (fails.get(key) ?? []).filter((t) => t > Date.now() - WINDOW_MS)
+  if (recent.length) fails.set(key, recent)
+  else fails.delete(key)
+  return recent.length
+}
+
+function recordFail(key) {
+  fails.set(key, [...(fails.get(key) ?? []), Date.now()].slice(-MAX_FAILS))
+}
+
+setInterval(() => {
+  for (const key of [...fails.keys()]) failsOf(key)
+}, WINDOW_MS).unref()
+
+/** Адрес клиента: nginx ставит X-Real-IP сам, снаружи до сервера напрямую не достучаться. */
+function clientIp(req) {
+  return String(req.headers['x-real-ip'] || req.socket.remoteAddress || 'unknown')
+}
 
 function json(res, status, payload) {
   const body = JSON.stringify(payload)
   res.writeHead(status, {
     'Content-Type': 'application/json; charset=utf-8',
     'Cache-Control': 'no-store',
+    'X-Content-Type-Options': 'nosniff',
   })
   res.end(body)
 }
@@ -38,8 +78,8 @@ function readBody(req) {
     req.on('data', (chunk) => {
       size += chunk.length
       if (size > MAX_BODY) {
-        reject(new Error('body too large'))
-        req.destroy()
+        reject(new RequestError(413, 'too_large'))
+        req.resume()
         return
       }
       chunks.push(chunk)
@@ -47,9 +87,11 @@ function readBody(req) {
     req.on('end', () => {
       if (!chunks.length) return resolve({})
       try {
-        resolve(JSON.parse(Buffer.concat(chunks).toString('utf8')))
+        const body = JSON.parse(Buffer.concat(chunks).toString('utf8'))
+        if (typeof body !== 'object' || body === null || Array.isArray(body)) throw new Error('не объект')
+        resolve(body)
       } catch {
-        reject(new Error('invalid json'))
+        reject(new RequestError(400, 'invalid_json'))
       }
     })
     req.on('error', reject)
@@ -111,6 +153,11 @@ async function authTelegram(req, res) {
 /** Вход из обычного браузера по одноразовому коду от админа. */
 async function authPassword(req, res) {
   const { password } = await readBody(req)
+  const ip = clientIp(req)
+  if (failsOf(ip) >= MAX_FAILS) {
+    json(res, 429, { ok: false, error: 'too_many_attempts' })
+    return
+  }
   const code = String(password || '').trim().toUpperCase()
 
   if (!code) {
@@ -120,6 +167,7 @@ async function authPassword(req, res) {
 
   const entry = consumePassword(code)
   if (!entry) {
+    recordFail(ip)
     json(res, 401, { ok: false, error: 'invalid_or_expired' })
     return
   }
@@ -129,7 +177,7 @@ async function authPassword(req, res) {
 
   await notifyAdmin(
     `🔓 <b>Вход по паролю</b>\n\n` +
-      `👤 ${user.name ?? '—'}${user.username ? ` @${user.username}` : ''}\n` +
+      `👤 ${escapeHtml(user.name ?? '—')}${user.username ? ` @${escapeHtml(user.username)}` : ''}\n` +
       `🆔 <code>${user.userId}</code>`,
   )
 }
@@ -172,11 +220,35 @@ async function handle(req, res) {
 
     if (method === 'PUT') {
       const body = await readBody(req)
-      // passes — сколько раз пройден каждый урок. Клиент старой версии (открытый до обновления)
-      // их не присылает — тогда оставляем записанные, а не затираем.
-      const passes = body.passes ?? readProgress(session.userId)?.passes ?? {}
-      writeProgress(session.userId, { progress: body.progress ?? {}, prefs: body.prefs ?? {}, passes })
-      json(res, 200, { ok: true })
+      const { before, data } = mergeAndWriteProgress(session.userId, body)
+      // Между синхронизациями прогресс менял кто-то ещё — отдаём сведённое целиком.
+      const changedElsewhere = body.merge === true && body.rev !== before
+      json(res, 200, { ok: true, rev: data.rev, ...(changedElsewhere ? { data } : {}) })
+      return
+    }
+  }
+
+  if (path === '/api/practice') {
+    const session = requireSession(req, res)
+    if (!session) return
+
+    if (method === 'GET') {
+      const have = {}
+      for (const part of (url.searchParams.get('have') ?? '').split(',')) {
+        const m = /^(\d{1,2}):(\d{1,16})$/.exec(part)
+        if (m) have[m[1]] = Number(m[2])
+      }
+      json(res, 200, { ok: true, lessons: readNewerPractice(session.userId, have) })
+      return
+    }
+
+    if (method === 'PUT') {
+      const { lesson, data } = await readBody(req)
+      if (!Number.isInteger(lesson) || lesson < 1 || lesson > 16 || typeof data !== 'object' || data === null) {
+        throw new RequestError(400, 'bad_practice')
+      }
+      const merged = mergeAndWritePractice(session.userId, lesson, data)
+      json(res, 200, { ok: true, u: merged.u, ...(merged.u !== data.u ? { data: merged } : {}) })
       return
     }
   }
@@ -204,10 +276,13 @@ async function handle(req, res) {
 
 const server = createServer((req, res) => {
   handle(req, res).catch((err) => {
-    console.error('[api] error:', err.message)
-    if (!res.headersSent) json(res, 400, { ok: false, error: err.message })
+    const known = err instanceof RequestError
+    if (!known) console.error('[api] error:', err.message)
+    if (!res.headersSent) json(res, known ? err.status : 500, { ok: false, error: known ? err.message : 'server_error' })
   })
 })
+
+migrateSessions()
 
 // Слушаем только localhost — наружу пускает исключительно nginx.
 server.listen(PORT, '127.0.0.1', () => {

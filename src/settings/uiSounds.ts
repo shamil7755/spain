@@ -17,7 +17,6 @@ const files = import.meta.glob('../assets/ui-sounds/*.mp3', {
 export const UI_SOUND_ACTIONS = [
   { id: 'know', label: 'Ответ «знаю»' },
   { id: 'learn', label: 'Ответ «учить»' },
-  { id: 'swipe', label: 'Свайп карточки' },
   { id: 'tap', label: 'Нажатие кнопки' },
   { id: 'tab', label: 'Смена вкладки' },
   { id: 'mastered', label: 'Слово освоено' },
@@ -43,7 +42,7 @@ function defaults(): UiSoundPrefs {
   return {
     enabled: false,
     volume: 0.6,
-    choice: { know: 1, learn: 1, swipe: 1, tap: 1, tab: 1, mastered: 1, complete: 1 },
+    choice: { know: 1, learn: 1, tap: 1, tab: 1, mastered: 1, complete: 1 },
   }
 }
 

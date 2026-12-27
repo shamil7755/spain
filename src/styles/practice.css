@@ -36,7 +36,7 @@
   margin: 0 0 1rem;
   padding: 0.75rem 0.85rem 0.8rem;
   border-radius: 16px;
-  background: rgba(255, 255, 255, 0.04);
+  background: rgba(var(--p-ink-rgb), 0.04);
   border: 1px solid rgba(var(--p-accent-rgb), 0.16);
 }
 
@@ -58,7 +58,7 @@
   height: 8px;
   overflow: hidden;
   border-radius: 99px;
-  background: rgba(255, 255, 255, 0.08);
+  background: rgba(var(--p-ink-rgb), 0.08);
 }
 
 .pr-progress-fill {
@@ -181,8 +181,8 @@
   margin: 0 0 0.45rem;
   padding: 0.6rem 0.7rem 0.65rem;
   border-radius: 14px;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(var(--p-ink-rgb), 0.04);
+  border: 1px solid rgba(var(--p-ink-rgb), 0.08);
 }
 .pr-stat-row.is-weak {
   background: rgba(var(--p-learn-rgb), 0.07);
@@ -222,7 +222,7 @@
   margin: 0.4rem 0 0.35rem;
   overflow: hidden;
   border-radius: 99px;
-  background: rgba(255, 255, 255, 0.07);
+  background: rgba(var(--p-ink-rgb), 0.07);
 }
 
 .pr-stat-fill {
@@ -259,8 +259,8 @@
   font-size: 0.82rem;
   font-weight: 800;
   color: var(--p-text);
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(var(--p-ink-rgb), 0.06);
+  border: 1px solid rgba(var(--p-ink-rgb), 0.12);
 }
 
 .pr-confusions {
@@ -280,7 +280,7 @@
   border-radius: 12px;
   font-size: 0.86rem;
   color: var(--p-soft);
-  background: rgba(255, 255, 255, 0.035);
+  background: rgba(var(--p-ink-rgb), 0.035);
 }
 
 .pr-cx-need {
@@ -360,8 +360,8 @@
   font-size: 0.98rem;
   font-weight: 800;
   color: var(--p-text);
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(var(--p-ink-rgb), 0.05);
+  border: 1px solid rgba(var(--p-ink-rgb), 0.1);
 }
 
 /* ---------- Подход ---------- */
@@ -388,7 +388,7 @@
   height: 0.45rem;
   overflow: hidden;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.08);
+  background: rgba(var(--p-ink-rgb), 0.08);
 }
 
 .pr-bar-fill {
@@ -407,13 +407,13 @@
   border-radius: 10px;
   font-weight: 800;
   color: var(--p-muted);
-  background: rgba(255, 255, 255, 0.05);
+  background: rgba(var(--p-ink-rgb), 0.05);
 }
 
 .pr-card {
   padding: 1rem 0.9rem 1.05rem;
   border-radius: 18px;
-  background: rgba(255, 255, 255, 0.04);
+  background: rgba(var(--p-ink-rgb), 0.04);
   border: 1px solid rgba(var(--p-accent-rgb), 0.18);
   transition: border-color 0.2s ease;
 }
@@ -459,8 +459,8 @@
   margin: 0.95rem 0 0.85rem;
   padding: 0.45rem 0.6rem;
   border-radius: 14px;
-  background: rgba(0, 0, 0, 0.14);
-  border: 1px dashed rgba(255, 255, 255, 0.18);
+  background: rgba(var(--p-well-rgb), 0.14);
+  border: 1px dashed rgba(var(--p-ink-rgb), 0.18);
   transition:
     background 0.2s ease,
     border-color 0.2s ease;
@@ -554,8 +554,8 @@
   font-size: 0.85rem;
   font-weight: 700;
   color: var(--p-muted);
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(var(--p-ink-rgb), 0.04);
+  border: 1px solid rgba(var(--p-ink-rgb), 0.08);
 }
 .pr-help[hidden] {
   display: none;
@@ -637,7 +637,7 @@
   gap: 0.15rem;
   padding: 0.6rem 0.75rem;
   border-radius: 12px;
-  background: rgba(255, 255, 255, 0.04);
+  background: rgba(var(--p-ink-rgb), 0.04);
   border-left: 3px solid var(--p-learn);
 }
 
@@ -687,5 +687,46 @@
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
-.pr-tally-ok { color: #4ade80; }
-.pr-tally-bad { color: #f87171; }
+.pr-tally-ok { color: var(--p-know); }
+.pr-tally-bad { color: var(--p-learn); }
+
+/* Подход занимает весь экран: слова и «Дальше» — внизу, под большим пальцем. */
+.pr-view.is-round {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 0.75rem;
+}
+.is-round .pr-round {
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+.is-round .pr-stage,
+.is-round .pr-card {
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+.is-round .pr-kind,
+.is-round .pr-hint {
+  align-self: flex-start;
+}
+.is-round .pr-pool {
+  margin-top: auto;
+}
+.is-round .pr-after:not([hidden]) {
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.is-round .pr-next {
+  margin-top: auto;
+}
+.pr-quit {
+  width: 2.5rem;
+  height: 2.5rem;
+}
+.pr-kind .ic {
+  margin-right: 0.1rem;
+}

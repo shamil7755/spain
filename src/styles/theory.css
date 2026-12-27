@@ -30,7 +30,7 @@
   gap: 3px;
   padding: 3px;
   border-radius: 14px;
-  background: rgba(255, 255, 255, 0.045);
+  background: rgba(var(--p-ink-rgb), 0.045);
   border: 1px solid rgba(var(--p-accent-rgb), 0.2);
 }
 
@@ -165,8 +165,8 @@
   font-size: 0.84rem;
   font-weight: 700;
   color: var(--p-muted);
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.07);
+  background: rgba(var(--p-ink-rgb), 0.05);
+  border: 1px solid rgba(var(--p-ink-rgb), 0.07);
   transition:
     color 0.15s ease,
     background 0.15s ease,
@@ -194,7 +194,7 @@
   margin-top: 0.85rem;
   padding: 1rem 0.95rem 1.05rem;
   border-radius: 18px;
-  background: rgba(255, 255, 255, 0.035);
+  background: rgba(var(--p-ink-rgb), 0.035);
   border: 1px solid rgba(var(--p-accent-rgb), 0.16);
 }
 
@@ -388,7 +388,7 @@
   gap: 0.45rem;
   padding: 0.5rem 0.6rem 0.6rem;
   border-radius: 12px;
-  background: rgba(255, 255, 255, 0.035);
+  background: rgba(var(--p-ink-rgb), 0.035);
 }
 
 /* Буквы — не крупным шрифтом заголовков: в нём «j» без хвостика и похожа на «i». */
@@ -476,7 +476,7 @@
   border-radius: 10px;
 }
 .th-pair:nth-child(odd) {
-  background: rgba(255, 255, 255, 0.035);
+  background: rgba(var(--p-ink-rgb), 0.035);
 }
 .th-pair > .th-es {
   justify-self: start;
@@ -529,7 +529,7 @@
   align-items: center;
   gap: 0.6rem;
   padding: 0.5rem 0;
-  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  border-top: 1px solid rgba(var(--p-ink-rgb), 0.07);
 }
 
 .th-conj-left {
@@ -580,8 +580,8 @@
   margin: 0 0 0.75rem;
   padding: 0.8rem;
   border-radius: 14px;
-  background: rgba(255, 255, 255, 0.035);
-  border: 1px solid rgba(255, 255, 255, 0.07);
+  background: rgba(var(--p-ink-rgb), 0.035);
+  border: 1px solid rgba(var(--p-ink-rgb), 0.07);
 }
 
 .th-pattern-title {
@@ -644,8 +644,8 @@
 }
 .th-ftile--obj {
   color: var(--p-soft);
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(var(--p-ink-rgb), 0.06);
+  border: 1px solid rgba(var(--p-ink-rgb), 0.16);
 }
 
 .th-fcap {
@@ -668,7 +668,7 @@
   gap: 0.7rem;
   margin-top: 1rem;
   padding-top: 0.9rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-top: 1px solid rgba(var(--p-ink-rgb), 0.08);
 }
 
 .th-check-head {
@@ -700,8 +700,8 @@
 .th-q {
   padding: 0.7rem 0.75rem;
   border-radius: 14px;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.07);
+  background: rgba(var(--p-ink-rgb), 0.04);
+  border: 1px solid rgba(var(--p-ink-rgb), 0.07);
   transition:
     background 0.2s ease,
     border-color 0.2s ease;
@@ -742,8 +742,8 @@
   border-radius: 12px;
   font-weight: 700;
   color: var(--p-text);
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.11);
+  background: rgba(var(--p-ink-rgb), 0.06);
+  border: 1px solid rgba(var(--p-ink-rgb), 0.11);
 }
 .th-opt--es {
   font-size: 1rem;
@@ -865,8 +865,8 @@
   margin: 0 0 0.6rem;
   padding: 0.35rem 0.5rem;
   border-radius: 12px;
-  background: rgba(0, 0, 0, 0.14);
-  border: 1px dashed rgba(255, 255, 255, 0.18);
+  background: rgba(var(--p-well-rgb), 0.14);
+  border: 1px dashed rgba(var(--p-ink-rgb), 0.18);
 }
 
 .th-build-slots {
@@ -986,7 +986,7 @@
 .th-sum-row {
   padding: 0.65rem 0.75rem;
   border-radius: 12px;
-  background: rgba(255, 255, 255, 0.04);
+  background: rgba(var(--p-ink-rgb), 0.04);
 }
 
 .th-sum-row dt {
@@ -1013,8 +1013,8 @@
 .th-card {
   padding: 0.8rem 0.75rem 0.85rem;
   border-radius: 16px;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(var(--p-ink-rgb), 0.04);
+  border: 1px solid rgba(var(--p-ink-rgb), 0.08);
 }
 
 .th-card-title {
@@ -1055,7 +1055,7 @@
   gap: 0.5rem;
   padding: 0.5rem 0.5rem 0.5rem 0.45rem;
   border-radius: 12px;
-  background: rgba(255, 255, 255, 0.035);
+  background: rgba(var(--p-ink-rgb), 0.035);
 }
 
 .th-snd-sound {
@@ -1111,7 +1111,7 @@
 .th-str {
   padding: 0.6rem 0.65rem;
   border-radius: 12px;
-  background: rgba(255, 255, 255, 0.035);
+  background: rgba(var(--p-ink-rgb), 0.035);
 }
 .th-str + .th-str {
   margin-top: 0.4rem;
@@ -1149,7 +1149,7 @@
   width: 0.95rem;
   height: 0.95rem;
   border-radius: 50%;
-  border: 2px solid rgba(255, 255, 255, 0.25);
+  border: 2px solid rgba(var(--p-ink-rgb), 0.25);
 }
 .th-str-dots i.is-on {
   border-color: var(--p-learn);
@@ -1219,7 +1219,7 @@
   gap: 0.45rem;
   padding: 0.45rem 0.5rem;
   border-radius: 12px;
-  background: rgba(255, 255, 255, 0.035);
+  background: rgba(var(--p-ink-rgb), 0.035);
 }
 .th-fml + .th-fml {
   margin-top: 0.35rem;
@@ -1398,5 +1398,15 @@
   100% {
     border-color: rgba(var(--p-accent-rgb), 0.16);
     box-shadow: none;
+  }
+}
+
+/* Узкий экран (iPhone SE первого поколения): подписи вкладок важнее значков. */
+@media (max-width: 359px) {
+  .lesson-shell-tabs--3 .lesson-shell-tab {
+    font-size: 0.8rem;
+  }
+  .lesson-shell-tabs--3 .lesson-shell-tab .ic {
+    display: none;
   }
 }

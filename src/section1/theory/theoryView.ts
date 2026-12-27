@@ -1,3 +1,4 @@
+import { icon } from '../../shared/icons'
 import type { CheckItem, Example, LessonTheory, Rich, SheetCard, TheoryBlock, TheorySection, Tile } from './types'
 import { shuffle } from '../practice/phrases'
 import { PERSONS, capitalize, commonStem, confusedOptions, fillTemplate, ruFormFor } from './persons'
@@ -37,6 +38,11 @@ function button(className: string, ...children: (Node | string)[]): HTMLButtonEl
   return b
 }
 
+/** 🔊 в тексте → тот же значок, что и на кнопках. */
+function withIcons(text: string): (Node | string)[] {
+  return text.split('🔊').flatMap((part, i) => (i ? [icon('sound'), part] : [part]))
+}
+
 const MARKUP = /(\*\*|==|__)(.+?)\1/g
 
 /** Разметка **жирный**, ==выделение==, __ударная буква__ → узлы (без innerHTML). */
@@ -45,14 +51,14 @@ function rich(text: Rich): DocumentFragment {
   let last = 0
   for (const m of text.matchAll(MARKUP)) {
     const at = m.index ?? 0
-    if (at > last) frag.append(text.slice(last, at))
+    if (at > last) frag.append(...withIcons(text.slice(last, at)))
     const node =
       m[1] === '**' ? el('b') : el('span', m[1] === '==' ? 'th-hl' : 'th-stress')
     node.append(rich(m[2] ?? ''))
     frag.append(node)
     last = at + m[0].length
   }
-  if (last < text.length) frag.append(text.slice(last))
+  if (last < text.length) frag.append(...withIcons(text.slice(last)))
   return frag
 }
 
@@ -74,10 +80,10 @@ function spoken(ctx: Ctx, say: string | null | undefined, content: Node, extraCl
     s.lang = 'es'
     return s
   }
-  const icon = el('span', 'th-say-icon', '🔊')
-  icon.setAttribute('aria-hidden', 'true')
+  const mark = el('span', 'th-say-icon', icon('sound'))
+  mark.setAttribute('aria-hidden', 'true')
   // Текст — одним куском: внутри flex-кнопки выделенные буквы иначе отрываются («gra c ias»).
-  const b = button(`th-es th-say ${extraClass}`.trim(), el('span', 'th-say-text', content), icon)
+  const b = button(`th-es th-say ${extraClass}`.trim(), el('span', 'th-say-text', content), mark)
   b.lang = 'es'
   b.addEventListener('click', () => playTheoryAudio(src, b))
   return b
@@ -791,11 +797,11 @@ export function createTheoryView({ theory, onWords, onPractice }: TheoryViewOpti
     view.append(sectionEl)
   })
 
-  const toWords = button('th-to-words', '🃏 Учить слова урока')
+  const toWords = button('th-to-words', icon('cards'), ' Учить слова урока')
   toWords.addEventListener('click', onWords)
   view.append(toWords)
   if (onPractice) {
-    const toPractice = button('th-to-practice', '🧩 Практика: собери фразы')
+    const toPractice = button('th-to-practice', icon('puzzle'), ' Практика: собери фразы')
     toPractice.addEventListener('click', onPractice)
     view.append(toPractice)
   }

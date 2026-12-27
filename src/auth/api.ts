@@ -5,7 +5,11 @@
  * там авторизация пропускается, а прогресс остаётся в localStorage, как раньше.
  */
 
+import type { PracticeRecord } from '../shared/progressMerge'
+
 const TOKEN_KEY = 'mnemonic-auth-token'
+/** Кто вошёл — чтобы открыть приложение без интернета. */
+const USER_KEY = 'mnemonic-auth-user'
 
 export type AuthUser = {
   userId: string
@@ -14,11 +18,30 @@ export type AuthUser = {
   tgChatId?: string
 }
 
+export function getCachedUser(): AuthUser | null {
+  try {
+    const user = JSON.parse(localStorage.getItem(USER_KEY) ?? 'null') as AuthUser | null
+    return user && typeof user.userId === 'string' ? user : null
+  } catch {
+    return null
+  }
+}
+
+export function setCachedUser(user: AuthUser): void {
+  try {
+    localStorage.setItem(USER_KEY, JSON.stringify(user))
+  } catch {
+    // см. setToken
+  }
+}
+
 export type ProgressPayload = {
   progress: Record<string, unknown>
   prefs: Record<string, unknown>
   /** Сколько раз пройден каждый урок (src/section1/lessonPasses.ts); у старых записей нет. */
   passes?: Record<string, unknown>
+  /** Номер записи на сервере: растёт с каждым изменением. */
+  rev?: number
 }
 
 /** На file:// нет ни сервера, ни смысла в авторизации — приложение работает локально. */
@@ -43,12 +66,13 @@ export function setToken(token: string): void {
 export function clearToken(): void {
   try {
     localStorage.removeItem(TOKEN_KEY)
+    localStorage.removeItem(USER_KEY)
   } catch {
     // см. setToken
   }
 }
 
-type ApiResult<T> = { ok: true; data: T } | { ok: false; status: number; error: string }
+export type ApiResult<T> = { ok: true; data: T } | { ok: false; status: number; error: string }
 
 /** Ждать вечно нельзя: на плохой связи fetch зависает, и пользователь смотрит на заглушку. */
 const REQUEST_TIMEOUT_MS = 15000
@@ -58,10 +82,22 @@ function sleep(ms: number): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve, ms))
 }
 
-async function attempt<T>(path: string, init?: RequestInit): Promise<ApiResult<T>> {
+type RequestOptions = RequestInit & {
+  /** Сколько ждать ответа. */
+  timeoutMs?: number
+  /** Повторять ли сетевой сбой (по умолчанию — да). */
+  retry?: boolean
+}
+
+/** Нет связи или сервер временно не отвечает (перезапуск, 502) — это не отказ в доступе. */
+export function isUnavailable(res: ApiResult<unknown>): boolean {
+  return !res.ok && (res.status === 0 || res.status >= 500 || res.status === 429)
+}
+
+async function attempt<T>(path: string, { timeoutMs = REQUEST_TIMEOUT_MS, retry: _retry, ...init }: RequestOptions = {}): Promise<ApiResult<T>> {
   const token = getToken()
   const controller = new AbortController()
-  const timer = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS)
+  const timer = setTimeout(() => controller.abort(), timeoutMs)
 
   try {
     const res = await fetch(path, {
@@ -70,7 +106,7 @@ async function attempt<T>(path: string, init?: RequestInit): Promise<ApiResult<T
       headers: {
         'Content-Type': 'application/json',
         ...(token ? { Authorization: `Bearer ${token}` } : {}),
-        ...init?.headers,
+        ...init.headers,
       },
     })
 
@@ -94,8 +130,8 @@ async function attempt<T>(path: string, init?: RequestInit): Promise<ApiResult<T
  * Ввод пароля не повторяем: код одноразовый, и если запрос всё же дошёл, второй попытке
  * достанется уже погашенный код.
  */
-async function request<T>(path: string, init?: RequestInit): Promise<ApiResult<T>> {
-  const retryable = path !== '/api/auth/password'
+async function request<T>(path: string, init?: RequestOptions): Promise<ApiResult<T>> {
+  const retryable = path !== '/api/auth/password' && init?.retry !== false
 
   let result = await attempt<T>(path, init)
   if (!retryable) return result
@@ -123,22 +159,40 @@ export function authViaPassword(password: string) {
   })
 }
 
-export function fetchMe() {
-  return request<{ userId: string; user: AuthUser | null }>('/api/me')
+export function fetchMe(options?: RequestOptions) {
+  return request<{ userId: string; user: AuthUser | null }>('/api/me', options)
 }
 
-export function fetchProgress() {
-  return request<{ data: ProgressPayload | null }>('/api/progress')
+export function fetchProgress(options?: RequestOptions) {
+  return request<{ data: ProgressPayload | null }>('/api/progress', options)
 }
 
-export function pushProgress(payload: ProgressPayload) {
-  return request<{ ok: true }>('/api/progress', {
+/**
+ * Отправляет изменения. Сервер сводит их с тем, что у него есть; если за это время что-то
+ * прислало другое устройство (номер записи другой) — возвращает весь сведённый прогресс в data.
+ */
+export function pushProgress(payload: ProgressPayload, options?: RequestOptions) {
+  const body = JSON.stringify({ ...payload, merge: true })
+  return request<{ rev: number; data?: ProgressPayload }>('/api/progress', {
     method: 'PUT',
-    body: JSON.stringify(payload),
+    body,
+    // Приложение сворачивают — запрос должен доехать. Предел браузера — 64 КБ.
+    keepalive: body.length < 30_000,
+    ...options,
   })
 }
 
-export async function logout(): Promise<void> {
-  await request('/api/auth/logout', { method: 'POST' })
-  clearToken()
+/** Практика уроков, которые на сервере новее: have — «урок:время» того, что есть здесь. */
+export function fetchPractice(have: string, options?: RequestOptions) {
+  return request<{ lessons: Record<string, PracticeRecord> }>(`/api/practice?have=${encodeURIComponent(have)}`, options)
+}
+
+export function pushPractice(lesson: number, data: PracticeRecord, options?: RequestOptions) {
+  const body = JSON.stringify({ lesson, data })
+  return request<{ u: number; data?: PracticeRecord }>('/api/practice', {
+    method: 'PUT',
+    body,
+    keepalive: body.length < 30_000,
+    ...options,
+  })
 }

@@ -5,6 +5,8 @@
  * прохождений должен остаться. С сервером уходит вместе с прогрессом (src/auth/sync.ts).
  */
 
+import { mergePasses } from '../shared/progressMerge'
+
 type LessonPasses = {
   /** Номер урока → сколько раз пройден. */
   counts: Record<string, number>
@@ -91,8 +93,8 @@ export function snapshotLessonPasses(): LessonPasses {
   return load()
 }
 
-/** Счёт с сервера поверх локального (как и прогресс слов). */
+/** Сводит счёт с сервера с локальным: по каждому уроку — больший. */
 export function hydrateLessonPasses(value: unknown): void {
   if (!value || typeof value !== 'object') return
-  store(normalize(value))
+  store(normalize(mergePasses(load(), value)))
 }

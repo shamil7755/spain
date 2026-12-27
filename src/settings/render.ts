@@ -8,7 +8,8 @@ import {
 } from './uiSounds'
 import { getMotionEnabled, setMotionEnabled } from './motion'
 import { PALETTES, getPalette, setPalette } from './palette'
-import { createVoiceTestGroup } from './voiceTest'
+import { getRecallFirst, setRecallFirst } from './recall'
+import { createOfflineGroup } from './offline'
 
 function h<K extends keyof HTMLElementTagNameMap>(tag: K, className?: string, text?: string): HTMLElementTagNameMap[K] {
   const node = document.createElement(tag)
@@ -32,6 +33,7 @@ function switchRow(label: string, checked: boolean, onChange: (v: boolean) => vo
 const PALETTE_GROUPS = [
   { id: 'calm', title: 'Спокойные' },
   { id: 'bright', title: 'Красочные' },
+  { id: 'light', title: 'Светлые' },
 ] as const
 
 function createColorsGroup(): HTMLElement {
@@ -87,7 +89,7 @@ function createSoundsGroup(): HTMLElement {
   actionsBox.classList.toggle('is-disabled', !prefs.enabled)
 
   body.append(
-    h('p', 'settings-note', 'Короткие звуки на ответы, свайпы и нажатия. По умолчанию выключены — при сотнях ответов за занятие они быстро надоедают. Озвучка слов от этого не зависит.'),
+    h('p', 'settings-note', 'Короткие звуки на ответы и нажатия. По умолчанию выключены — при сотнях ответов за занятие они быстро надоедают. Озвучка слов от этого не зависит.'),
     switchRow('Включить звуки', prefs.enabled, (v) => {
       updateUiSoundPrefs({ enabled: v })
       actionsBox.classList.toggle('is-disabled', !v)
@@ -113,7 +115,7 @@ function createSoundsGroup(): HTMLElement {
   volRow.append(vol, volValue)
   actionsBox.append(volRow)
 
-  actionsBox.append(h('p', 'settings-note', 'Выберите звук для каждого действия: нажмите на вариант — он прозвучит и сохранится.'))
+  actionsBox.append(h('p', 'settings-note', 'Выбери звук для каждого действия: нажми на вариант — он прозвучит и сохранится.'))
 
   for (const action of UI_SOUND_ACTIONS) {
     const row = h('div', 'settings-sound-row')
@@ -151,7 +153,15 @@ export function createSettingsPanel(): HTMLElement {
   motion.append(h('h2', 'settings-group-title', 'Анимации'))
   motion.append(switchRow('Анимации и конфетти', getMotionEnabled(), setMotionEnabled))
 
-  root.append(createVoiceTestGroup(), createColorsGroup(), motion, createSoundsGroup(), createVersionNote())
+  const study = h('section', 'settings-group')
+  study.append(
+    h('h2', 'settings-group-title', 'Карточки'),
+    switchRow('Сначала вспомнить', getRecallFirst(), setRecallFirst),
+    h('p', 'settings-note', 'У слов, на которые ты уже отвечал, перевод и картинка сперва скрыты: вспомни сам, потом нажми и проверь.')
+  )
+
+  const offline = createOfflineGroup()
+  root.append(study, ...(offline ? [offline] : []), createColorsGroup(), motion, createSoundsGroup(), createVersionNote())
   return root
 }
 

@@ -1,5 +1,6 @@
 import { ALL_LESSON_WORDS } from '../section1/lessons'
 import { normalizeWord } from '../shared/wordKey'
+import { mergeProgress, nextTime, type MergeProgress } from '../shared/progressMerge'
 
 // Только 'know' и 'learn' приходят из UI (кнопка/свайп «повторить» была убрана из интерфейса).
 type AttemptKind = 'know' | 'learn'
@@ -19,6 +20,13 @@ type WordProgress = {
   attempts: AttemptKind[]
   /** Отмечено «не знаю» в разделе «Наборы» — слово лежит в списке «Учить». */
   toLearn?: boolean
+  /** Когда меняли учебные поля, «избранное» и «Учить» (мс) — для слияния с другими устройствами. */
+  u?: number
+  fu?: number
+  lu?: number
+  /** Повторение выученного: когда спросить снова (мс) и на какой ступени интервала слово. */
+  due?: number
+  step?: number
 }
 
 type ProgressState = Record<string, WordProgress>
@@ -66,10 +74,10 @@ export function onProgressSaved(listener: SaveListener | null): void {
   saveListener = listener
 }
 
-/** Заливает прогресс, пришедший с сервера, поверх локального. */
+/** Сводит прогресс с сервера с локальным: по каждому слову остаётся более позднее. */
 export function hydrateProgress(state: unknown): void {
   if (!state || typeof state !== 'object') return
-  cache = state as ProgressState
+  cache = mergeProgress(loadState() as unknown as MergeProgress, state) as unknown as ProgressState
   try {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(cache))
   } catch {
@@ -110,6 +118,26 @@ function ensureWord(state: ProgressState, key: string): WordProgress {
   return state[key]
 }
 
+/** Учебные поля изменились сейчас. */
+function touch(item: WordProgress): void {
+  item.u = nextTime(item.u)
+}
+
+/** Через сколько дней спросить выученное слово снова: вспомнил — следующая ступень. */
+const REVIEW_DAYS = [1, 3, 7, 16, 35]
+const DAY_MS = 24 * 60 * 60 * 1000
+
+function schedule(item: WordProgress, step: number): void {
+  item.step = Math.min(step, REVIEW_DAYS.length - 1)
+  item.due = Date.now() + REVIEW_DAYS[item.step]! * DAY_MS
+}
+
+/** Слово пора повторить: срок наступает сегодня (до полуночи) или уже прошёл. */
+function isDue(item: WordProgress): boolean {
+  if (!item.mastered || item.due === undefined) return false
+  return item.due <= new Date().setHours(23, 59, 59, 999)
+}
+
 export type WordProgressSnapshot = {
   seenCount: number
   knowCount: number
@@ -142,6 +170,7 @@ export function markWordSeen(lessonNumber: number, es: string): WordProgressSnap
   const item = ensureWord(state, key)
   item.seen = true
   item.seenCount += 1
+  touch(item)
   saveState(state)
   return toSnapshot(item)
 }
@@ -175,10 +204,105 @@ export function recordWordAttempt(
   if (!item.mastered && item.consecutiveKnow >= 3) {
     item.mastered = true
     item.masteryCategory = masteryCategoryByWrongAnswers(item.wrongBeforeMastery)
+    schedule(item, 0)
+    for (const twin of twinKeys(key)) copyMastery(item, ensureWord(state, twin))
+  } else if (item.mastered) {
+    if (kind === 'learn') schedule(item, 0)
+    else if (isDue(item)) schedule(item, (item.step ?? 0) + 1)
   }
 
+  touch(item)
   saveState(state)
   return toSnapshot(item)
+}
+
+/**
+ * Одно и то же слово есть в нескольких уроках (el amigo, mucho…): выучил в одном — в другом его
+ * заново не учить. Слова с разным значением в разных уроках сюда не входят.
+ */
+const DIFFERENT_MEANING = new Set(['bajo'])
+let twins: Map<string, string[]> | null = null
+
+function twinKeys(key: string): string[] {
+  if (!twins) {
+    twins = new Map()
+    const byWord = new Map<string, string[]>()
+    for (const lesson of ALL_LESSON_WORDS) {
+      for (const group of lesson.groups) {
+        for (const w of group.entries) {
+          const word = normalizeWord(w.es)
+          if (DIFFERENT_MEANING.has(word)) continue
+          byWord.set(word, [...(byWord.get(word) ?? []), toWordKey(lesson.lessonNumber, w.es)])
+        }
+      }
+    }
+    for (const keys of byWord.values()) {
+      const list = [...new Set(keys)]
+      if (list.length > 1) for (const k of list) twins.set(k, list.filter((x) => x !== k))
+    }
+  }
+  return twins.get(key) ?? []
+}
+
+function copyMastery(from: WordProgress, to: WordProgress): void {
+  if (to.mastered) return
+  to.mastered = true
+  to.masteryCategory = from.masteryCategory
+  to.seen = true
+  to.due = from.due
+  to.step = from.step
+  touch(to)
+}
+
+function hashOf(s: string): number {
+  let h = 0
+  for (let i = 0; i < s.length; i++) h = (Math.imul(h, 31) + s.charCodeAt(i)) >>> 0
+  return h
+}
+
+/**
+ * При запуске: словам, выученным до появления повторения, назначаем срок — вразброс на две
+ * недели, а не все разом; выученное слово отмечаем и в других уроках, где его ещё не трогали.
+ */
+export function prepareReviews(): void {
+  const state = loadState()
+  let changed = false
+  for (const [key, item] of Object.entries(state)) {
+    if (!item.mastered) continue
+    if (item.due === undefined) {
+      item.step = 0
+      item.due = Date.now() + (hashOf(key) % 14) * DAY_MS
+      changed = true
+    }
+    for (const twin of twinKeys(key)) {
+      if (state[twin]) continue
+      copyMastery(item, ensureWord(state, twin))
+      changed = true
+    }
+  }
+  if (changed) saveState(state)
+}
+
+/** Слова, которые пора повторить, самые просроченные — первыми; одинаковые из разных уроков — один раз. */
+export function getDueWords(): WordCategoryItem[] {
+  const state = loadState()
+  const seen = new Set<string>()
+  return getCategoryWords('all')
+    .filter((w) => state[w.key] && isDue(state[w.key]!))
+    .sort((a, b) => state[a.key]!.due! - state[b.key]!.due!)
+    .filter((w) => {
+      const word = normalizeWord(w.es)
+      if (DIFFERENT_MEANING.has(word)) return true
+      if (seen.has(word)) return false
+      seen.add(word)
+      return true
+    })
+}
+
+/** На слово уже отвечали — его можно сначала вспоминать, а не показывать перевод сразу. */
+export function isWordFamiliar(lessonNumber: number, es: string): boolean {
+  const item = loadState()[toWordKey(lessonNumber, es)]
+  return Boolean(item && item.knowCount + item.learnCount > 0)
 }
 
 function categoryOfProgress(item: WordProgress): CategoryId {
@@ -197,7 +321,8 @@ export function getCategoryWords(category: CategoryId): WordCategoryItem[] {
       for (const word of group.entries) {
         const key = toWordKey(lesson.lessonNumber, word.es)
         const progress = state[key]
-        if (!progress?.seen) continue
+        // Избранное видно и у слова, которое начали учить заново.
+        if (!progress || (!progress.seen && !(category === 'favorites' && progress.isFavorite))) continue
 
         const itemCategory = categoryOfProgress(progress)
         const matchCategory =
@@ -235,6 +360,7 @@ export function toggleFavoriteByKey(key: string): boolean {
   const state = loadState()
   const item = ensureWord(state, key)
   item.isFavorite = !item.isFavorite
+  item.fu = nextTime(item.fu)
   saveState(state)
   return item.isFavorite
 }
@@ -242,7 +368,9 @@ export function toggleFavoriteByKey(key: string): boolean {
 export function setFavoriteForKeys(keys: string[], isFavorite: boolean): void {
   const state = loadState()
   for (const key of keys) {
-    ensureWord(state, key).isFavorite = isFavorite
+    const item = ensureWord(state, key)
+    item.isFavorite = isFavorite
+    item.fu = nextTime(item.fu)
   }
   saveState(state)
 }
@@ -259,6 +387,8 @@ export function moveWordsToCategory(keys: string[], category: MasteryCategory): 
     const item = ensureWord(state, key)
     item.mastered = true
     item.masteryCategory = category
+    if (item.due === undefined) schedule(item, 0)
+    touch(item)
   }
   saveState(state)
 }
@@ -289,11 +419,16 @@ export function resetLessonProgress(lessonNumber: number): void {
   for (const [key, value] of Object.entries(state)) {
     if (!key.startsWith(prefix)) {
       next[key] = value
-    } else if (value.toLearn) {
-      // Список «Учить» из «Наборов» — не прогресс урока: проход заново его не стирает.
-      const fresh = ensureWord(next, key)
-      fresh.toLearn = true
+      continue
     }
+    // Обнуляем только учёбу. «Избранное» и список «Учить» — не прогресс урока, они остаются.
+    // Запись не удаляем: иначе старый прогресс вернулся бы с сервера или другого телефона.
+    const fresh = ensureWord(next, key)
+    fresh.isFavorite = value.isFavorite
+    if (value.fu) fresh.fu = value.fu
+    if (value.toLearn !== undefined) fresh.toLearn = value.toLearn
+    if (value.lu) fresh.lu = value.lu
+    fresh.u = nextTime(value.u)
   }
   saveState(next)
 }
@@ -303,6 +438,7 @@ export function setWordToLearn(lessonNumber: number, es: string, toLearn: boolea
   const state = loadState()
   const item = ensureWord(state, toWordKey(lessonNumber, es))
   item.toLearn = toLearn
+  item.lu = nextTime(item.lu)
   saveState(state)
 }
 

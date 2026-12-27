@@ -163,7 +163,7 @@
   transform: scale(0.95);
 }
 .settings-chip[aria-checked='true'] {
-  color: #fff;
+  color: var(--p-bg);
   background: var(--color-accent);
   border-color: var(--color-accent);
 }
@@ -265,19 +265,29 @@ button:not(:disabled):active {
   color: var(--color-text-muted);
 }
 
-/* ---- Временная «Проверка голоса» ---- */
-.voice-test-btn {
-  display: block;
-  min-height: 2.6rem;
-  padding: 0.65rem 0.8rem;
-  border-radius: 10px;
-  border: 1px solid var(--color-accent);
-  background: var(--color-accent-soft);
-  color: var(--color-text);
-  font-size: 0.95rem;
+/* ---- Без интернета ---- */
+.settings-button {
+  min-height: 2.9rem;
+  padding: 0.5rem 1rem;
+  border-radius: 14px;
   font-weight: 700;
-  text-decoration: none;
+  color: var(--p-bg);
+  background: var(--color-accent);
 }
-.voice-test-btn:active {
-  transform: scale(0.98);
+.settings-button[hidden],
+.settings-progress[hidden] {
+  display: none;
+}
+.settings-progress {
+  height: 8px;
+  overflow: hidden;
+  border-radius: 99px;
+  background: rgba(var(--p-ink-rgb), 0.1);
+}
+.settings-progress i {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: var(--color-accent);
+  transition: width 0.2s linear;
 }
