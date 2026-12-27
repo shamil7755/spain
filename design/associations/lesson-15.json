@@ -1364,7 +1364,7 @@
   }
  },
  "frecuente": {
-  "_title": "frecuente — часто",
+  "_title": "frecuente — частый [с 0.5.0 перевод исправлен; новая сцена — в tools/image-prompts.json]",
   "_sound": "фрэкуЭнтэ",
   "_best": 1,
   "_key": [

@@ -644,7 +644,7 @@
   }
  },
  "el horno": {
-  "_title": "el horno — плита",
+  "_title": "el horno — духовка, печь [с 0.5.0 перевод исправлен; новая сцена — в tools/image-prompts.json]",
   "_sound": "Орно",
   "_best": 1,
   "_key": [

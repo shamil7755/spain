@@ -1004,7 +1004,7 @@
   }
  },
  "tratar": {
-  "_title": "tratar — пытаться",
+  "_title": "tratar — пытаться (что-то сделать) [с 0.5.0 перевод исправлен; новая сцена — в tools/image-prompts.json]",
   "_sound": "тратАр",
   "_best": 1,
   "_key": [
@@ -1244,7 +1244,7 @@
   }
  },
  "mandar": {
-  "_title": "mandar — требовать",
+  "_title": "mandar — приказывать; отправлять [с 0.5.0 перевод исправлен; новая сцена — в tools/image-prompts.json]",
   "_sound": "мандАр",
   "_best": 1,
   "_key": [
@@ -1404,7 +1404,7 @@
   }
  },
  "¡Buenas tardes!": {
-  "_title": "¡Buenas tardes! — Добрый вечер!",
+  "_title": "¡Buenas tardes! — Добрый день! (после обеда), добрый вечер! [с 0.5.0 перевод исправлен; новая сцена — в tools/image-prompts.json]",
   "_sound": "буЭнас тАрдес",
   "_best": 3,
   "_key": [
@@ -1764,7 +1764,7 @@
   }
  },
  "¡Encantado/a!": {
-  "_title": "¡Encantado/a! — Я восхищён/на! Я очарован/на!",
+  "_title": "¡Encantado/a! — Очень приятно! (при знакомстве) [с 0.5.0 перевод исправлен; новая сцена — в tools/image-prompts.json]",
   "_sound": "энкантАдо, энкантАда",
   "_best": 1,
   "_key": [
